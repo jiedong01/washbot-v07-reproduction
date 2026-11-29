@@ -1,0 +1,626 @@
+{
+  "map_id": "20261124_site_v1",
+  "frame_id": "map",
+  "map_checksums": {
+    "occupancy/map.yaml": "215144bfbeae6461868aa53660d253b1306556a21ece93488de9c89890b89df9",
+    "occupancy/map.pgm": "dc2b7ad8197d9ffd5836614de183957dfab1b15ae8cba05f2ec510c41458e34c"
+  },
+  "bay_id": "bay_01",
+  "bay_revision": 14,
+  "bay_source": "human_confirmed",
+  "bay_sha256": "784dbab437ca3add935e9a5d9d4241c6b34b276a14ce90331892b5c5dfd79034",
+  "observation_id": null,
+  "stamp_ns": 0,
+  "schema_version": 1,
+  "algorithm_version": "vehicle_workpoints/1",
+  "vehicle": {
+    "vehicle_id": "planned_bay_01",
+    "bay_id": "bay_01",
+    "source": "src/carwash_sim/config/site_vehicles.yaml#V07",
+    "center_m": [
+      1.4772236431439365,
+      0.5690417564076133
+    ],
+    "yaw_rad": 0.1789338540176968,
+    "corners_m": [
+      [
+        3.360691513781065,
+        1.8141416641570447
+      ],
+      [
+        3.67749689433988,
+        0.06256113479249825
+      ],
+      [
+        -0.40624422749319167,
+        -0.6760581513418178
+      ],
+      [
+        -0.7230496080520068,
+        1.0755223780227285
+      ]
+    ],
+    "length_m": 4.15,
+    "width_m": 1.78,
+    "axle_geometry": {
+      "wheelbase_m": 2.35,
+      "track_m": 1.49,
+      "source": "src/carwash_sim/config/site_vehicles.yaml#V07"
+    },
+    "wheel_model": {
+      "wheelbase_m": 2.35,
+      "track_m": 1.49,
+      "source": "src/carwash_sim/config/site_vehicles.yaml#V07"
+    },
+    "wheel_source": [
+      "src/carwash_sim/config/site_vehicles.yaml#V07"
+    ],
+    "wheels": [
+      {
+        "id": "W1",
+        "position_m": [
+          0.1883881765598583,
+          1.0930199430480512
+        ],
+        "status": "estimated",
+        "source": "src/carwash_sim/config/site_vehicles.yaml#V07"
+      },
+      {
+        "id": "W2",
+        "position_m": [
+          2.5008680889231636,
+          1.5112742376060373
+        ],
+        "status": "estimated",
+        "source": "src/carwash_sim/config/site_vehicles.yaml#V07"
+      },
+      {
+        "id": "W3",
+        "position_m": [
+          0.4535791973647092,
+          -0.3731907247908106
+        ],
+        "status": "estimated",
+        "source": "src/carwash_sim/config/site_vehicles.yaml#V07"
+      },
+      {
+        "id": "W4",
+        "position_m": [
+          2.7660591097280145,
+          0.045063569767175515
+        ],
+        "status": "estimated",
+        "source": "src/carwash_sim/config/site_vehicles.yaml#V07"
+      }
+    ]
+  },
+  "vehicle_id": "planned_bay_01",
+  "workpoints": [
+    {
+      "id": "S1",
+      "feature": "wheel",
+      "wheel_id": "W1",
+      "feature_position_m": [
+        0.1883881765598583,
+        1.0930199430480512
+      ],
+      "body_surface_m": [
+        0.16258099668287598,
+        1.2357048738108933
+      ],
+      "normal_m": [
+        -0.1779805508757388,
+        0.9840340052609811
+      ],
+      "nozzle_position_m": [
+        0.15501682323750562,
+        1.2775263192177757
+      ],
+      "target_pose": {
+        "x": 0.12298032407987261,
+        "y": 1.4546524401647523,
+        "yaw": -2.9626587995720963
+      },
+      "footprint_m": [
+        [
+          -0.04629090134102823,
+          1.210629383376041
+        ],
+        [
+          -0.12104273270883861,
+          1.623923665585653
+        ],
+        [
+          0.2922515495007735,
+          1.6986754969534634
+        ],
+        [
+          0.36700338086858386,
+          1.2853812147438515
+        ]
+      ],
+      "working_distance_m": 0.042500000186264576,
+      "feature_distance_m": 0.1875000001862645,
+      "heading_error_rad": 0.0,
+      "clearance_m": 0.012500000186264416,
+      "clearances_m": {
+        "vehicle": 0.012500000186264416,
+        "static": 0.06457078172334015,
+        "dynamic": null
+      },
+      "nearest_static_pixel_uv": [
+        108,
+        40
+      ],
+      "nearest_dynamic_id": null,
+      "coverage": {
+        "free_ratio": 1.0,
+        "occupied_ratio": 0.0,
+        "unknown_ratio": 0.0,
+        "outside_map_ratio": 0.0
+      },
+      "status": "valid",
+      "reason": "known_free",
+      "reasons": [],
+      "legacy_name": "inner_left_wheel",
+      "source": "src/carwash_sim/config/site_vehicles.yaml#V07",
+      "surface_evidence": {
+        "face": "y+",
+        "face_status": "supplied_geometry",
+        "dimension_source": "src/carwash_sim/config/site_vehicles.yaml#V07"
+      }
+    },
+    {
+      "id": "S2",
+      "feature": "wheel",
+      "wheel_id": "W2",
+      "feature_position_m": [
+        2.5008680889231636,
+        1.5112742376060373
+      ],
+      "body_surface_m": [
+        2.4750609090461815,
+        1.6539591683688797
+      ],
+      "normal_m": [
+        -0.1779805508757388,
+        0.9840340052609811
+      ],
+      "nozzle_position_m": [
+        2.467496735600811,
+        1.695780613775762
+      ],
+      "target_pose": {
+        "x": 2.435460236443178,
+        "y": 1.8729067347227386,
+        "yaw": -2.9626587995720963
+      },
+      "footprint_m": [
+        [
+          2.266189011022277,
+          1.6288836779340274
+        ],
+        [
+          2.1914371796544665,
+          2.0421779601436394
+        ],
+        [
+          2.6047314618640787,
+          2.11692979151145
+        ],
+        [
+          2.6794832932318893,
+          1.7036355093018378
+        ]
+      ],
+      "working_distance_m": 0.04250000018626458,
+      "feature_distance_m": 0.1875000001862647,
+      "heading_error_rad": 0.0,
+      "clearance_m": 0.01250000018626456,
+      "clearances_m": {
+        "vehicle": 0.01250000018626456,
+        "static": 0.0580702408985756,
+        "dynamic": null
+      },
+      "nearest_static_pixel_uv": [
+        159,
+        31
+      ],
+      "nearest_dynamic_id": null,
+      "coverage": {
+        "free_ratio": 0.999999999999999,
+        "occupied_ratio": 0.0,
+        "unknown_ratio": 9.992007221626409e-16,
+        "outside_map_ratio": 9.992007221626409e-16
+      },
+      "status": "valid",
+      "reason": "known_free",
+      "reasons": [],
+      "legacy_name": "entrance_left_wheel",
+      "source": "src/carwash_sim/config/site_vehicles.yaml#V07",
+      "surface_evidence": {
+        "face": "y+",
+        "face_status": "supplied_geometry",
+        "dimension_source": "src/carwash_sim/config/site_vehicles.yaml#V07"
+      }
+    },
+    {
+      "id": "S3",
+      "feature": "wheel",
+      "wheel_id": "W3",
+      "feature_position_m": [
+        0.4535791973647092,
+        -0.3731907247908106
+      ],
+      "body_surface_m": [
+        0.4793863772416913,
+        -0.5158756555536529
+      ],
+      "normal_m": [
+        0.1779805508757388,
+        -0.9840340052609811
+      ],
+      "nozzle_position_m": [
+        0.4869505506870617,
+        -0.5576971009605353
+      ],
+      "target_pose": {
+        "x": 0.5189870498446947,
+        "y": -0.7348232219075118,
+        "yaw": 0.1789338540176968
+      },
+      "footprint_m": [
+        [
+          0.6882582752655956,
+          -0.49080016511880065
+        ],
+        [
+          0.7630101066334058,
+          -0.9040944473284127
+        ],
+        [
+          0.3497158244237938,
+          -0.978846278696223
+        ],
+        [
+          0.2749639930559835,
+          -0.5655519964866109
+        ]
+      ],
+      "working_distance_m": 0.04250000018626458,
+      "feature_distance_m": 0.1875000001862646,
+      "heading_error_rad": 0.0,
+      "clearance_m": 0.01250000018626445,
+      "clearances_m": {
+        "vehicle": 0.01250000018626445,
+        "static": 0.018513293110695293,
+        "dynamic": null
+      },
+      "nearest_static_pixel_uv": [
+        117,
+        95
+      ],
+      "nearest_dynamic_id": null,
+      "coverage": {
+        "free_ratio": 1.0,
+        "occupied_ratio": 0.0,
+        "unknown_ratio": 0.0,
+        "outside_map_ratio": 0.0
+      },
+      "status": "valid",
+      "reason": "known_free",
+      "reasons": [],
+      "legacy_name": "inner_right_wheel",
+      "source": "src/carwash_sim/config/site_vehicles.yaml#V07",
+      "surface_evidence": {
+        "face": "y-",
+        "face_status": "supplied_geometry",
+        "dimension_source": "src/carwash_sim/config/site_vehicles.yaml#V07"
+      }
+    },
+    {
+      "id": "S4",
+      "feature": "wheel",
+      "wheel_id": "W4",
+      "feature_position_m": [
+        2.7660591097280145,
+        0.045063569767175515
+      ],
+      "body_surface_m": [
+        2.7918662896049966,
+        -0.09762136099566676
+      ],
+      "normal_m": [
+        0.1779805508757388,
+        -0.9840340052609811
+      ],
+      "nozzle_position_m": [
+        2.532984332395086,
+        -0.1876344632550568
+      ],
+      "target_pose": {
+        "x": 2.565020831552719,
+        "y": -0.3647605842020334,
+        "yaw": 0.1789338540176968
+      },
+      "footprint_m": [
+        [
+          2.73429205697362,
+          -0.1207375274133222
+        ],
+        [
+          2.8090438883414306,
+          -0.5340318096229343
+        ],
+        [
+          2.3957496061318184,
+          -0.6087836409907446
+        ],
+        [
+          2.320997774764008,
+          -0.1954893587811325
+        ]
+      ],
+      "working_distance_m": 0.04250000018626452,
+      "feature_distance_m": 0.32935122043376447,
+      "heading_error_rad": 0.0,
+      "clearance_m": 0.007557875225892768,
+      "clearances_m": {
+        "vehicle": 0.012500000186264517,
+        "static": 0.007557875225892768,
+        "dynamic": null
+      },
+      "nearest_static_pixel_uv": [
+        160,
+        87
+      ],
+      "nearest_dynamic_id": null,
+      "coverage": {
+        "free_ratio": 1.0,
+        "occupied_ratio": 0.0,
+        "unknown_ratio": 0.0,
+        "outside_map_ratio": 0.0
+      },
+      "status": "valid",
+      "reason": "known_free",
+      "reasons": [],
+      "legacy_name": "entrance_right_wheel",
+      "source": "src/carwash_sim/config/site_vehicles.yaml#V07",
+      "surface_evidence": {
+        "face": "y-",
+        "face_status": "supplied_geometry",
+        "dimension_source": "src/carwash_sim/config/site_vehicles.yaml#V07"
+      },
+      "manually_adjusted": false,
+      "adjusted_to_clearance": true
+    },
+    {
+      "id": "E1",
+      "feature": "end",
+      "wheel_id": null,
+      "feature_position_m": [
+        3.5190942040604725,
+        0.9383513994747714
+      ],
+      "body_surface_m": [
+        3.5190942040604725,
+        0.9383513994747714
+      ],
+      "normal_m": [
+        0.9840340052609811,
+        0.1779805508757388
+      ],
+      "nozzle_position_m": [
+        3.8831867860070353,
+        1.0042042032987948
+      ],
+      "target_pose": {
+        "x": 4.060312906954012,
+        "y": 1.0362407024564277,
+        "yaw": -2.9626587995720963
+      },
+      "footprint_m": [
+        [
+          3.8910416815331113,
+          0.7922176456677166
+        ],
+        [
+          3.8162898501653006,
+          1.2055119278773285
+        ],
+        [
+          4.229584132374913,
+          1.280263759245139
+        ],
+        [
+          4.304335963742723,
+          0.8669694770355268
+        ]
+      ],
+      "working_distance_m": 0.36999999999999983,
+      "feature_distance_m": 0.3699999999999998,
+      "heading_error_rad": 0.0,
+      "clearance_m": 0.1290658866721151,
+      "clearances_m": {
+        "vehicle": 0.33999999999999975,
+        "static": 0.1290658866721151,
+        "dynamic": null
+      },
+      "nearest_static_pixel_uv": [
+        196,
+        56
+      ],
+      "nearest_dynamic_id": null,
+      "coverage": {
+        "free_ratio": 1.0,
+        "occupied_ratio": 0.0,
+        "unknown_ratio": 0.0,
+        "outside_map_ratio": 0.0
+      },
+      "status": "valid",
+      "reason": "known_free",
+      "reasons": [],
+      "legacy_name": "entrance_end",
+      "source": "src/carwash_sim/config/site_vehicles.yaml#V07",
+      "surface_evidence": {
+        "face": "x+",
+        "face_status": "supplied_geometry",
+        "dimension_source": "src/carwash_sim/config/site_vehicles.yaml#V07"
+      }
+    },
+    {
+      "id": "E2",
+      "feature": "end",
+      "wheel_id": null,
+      "feature_position_m": [
+        -0.5646469177725992,
+        0.19973211334045532
+      ],
+      "body_surface_m": [
+        -0.5646469177725992,
+        0.19973211334045532
+      ],
+      "normal_m": [
+        -0.9840340052609811,
+        -0.1779805508757388
+      ],
+      "nozzle_position_m": [
+        -0.9287394997191623,
+        0.13387930951643195
+      ],
+      "target_pose": {
+        "x": -1.1058656206661388,
+        "y": 0.10184281035879897,
+        "yaw": 0.1789338540176968
+      },
+      "footprint_m": [
+        [
+          -0.9365943952452379,
+          0.34586586714751016
+        ],
+        [
+          -0.8618425638774276,
+          -0.06742841506210193
+        ],
+        [
+          -1.2751368460870396,
+          -0.14218024642991223
+        ],
+        [
+          -1.34988867745485,
+          0.27111403577969984
+        ]
+      ],
+      "working_distance_m": 0.37000000000000005,
+      "feature_distance_m": 0.37,
+      "heading_error_rad": 0.0,
+      "clearance_m": 0.34,
+      "clearances_m": {
+        "vehicle": 0.34,
+        "static": 1.0964453776955936,
+        "dynamic": null
+      },
+      "nearest_static_pixel_uv": [
+        91,
+        99
+      ],
+      "nearest_dynamic_id": null,
+      "coverage": {
+        "free_ratio": 1.0,
+        "occupied_ratio": 0.0,
+        "unknown_ratio": 0.0,
+        "outside_map_ratio": 0.0
+      },
+      "status": "valid",
+      "reason": "known_free",
+      "reasons": [],
+      "legacy_name": "inner_end",
+      "source": "src/carwash_sim/config/site_vehicles.yaml#V07",
+      "surface_evidence": {
+        "face": "x-",
+        "face_status": "supplied_geometry",
+        "dimension_source": "src/carwash_sim/config/site_vehicles.yaml#V07"
+      }
+    }
+  ],
+  "parameters": {
+    "schema_version": 1,
+    "base_frame": "base_footprint",
+    "nav2_params": "src/washbot_bringup/config/nav2_params.yaml",
+    "tool": {
+      "source": "simulation_reference_menu6_feature_facing",
+      "offset_base_m": [
+        0.18,
+        0.0
+      ],
+      "axis_yaw_base_rad": 0.0,
+      "working_distance_m": 0.37,
+      "distance_reference": "nozzle_to_body_surface_along_normal"
+    },
+    "wheel_prior": "washbot_decision.rectangle_wheel_stops.rectangle_to_wheel_stops",
+    "footprint_m": [
+      [
+        0.21000000000000002,
+        0.21000000000000002
+      ],
+      [
+        0.21000000000000002,
+        -0.21000000000000002
+      ],
+      [
+        -0.21000000000000002,
+        -0.21000000000000002
+      ],
+      [
+        -0.21000000000000002,
+        0.21000000000000002
+      ]
+    ],
+    "parameter_sources": {
+      "src/carwash_sim/config/vehicle_workpoints.yaml": "c4beaef01a18774b9365dc6126c5bfa7ba3888b7465565c31cee0ac61515be9f",
+      "src/washbot_bringup/config/nav2_params.yaml": "d3cc1a5d40f67bc361ba2f5298bdf87f51880b736088b93a40b2b5739f5918b3",
+      "src/carwash_sim/config/workpoint_tour.yaml": "539160f20674dc16de16c342b01419a8a45e84e943da5ac5ba1d43b6650abce2"
+    },
+    "footprint_padding_m": 0.01,
+    "parallel_side_tool": {
+      "source": "simulation_reference_left_nozzle",
+      "offset_base_m": [
+        0.0,
+        0.18
+      ],
+      "axis_yaw_base_rad": 1.5707963267948966,
+      "working_distance_m": 0.37,
+      "distance_reference": "nozzle_to_body_surface_along_normal"
+    },
+    "straight_rear_approach": true,
+    "nozzle_min_distances_m": {
+      "wheel": 0.04250000018626454
+    },
+    "nozzle_tangent_limits_m": {
+      "wheel": 0.32,
+      "end": 0.37
+    }
+  },
+  "generated_at": "2026-11-28T08:53:36.249118+00:00",
+  "summary": {
+    "generated_count": 6,
+    "valid_count": 6,
+    "blocked_count": 0,
+    "unknown_count": 0
+  },
+  "generation_ms": 6.046792000233836,
+  "independent_obstacles": [],
+  "layout": {
+    "case": "V07",
+    "profile_source": "src/carwash_sim/config/site_vehicles.yaml#V07",
+    "profile_sha256": "8279acec889bd78022b2d9af6ff171f1b711ee7ac5f2edc913f29ae704d9081a",
+    "checks_version": 4,
+    "body_coverage": {
+      "free_ratio": 1.0,
+      "occupied_ratio": 0.0,
+      "unknown_ratio": 0.0,
+      "outside_map_ratio": 0.0
+    },
+    "body_reason": null
+  }
+}

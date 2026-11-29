@@ -1,0 +1,9 @@
+{
+  "explicit_output_bits": {
+    "8": 68,
+    "32": 3
+  },
+  "convolution_weight_elements_by_dtype": {
+    "INT8": 1472841
+  }
+}

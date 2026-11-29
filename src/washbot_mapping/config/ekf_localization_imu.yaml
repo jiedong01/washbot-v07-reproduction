@@ -1,0 +1,50 @@
+ekf_filter_node:
+  ros__parameters:
+    frequency: 50.0
+    sensor_timeout: 0.2
+    two_d_mode: true
+    publish_tf: true
+    publish_acceleration: false
+    print_diagnostics: true
+    debug: false
+
+    transform_time_offset: 0.0
+    transform_timeout: 0.0
+
+    map_frame: map
+    odom_frame: odom
+    base_link_frame: base_footprint
+    world_frame: odom
+
+    # P5 default: consume covariance-scheduled topics from odom_trust_scheduler.
+    # Raw sources remain /wheel/odom and /imu/data (base_driver sole publisher).
+    # enable_odom_trust:=false overrides these back to the raw topics in launch.
+    odom0: /wheel/odom_ekf
+    odom0_config: [false, false, false,
+                   false, false, false,
+                   true,  false, false,
+                   false, false, true,
+                   false, false, false]
+    odom0_queue_size: 10
+    odom0_nodelay: true
+    odom0_differential: false
+    odom0_relative: false
+
+    # Protocol 5 base_driver_node is the sole formal inertial publisher.
+    # IMU_STATE (44 B) supplies full RPY + angular velocity + acceleration on
+    # /imu/data; EKF currently fuses only yaw rate (angular_velocity.z).
+    # Orientation is published when TILT_VALID && YAW_VALID but not fused here.
+    # odom_trust_scheduler republishes /imu/data_ekf with regime-scaled gyro cov.
+    imu0: /imu/data_ekf
+    imu0_config: [false, false, false,
+                  false, false, false,
+                  false, false, false,
+                  false, false, true,
+                  false, false, false]
+    imu0_queue_size: 10
+    imu0_nodelay: true
+    imu0_differential: false
+    imu0_relative: false
+    imu0_remove_gravitational_acceleration: true
+
+    use_control: false

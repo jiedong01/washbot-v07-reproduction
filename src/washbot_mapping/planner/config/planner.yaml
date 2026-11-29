@@ -1,0 +1,39 @@
+washbot_planner:
+  ros__parameters:
+    # Real follow launch defaults to map; demo uses odom override.
+    frame_id: map
+    polygon_topic: /washbot_planner/vehicle_polygon
+    odom_topic: /odom
+    path_topic: /washbot_planner/path
+    speed_profile_topic: /washbot_planner/speed_profile
+    status_topic: /washbot_planner/status
+    vehicle_marker_topic: /washbot_planner/vehicle_marker
+    offset_marker_topic: /washbot_planner/offset_marker
+    path_marker_topic: /washbot_planner/path_marker
+    robot_marker_topic: /washbot_planner/robot_marker
+
+    wash_distance: 0.6
+    waypoint_spacing: 0.1
+    corner_radius: 0.3
+    corner_speed: 0.1
+    cruise_speed: 0.25
+    path_direction: clockwise
+
+    use_prescribed_start: false
+    start_x: 0.0
+    start_y: 0.0
+    auto_export: true
+    export_directory: ~/ros2_ws/maps/mapping
+
+washbot_path_follower_adapter:
+  ros__parameters:
+    path_topic: /washbot_planner/path
+    follow_path_action: /follow_path
+    status_topic: /washbot_planner/execution_status
+    execute_service: /washbot_planner/execute_path
+    cancel_service: /washbot_planner/cancel_path
+    controller_id: FollowPath
+    goal_checker_id: general_goal_checker
+    closed_path_tolerance: 0.05
+    execution_enabled: false
+    auto_execute: false

@@ -1,0 +1,48 @@
+{
+  "schema": "washbot.protocol44.step41-review.v1",
+  "result": "NOT_TESTED",
+  "real_hardware": false,
+  "mechanical_isolation_confirmed": false,
+  "isolation_method": "NOT_RECORDED",
+  "reviewed_at": "",
+  "software_baseline": "",
+  "hardware_id": "",
+  "lower_firmware_id": "",
+  "evidence_file": "",
+  "evidence_sha256": "",
+  "pcap_file": "",
+  "pcap_sha256": "",
+  "test_cases": {
+    "wire_version_and_crc": "NOT_TESTED",
+    "sequence_duplicate": "NOT_TESTED",
+    "sequence_old": "NOT_TESTED",
+    "sequence_wrap": "NOT_TESTED",
+    "old_session_rejected": "NOT_TESTED",
+    "bad_crc_and_session_rejected": "NOT_TESTED",
+    "upper_restart": "NOT_TESTED",
+    "lower_restart": "NOT_TESTED",
+    "disconnect_100ms": "NOT_TESTED",
+    "disconnect_500ms": "NOT_TESTED",
+    "stop_rearm_order": "NOT_TESTED",
+    "zero_actual_velocity": "NOT_TESTED"
+  },
+  "signoff": {
+    "upper_computer": {
+      "status": "NOT_SIGNED",
+      "reviewed_by": ""
+    },
+    "lower_controller": {
+      "status": "NOT_SIGNED",
+      "reviewed_by": ""
+    },
+    "hardware_safety": {
+      "status": "NOT_SIGNED",
+      "reviewed_by": ""
+    },
+    "test": {
+      "status": "NOT_SIGNED",
+      "reviewed_by": ""
+    }
+  },
+  "notes": "Copy this template for one supervised run. Never edit the template in place or point latest at NOT_TESTED evidence."
+}

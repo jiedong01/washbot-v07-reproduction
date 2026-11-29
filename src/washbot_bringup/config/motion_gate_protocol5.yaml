@@ -1,0 +1,28 @@
+motion_gate:
+  ros__parameters:
+    protocol_profile: "5.0"
+    selected_topic: /cmd_vel_selected
+    collision_safe_topic: /cmd_vel_collision_safe
+    base_state_topic: /base/state
+    link_state_topic: /base/link_state
+    external_inhibit_topic: /motion_gate/external_inhibit
+    communication_rearm_ack_topic: /base/communication_rearm_ack
+    output_topic: /cmd_vel_final
+    allow_topic: /motion_gate/allow_motion
+    reason_topic: /motion_gate/reason
+    policy_reason_topic: /motion_gate/policy_reason
+    inhibit_topic: /motion_gate/inhibit
+    rearm_service: /motion_gate/rearm
+    evaluation_rate_hz: 50.0
+    output_enabled: false
+    protocol44_base_acceptance_authorized: false
+    stop_burst_count: 3
+    selected_timeout_s: 0.25
+    collision_timeout_s: 0.25
+    base_state_timeout_s: 0.20
+    link_state_timeout_s: 0.50
+    max_linear_x: 0.30
+    max_angular_z: 0.60
+    unsupported_component_tolerance: 0.001
+    allowed_safety_states: [0, 1]
+    blocking_status_mask: 4237311886

@@ -1,0 +1,13 @@
+# Runtime settings for P5 manual absolute-heading control.
+# Edit this file between sessions; all settings apply at the next startup.
+# The manual web page does not change or save these values.
+version: 1
+forward_mps: 0.05
+reverse_mps: 0.05
+turn_degrees_per_second: 5.0
+lead_degrees: 10.0
+renewal_interval_ms: 100
+disconnect_timeout_ms: 300
+stop_timeout_s: 2.0
+# 0 selects an available port each time; set a TCP port to keep it fixed.
+web_port: 0

@@ -1,0 +1,22 @@
+[Unit]
+Description=WashBot safe product layer and product API
+Wants=network-online.target NetworkManager-wait-online.service avahi-daemon.service
+After=network-online.target NetworkManager-wait-online.service avahi-daemon.service
+StartLimitIntervalSec=60
+StartLimitBurst=5
+
+[Service]
+Type=simple
+User=sunrise
+Group=sunrise
+WorkingDirectory=/home/sunrise/ros2_ws
+Environment=WASHBOT_STARTUP_PROFILE=safe_product_layer
+Environment=PYTHONUNBUFFERED=1
+ExecStart=/home/sunrise/ros2_ws/scripts/start_washbot.sh
+Restart=on-failure
+RestartSec=5s
+KillSignal=SIGINT
+TimeoutStopSec=30s
+
+[Install]
+WantedBy=multi-user.target

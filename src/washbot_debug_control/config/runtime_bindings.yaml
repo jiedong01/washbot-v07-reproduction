@@ -1,0 +1,17 @@
+schema_version: 1
+environment_defaults:
+  BASE_TRANSPORT: udp
+  BASE_LOCAL_IP: 192.168.10.2
+  BASE_MCU_IP: 192.168.10.5
+  BASE_MCU_PORT: '20001'
+  BASE_LOCAL_PORT: '20001'
+  BASE_PROTOCOL_VERSION: '5.0'
+  C1_SERIAL_PORT: /dev/ttyUSB0
+runtime_compatibility:
+  urdfdom_model:
+    observed_path: /opt/ros/humble/lib/aarch64-linux-gnu/liburdfdom_model.so.3.0
+    observed_bad_sha256: 961bf9f2fdf985df61e689f22b2014dfdd24f46c86ddf4e39e426c3eddc6ea50
+    original_package_manifest: /var/lib/dpkg/info/ros-humble-urdfdom.md5sums
+    verified_substitute: /usr/lib/aarch64-linux-gnu/liburdfdom_model.so.3.0
+    verified_sha256: 71d1b140279a5910797ab0cbf15c7917a78fc341ddd14dcefb15711296f95254
+    substitute_package_manifest: /var/lib/dpkg/info/liburdfdom-model3.0:arm64.md5sums

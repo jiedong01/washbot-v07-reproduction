@@ -1,0 +1,16 @@
+# Save / get / list / delete / overwrite product waypoints.
+
+string SAVE_CURRENT=save_current
+string GET=get
+string LIST=list
+string DELETE=delete
+string OVERWRITE=overwrite
+
+string command
+string name
+bool allow_overwrite
+---
+bool success
+string message
+string[] names
+washbot_msgs/Waypoint[] waypoints

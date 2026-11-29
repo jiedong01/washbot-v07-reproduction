@@ -1,0 +1,6 @@
+#!/usr/bin/env python3
+from washbot_sight.perception.synthetic_tf_test import main
+import sys
+
+if __name__ == '__main__':
+    sys.exit(main() or 0)

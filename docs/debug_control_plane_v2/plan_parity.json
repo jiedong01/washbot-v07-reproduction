@@ -1,0 +1,875 @@
+[
+  {
+    "mode": "1",
+    "classification": "UTILITY",
+    "implementation": "static_profile",
+    "inventory_parity": "PASS",
+    "execution_parity": "STATICALLY_MIGRATED_RUNTIME_PENDING",
+    "runtime_status": "WAITING_FOR_RUNTIME_VALIDATION",
+    "contract": "config/static_profiles.yaml#1"
+  },
+  {
+    "mode": "2",
+    "classification": "LEGACY",
+    "implementation": "legacy_passthrough",
+    "inventory_parity": "PASS",
+    "execution_parity": "LEGACY_ONLY",
+    "runtime_status": "RUNTIME_BLOCKED: GUI/TTY or historical acquisition semantics; retained legacy entry",
+    "contract": "washbot-debug plan 2"
+  },
+  {
+    "mode": "3",
+    "classification": "LEGACY",
+    "implementation": "legacy_passthrough",
+    "inventory_parity": "PASS",
+    "execution_parity": "LEGACY_ONLY",
+    "runtime_status": "RUNTIME_BLOCKED: GUI/TTY or historical acquisition semantics; retained legacy entry",
+    "contract": "washbot-debug plan 3"
+  },
+  {
+    "mode": "4",
+    "classification": "LEGACY",
+    "implementation": "legacy_passthrough",
+    "inventory_parity": "PASS",
+    "execution_parity": "LEGACY_ONLY",
+    "runtime_status": "RUNTIME_BLOCKED: GUI/TTY or historical acquisition semantics; retained legacy entry",
+    "contract": "washbot-debug plan 4"
+  },
+  {
+    "mode": "5",
+    "classification": "LEGACY",
+    "implementation": "legacy_passthrough",
+    "inventory_parity": "PASS",
+    "execution_parity": "LEGACY_ONLY",
+    "runtime_status": "RUNTIME_BLOCKED: GUI/TTY or historical acquisition semantics; retained legacy entry",
+    "contract": "washbot-debug plan 5"
+  },
+  {
+    "mode": "6",
+    "classification": "LEGACY",
+    "implementation": "legacy_passthrough",
+    "inventory_parity": "PASS",
+    "execution_parity": "LEGACY_ONLY",
+    "runtime_status": "RUNTIME_BLOCKED: GUI/TTY or historical acquisition semantics; retained legacy entry",
+    "contract": "washbot-debug plan 6"
+  },
+  {
+    "mode": "7",
+    "classification": "UTILITY",
+    "implementation": "static_profile",
+    "inventory_parity": "PASS",
+    "execution_parity": "STATICALLY_MIGRATED_RUNTIME_PENDING",
+    "runtime_status": "RUNTIME_BLOCKED: actual ROS graph, TF GIDs, stream rates and lifecycle state observation",
+    "contract": "config/static_profiles.yaml#7"
+  },
+  {
+    "mode": "8",
+    "classification": "UTILITY",
+    "implementation": "static_profile",
+    "inventory_parity": "PASS",
+    "execution_parity": "STATICALLY_MIGRATED_RUNTIME_PENDING",
+    "runtime_status": "RUNTIME_BLOCKED: Linux process identity and long-lived legacy ownership required",
+    "contract": "config/static_profiles.yaml#8"
+  },
+  {
+    "mode": "9",
+    "classification": "LEGACY",
+    "implementation": "legacy_passthrough",
+    "inventory_parity": "PASS",
+    "execution_parity": "LEGACY_ONLY",
+    "runtime_status": "RUNTIME_BLOCKED: GUI/TTY or historical acquisition semantics; retained legacy entry",
+    "contract": "washbot-debug plan 9"
+  },
+  {
+    "mode": "10",
+    "classification": "LEGACY",
+    "implementation": "legacy_passthrough",
+    "inventory_parity": "PASS",
+    "execution_parity": "LEGACY_ONLY",
+    "runtime_status": "RUNTIME_BLOCKED: GUI/TTY or historical acquisition semantics; retained legacy entry",
+    "contract": "washbot-debug plan 10"
+  },
+  {
+    "mode": "11",
+    "classification": "LEGACY",
+    "implementation": "legacy_passthrough",
+    "inventory_parity": "PASS",
+    "execution_parity": "LEGACY_ONLY",
+    "runtime_status": "RUNTIME_BLOCKED: GUI/TTY or historical acquisition semantics; retained legacy entry",
+    "contract": "washbot-debug plan 11"
+  },
+  {
+    "mode": "12",
+    "classification": "ACTIVE",
+    "implementation": "static_profile",
+    "inventory_parity": "PASS",
+    "execution_parity": "STATICALLY_MIGRATED_RUNTIME_PENDING",
+    "runtime_status": "RUNTIME_BLOCKED: hardware UDP/serial telemetry, TF graph and retained base ownership",
+    "contract": "config/static_profiles.yaml#12"
+  },
+  {
+    "mode": "13",
+    "classification": "ACTIVE",
+    "implementation": "static_profile",
+    "inventory_parity": "PASS",
+    "execution_parity": "STATICALLY_MIGRATED_RUNTIME_PENDING",
+    "runtime_status": "RUNTIME_BLOCKED: hardware UDP/serial telemetry, TF graph and retained base ownership",
+    "contract": "config/static_profiles.yaml#13"
+  },
+  {
+    "mode": "14",
+    "classification": "ACTIVE",
+    "implementation": "static_profile",
+    "inventory_parity": "PASS",
+    "execution_parity": "STATIC_KNOWN_DIFFERENCE",
+    "runtime_status": "WAITING_FOR_RUNTIME_VALIDATION",
+    "contract": "config/static_profiles.yaml#14"
+  },
+  {
+    "mode": "14.1",
+    "classification": "ACTIVE",
+    "implementation": "static_profile",
+    "inventory_parity": "PASS",
+    "execution_parity": "STATICALLY_MIGRATED_RUNTIME_PENDING",
+    "runtime_status": "RUNTIME_BLOCKED: ROS graph/sensor/TF checks, safety lease, supervised TTY and retained process handoff",
+    "contract": "config/static_profiles.yaml#14.1"
+  },
+  {
+    "mode": "14.2",
+    "classification": "ACTIVE",
+    "implementation": "static_profile",
+    "inventory_parity": "PASS",
+    "execution_parity": "STATICALLY_MIGRATED_RUNTIME_PENDING",
+    "runtime_status": "WAITING_FOR_RUNTIME_VALIDATION",
+    "contract": "config/static_profiles.yaml#14.2"
+  },
+  {
+    "mode": "14.3",
+    "classification": "LOCKED",
+    "implementation": "locked",
+    "inventory_parity": "PASS",
+    "execution_parity": "LOCKED",
+    "runtime_status": "LOCKED",
+    "contract": "washbot-debug plan 14.3"
+  },
+  {
+    "mode": "14.4",
+    "classification": "ACTIVE",
+    "implementation": "static_profile",
+    "inventory_parity": "PASS",
+    "execution_parity": "STATICALLY_MIGRATED_RUNTIME_PENDING",
+    "runtime_status": "RUNTIME_BLOCKED: ROS graph/sensor/TF checks, safety lease, supervised TTY and retained process handoff",
+    "contract": "config/static_profiles.yaml#14.4"
+  },
+  {
+    "mode": "15",
+    "classification": "ACTIVE",
+    "implementation": "static_profile",
+    "inventory_parity": "PASS",
+    "execution_parity": "STATIC_KNOWN_DIFFERENCE",
+    "runtime_status": "RUNTIME_BLOCKED: ROS lifecycle/action graph, real sensor stream and retained Nav2 ownership",
+    "contract": "config/static_profiles.yaml#15"
+  },
+  {
+    "mode": "16",
+    "classification": "LOCKED",
+    "implementation": "locked",
+    "inventory_parity": "PASS",
+    "execution_parity": "LOCKED",
+    "runtime_status": "LOCKED",
+    "contract": "washbot-debug plan 16"
+  },
+  {
+    "mode": "17",
+    "classification": "LOCKED",
+    "implementation": "locked",
+    "inventory_parity": "PASS",
+    "execution_parity": "LOCKED",
+    "runtime_status": "LOCKED",
+    "contract": "washbot-debug plan 17"
+  },
+  {
+    "mode": "18",
+    "classification": "UTILITY",
+    "implementation": "static_profile",
+    "inventory_parity": "PASS",
+    "execution_parity": "STATIC_KNOWN_DIFFERENCE",
+    "runtime_status": "RUNTIME_BLOCKED: Linux PTY/process semantics and built ROS driver",
+    "contract": "config/static_profiles.yaml#18"
+  },
+  {
+    "mode": "19",
+    "classification": "UTILITY",
+    "implementation": "static_profile",
+    "inventory_parity": "PASS",
+    "execution_parity": "STATIC_KNOWN_DIFFERENCE",
+    "runtime_status": "WAITING_FOR_RUNTIME_VALIDATION",
+    "contract": "config/static_profiles.yaml#19"
+  },
+  {
+    "mode": "20",
+    "classification": "UTILITY",
+    "implementation": "static_profile",
+    "inventory_parity": "PASS",
+    "execution_parity": "STATICALLY_MIGRATED_RUNTIME_PENDING",
+    "runtime_status": "RUNTIME_BLOCKED: Linux owner/mode validation for existing run directory",
+    "contract": "config/static_profiles.yaml#20"
+  },
+  {
+    "mode": "21",
+    "classification": "ACTIVE",
+    "implementation": "static_profile",
+    "inventory_parity": "PASS",
+    "execution_parity": "STATICALLY_MIGRATED_RUNTIME_PENDING",
+    "runtime_status": "WAITING_FOR_RUNTIME_VALIDATION",
+    "contract": "config/static_profiles.yaml#21"
+  },
+  {
+    "mode": "22",
+    "classification": "ACTIVE",
+    "implementation": "static_profile",
+    "inventory_parity": "PASS",
+    "execution_parity": "STATIC_KNOWN_DIFFERENCE",
+    "runtime_status": "RUNTIME_BLOCKED: interactive terminal, real/fake base telemetry and owned process-group cleanup",
+    "contract": "config/static_profiles.yaml#22"
+  },
+  {
+    "mode": "23",
+    "classification": "UTILITY",
+    "implementation": "static_profile",
+    "inventory_parity": "PASS",
+    "execution_parity": "STATIC_KNOWN_DIFFERENCE",
+    "runtime_status": "WAITING_FOR_RUNTIME_VALIDATION",
+    "contract": "config/static_profiles.yaml#23"
+  },
+  {
+    "mode": "24",
+    "classification": "ACTIVE",
+    "implementation": "static_profile",
+    "inventory_parity": "PASS",
+    "execution_parity": "STATICALLY_MIGRATED_RUNTIME_PENDING",
+    "runtime_status": "RUNTIME_BLOCKED: supervised keyboard TTY, mapping readiness lease and retained stack identity",
+    "contract": "config/static_profiles.yaml#24"
+  },
+  {
+    "mode": "25",
+    "classification": "UTILITY",
+    "implementation": "static_profile",
+    "inventory_parity": "PASS",
+    "execution_parity": "STATICALLY_MIGRATED_RUNTIME_PENDING",
+    "runtime_status": "WAITING_FOR_RUNTIME_VALIDATION",
+    "contract": "config/static_profiles.yaml#25"
+  },
+  {
+    "mode": "26",
+    "classification": "ACTIVE",
+    "implementation": "static_profile",
+    "inventory_parity": "PASS",
+    "execution_parity": "STATIC_KNOWN_DIFFERENCE",
+    "runtime_status": "RUNTIME_BLOCKED: real safety lease/system feedback, supervised TTY and owned recorder/base cleanup",
+    "contract": "config/static_profiles.yaml#26"
+  },
+  {
+    "mode": "27",
+    "classification": "UTILITY",
+    "implementation": "static_profile",
+    "inventory_parity": "PASS",
+    "execution_parity": "STATIC_KNOWN_DIFFERENCE",
+    "runtime_status": "WAITING_FOR_RUNTIME_VALIDATION",
+    "contract": "config/static_profiles.yaml#27"
+  },
+  {
+    "mode": "28",
+    "classification": "ACTIVE",
+    "implementation": "static_profile",
+    "inventory_parity": "PASS",
+    "execution_parity": "STATICALLY_MIGRATED_RUNTIME_PENDING",
+    "runtime_status": "WAITING_FOR_RUNTIME_VALIDATION",
+    "contract": "config/static_profiles.yaml#28"
+  },
+  {
+    "mode": "29",
+    "classification": "UTILITY",
+    "implementation": "static_profile",
+    "inventory_parity": "PASS",
+    "execution_parity": "STATICALLY_MIGRATED_RUNTIME_PENDING",
+    "runtime_status": "RUNTIME_BLOCKED: ROS graph endpoint counts, lifecycle state and process ownership",
+    "contract": "config/static_profiles.yaml#29"
+  },
+  {
+    "mode": "30",
+    "classification": "UTILITY",
+    "implementation": "static_profile",
+    "inventory_parity": "PASS",
+    "execution_parity": "STATICALLY_MIGRATED_RUNTIME_PENDING",
+    "runtime_status": "RUNTIME_BLOCKED: actual zero-speed telemetry, graph endpoint contracts, gate parameters and owned base/gate retention",
+    "contract": "config/static_profiles.yaml#30"
+  },
+  {
+    "mode": "31",
+    "classification": "ACTIVE",
+    "implementation": "static_profile",
+    "inventory_parity": "PASS",
+    "execution_parity": "STATIC_KNOWN_DIFFERENCE",
+    "runtime_status": "WAITING_FOR_RUNTIME_VALIDATION",
+    "contract": "config/static_profiles.yaml#31"
+  },
+  {
+    "mode": "31.1",
+    "classification": "ACTIVE",
+    "implementation": "static_profile",
+    "inventory_parity": "PASS",
+    "execution_parity": "STATIC_KNOWN_DIFFERENCE",
+    "runtime_status": "WAITING_FOR_RUNTIME_VALIDATION",
+    "contract": "config/static_profiles.yaml#31.1"
+  },
+  {
+    "mode": "31.2",
+    "classification": "ACTIVE",
+    "implementation": "static_profile",
+    "inventory_parity": "PASS",
+    "execution_parity": "STATIC_KNOWN_DIFFERENCE",
+    "runtime_status": "WAITING_FOR_RUNTIME_VALIDATION",
+    "contract": "config/static_profiles.yaml#31.2"
+  },
+  {
+    "mode": "31.3",
+    "classification": "ACTIVE",
+    "implementation": "static_profile",
+    "inventory_parity": "PASS",
+    "execution_parity": "STATIC_KNOWN_DIFFERENCE",
+    "runtime_status": "WAITING_FOR_RUNTIME_VALIDATION",
+    "contract": "config/static_profiles.yaml#31.3"
+  },
+  {
+    "mode": "31.4",
+    "classification": "ACTIVE",
+    "implementation": "static_profile",
+    "inventory_parity": "PASS",
+    "execution_parity": "STATIC_KNOWN_DIFFERENCE",
+    "runtime_status": "WAITING_FOR_RUNTIME_VALIDATION",
+    "contract": "config/static_profiles.yaml#31.4"
+  },
+  {
+    "mode": "31.5",
+    "classification": "ACTIVE",
+    "implementation": "static_profile",
+    "inventory_parity": "PASS",
+    "execution_parity": "STATIC_KNOWN_DIFFERENCE",
+    "runtime_status": "WAITING_FOR_RUNTIME_VALIDATION",
+    "contract": "config/static_profiles.yaml#31.5"
+  },
+  {
+    "mode": "31.6",
+    "classification": "ACTIVE",
+    "implementation": "static_profile",
+    "inventory_parity": "PASS",
+    "execution_parity": "STATIC_KNOWN_DIFFERENCE",
+    "runtime_status": "WAITING_FOR_RUNTIME_VALIDATION",
+    "contract": "config/static_profiles.yaml#31.6"
+  },
+  {
+    "mode": "32",
+    "classification": "ACTIVE",
+    "implementation": "static_profile",
+    "inventory_parity": "PASS",
+    "execution_parity": "STATIC_KNOWN_DIFFERENCE",
+    "runtime_status": "WAITING_FOR_RUNTIME_VALIDATION",
+    "contract": "config/static_profiles.yaml#32"
+  },
+  {
+    "mode": "32.1",
+    "classification": "ACTIVE",
+    "implementation": "static_profile",
+    "inventory_parity": "PASS",
+    "execution_parity": "STATIC_KNOWN_DIFFERENCE",
+    "runtime_status": "WAITING_FOR_RUNTIME_VALIDATION",
+    "contract": "config/static_profiles.yaml#32.1"
+  },
+  {
+    "mode": "32.2",
+    "classification": "ACTIVE",
+    "implementation": "static_profile",
+    "inventory_parity": "PASS",
+    "execution_parity": "STATIC_KNOWN_DIFFERENCE",
+    "runtime_status": "WAITING_FOR_RUNTIME_VALIDATION",
+    "contract": "config/static_profiles.yaml#32.2"
+  },
+  {
+    "mode": "32.3",
+    "classification": "ACTIVE",
+    "implementation": "static_profile",
+    "inventory_parity": "PASS",
+    "execution_parity": "STATIC_KNOWN_DIFFERENCE",
+    "runtime_status": "WAITING_FOR_RUNTIME_VALIDATION",
+    "contract": "config/static_profiles.yaml#32.3"
+  },
+  {
+    "mode": "32.4",
+    "classification": "ACTIVE",
+    "implementation": "static_profile",
+    "inventory_parity": "PASS",
+    "execution_parity": "STATIC_KNOWN_DIFFERENCE",
+    "runtime_status": "WAITING_FOR_RUNTIME_VALIDATION",
+    "contract": "config/static_profiles.yaml#32.4"
+  },
+  {
+    "mode": "32.5",
+    "classification": "ACTIVE",
+    "implementation": "static_profile",
+    "inventory_parity": "PASS",
+    "execution_parity": "STATIC_KNOWN_DIFFERENCE",
+    "runtime_status": "WAITING_FOR_RUNTIME_VALIDATION",
+    "contract": "config/static_profiles.yaml#32.5"
+  },
+  {
+    "mode": "32.6",
+    "classification": "ACTIVE",
+    "implementation": "static_profile",
+    "inventory_parity": "PASS",
+    "execution_parity": "STATIC_KNOWN_DIFFERENCE",
+    "runtime_status": "WAITING_FOR_RUNTIME_VALIDATION",
+    "contract": "config/static_profiles.yaml#32.6"
+  },
+  {
+    "mode": "32.7",
+    "classification": "ACTIVE",
+    "implementation": "static_profile",
+    "inventory_parity": "PASS",
+    "execution_parity": "STATIC_KNOWN_DIFFERENCE",
+    "runtime_status": "WAITING_FOR_RUNTIME_VALIDATION",
+    "contract": "config/static_profiles.yaml#32.7"
+  },
+  {
+    "mode": "32.8",
+    "classification": "ACTIVE",
+    "implementation": "static_profile",
+    "inventory_parity": "PASS",
+    "execution_parity": "STATIC_KNOWN_DIFFERENCE",
+    "runtime_status": "WAITING_FOR_RUNTIME_VALIDATION",
+    "contract": "config/static_profiles.yaml#32.8"
+  },
+  {
+    "mode": "33",
+    "classification": "ACTIVE",
+    "implementation": "static_profile",
+    "inventory_parity": "PASS",
+    "execution_parity": "STATIC_KNOWN_DIFFERENCE",
+    "runtime_status": "WAITING_FOR_RUNTIME_VALIDATION",
+    "contract": "config/static_profiles.yaml#33"
+  },
+  {
+    "mode": "33.1",
+    "classification": "ACTIVE",
+    "implementation": "static_profile",
+    "inventory_parity": "PASS",
+    "execution_parity": "STATIC_KNOWN_DIFFERENCE",
+    "runtime_status": "WAITING_FOR_RUNTIME_VALIDATION",
+    "contract": "config/static_profiles.yaml#33.1"
+  },
+  {
+    "mode": "33.2",
+    "classification": "ACTIVE",
+    "implementation": "static_profile",
+    "inventory_parity": "PASS",
+    "execution_parity": "STATIC_KNOWN_DIFFERENCE",
+    "runtime_status": "WAITING_FOR_RUNTIME_VALIDATION",
+    "contract": "config/static_profiles.yaml#33.2"
+  },
+  {
+    "mode": "33.3",
+    "classification": "ACTIVE",
+    "implementation": "static_profile",
+    "inventory_parity": "PASS",
+    "execution_parity": "STATIC_KNOWN_DIFFERENCE",
+    "runtime_status": "WAITING_FOR_RUNTIME_VALIDATION",
+    "contract": "config/static_profiles.yaml#33.3"
+  },
+  {
+    "mode": "33.4",
+    "classification": "ACTIVE",
+    "implementation": "static_profile",
+    "inventory_parity": "PASS",
+    "execution_parity": "STATIC_KNOWN_DIFFERENCE",
+    "runtime_status": "WAITING_FOR_RUNTIME_VALIDATION",
+    "contract": "config/static_profiles.yaml#33.4"
+  },
+  {
+    "mode": "33.5",
+    "classification": "ACTIVE",
+    "implementation": "static_profile",
+    "inventory_parity": "PASS",
+    "execution_parity": "STATIC_KNOWN_DIFFERENCE",
+    "runtime_status": "WAITING_FOR_RUNTIME_VALIDATION",
+    "contract": "config/static_profiles.yaml#33.5"
+  },
+  {
+    "mode": "33.6",
+    "classification": "ACTIVE",
+    "implementation": "static_profile",
+    "inventory_parity": "PASS",
+    "execution_parity": "STATIC_KNOWN_DIFFERENCE",
+    "runtime_status": "WAITING_FOR_RUNTIME_VALIDATION",
+    "contract": "config/static_profiles.yaml#33.6"
+  },
+  {
+    "mode": "33.7",
+    "classification": "ACTIVE",
+    "implementation": "static_profile",
+    "inventory_parity": "PASS",
+    "execution_parity": "STATIC_KNOWN_DIFFERENCE",
+    "runtime_status": "WAITING_FOR_RUNTIME_VALIDATION",
+    "contract": "config/static_profiles.yaml#33.7"
+  },
+  {
+    "mode": "33.8",
+    "classification": "ACTIVE",
+    "implementation": "static_profile",
+    "inventory_parity": "PASS",
+    "execution_parity": "STATIC_KNOWN_DIFFERENCE",
+    "runtime_status": "WAITING_FOR_RUNTIME_VALIDATION",
+    "contract": "config/static_profiles.yaml#33.8"
+  },
+  {
+    "mode": "34",
+    "classification": "ACTIVE",
+    "implementation": "static_profile",
+    "inventory_parity": "PASS",
+    "execution_parity": "STATICALLY_MIGRATED_RUNTIME_PENDING",
+    "runtime_status": "WAITING_FOR_RUNTIME_VALIDATION",
+    "contract": "config/static_profiles.yaml#34"
+  },
+  {
+    "mode": "34.1",
+    "classification": "ACTIVE",
+    "implementation": "static_profile",
+    "inventory_parity": "PASS",
+    "execution_parity": "STATICALLY_MIGRATED_RUNTIME_PENDING",
+    "runtime_status": "WAITING_FOR_RUNTIME_VALIDATION",
+    "contract": "config/static_profiles.yaml#34.1"
+  },
+  {
+    "mode": "34.2",
+    "classification": "ACTIVE",
+    "implementation": "static_profile",
+    "inventory_parity": "PASS",
+    "execution_parity": "STATICALLY_MIGRATED_RUNTIME_PENDING",
+    "runtime_status": "WAITING_FOR_RUNTIME_VALIDATION",
+    "contract": "config/static_profiles.yaml#34.2"
+  },
+  {
+    "mode": "35",
+    "classification": "UTILITY",
+    "implementation": "native_v2",
+    "inventory_parity": "PASS",
+    "execution_parity": "STATIC_PASS",
+    "runtime_status": "NATIVE_IMPLEMENTATION_NOT_HARDWARE_VALIDATED",
+    "contract": "washbot-debug plan 35"
+  },
+  {
+    "mode": "36",
+    "classification": "ACTIVE",
+    "implementation": "static_profile",
+    "inventory_parity": "PASS",
+    "execution_parity": "STATICALLY_MIGRATED_RUNTIME_PENDING",
+    "runtime_status": "RUNTIME_BLOCKED: real branch needs mechanical isolation proof, real UDP packet capture and owned process groups",
+    "contract": "config/static_profiles.yaml#36"
+  },
+  {
+    "mode": "37",
+    "classification": "ACTIVE",
+    "implementation": "static_profile",
+    "inventory_parity": "PASS",
+    "execution_parity": "STATIC_KNOWN_DIFFERENCE",
+    "runtime_status": "WAITING_FOR_RUNTIME_VALIDATION",
+    "contract": "config/static_profiles.yaml#37"
+  },
+  {
+    "mode": "38",
+    "classification": "ACTIVE",
+    "implementation": "static_profile",
+    "inventory_parity": "PASS",
+    "execution_parity": "STATIC_KNOWN_DIFFERENCE",
+    "runtime_status": "WAITING_FOR_RUNTIME_VALIDATION",
+    "contract": "config/static_profiles.yaml#38"
+  },
+  {
+    "mode": "39",
+    "classification": "ACTIVE",
+    "implementation": "static_profile",
+    "inventory_parity": "PASS",
+    "execution_parity": "STATIC_KNOWN_DIFFERENCE",
+    "runtime_status": "WAITING_FOR_RUNTIME_VALIDATION",
+    "contract": "config/static_profiles.yaml#39"
+  },
+  {
+    "mode": "40",
+    "classification": "UTILITY",
+    "implementation": "static_profile",
+    "inventory_parity": "PASS",
+    "execution_parity": "STATICALLY_MIGRATED_RUNTIME_PENDING",
+    "runtime_status": "RUNTIME_BLOCKED: IMU sensor sampling/graph publisher identity and owned base-driver lifecycle",
+    "contract": "config/static_profiles.yaml#40"
+  },
+  {
+    "mode": "43",
+    "classification": "ACTIVE",
+    "implementation": "static_profile",
+    "inventory_parity": "PASS",
+    "execution_parity": "STATIC_KNOWN_DIFFERENCE",
+    "runtime_status": "RUNTIME_BLOCKED: real sensor sampling, supervised guided TTY/slow phase and owned driver identity",
+    "contract": "config/static_profiles.yaml#43"
+  },
+  {
+    "mode": "44",
+    "classification": "ACTIVE",
+    "implementation": "static_profile",
+    "inventory_parity": "PASS",
+    "execution_parity": "STATIC_KNOWN_DIFFERENCE",
+    "runtime_status": "RUNTIME_BLOCKED: real sensor sampling, supervised guided TTY/slow phase and owned driver identity",
+    "contract": "config/static_profiles.yaml#44"
+  },
+  {
+    "mode": "45",
+    "classification": "ACTIVE",
+    "implementation": "static_profile",
+    "inventory_parity": "PASS",
+    "execution_parity": "STATICALLY_MIGRATED_RUNTIME_PENDING",
+    "runtime_status": "RUNTIME_BLOCKED: original tool requires supervised TTY, hardware telemetry and motion authority",
+    "contract": "config/static_profiles.yaml#45"
+  },
+  {
+    "mode": "46",
+    "classification": "ACTIVE",
+    "implementation": "static_profile",
+    "inventory_parity": "PASS",
+    "execution_parity": "STATIC_KNOWN_DIFFERENCE",
+    "runtime_status": "RUNTIME_BLOCKED_BY_PROCESS_OWNERSHIP: frozen DriverStack.cleanup uses pkill/fuser; TTY and owned process-group adapter required",
+    "contract": "config/static_profiles.yaml#46"
+  },
+  {
+    "mode": "46.1",
+    "classification": "ACTIVE",
+    "implementation": "static_profile",
+    "inventory_parity": "PASS",
+    "execution_parity": "STATIC_KNOWN_DIFFERENCE",
+    "runtime_status": "RUNTIME_BLOCKED_BY_PROCESS_OWNERSHIP: frozen DriverStack.cleanup uses pkill/fuser; TTY and owned process-group adapter required",
+    "contract": "config/static_profiles.yaml#46.1"
+  },
+  {
+    "mode": "47",
+    "classification": "ACTIVE",
+    "implementation": "static_profile",
+    "inventory_parity": "PASS",
+    "execution_parity": "STATIC_KNOWN_DIFFERENCE",
+    "runtime_status": "RUNTIME_BLOCKED: Linux process identity/TTY, coherent ultrasonic safety recovery, sensor graph and retained process handoff",
+    "contract": "config/static_profiles.yaml#47"
+  },
+  {
+    "mode": "41",
+    "classification": "ACTIVE",
+    "implementation": "static_profile",
+    "inventory_parity": "PASS",
+    "execution_parity": "STATIC_KNOWN_DIFFERENCE",
+    "runtime_status": "WAITING_FOR_RUNTIME_VALIDATION",
+    "contract": "config/static_profiles.yaml#41"
+  },
+  {
+    "mode": "41.1",
+    "classification": "ACTIVE",
+    "implementation": "static_profile",
+    "inventory_parity": "PASS",
+    "execution_parity": "STATICALLY_MIGRATED_RUNTIME_PENDING",
+    "runtime_status": "WAITING_FOR_RUNTIME_VALIDATION",
+    "contract": "config/static_profiles.yaml#41.1"
+  },
+  {
+    "mode": "41.2",
+    "classification": "ACTIVE",
+    "implementation": "static_profile",
+    "inventory_parity": "PASS",
+    "execution_parity": "STATICALLY_MIGRATED_RUNTIME_PENDING",
+    "runtime_status": "WAITING_FOR_RUNTIME_VALIDATION",
+    "contract": "config/static_profiles.yaml#41.2"
+  },
+  {
+    "mode": "41.3",
+    "classification": "ACTIVE",
+    "implementation": "static_profile",
+    "inventory_parity": "PASS",
+    "execution_parity": "STATICALLY_MIGRATED_RUNTIME_PENDING",
+    "runtime_status": "WAITING_FOR_RUNTIME_VALIDATION",
+    "contract": "config/static_profiles.yaml#41.3"
+  },
+  {
+    "mode": "41.4",
+    "classification": "ACTIVE",
+    "implementation": "static_profile",
+    "inventory_parity": "PASS",
+    "execution_parity": "STATICALLY_MIGRATED_RUNTIME_PENDING",
+    "runtime_status": "RUNTIME_BLOCKED: service response, manual-control process ownership/TTY and follow graph",
+    "contract": "config/static_profiles.yaml#41.4"
+  },
+  {
+    "mode": "41.5",
+    "classification": "ACTIVE",
+    "implementation": "static_profile",
+    "inventory_parity": "PASS",
+    "execution_parity": "STATIC_KNOWN_DIFFERENCE",
+    "runtime_status": "WAITING_FOR_RUNTIME_VALIDATION",
+    "contract": "config/static_profiles.yaml#41.5"
+  },
+  {
+    "mode": "42",
+    "classification": "ACTIVE",
+    "implementation": "static_profile",
+    "inventory_parity": "PASS",
+    "execution_parity": "STATIC_KNOWN_DIFFERENCE",
+    "runtime_status": "WAITING_FOR_RUNTIME_VALIDATION",
+    "contract": "config/static_profiles.yaml#42"
+  },
+  {
+    "mode": "42.1",
+    "classification": "ACTIVE",
+    "implementation": "static_profile",
+    "inventory_parity": "PASS",
+    "execution_parity": "STATIC_KNOWN_DIFFERENCE",
+    "runtime_status": "WAITING_FOR_RUNTIME_VALIDATION",
+    "contract": "config/static_profiles.yaml#42.1"
+  },
+  {
+    "mode": "42.2",
+    "classification": "ACTIVE",
+    "implementation": "static_profile",
+    "inventory_parity": "PASS",
+    "execution_parity": "STATIC_KNOWN_DIFFERENCE",
+    "runtime_status": "WAITING_FOR_RUNTIME_VALIDATION",
+    "contract": "config/static_profiles.yaml#42.2"
+  },
+  {
+    "mode": "42.3",
+    "classification": "ACTIVE",
+    "implementation": "static_profile",
+    "inventory_parity": "PASS",
+    "execution_parity": "STATICALLY_MIGRATED_RUNTIME_PENDING",
+    "runtime_status": "WAITING_FOR_RUNTIME_VALIDATION",
+    "contract": "config/static_profiles.yaml#42.3"
+  },
+  {
+    "mode": "42.4",
+    "classification": "UTILITY",
+    "implementation": "static_profile",
+    "inventory_parity": "PASS",
+    "execution_parity": "STATICALLY_MIGRATED_RUNTIME_PENDING",
+    "runtime_status": "WAITING_FOR_RUNTIME_VALIDATION",
+    "contract": "config/static_profiles.yaml#42.4"
+  },
+  {
+    "mode": "42.5",
+    "classification": "ALIAS",
+    "implementation": "static_profile",
+    "inventory_parity": "PASS",
+    "execution_parity": "STATIC_KNOWN_DIFFERENCE",
+    "runtime_status": "RUNTIME_BLOCKED_BY_PROCESS_OWNERSHIP: frozen DriverStack.cleanup uses pkill/fuser; TTY and owned process-group adapter required",
+    "contract": "config/static_profiles.yaml#42.5"
+  },
+  {
+    "mode": "48",
+    "classification": "ACTIVE",
+    "implementation": "static_profile",
+    "inventory_parity": "PASS",
+    "execution_parity": "STATIC_KNOWN_DIFFERENCE",
+    "runtime_status": "WAITING_FOR_RUNTIME_VALIDATION",
+    "contract": "config/static_profiles.yaml#48"
+  },
+  {
+    "mode": "48.1",
+    "classification": "ACTIVE",
+    "implementation": "static_profile",
+    "inventory_parity": "PASS",
+    "execution_parity": "STATIC_KNOWN_DIFFERENCE",
+    "runtime_status": "RUNTIME_BLOCKED: Protocol5 readiness lease, monitor/abort response, TTY and long-lived process handoff",
+    "contract": "config/static_profiles.yaml#48.1"
+  },
+  {
+    "mode": "48.1-legacy",
+    "classification": "LEGACY",
+    "implementation": "static_profile",
+    "inventory_parity": "PASS",
+    "execution_parity": "STATIC_KNOWN_DIFFERENCE",
+    "runtime_status": "RUNTIME_BLOCKED: Protocol5 readiness lease, monitor/abort response, TTY and long-lived process handoff",
+    "contract": "config/static_profiles.yaml#48.1-legacy"
+  },
+  {
+    "mode": "48.2",
+    "classification": "ACTIVE",
+    "implementation": "static_profile",
+    "inventory_parity": "PASS",
+    "execution_parity": "STATIC_KNOWN_DIFFERENCE",
+    "runtime_status": "RUNTIME_BLOCKED: Protocol5 readiness lease, monitor/abort response, TTY and long-lived process handoff",
+    "contract": "config/static_profiles.yaml#48.2"
+  },
+  {
+    "mode": "48.3",
+    "classification": "ACTIVE",
+    "implementation": "native_v2",
+    "inventory_parity": "PASS",
+    "execution_parity": "STATIC_KNOWN_DIFFERENCE",
+    "runtime_status": "NATIVE_IMPLEMENTATION_NOT_HARDWARE_VALIDATED",
+    "contract": "washbot-debug plan 48.3"
+  },
+  {
+    "mode": "50",
+    "classification": "ACTIVE",
+    "implementation": "static_profile",
+    "inventory_parity": "PASS",
+    "execution_parity": "STATIC_KNOWN_DIFFERENCE",
+    "runtime_status": "WAITING_FOR_RUNTIME_VALIDATION",
+    "contract": "config/static_profiles.yaml#50"
+  },
+  {
+    "mode": "50.1",
+    "classification": "UTILITY",
+    "implementation": "native_v2",
+    "inventory_parity": "PASS",
+    "execution_parity": "STATIC_KNOWN_DIFFERENCE",
+    "runtime_status": "NATIVE_IMPLEMENTATION_NOT_HARDWARE_VALIDATED",
+    "contract": "washbot-debug plan 50.1"
+  },
+  {
+    "mode": "50.2",
+    "classification": "UTILITY",
+    "implementation": "native_v2",
+    "inventory_parity": "PASS",
+    "execution_parity": "STATIC_KNOWN_DIFFERENCE",
+    "runtime_status": "NATIVE_IMPLEMENTATION_NOT_HARDWARE_VALIDATED",
+    "contract": "washbot-debug plan 50.2"
+  },
+  {
+    "mode": "50.3",
+    "classification": "UTILITY",
+    "implementation": "native_v2",
+    "inventory_parity": "PASS",
+    "execution_parity": "STATIC_PASS",
+    "runtime_status": "NATIVE_IMPLEMENTATION_NOT_HARDWARE_VALIDATED",
+    "contract": "washbot-debug plan 50.3"
+  },
+  {
+    "mode": "49",
+    "classification": "ACTIVE",
+    "implementation": "static_profile",
+    "inventory_parity": "PASS",
+    "execution_parity": "STATIC_KNOWN_DIFFERENCE",
+    "runtime_status": "RUNTIME_BLOCKED: ROS lifecycle/action graph, real sensor stream and retained Nav2 ownership",
+    "contract": "config/static_profiles.yaml#49"
+  },
+  {
+    "mode": "90",
+    "classification": "UTILITY",
+    "implementation": "static_profile",
+    "inventory_parity": "PASS",
+    "execution_parity": "STATICALLY_MIGRATED_RUNTIME_PENDING",
+    "runtime_status": "WAITING_FOR_RUNTIME_VALIDATION",
+    "contract": "config/static_profiles.yaml#90"
+  }
+]

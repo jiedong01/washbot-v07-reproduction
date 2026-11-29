@@ -1,0 +1,108 @@
+#!/usr/bin/env bash
+set -eo pipefail
+root="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
+cd "$root"
+site="${WASHBOT_SITE:-$root/maps/real_world/20261124_site_v1}"
+out="${WASHBOT_RUN:-$root/site_runs/$(basename "$site")}"
+db="${WASHBOT_DB:-$root/../washbot_real_data/rtab_test.db}"
+export ROS_DOMAIN_ID="${WASHBOT_DOMAIN:-87}" ROS_LOCALHOST_ONLY=1
+export IGN_PARTITION="washbot_site_${UID}_${ROS_DOMAIN_ID}" IGN_IP=127.0.0.1
+export GZ_PARTITION="$IGN_PARTITION" GZ_IP=127.0.0.1
+export CMAKE_BUILD_PARALLEL_LEVEL=2 OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1
+export PATH="/usr/bin:/bin:$PATH"
+if [[ -x "$root/../washbot_real_data/tools/git-lfs-dist/usr/bin/git-lfs" ]]; then
+  export PATH="$root/../washbot_real_data/tools/git-lfs-dist/usr/bin:$PATH"
+fi
+source /opt/ros/humble/setup.bash
+# Hosts without the distribution EKF can use its unpacked official Debian packages.
+local_deps="${WASHBOT_ROS_DEPS:-$root/../washbot_real_data/tools/ros-deps}"
+if [[ -d "$local_deps/opt/ros/humble" ]]; then
+  export AMENT_PREFIX_PATH="$local_deps/opt/ros/humble:$AMENT_PREFIX_PATH"
+  export LD_LIBRARY_PATH="$local_deps/opt/ros/humble/lib:$local_deps/usr/lib/x86_64-linux-gnu:$LD_LIBRARY_PATH"
+fi
+if [[ "${1:-}" != build && -f install_v2/local_setup.bash ]]; then source install_v2/local_setup.bash; fi
+umask 077
+mkdir -p "$out"
+export ROS_LOG_DIR="$out/logs"
+export PYTHONPATH="$root${PYTHONPATH:+:$PYTHONPATH}"
+subcommand="${1:-help}"
+shift || true
+case "$subcommand" in
+  build) exec colcon --log-base log_v2 build --build-base build_v2 --install-base install_v2 --executor sequential --packages-up-to carwash_sim washbot_mapping --symlink-install --cmake-args -DBUILD_TESTING=OFF ;;
+  map) exec /usr/bin/python3 src/carwash_sim/site/world.py --site "$site" --out "$out/sim" ;;
+  geometry) exec /usr/bin/python3 -m maps.site_geometry.generate --site "$site" --out "$out/geometry" ;;
+  vision) exec /usr/bin/python3 maps/site_vision/orthomosaic.py --site "$site" --db "$db" --out "$out/vision" ;;
+  ai) exec /usr/bin/python3 -m maps.site_semantics.infer --site "$site" --run "$out" "$@" ;;
+  sim) [[ -f "$out/sim/site.sdf" ]] || "$0" map
+       exec flock -n -E 75 -F "${XDG_RUNTIME_DIR:-/tmp}/washbot-site-${UID}-$ROS_DOMAIN_ID.lock" ros2 launch carwash_sim site.launch.py workspace:="$root" site:="$site" sim_dir:="$out/sim" "$@" ;;
+  prepare) "$0" map
+           "$0" geometry
+           "$0" vision
+           /usr/bin/python3 maps/site_vision/verify.py --site "$site" --db "$db" --out "$out/vision"
+           "$0" ai || { rc=$?; [[ "$rc" -eq 2 ]] || exit "$rc"; echo "AI result saved; see $out/ai/result.json"; } ;;
+  all) "$0" build
+       "$0" prepare
+       "$0" web & web_pid=$!
+       trap 'kill "$web_pid" 2>/dev/null || true; wait "$web_pid" || true' EXIT
+       if [[ -n "${DISPLAY:-}" ]]; then
+         /usr/bin/python3 -c 'import socket,sys,time
+for _ in range(80):
+ try:
+  with socket.create_connection(("127.0.0.1",8765),.3): break
+ except OSError: time.sleep(.1)
+else: sys.exit(1)'
+         xdg-open http://127.0.0.1:8765/ >/dev/null 2>&1 &
+       fi
+       "$0" sim "$@" ;;
+  test) exec scripts/site-acceptance "$site" "$out" "$db" ;;
+  review-test)
+       browser_python="${WASHBOT_BROWSER_PYTHON:-$root/../washbot_real_data/tools/browser-python}"
+       if [[ ! -x "$browser_python" ]]; then browser_python=python3; fi
+       exec "$browser_python" maps/site_review/browser_test.py --site "$site" --run "$out" --out "$out/evidence" ;;
+  web) export PYTHONPATH="$root/src/washbot_mapping:$PYTHONPATH"
+       exec /usr/bin/python3 -m maps.site_review.server --site "$site" --run "$out" "$@" ;;
+  contact-test) exec /usr/bin/python3 src/carwash_sim/site/contact_probe.py --site "$site" --run "$out" ;;
+  demo) exec /usr/bin/python3 src/carwash_sim/site/demo.py --site "$site" --run "$out" ;;
+  nav-test) exec /usr/bin/python3 src/carwash_sim/site/acceptance.py --site "$site" --run "$out" "$@" ;;
+  ros) exec ros2 "$@" ;;
+  vehicle-web-test)
+       browser_python="${WASHBOT_BROWSER_PYTHON:-$root/../washbot_real_data/tools/browser-python}"
+       if [[ ! -x "$browser_python" ]]; then browser_python=python3; fi
+       exec "$browser_python" -m maps.site_vehicle.browser_test --site "$site" --run "$out" "$@" ;;
+  vehicle-test)
+       mkdir -p "$out/vehicle"
+       [[ -f "$out/sim/analysis.json" ]] || "$0" map
+       [[ -f "$out/geometry/candidates.json" ]] || "$0" geometry
+       PYTEST_DISABLE_PLUGIN_AUTOLOAD=1 /usr/bin/python3 -m pytest -q src/washbot_mapping/test/test_vehicle_lidar.py \
+          src/washbot_mapping/test/test_vehicle_workpoints.py maps/site_vehicle/test_vision.py \
+          src/washbot_debug_control/test/test_dual_bay.py::test_thirty_seconds_requires_fresh_distinct_geometric_track \
+          src/washbot_debug_control/test/test_dual_bay.py::test_confirmation_resets_on_each_invalid_observation | tee "$out/vehicle/unit.log"
+       missing=()
+       for case_id in V{01..13}; do
+           if [[ "${1:-}" == --recapture || ! -f "$out/vehicle/cases/$case_id/capture.json" ]]; then
+               missing+=("$case_id")
+           fi
+       done
+       if (( ${#missing[@]} )); then "$0" vehicle-capture --test-bay --cases "${missing[@]}"; fi
+       "$0" vehicle-evaluate | tee "$out/vehicle/evaluate.log"
+       "$0" vehicle-vision | tee "$out/vehicle/vision.log"
+       "$0" vehicle-web-test ;;
+  vehicle-demo) exec /usr/bin/python3 src/carwash_sim/site/vehicle_demo.py --site "$site" --run "$out" "$@" ;;
+  workpoints-design)
+       exec /usr/bin/python3 -m maps.site_vehicle.tour_layout --site "$site" --out "$out/workpoint-tour/layout.json" "$@" ;;
+  workpoints-demo)
+       exec /usr/bin/python3 src/carwash_sim/site/workpoint_runs.py --site "$site" --run "$out" --mode demo "$@" ;;
+  workpoints-test)
+       exec /usr/bin/python3 src/carwash_sim/site/workpoint_runs.py --site "$site" --run "$out" --mode test "$@" ;;
+  vehicle-vision)
+       vision_python="${WASHBOT_VISION_PYTHON:-$root/../washbot_vehicle_detector_delivery/.venv/bin/python}"
+       if [[ ! -x "$vision_python" ]]; then vision_python="$root/.venv-vehicle/bin/python"; fi
+       exec "$vision_python" -m maps.site_vehicle.vision --archive-vision "$out/vision" --out "$out/vehicle/vision" "$@" ;;
+  vehicle-capture) exec flock -n -E 75 -F "${XDG_RUNTIME_DIR:-/tmp}/washbot-vehicle-capture-${UID}-${WASHBOT_TEST_DOMAIN:-88}.lock" /usr/bin/python3 src/carwash_sim/site/vehicle_trials.py --site "$site" --run "$out" "$@" ;;
+  vehicle-station) exec /usr/bin/python3 src/carwash_sim/site/vehicle_trials.py --site "$site" "$@" ;;
+  vehicle-observe) exec /usr/bin/python3 -m maps.site_vehicle.capture --site "$site" "$@" ;;
+  vehicle-locate) exec /usr/bin/python3 -m maps.site_vehicle.pipeline --site "$site" --run "$out" "$@" ;;
+  vehicle-evaluate) exec /usr/bin/python3 -m maps.site_vehicle.evaluate --site "$site" --run "$out" "$@" ;;
+  ign) exec ign "$@" ;;
+  *) echo "Usage: scripts/site-lab {build|map|geometry|vision|ai|prepare|sim|web|nav-test|contact-test|demo|review-test|test|all|ros|ign|vehicle-demo|vehicle-capture|vehicle-observe|vehicle-locate|vehicle-evaluate|vehicle-vision|vehicle-test|vehicle-web-test|workpoints-design|workpoints-demo|workpoints-test} [arguments]"; exit 2 ;;
+esac

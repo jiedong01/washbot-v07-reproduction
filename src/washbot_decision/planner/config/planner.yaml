@@ -1,0 +1,37 @@
+washbot_planner:
+  ros__parameters:
+    # First release stays in odom until map localization is accepted on robot.
+    frame_id: odom
+    polygon_topic: /washbot_planner/vehicle_polygon
+    odom_topic: /odom
+    path_topic: /washbot_planner/path
+    speed_profile_topic: /washbot_planner/speed_profile
+    status_topic: /washbot_planner/status
+    vehicle_marker_topic: /washbot_planner/vehicle_marker
+    offset_marker_topic: /washbot_planner/offset_marker
+    path_marker_topic: /washbot_planner/path_marker
+    robot_marker_topic: /washbot_planner/robot_marker
+
+    wash_distance: 0.6
+    waypoint_spacing: 0.1
+    corner_radius: 0.3
+    corner_speed: 0.1
+    cruise_speed: 0.25
+    path_direction: clockwise
+
+washbot_path_follower_adapter:
+  ros__parameters:
+    path_topic: /washbot_planner/path
+    follow_path_action: /follow_path
+    status_topic: /washbot_planner/execution_status
+    execute_service: /washbot_planner/execute_path
+    cancel_service: /washbot_planner/cancel_path
+    controller_id: FollowPath
+    goal_checker_id: general_goal_checker
+    # Closed loops are sent as two sequential goals so the final pose cannot
+    # satisfy Nav2's goal checker before the robot traverses the loop.
+    closed_path_tolerance: 0.05
+    # Deployment-safe defaults: a launch argument may only change this in the
+    # isolated planner workspace. The adapter never publishes cmd_vel itself.
+    execution_enabled: false
+    auto_execute: false

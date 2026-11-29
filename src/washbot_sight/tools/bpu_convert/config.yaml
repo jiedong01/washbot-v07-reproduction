@@ -1,0 +1,27 @@
+model_parameters:
+  onnx_model: '../../models/onnx/best2_opset11.onnx'
+  march: 'bayes-e'
+  layer_out_dump: false
+  working_dir: 'output'
+  output_model_file_prefix: 'segformer_b2_640x640_bayese'
+
+input_parameters:
+  input_name: 'pixel_values'
+  input_shape: '1x3x640x640'
+  input_type_rt: 'rgb'
+  input_layout_rt: 'NHWC'
+  input_type_train: 'rgb'
+  input_layout_train: 'NCHW'
+  norm_type: 'data_mean_and_scale'
+  mean_value: '123.675 116.28 103.53'
+  scale_value: '0.0171247538 0.0175070028 0.0174291939'
+
+calibration_parameters:
+  cal_data_dir: 'calibration/rgb20'
+  cal_data_type: 'float32'
+  calibration_type: 'max'
+
+compiler_parameters:
+  compile_mode: 'bandwidth'
+  debug: false
+  optimize_level: 'O3'

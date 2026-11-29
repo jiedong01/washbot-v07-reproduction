@@ -1,0 +1,27 @@
+#!/usr/bin/env bash
+set -euo pipefail
+workspace="$(cd -- "$(dirname -- "${BASH_SOURCE[0]}")/../../.." && pwd -P)"
+candidate="${workspace}/install_v2"
+if [[ ! -f /opt/ros/humble/setup.bash || ! -f "${candidate}/setup.bash" ]]; then
+    echo "V2 candidate environment is missing: ${candidate}" >&2
+    exit 2
+fi
+if (($# == 0)); then set -- menu; fi
+# Preserve standard ROS and user configuration needed by scoped deployments.
+# Credentials and arbitrary inherited shell variables remain outside the child.
+forward=()
+for name in ROS_NAMESPACE RMW_IMPLEMENTATION FASTRTPS_DEFAULT_PROFILES_FILE ROS_HOME ROS_LOG_DIR XDG_CONFIG_HOME ROS2CLI_DISABLE_DAEMON; do
+    if [[ -v "$name" ]]; then forward+=("$name=${!name}"); fi
+done
+exec env -i HOME="${HOME}" USER="${USER:-sunrise}" PATH=/usr/bin:/bin LANG=C.UTF-8 \
+    ROS_DOMAIN_ID="${ROS_DOMAIN_ID:-0}" ROS_LOCALHOST_ONLY="${ROS_LOCALHOST_ONLY:-0}" \
+    FINAL_MOTION_CHAIN_READY=0 PYTHONDONTWRITEBYTECODE=1 \
+    WASHBOT_V2_CANDIDATE_PREFIX="${candidate}" "${forward[@]}" \
+    bash --noprofile --norc -c '
+        set -e
+        source /opt/ros/humble/setup.bash
+        source "$1/setup.bash"
+        workspace="$2"
+        shift 2
+        exec python3 -m washbot_debug_control.cli --workspace "$workspace" "$@"
+    ' washbot-v2-bootstrap "${candidate}" "${workspace}" "$@"

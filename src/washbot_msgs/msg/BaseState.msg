@@ -1,0 +1,61 @@
+# protocol4 BASE_STATE (type 0x02) with its protocol frame sequence.
+
+uint8 FRAME_TYPE=2
+uint16 PAYLOAD_LENGTH=64
+
+uint8 SAFETY_NORMAL=0
+uint8 SAFETY_SPEED_LIMITED=1
+uint8 SAFETY_OBSTACLE_STOP=2
+uint8 SAFETY_CMD_TIMEOUT_STOP=3
+uint8 SAFETY_FAULT_STOP=4
+uint8 SAFETY_ESTOP=5
+uint8 SAFETY_DISABLED=6
+
+uint32 STATUS_MOTOR_ENABLED=1
+uint32 STATUS_CMD_TIMEOUT=2
+uint32 STATUS_COMM_HARD_TIMEOUT=4
+uint32 STATUS_ESTOP_ACTIVE=8
+uint32 STATUS_ULTRASONIC_LIMITED=16
+uint32 STATUS_ULTRASONIC_STOP=32
+uint32 STATUS_ULTRASONIC_FAULT=64
+uint32 STATUS_LEFT_ENCODER_FAULT=128
+uint32 STATUS_RIGHT_ENCODER_FAULT=256
+uint32 STATUS_LEFT_DRIVER_FAULT=512
+uint32 STATUS_RIGHT_DRIVER_FAULT=1024
+uint32 STATUS_OVERCURRENT=2048
+uint32 STATUS_UNDERVOLTAGE=4096
+uint32 STATUS_OVERTEMP=8192
+uint32 STATUS_CRC_ERROR_RECENT=16384
+uint32 STATUS_FRAME_ERROR_RECENT=32768
+uint32 STATUS_ODOM_INVALID=65536
+uint32 STATUS_BRAKE_ACTIVE=131072
+uint32 STATUS_LOWER_RESTARTED=262144
+uint32 STATUS_COMMAND_REJECTED=524288
+uint32 STATUS_CONTROL_LOOP_OVERRUN=1048576
+uint32 STATUS_ULTRASONIC_STALE=2097152
+uint32 STATUS_ULTRASONIC_CROSSTALK=4194304
+
+std_msgs/Header header
+uint16 frame_seq
+uint16 boot_id
+uint16 session_id_echo
+uint16 cmd_seq_echo
+uint32 stamp_ms
+uint16 cmd_age_ms
+int32 x_mm
+int32 y_mm
+int32 yaw_mrad
+int16 vx_command_mm_s
+int16 wz_command_mrad_s
+int16 vx_applied_mm_s
+int16 wz_applied_mrad_s
+int16 vx_actual_mm_s
+int16 wz_actual_mrad_s
+int16 left_velocity_mm_s
+int16 right_velocity_mm_s
+int64 left_ticks
+int64 right_ticks
+uint8 control_mode
+uint8 safety_state
+uint32 status_flags
+uint16 battery_mv

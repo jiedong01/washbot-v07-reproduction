@@ -1,0 +1,20 @@
+[Unit]
+Description=WashBot host health and SSH disconnect monitor
+After=network-online.target ssh.service
+Wants=network-online.target
+
+[Service]
+Type=simple
+User=root
+ExecStart=/home/sunrise/ros2_ws/scripts/host_health_monitor.sh
+Restart=always
+RestartSec=10
+Nice=19
+IOSchedulingClass=idle
+CPUQuota=5%
+LogsDirectory=washbot
+StandardOutput=append:/var/log/washbot/host-monitor.log
+StandardError=append:/var/log/washbot/host-monitor.log
+
+[Install]
+WantedBy=multi-user.target

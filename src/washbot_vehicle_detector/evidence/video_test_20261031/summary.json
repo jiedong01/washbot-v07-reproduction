@@ -1,0 +1,42 @@
+{
+  "engineering_status": "PASS",
+  "wash_scenario_quality": "FAIL",
+  "model_sha256": "ad0d72dccc5bea80611afc4aa727f1767c4ba0b5f20a1ac47cdf820c136d1a55",
+  "total_frames": 801,
+  "primary": {
+    "total_frames": 201,
+    "frames_with_vehicle": 12,
+    "detect_mean_ms": 35.26785976076221
+  },
+  "comparison": {
+    "total_frames": 600,
+    "frames_with_vehicle": 23,
+    "detect_mean_ms": 45.97081014801612
+  },
+  "files": {
+    "01_原始洗车视频.mp4": {
+      "bytes": 2819170,
+      "sha256": "9897361b23b7d79925a33b4ad687c809374f0c7f9935e498aa88bb02cd0e6281"
+    },
+    "02_X5_BPU_车辆检测.mp4": {
+      "bytes": 3695455,
+      "sha256": "1b3a3b87c2f608caf571ac4c51ccdfff86d3bb0b37e4986f43d1278ae145ea76"
+    },
+    "04_原始雨天停车视频.mp4": {
+      "bytes": 14938413,
+      "sha256": "26665f5f4243cc2f2347c7ce84bdc0568f8b877be57b9eac47a68858a3b68fc9"
+    },
+    "05_雨天停车_X5_BPU_车辆检测.mp4": {
+      "bytes": 25541748,
+      "sha256": "8b7dc66f5d0d8d008e675f095ed8f7b86df4a2f54f4e248cf646597c40471056"
+    },
+    "03_测试报告.pdf": {
+      "bytes": 752868,
+      "sha256": "64fde4172f05724dc11b6cb856edca7829bcab9cd0b7796a839973cf0df9fccf"
+    },
+    "03_测试报告.docx": {
+      "bytes": 725147,
+      "sha256": "2b21fa34d5484290ae7f59c463449fe21f8ea217d438b8e4564c20580da68d9f"
+    }
+  }
+}

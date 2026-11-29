@@ -1,0 +1,10 @@
+/var/log/washbot/host-monitor.log {
+    weekly
+    rotate 5
+    size 10M
+    compress
+    delaycompress
+    missingok
+    notifempty
+    copytruncate
+}

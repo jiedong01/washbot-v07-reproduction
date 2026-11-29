@@ -1,0 +1,39 @@
+{
+  "platform": "Windows",
+  "python": "3.12.10",
+  "unit_tests": {
+    "status": "PASS",
+    "tests": 72,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0,
+    "junit_xml": "E:/干活/washbot_debug_v2_work/pytest_final_review.xml",
+    "command": "python -m pytest src/washbot_debug_control/test -q -p no:cacheprovider --basetemp=E:/干活/washbot_debug_v2_work/pytest_final_review --junitxml=E:/干活/washbot_debug_v2_work/pytest_final_review.xml"
+  },
+  "bash_syntax": {
+    "status": "PASS",
+    "command": "bash -n debug.sh"
+  },
+  "git_diff_check": "PASS",
+  "cli_schema_validation": {
+    "status": "PASS",
+    "entries": 97
+  },
+  "native_50_3_smoke": {
+    "status": "PASS",
+    "session_id": "20261002T151358_mode50_3_25f3419ecc1b",
+    "session_root": "E:/干活/washbot_debug_v2_work/native_smoke_sessions",
+    "result": "COMPLETED",
+    "state": "CLEANED",
+    "owned_processes": 0,
+    "scope": "Display the frozen literal instructions only; no physical authorization or hardware access"
+  },
+  "native_50_1_50_2": "UNIT_TESTED_WITH_SYNTHETIC_OBSERVER_ONLY",
+  "python_3_10": "SYNTAX_CHECKED_ONLY",
+  "ros_build": "NOT_TESTED",
+  "ros_runtime": "NOT_TESTED",
+  "posix_process_group_runtime": "NOT_TESTED",
+  "hardware": "NOT_TESTED",
+  "real_motion": "NOT_TESTED",
+  "phase": "PHASE_1_HISTORICAL"
+}

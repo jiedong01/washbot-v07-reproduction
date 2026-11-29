@@ -1,0 +1,7 @@
+p6_mapping_inputs:
+  ros__parameters:
+    # Conservative engineering estimates, not measured calibration.
+    wheel_vx_variance: 0.01
+    wheel_wz_variance: 0.04
+    gyro_z_variance: 0.0025
+    max_age_s: 0.3

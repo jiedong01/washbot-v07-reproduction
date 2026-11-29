@@ -1,0 +1,106 @@
+workbay_mapping_manager:
+  ros__parameters:
+    use_sim_time: false
+
+    # Safety defaults.  The launch file additionally rejects every request to
+    # enable motion while FINAL_MOTION_CHAIN_READY is false.
+    plan_only: true
+    allow_autonomous_motion: false
+    auto_start: true
+
+    map_frame: map
+    odom_frame: odom
+    base_frame: base_footprint
+    scan_topic: /scan
+    odom_topic: /odom
+    map_topic: /map
+
+    state_topic: /workbay_mapping/state
+    progress_topic: /workbay_mapping/progress
+    walls_topic: /workbay_mapping/walls
+    markers_topic: /workbay_mapping/markers
+    proposed_goal_topic: /workbay_mapping/proposed_goal
+    result_topic: /workbay_mapping/result
+
+    navigate_to_pose_action: /navigate_to_pose
+    compute_path_to_pose_action: /compute_path_to_pose
+    slam_serialize_service: /slam_toolbox/serialize_map
+    slam_save_map_service: /slam_toolbox/save_map
+
+    output_directory: ''
+    map_name: workbay_map
+    map_image_extension: pgm
+
+    # Observation and task health limits.
+    initial_scan_frames: 8
+    scan_timeout: 1.0
+    odom_timeout: 1.0
+    map_timeout: 8.0
+    tf_timeout: 0.3
+    mapping_timeout: 900.0
+    preflight_timeout: 20.0
+    geometry_detection_timeout: 120.0
+    verification_timeout: 120.0
+    maximum_scan_history_points: 50000
+    maximum_goal_failures: 3
+    goal_preview_period: 0.40
+    stopped_linear_speed: 0.02
+    stopped_angular_speed: 0.03
+    entrance_return_tolerance: 0.45
+
+    # Wall extraction.  Angles are radians and distances are metres.
+    ransac_iterations: 220
+    line_inlier_distance: 0.08
+    minimum_line_points: 20
+    minimum_segment_length: 0.30
+    maximum_candidate_lines: 8
+    minimum_wall_length: 1.0
+    minimum_observation_count: 3
+    minimum_observer_position_count: 2
+    minimum_observer_separation: 0.25
+    wall_angle_tolerance: 0.35
+    wall_merge_distance: 0.30
+    corner_join_tolerance: 0.35
+    entrance_closure_minimum_coverage: 0.70
+    line_gap_tolerance: 0.40
+    minimum_bay_width: 1.2
+    coverage_bin_size: 0.20
+    minimum_wall_coverage: 0.65
+    minimum_wall_confidence: 0.55
+    maximum_line_residual: 0.10
+
+    # Completion stability requirements.
+    stable_update_count: 3
+    wall_stability_threshold: 0.08
+    corner_stability_threshold: 0.10
+    stability_angle_tolerance: 0.035
+
+    # Candidate goal construction and strict map validation.
+    wall_follow_distance: 0.95
+    corner_clearance: 0.65
+    entrance_clearance: 0.70
+    goal_spacing: 0.75
+    robot_safety_radius: 0.75
+    robot_radius: 0.20
+    maximum_free_occupancy: 10
+    path_check_step: 0.05
+    goal_duplicate_distance: 0.30
+    max_mapping_linear_speed: 0.12
+    max_mapping_angular_speed: 0.30
+
+    # Interior occupied clusters are never incorporated into wall geometry.
+    # A large cluster blocks completion and is reported for operator review.
+    dynamic_obstacle_cluster_radius: 0.25
+    dynamic_obstacle_minimum_points: 20
+    dynamic_obstacle_minimum_diameter: 0.70
+    dynamic_obstacle_confirmation_frames: 3
+
+    # These safety inputs do not exist yet and remain optional in plan-only
+    # mode.  Any future motion mode must require every one of them.
+    localization_health_topic: /localization_health
+    base_safety_state_topic: /base/safety_state
+    motion_gate_allow_topic: /motion_gate/allow_motion
+    dynamic_obstacle_topic: /workbay_mapping/dynamic_obstacle
+    require_safety_topics_for_motion: true
+    safety_topic_timeout: 1.0
+    safety_state_allowed_values: [ready, safe, ok, enabled]

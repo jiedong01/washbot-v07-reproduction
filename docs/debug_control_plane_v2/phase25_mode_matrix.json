@@ -1,0 +1,3079 @@
+[
+  {
+    "mode": "1",
+    "classification": "UTILITY",
+    "runner_archetype": "utility",
+    "motion_capable": false,
+    "interactive": false,
+    "dynamic_inputs": [],
+    "requires_ros": true,
+    "requires_hardware": false,
+    "static_migratable": true,
+    "migration_status": "STATICALLY_MIGRATED",
+    "static_parity": "STATICALLY_MIGRATED_RUNTIME_PENDING",
+    "runtime_status": "WAITING_FOR_RUNTIME_VALIDATION",
+    "block_reason": "WAITING_FOR_RUNTIME_VALIDATION",
+    "legacy_handler": "debug_env_check_new",
+    "target_v2_handler": "static_profiles.ProfileRunner:1",
+    "terminal_classification": null,
+    "replacement_mode": null,
+    "proof_scope": "Reviewed source-linked plan and mock control flow; no runtime equivalence claim"
+  },
+  {
+    "mode": "2",
+    "classification": "LEGACY",
+    "runner_archetype": "legacy_terminal",
+    "motion_capable": true,
+    "interactive": false,
+    "dynamic_inputs": [],
+    "requires_ros": true,
+    "requires_hardware": false,
+    "static_migratable": false,
+    "migration_status": "LEGACY_ONLY",
+    "static_parity": "LEGACY_ONLY",
+    "runtime_status": "RUNTIME_BLOCKED: GUI/TTY or historical acquisition semantics; retained legacy entry",
+    "block_reason": "Historical no-car Gazebo/RTAB GUI workflow; detached terminals and broad cleanup;47 is not simulation-equivalent",
+    "legacy_handler": "debug_mapping_3d",
+    "target_v2_handler": "frozen_debug_sh",
+    "terminal_classification": "DEPRECATED_LEGACY",
+    "replacement_mode": null,
+    "proof_scope": "Reviewed source-linked plan and mock control flow; no runtime equivalence claim"
+  },
+  {
+    "mode": "3",
+    "classification": "LEGACY",
+    "runner_archetype": "legacy_terminal",
+    "motion_capable": false,
+    "interactive": true,
+    "dynamic_inputs": [
+      {
+        "name": "map_prefix",
+        "type": "STRING",
+        "source": "debug_save_2d_map:MAP_PREFIX",
+        "migration": "LEGACY_ONLY"
+      }
+    ],
+    "requires_ros": true,
+    "requires_hardware": false,
+    "static_migratable": false,
+    "migration_status": "LEGACY_ONLY",
+    "static_parity": "LEGACY_ONLY",
+    "runtime_status": "RUNTIME_BLOCKED: GUI/TTY or historical acquisition semantics; retained legacy entry",
+    "block_reason": "Standalone raster-only /map save; not equivalent to27 signed bundle or48.3 workbay export",
+    "legacy_handler": "debug_save_2d_map",
+    "target_v2_handler": "frozen_debug_sh",
+    "terminal_classification": "SUPPORTED_LEGACY",
+    "replacement_mode": null,
+    "proof_scope": "Reviewed source-linked plan and mock control flow; no runtime equivalence claim"
+  },
+  {
+    "mode": "4",
+    "classification": "LEGACY",
+    "runner_archetype": "legacy_terminal",
+    "motion_capable": true,
+    "interactive": true,
+    "dynamic_inputs": [
+      {
+        "name": "map",
+        "type": "FILE",
+        "source": "debug_navigation:MAP_YAML",
+        "migration": "LEGACY_ONLY"
+      }
+    ],
+    "requires_ros": true,
+    "requires_hardware": false,
+    "static_migratable": false,
+    "migration_status": "LEGACY_ONLY",
+    "static_parity": "LEGACY_ONLY",
+    "runtime_status": "RUNTIME_BLOCKED: GUI/TTY or historical acquisition semantics; retained legacy entry",
+    "block_reason": "Historical Gazebo/Nav2 simulation world and detached terminals;15/49 are real localization workflows",
+    "legacy_handler": "debug_navigation",
+    "target_v2_handler": "frozen_debug_sh",
+    "terminal_classification": "DEPRECATED_LEGACY",
+    "replacement_mode": null,
+    "proof_scope": "Reviewed source-linked plan and mock control flow; no runtime equivalence claim"
+  },
+  {
+    "mode": "5",
+    "classification": "LEGACY",
+    "runner_archetype": "legacy_terminal",
+    "motion_capable": true,
+    "interactive": true,
+    "dynamic_inputs": [],
+    "requires_ros": true,
+    "requires_hardware": false,
+    "static_migratable": false,
+    "migration_status": "LEGACY_ONLY",
+    "static_parity": "LEGACY_ONLY",
+    "runtime_status": "RUNTIME_BLOCKED: GUI/TTY or historical acquisition semantics; retained legacy entry",
+    "block_reason": "Unscoped teleop_twist_keyboard TTY shortcut; no justified equivalence to supervised46",
+    "legacy_handler": "debug_teleop",
+    "target_v2_handler": "frozen_debug_sh",
+    "terminal_classification": "SUPPORTED_LEGACY",
+    "replacement_mode": null,
+    "proof_scope": "Reviewed source-linked plan and mock control flow; no runtime equivalence claim"
+  },
+  {
+    "mode": "6",
+    "classification": "LEGACY",
+    "runner_archetype": "legacy_terminal",
+    "motion_capable": false,
+    "interactive": false,
+    "dynamic_inputs": [],
+    "requires_ros": true,
+    "requires_hardware": false,
+    "static_migratable": false,
+    "migration_status": "LEGACY_ONLY",
+    "static_parity": "LEGACY_ONLY",
+    "runtime_status": "RUNTIME_BLOCKED: GUI/TTY or historical acquisition semantics; retained legacy entry",
+    "block_reason": "Generic RViz GUI shortcut, no acquisition or task orchestration",
+    "legacy_handler": "debug_rviz",
+    "target_v2_handler": "frozen_debug_sh",
+    "terminal_classification": "SUPPORTED_LEGACY",
+    "replacement_mode": null,
+    "proof_scope": "Reviewed source-linked plan and mock control flow; no runtime equivalence claim"
+  },
+  {
+    "mode": "7",
+    "classification": "UTILITY",
+    "runner_archetype": "utility",
+    "motion_capable": false,
+    "interactive": false,
+    "dynamic_inputs": [],
+    "requires_ros": true,
+    "requires_hardware": false,
+    "static_migratable": true,
+    "migration_status": "STATICALLY_MIGRATED",
+    "static_parity": "STATICALLY_MIGRATED_RUNTIME_PENDING",
+    "runtime_status": "RUNTIME_BLOCKED: actual ROS graph, TF GIDs, stream rates and lifecycle state observation",
+    "block_reason": "RUNTIME_BLOCKED: actual ROS graph, TF GIDs, stream rates and lifecycle state observation",
+    "legacy_handler": "debug_health_new",
+    "target_v2_handler": "static_profiles.ProfileRunner:7",
+    "terminal_classification": null,
+    "replacement_mode": null,
+    "proof_scope": "Reviewed source-linked plan and mock control flow; no runtime equivalence claim"
+  },
+  {
+    "mode": "8",
+    "classification": "UTILITY",
+    "runner_archetype": "utility",
+    "motion_capable": false,
+    "interactive": false,
+    "dynamic_inputs": [],
+    "requires_ros": false,
+    "requires_hardware": false,
+    "static_migratable": true,
+    "migration_status": "STATICALLY_MIGRATED",
+    "static_parity": "STATICALLY_MIGRATED_RUNTIME_PENDING",
+    "runtime_status": "RUNTIME_BLOCKED: Linux process identity and long-lived legacy ownership required",
+    "block_reason": "RUNTIME_BLOCKED: Linux process identity and long-lived legacy ownership required",
+    "legacy_handler": "debug_clean_new",
+    "target_v2_handler": "static_profiles.ProfileRunner:8",
+    "terminal_classification": null,
+    "replacement_mode": null,
+    "proof_scope": "Reviewed source-linked plan and mock control flow; no runtime equivalence claim"
+  },
+  {
+    "mode": "9",
+    "classification": "LEGACY",
+    "runner_archetype": "legacy_terminal",
+    "motion_capable": true,
+    "interactive": true,
+    "dynamic_inputs": [],
+    "requires_ros": true,
+    "requires_hardware": false,
+    "static_migratable": false,
+    "migration_status": "LEGACY_ONLY",
+    "static_parity": "LEGACY_ONLY",
+    "runtime_status": "RUNTIME_BLOCKED: GUI/TTY or historical acquisition semantics; retained legacy entry",
+    "block_reason": "Historical Gazebo+teleop+RViz terminal shortcut with broad cleanup",
+    "legacy_handler": "debug_quick_drive",
+    "target_v2_handler": "frozen_debug_sh",
+    "terminal_classification": "DEPRECATED_LEGACY",
+    "replacement_mode": null,
+    "proof_scope": "Reviewed source-linked plan and mock control flow; no runtime equivalence claim"
+  },
+  {
+    "mode": "10",
+    "classification": "LEGACY",
+    "runner_archetype": "legacy_terminal",
+    "motion_capable": false,
+    "interactive": true,
+    "dynamic_inputs": [],
+    "requires_ros": true,
+    "requires_hardware": false,
+    "static_migratable": false,
+    "migration_status": "LEGACY_ONLY",
+    "static_parity": "LEGACY_ONLY",
+    "runtime_status": "RUNTIME_BLOCKED: GUI/TTY or historical acquisition semantics; retained legacy entry",
+    "block_reason": "Database viewer GUI using historical latest database selection; no equivalent V2 viewer",
+    "legacy_handler": "debug_view_db",
+    "target_v2_handler": "frozen_debug_sh",
+    "terminal_classification": "SUPPORTED_LEGACY",
+    "replacement_mode": null,
+    "proof_scope": "Reviewed source-linked plan and mock control flow; no runtime equivalence claim"
+  },
+  {
+    "mode": "11",
+    "classification": "LEGACY",
+    "runner_archetype": "legacy_terminal",
+    "motion_capable": true,
+    "interactive": false,
+    "dynamic_inputs": [],
+    "requires_ros": true,
+    "requires_hardware": false,
+    "static_migratable": false,
+    "migration_status": "LEGACY_ONLY",
+    "static_parity": "LEGACY_ONLY",
+    "runtime_status": "RUNTIME_BLOCKED: GUI/TTY or historical acquisition semantics; retained legacy entry",
+    "block_reason": "Historical with-car world fusion/teleop workflow; not equivalent to real47",
+    "legacy_handler": "debug_mapping_rgbd",
+    "target_v2_handler": "frozen_debug_sh",
+    "terminal_classification": "DEPRECATED_LEGACY",
+    "replacement_mode": null,
+    "proof_scope": "Reviewed source-linked plan and mock control flow; no runtime equivalence claim"
+  },
+  {
+    "mode": "12",
+    "classification": "ACTIVE",
+    "runner_archetype": "base_session",
+    "motion_capable": false,
+    "interactive": true,
+    "dynamic_inputs": [
+      {
+        "name": "mcu_ip",
+        "type": "STRING",
+        "required": false,
+        "source": "prompt_base_udp_endpoint/BASE_MCU_IP"
+      },
+      {
+        "name": "mcu_port",
+        "type": "INTEGER",
+        "minimum": 1,
+        "maximum": 65535,
+        "required": false,
+        "source": "BASE_MCU_PORT"
+      },
+      {
+        "name": "local_port",
+        "type": "INTEGER",
+        "minimum": 1,
+        "maximum": 65535,
+        "required": false,
+        "source": "BASE_LOCAL_PORT"
+      }
+    ],
+    "requires_ros": true,
+    "requires_hardware": true,
+    "static_migratable": true,
+    "migration_status": "STATICALLY_MIGRATED",
+    "static_parity": "STATICALLY_MIGRATED_RUNTIME_PENDING",
+    "runtime_status": "RUNTIME_BLOCKED: hardware UDP/serial telemetry, TF graph and retained base ownership",
+    "block_reason": "RUNTIME_BLOCKED: hardware UDP/serial telemetry, TF graph and retained base ownership",
+    "legacy_handler": "debug_real_base_new",
+    "target_v2_handler": "static_profiles.ProfileRunner:12",
+    "terminal_classification": null,
+    "replacement_mode": null,
+    "proof_scope": "Reviewed source-linked plan and mock control flow; no runtime equivalence claim"
+  },
+  {
+    "mode": "13",
+    "classification": "ACTIVE",
+    "runner_archetype": "base_session",
+    "motion_capable": false,
+    "interactive": true,
+    "dynamic_inputs": [
+      {
+        "name": "mcu_ip",
+        "type": "STRING",
+        "required": false,
+        "source": "prompt_base_udp_endpoint/BASE_MCU_IP"
+      },
+      {
+        "name": "mcu_port",
+        "type": "INTEGER",
+        "minimum": 1,
+        "maximum": 65535,
+        "required": false,
+        "source": "BASE_MCU_PORT"
+      },
+      {
+        "name": "local_port",
+        "type": "INTEGER",
+        "minimum": 1,
+        "maximum": 65535,
+        "required": false,
+        "source": "BASE_LOCAL_PORT"
+      },
+      {
+        "name": "serial",
+        "type": "DEVICE",
+        "required": false,
+        "source": "resolve_c1_serial_port: C1_SERIAL_PORT -> recorded component -> unique detected device -> explicit selection; ambiguous selection must prompt"
+      }
+    ],
+    "requires_ros": true,
+    "requires_hardware": true,
+    "static_migratable": true,
+    "migration_status": "STATICALLY_MIGRATED",
+    "static_parity": "STATICALLY_MIGRATED_RUNTIME_PENDING",
+    "runtime_status": "RUNTIME_BLOCKED: hardware UDP/serial telemetry, TF graph and retained base ownership",
+    "block_reason": "RUNTIME_BLOCKED: hardware UDP/serial telemetry, TF graph and retained base ownership",
+    "legacy_handler": "debug_real_joint_new",
+    "target_v2_handler": "static_profiles.ProfileRunner:13",
+    "terminal_classification": null,
+    "replacement_mode": null,
+    "proof_scope": "Reviewed source-linked plan and mock control flow; no runtime equivalence claim"
+  },
+  {
+    "mode": "14",
+    "classification": "ACTIVE",
+    "runner_archetype": "mapping",
+    "motion_capable": true,
+    "interactive": true,
+    "dynamic_inputs": [
+      {
+        "name": "mode",
+        "type": "CHOICE",
+        "choices": [
+          "14.1",
+          "14.2",
+          "14.3",
+          "14.4"
+        ]
+      }
+    ],
+    "requires_ros": false,
+    "requires_hardware": false,
+    "static_migratable": true,
+    "migration_status": "STATICALLY_MIGRATED",
+    "static_parity": "STATIC_KNOWN_DIFFERENCE",
+    "runtime_status": "WAITING_FOR_RUNTIME_VALIDATION",
+    "block_reason": "WAITING_FOR_RUNTIME_VALIDATION",
+    "legacy_handler": "debug_workbay_mapping_submenu",
+    "target_v2_handler": "static_profiles.ProfileRunner:14",
+    "terminal_classification": null,
+    "replacement_mode": null,
+    "proof_scope": "Reviewed source-linked plan and mock control flow; no runtime equivalence claim"
+  },
+  {
+    "mode": "14.1",
+    "classification": "ACTIVE",
+    "runner_archetype": "mapping",
+    "motion_capable": true,
+    "interactive": true,
+    "dynamic_inputs": [
+      {
+        "name": "serial",
+        "type": "DEVICE",
+        "required": false,
+        "source": "resolve_c1_serial_port: C1_SERIAL_PORT -> recorded component -> unique detected device -> explicit selection; ambiguous selection must prompt"
+      },
+      {
+        "name": "mcu_ip",
+        "type": "STRING",
+        "required": false,
+        "source": "prompt_base_udp_endpoint/BASE_MCU_IP"
+      },
+      {
+        "name": "mcu_port",
+        "type": "INTEGER",
+        "minimum": 1,
+        "maximum": 65535,
+        "required": false,
+        "source": "BASE_MCU_PORT"
+      },
+      {
+        "name": "local_port",
+        "type": "INTEGER",
+        "minimum": 1,
+        "maximum": 65535,
+        "required": false,
+        "source": "BASE_LOCAL_PORT"
+      },
+      {
+        "name": "start_rviz",
+        "type": "BOOLEAN",
+        "default": false
+      },
+      {
+        "name": "start_keyboard",
+        "type": "BOOLEAN",
+        "default": true
+      },
+      {
+        "name": "start",
+        "type": "START_GATE",
+        "required": false,
+        "source": "Explicit V2 execution gate; never grants rearm or motion authority"
+      }
+    ],
+    "requires_ros": true,
+    "requires_hardware": true,
+    "static_migratable": true,
+    "migration_status": "STATICALLY_MIGRATED",
+    "static_parity": "STATICALLY_MIGRATED_RUNTIME_PENDING",
+    "runtime_status": "RUNTIME_BLOCKED: ROS graph/sensor/TF checks, safety lease, supervised TTY and retained process handoff",
+    "block_reason": "RUNTIME_BLOCKED: ROS graph/sensor/TF checks, safety lease, supervised TTY and retained process handoff",
+    "legacy_handler": "debug_mapping_new",
+    "target_v2_handler": "static_profiles.ProfileRunner:14.1",
+    "terminal_classification": null,
+    "replacement_mode": null,
+    "proof_scope": "Reviewed source-linked plan and mock control flow; no runtime equivalence claim"
+  },
+  {
+    "mode": "14.2",
+    "classification": "ACTIVE",
+    "runner_archetype": "mapping",
+    "motion_capable": false,
+    "interactive": false,
+    "dynamic_inputs": [],
+    "requires_ros": true,
+    "requires_hardware": false,
+    "static_migratable": true,
+    "migration_status": "STATICALLY_MIGRATED",
+    "static_parity": "STATICALLY_MIGRATED_RUNTIME_PENDING",
+    "runtime_status": "WAITING_FOR_RUNTIME_VALIDATION",
+    "block_reason": "WAITING_FOR_RUNTIME_VALIDATION",
+    "legacy_handler": "debug_workbay_mapping_preview",
+    "target_v2_handler": "static_profiles.ProfileRunner:14.2",
+    "terminal_classification": null,
+    "replacement_mode": null,
+    "proof_scope": "Reviewed source-linked plan and mock control flow; no runtime equivalence claim"
+  },
+  {
+    "mode": "14.3",
+    "classification": "LOCKED",
+    "runner_archetype": "locked",
+    "motion_capable": true,
+    "interactive": false,
+    "dynamic_inputs": [],
+    "requires_ros": true,
+    "requires_hardware": true,
+    "static_migratable": false,
+    "migration_status": "LOCKED",
+    "static_parity": "LOCKED",
+    "runtime_status": "LOCKED",
+    "block_reason": "Existing autonomous deployment lock retained",
+    "legacy_handler": "debug_workbay_mapping_execute_locked",
+    "target_v2_handler": "v2",
+    "terminal_classification": null,
+    "replacement_mode": null,
+    "proof_scope": "Reviewed source-linked plan and mock control flow; no runtime equivalence claim"
+  },
+  {
+    "mode": "14.4",
+    "classification": "ACTIVE",
+    "runner_archetype": "mapping",
+    "motion_capable": true,
+    "interactive": true,
+    "dynamic_inputs": [
+      {
+        "name": "serial",
+        "type": "DEVICE",
+        "required": false,
+        "source": "resolve_c1_serial_port: C1_SERIAL_PORT -> recorded component -> unique detected device -> explicit selection; ambiguous selection must prompt"
+      },
+      {
+        "name": "mcu_ip",
+        "type": "STRING",
+        "required": false,
+        "source": "prompt_base_udp_endpoint/BASE_MCU_IP"
+      },
+      {
+        "name": "mcu_port",
+        "type": "INTEGER",
+        "minimum": 1,
+        "maximum": 65535,
+        "required": false,
+        "source": "BASE_MCU_PORT"
+      },
+      {
+        "name": "local_port",
+        "type": "INTEGER",
+        "minimum": 1,
+        "maximum": 65535,
+        "required": false,
+        "source": "BASE_LOCAL_PORT"
+      },
+      {
+        "name": "start_rviz",
+        "type": "BOOLEAN",
+        "default": false
+      },
+      {
+        "name": "start_keyboard",
+        "type": "BOOLEAN",
+        "default": true
+      },
+      {
+        "name": "start",
+        "type": "START_GATE",
+        "required": false,
+        "source": "Explicit V2 execution gate; never grants rearm or motion authority"
+      }
+    ],
+    "requires_ros": true,
+    "requires_hardware": true,
+    "static_migratable": true,
+    "migration_status": "STATICALLY_MIGRATED",
+    "static_parity": "STATICALLY_MIGRATED_RUNTIME_PENDING",
+    "runtime_status": "RUNTIME_BLOCKED: ROS graph/sensor/TF checks, safety lease, supervised TTY and retained process handoff",
+    "block_reason": "RUNTIME_BLOCKED: ROS graph/sensor/TF checks, safety lease, supervised TTY and retained process handoff",
+    "legacy_handler": "debug_protocol43_mapping_new",
+    "target_v2_handler": "static_profiles.ProfileRunner:14.4",
+    "terminal_classification": null,
+    "replacement_mode": null,
+    "proof_scope": "Reviewed source-linked plan and mock control flow; no runtime equivalence claim"
+  },
+  {
+    "mode": "15",
+    "classification": "ACTIVE",
+    "runner_archetype": "navigation",
+    "motion_capable": true,
+    "interactive": true,
+    "dynamic_inputs": [
+      {
+        "name": "posegraph",
+        "type": "ARTIFACT_REFERENCE"
+      },
+      {
+        "name": "serial",
+        "type": "DEVICE",
+        "required": false,
+        "source": "resolve_c1_serial_port: C1_SERIAL_PORT -> recorded component -> unique detected device -> explicit selection; ambiguous selection must prompt"
+      },
+      {
+        "name": "start_lidar",
+        "type": "BOOLEAN",
+        "default": true
+      },
+      {
+        "name": "start_rsp",
+        "type": "BOOLEAN",
+        "default": true
+      },
+      {
+        "name": "start_ekf",
+        "type": "BOOLEAN",
+        "default": true
+      },
+      {
+        "name": "start_localization",
+        "type": "BOOLEAN",
+        "default": true
+      },
+      {
+        "name": "start_nav2",
+        "type": "BOOLEAN",
+        "default": true
+      },
+      {
+        "name": "start_rviz",
+        "type": "BOOLEAN",
+        "default": false
+      }
+    ],
+    "requires_ros": true,
+    "requires_hardware": true,
+    "static_migratable": true,
+    "migration_status": "STATICALLY_MIGRATED",
+    "static_parity": "STATIC_KNOWN_DIFFERENCE",
+    "runtime_status": "RUNTIME_BLOCKED: ROS lifecycle/action graph, real sensor stream and retained Nav2 ownership",
+    "block_reason": "RUNTIME_BLOCKED: ROS lifecycle/action graph, real sensor stream and retained Nav2 ownership",
+    "legacy_handler": "debug_navigation_new",
+    "target_v2_handler": "static_profiles.ProfileRunner:15",
+    "terminal_classification": null,
+    "replacement_mode": null,
+    "proof_scope": "Reviewed source-linked plan and mock control flow; no runtime equivalence claim"
+  },
+  {
+    "mode": "16",
+    "classification": "LOCKED",
+    "runner_archetype": "locked",
+    "motion_capable": true,
+    "interactive": false,
+    "dynamic_inputs": [],
+    "requires_ros": true,
+    "requires_hardware": true,
+    "static_migratable": false,
+    "migration_status": "LOCKED",
+    "static_parity": "LOCKED",
+    "runtime_status": "LOCKED",
+    "block_reason": "Existing autonomous deployment lock retained",
+    "legacy_handler": "debug_rectangle_locked",
+    "target_v2_handler": "v2",
+    "terminal_classification": null,
+    "replacement_mode": null,
+    "proof_scope": "Reviewed source-linked plan and mock control flow; no runtime equivalence claim"
+  },
+  {
+    "mode": "17",
+    "classification": "LOCKED",
+    "runner_archetype": "locked",
+    "motion_capable": true,
+    "interactive": false,
+    "dynamic_inputs": [],
+    "requires_ros": true,
+    "requires_hardware": true,
+    "static_migratable": false,
+    "migration_status": "LOCKED",
+    "static_parity": "LOCKED",
+    "runtime_status": "LOCKED",
+    "block_reason": "Existing autonomous deployment lock retained",
+    "legacy_handler": "debug_decision_locked",
+    "target_v2_handler": "v2",
+    "terminal_classification": null,
+    "replacement_mode": null,
+    "proof_scope": "Reviewed source-linked plan and mock control flow; no runtime equivalence claim"
+  },
+  {
+    "mode": "18",
+    "classification": "UTILITY",
+    "runner_archetype": "utility",
+    "motion_capable": false,
+    "interactive": true,
+    "dynamic_inputs": [
+      {
+        "name": "transport",
+        "type": "CHOICE",
+        "choices": [
+          "pty",
+          "udp",
+          "protocol5"
+        ]
+      },
+      {
+        "name": "listen_port",
+        "type": "INTEGER",
+        "default": 20001,
+        "minimum": 1,
+        "maximum": 65535,
+        "source": "debug_protocol4_regression prompt"
+      },
+      {
+        "name": "host_port",
+        "type": "INTEGER",
+        "default": 20002,
+        "minimum": 1,
+        "maximum": 65535,
+        "source": "debug_protocol4_regression prompt"
+      }
+    ],
+    "requires_ros": true,
+    "requires_hardware": false,
+    "static_migratable": true,
+    "migration_status": "STATICALLY_MIGRATED",
+    "static_parity": "STATIC_KNOWN_DIFFERENCE",
+    "runtime_status": "RUNTIME_BLOCKED: Linux PTY/process semantics and built ROS driver",
+    "block_reason": "RUNTIME_BLOCKED: Linux PTY/process semantics and built ROS driver",
+    "legacy_handler": "debug_protocol4_regression",
+    "target_v2_handler": "static_profiles.ProfileRunner:18",
+    "terminal_classification": null,
+    "replacement_mode": null,
+    "proof_scope": "Reviewed source-linked plan and mock control flow; no runtime equivalence claim"
+  },
+  {
+    "mode": "19",
+    "classification": "UTILITY",
+    "runner_archetype": "utility",
+    "motion_capable": false,
+    "interactive": false,
+    "dynamic_inputs": [],
+    "requires_ros": true,
+    "requires_hardware": false,
+    "static_migratable": true,
+    "migration_status": "STATICALLY_MIGRATED",
+    "static_parity": "STATIC_KNOWN_DIFFERENCE",
+    "runtime_status": "WAITING_FOR_RUNTIME_VALIDATION",
+    "block_reason": "WAITING_FOR_RUNTIME_VALIDATION",
+    "legacy_handler": "debug_navigation_static_check",
+    "target_v2_handler": "static_profiles.ProfileRunner:19",
+    "terminal_classification": null,
+    "replacement_mode": null,
+    "proof_scope": "Reviewed source-linked plan and mock control flow; no runtime equivalence claim"
+  },
+  {
+    "mode": "20",
+    "classification": "UTILITY",
+    "runner_archetype": "utility",
+    "motion_capable": false,
+    "interactive": false,
+    "dynamic_inputs": [],
+    "requires_ros": false,
+    "requires_hardware": false,
+    "static_migratable": true,
+    "migration_status": "STATICALLY_MIGRATED",
+    "static_parity": "STATICALLY_MIGRATED_RUNTIME_PENDING",
+    "runtime_status": "RUNTIME_BLOCKED: Linux owner/mode validation for existing run directory",
+    "block_reason": "RUNTIME_BLOCKED: Linux owner/mode validation for existing run directory",
+    "legacy_handler": "debug_logs_new",
+    "target_v2_handler": "static_profiles.ProfileRunner:20",
+    "terminal_classification": null,
+    "replacement_mode": null,
+    "proof_scope": "Reviewed source-linked plan and mock control flow; no runtime equivalence claim"
+  },
+  {
+    "mode": "21",
+    "classification": "ACTIVE",
+    "runner_archetype": "base_session",
+    "motion_capable": true,
+    "interactive": false,
+    "dynamic_inputs": [],
+    "requires_ros": true,
+    "requires_hardware": false,
+    "static_migratable": true,
+    "migration_status": "STATICALLY_MIGRATED",
+    "static_parity": "STATICALLY_MIGRATED_RUNTIME_PENDING",
+    "runtime_status": "WAITING_FOR_RUNTIME_VALIDATION",
+    "block_reason": "WAITING_FOR_RUNTIME_VALIDATION",
+    "legacy_handler": "debug_arbiter_independent",
+    "target_v2_handler": "static_profiles.ProfileRunner:21",
+    "terminal_classification": null,
+    "replacement_mode": null,
+    "proof_scope": "Reviewed source-linked plan and mock control flow; no runtime equivalence claim"
+  },
+  {
+    "mode": "22",
+    "classification": "ACTIVE",
+    "runner_archetype": "manual_control",
+    "motion_capable": true,
+    "interactive": true,
+    "dynamic_inputs": [
+      {
+        "name": "confirmation",
+        "type": "CHOICE",
+        "choices": [
+          "ENTER",
+          "Q"
+        ],
+        "source": "empty Enter represented explicitly; no default confirmation"
+      }
+    ],
+    "requires_ros": true,
+    "requires_hardware": true,
+    "static_migratable": true,
+    "migration_status": "STATICALLY_MIGRATED",
+    "static_parity": "STATIC_KNOWN_DIFFERENCE",
+    "runtime_status": "RUNTIME_BLOCKED: interactive terminal, real/fake base telemetry and owned process-group cleanup",
+    "block_reason": "RUNTIME_BLOCKED: interactive terminal, real/fake base telemetry and owned process-group cleanup",
+    "legacy_handler": "debug_protocol41_bench_new",
+    "target_v2_handler": "static_profiles.ProfileRunner:22",
+    "terminal_classification": null,
+    "replacement_mode": null,
+    "proof_scope": "Reviewed source-linked plan and mock control flow; no runtime equivalence claim"
+  },
+  {
+    "mode": "23",
+    "classification": "UTILITY",
+    "runner_archetype": "utility",
+    "motion_capable": false,
+    "interactive": true,
+    "dynamic_inputs": [
+      {
+        "name": "duration",
+        "type": "FLOAT",
+        "default": 60,
+        "minimum": 0,
+        "source": "debug_protocol42_calibration_new prompt; legacy accepts zero"
+      }
+    ],
+    "requires_ros": true,
+    "requires_hardware": true,
+    "static_migratable": true,
+    "migration_status": "STATICALLY_MIGRATED",
+    "static_parity": "STATIC_KNOWN_DIFFERENCE",
+    "runtime_status": "WAITING_FOR_RUNTIME_VALIDATION",
+    "block_reason": "WAITING_FOR_RUNTIME_VALIDATION",
+    "legacy_handler": "debug_protocol42_calibration_new",
+    "target_v2_handler": "static_profiles.ProfileRunner:23",
+    "terminal_classification": null,
+    "replacement_mode": null,
+    "proof_scope": "Reviewed source-linked plan and mock control flow; no runtime equivalence claim"
+  },
+  {
+    "mode": "24",
+    "classification": "ACTIVE",
+    "runner_archetype": "manual_control",
+    "motion_capable": true,
+    "interactive": true,
+    "dynamic_inputs": [
+      {
+        "name": "start",
+        "type": "START_GATE",
+        "required": false,
+        "source": "Explicit V2 execution gate; never grants rearm or motion authority"
+      }
+    ],
+    "requires_ros": true,
+    "requires_hardware": true,
+    "static_migratable": true,
+    "migration_status": "STATICALLY_MIGRATED",
+    "static_parity": "STATICALLY_MIGRATED_RUNTIME_PENDING",
+    "runtime_status": "RUNTIME_BLOCKED: supervised keyboard TTY, mapping readiness lease and retained stack identity",
+    "block_reason": "RUNTIME_BLOCKED: supervised keyboard TTY, mapping readiness lease and retained stack identity",
+    "legacy_handler": "debug_mapping_keyboard_new",
+    "target_v2_handler": "static_profiles.ProfileRunner:24",
+    "terminal_classification": null,
+    "replacement_mode": null,
+    "proof_scope": "Reviewed source-linked plan and mock control flow; no runtime equivalence claim"
+  },
+  {
+    "mode": "25",
+    "classification": "UTILITY",
+    "runner_archetype": "utility",
+    "motion_capable": false,
+    "interactive": true,
+    "dynamic_inputs": [
+      {
+        "name": "mcu_ip",
+        "type": "STRING",
+        "required": false,
+        "source": "prompt_base_udp_endpoint/BASE_MCU_IP"
+      },
+      {
+        "name": "mcu_port",
+        "type": "INTEGER",
+        "minimum": 1,
+        "maximum": 65535,
+        "required": false,
+        "source": "BASE_MCU_PORT"
+      },
+      {
+        "name": "local_port",
+        "type": "INTEGER",
+        "minimum": 1,
+        "maximum": 65535,
+        "required": false,
+        "source": "BASE_LOCAL_PORT"
+      }
+    ],
+    "requires_ros": true,
+    "requires_hardware": true,
+    "static_migratable": true,
+    "migration_status": "STATICALLY_MIGRATED",
+    "static_parity": "STATICALLY_MIGRATED_RUNTIME_PENDING",
+    "runtime_status": "WAITING_FOR_RUNTIME_VALIDATION",
+    "block_reason": "WAITING_FOR_RUNTIME_VALIDATION",
+    "legacy_handler": "debug_protocol43_ultrasonic_new",
+    "target_v2_handler": "static_profiles.ProfileRunner:25",
+    "terminal_classification": null,
+    "replacement_mode": null,
+    "proof_scope": "Reviewed source-linked plan and mock control flow; no runtime equivalence claim"
+  },
+  {
+    "mode": "26",
+    "classification": "ACTIVE",
+    "runner_archetype": "manual_control",
+    "motion_capable": true,
+    "interactive": true,
+    "dynamic_inputs": [
+      {
+        "name": "mcu_ip",
+        "type": "STRING",
+        "required": false,
+        "source": "prompt_base_udp_endpoint/BASE_MCU_IP"
+      },
+      {
+        "name": "mcu_port",
+        "type": "INTEGER",
+        "minimum": 1,
+        "maximum": 65535,
+        "required": false,
+        "source": "BASE_MCU_PORT"
+      },
+      {
+        "name": "local_port",
+        "type": "INTEGER",
+        "minimum": 1,
+        "maximum": 65535,
+        "required": false,
+        "source": "BASE_LOCAL_PORT"
+      },
+      {
+        "name": "drive_mode",
+        "type": "BOOLEAN",
+        "default": false
+      },
+      {
+        "name": "start",
+        "type": "START_GATE",
+        "required": false,
+        "source": "Explicit V2 execution gate; never grants rearm or motion authority"
+      }
+    ],
+    "requires_ros": true,
+    "requires_hardware": true,
+    "static_migratable": true,
+    "migration_status": "STATICALLY_MIGRATED",
+    "static_parity": "STATIC_KNOWN_DIFFERENCE",
+    "runtime_status": "RUNTIME_BLOCKED: real safety lease/system feedback, supervised TTY and owned recorder/base cleanup",
+    "block_reason": "RUNTIME_BLOCKED: real safety lease/system feedback, supervised TTY and owned recorder/base cleanup",
+    "legacy_handler": "debug_protocol43b_supervised_new",
+    "target_v2_handler": "static_profiles.ProfileRunner:26",
+    "terminal_classification": null,
+    "replacement_mode": null,
+    "proof_scope": "Reviewed source-linked plan and mock control flow; no runtime equivalence claim"
+  },
+  {
+    "mode": "27",
+    "classification": "UTILITY",
+    "runner_archetype": "utility",
+    "motion_capable": false,
+    "interactive": true,
+    "dynamic_inputs": [
+      {
+        "name": "map_name",
+        "type": "STRING",
+        "default": "protocol43_workbay",
+        "source": "debug_protocol43_map_save_new prompt"
+      }
+    ],
+    "requires_ros": true,
+    "requires_hardware": true,
+    "static_migratable": true,
+    "migration_status": "STATICALLY_MIGRATED",
+    "static_parity": "STATIC_KNOWN_DIFFERENCE",
+    "runtime_status": "WAITING_FOR_RUNTIME_VALIDATION",
+    "block_reason": "WAITING_FOR_RUNTIME_VALIDATION",
+    "legacy_handler": "debug_protocol43_map_save_new",
+    "target_v2_handler": "static_profiles.ProfileRunner:27",
+    "terminal_classification": null,
+    "replacement_mode": null,
+    "proof_scope": "Reviewed source-linked plan and mock control flow; no runtime equivalence claim"
+  },
+  {
+    "mode": "28",
+    "classification": "ACTIVE",
+    "runner_archetype": "navigation",
+    "motion_capable": false,
+    "interactive": true,
+    "dynamic_inputs": [
+      {
+        "name": "mcu_ip",
+        "type": "STRING",
+        "required": false,
+        "source": "prompt_base_udp_endpoint/BASE_MCU_IP"
+      },
+      {
+        "name": "mcu_port",
+        "type": "INTEGER",
+        "minimum": 1,
+        "maximum": 65535,
+        "required": false,
+        "source": "BASE_MCU_PORT"
+      },
+      {
+        "name": "local_port",
+        "type": "INTEGER",
+        "minimum": 1,
+        "maximum": 65535,
+        "required": false,
+        "source": "BASE_LOCAL_PORT"
+      },
+      {
+        "name": "serial",
+        "type": "DEVICE",
+        "required": false,
+        "source": "resolve_c1_serial_port: C1_SERIAL_PORT -> recorded component -> unique detected device -> explicit selection; ambiguous selection must prompt"
+      },
+      {
+        "name": "start_rviz",
+        "type": "BOOLEAN",
+        "default": false
+      },
+      {
+        "name": "start_keyboard",
+        "type": "BOOLEAN",
+        "default": true
+      },
+      {
+        "name": "start",
+        "type": "START_GATE",
+        "required": false,
+        "source": "Explicit V2 execution gate; never grants rearm or motion authority"
+      }
+    ],
+    "requires_ros": true,
+    "requires_hardware": true,
+    "static_migratable": true,
+    "migration_status": "STATICALLY_MIGRATED",
+    "static_parity": "STATICALLY_MIGRATED_RUNTIME_PENDING",
+    "runtime_status": "WAITING_FOR_RUNTIME_VALIDATION",
+    "block_reason": "WAITING_FOR_RUNTIME_VALIDATION",
+    "legacy_handler": "debug_protocol43_localization_new",
+    "target_v2_handler": "static_profiles.ProfileRunner:28",
+    "terminal_classification": null,
+    "replacement_mode": null,
+    "proof_scope": "Reviewed source-linked plan and mock control flow; no runtime equivalence claim"
+  },
+  {
+    "mode": "29",
+    "classification": "UTILITY",
+    "runner_archetype": "utility",
+    "motion_capable": false,
+    "interactive": false,
+    "dynamic_inputs": [],
+    "requires_ros": true,
+    "requires_hardware": false,
+    "static_migratable": true,
+    "migration_status": "STATICALLY_MIGRATED",
+    "static_parity": "STATICALLY_MIGRATED_RUNTIME_PENDING",
+    "runtime_status": "RUNTIME_BLOCKED: ROS graph endpoint counts, lifecycle state and process ownership",
+    "block_reason": "RUNTIME_BLOCKED: ROS graph endpoint counts, lifecycle state and process ownership",
+    "legacy_handler": "debug_motion_chain_isolated",
+    "target_v2_handler": "static_profiles.ProfileRunner:29",
+    "terminal_classification": null,
+    "replacement_mode": null,
+    "proof_scope": "Reviewed source-linked plan and mock control flow; no runtime equivalence claim"
+  },
+  {
+    "mode": "30",
+    "classification": "UTILITY",
+    "runner_archetype": "utility",
+    "motion_capable": false,
+    "interactive": true,
+    "dynamic_inputs": [
+      {
+        "name": "mcu_ip",
+        "type": "STRING",
+        "required": false,
+        "source": "prompt_base_udp_endpoint/BASE_MCU_IP"
+      },
+      {
+        "name": "mcu_port",
+        "type": "INTEGER",
+        "minimum": 1,
+        "maximum": 65535,
+        "required": false,
+        "source": "BASE_MCU_PORT"
+      },
+      {
+        "name": "local_port",
+        "type": "INTEGER",
+        "minimum": 1,
+        "maximum": 65535,
+        "required": false,
+        "source": "BASE_LOCAL_PORT"
+      },
+      {
+        "name": "review",
+        "type": "CONFIRMATION",
+        "default": "REVIEW",
+        "source": "original physical supervision confirmation"
+      }
+    ],
+    "requires_ros": true,
+    "requires_hardware": true,
+    "static_migratable": true,
+    "migration_status": "STATICALLY_MIGRATED",
+    "static_parity": "STATICALLY_MIGRATED_RUNTIME_PENDING",
+    "runtime_status": "RUNTIME_BLOCKED: actual zero-speed telemetry, graph endpoint contracts, gate parameters and owned base/gate retention",
+    "block_reason": "RUNTIME_BLOCKED: actual zero-speed telemetry, graph endpoint contracts, gate parameters and owned base/gate retention",
+    "legacy_handler": "debug_protocol43_gate_review_new",
+    "target_v2_handler": "static_profiles.ProfileRunner:30",
+    "terminal_classification": null,
+    "replacement_mode": null,
+    "proof_scope": "Reviewed source-linked plan and mock control flow; no runtime equivalence claim"
+  },
+  {
+    "mode": "31",
+    "classification": "ACTIVE",
+    "runner_archetype": "validation",
+    "motion_capable": false,
+    "interactive": true,
+    "dynamic_inputs": [
+      {
+        "name": "subcommand",
+        "type": "CHOICE",
+        "choices": [
+          "static",
+          "synthetic",
+          "diagnostics",
+          "rviz",
+          "cleanup",
+          "real",
+          "replay",
+          "save",
+          "localization",
+          "raster"
+        ]
+      },
+      {
+        "name": "arguments",
+        "type": "ARGUMENTS",
+        "required": false,
+        "default": [],
+        "source": "legacy forwarded positional arguments; never shell evaluated"
+      },
+      {
+        "name": "bag",
+        "type": "ARTIFACT_REFERENCE",
+        "required": false
+      },
+      {
+        "name": "prefix",
+        "type": "ARTIFACT_REFERENCE",
+        "required": false
+      },
+      {
+        "name": "posegraph",
+        "type": "ARTIFACT_REFERENCE",
+        "required": false
+      },
+      {
+        "name": "map",
+        "type": "ARTIFACT_REFERENCE",
+        "required": false
+      }
+    ],
+    "requires_ros": true,
+    "requires_hardware": false,
+    "static_migratable": true,
+    "migration_status": "STATICALLY_MIGRATED",
+    "static_parity": "STATIC_KNOWN_DIFFERENCE",
+    "runtime_status": "WAITING_FOR_RUNTIME_VALIDATION",
+    "block_reason": "WAITING_FOR_RUNTIME_VALIDATION",
+    "legacy_handler": "debug_mapping_validation_run",
+    "target_v2_handler": "static_profiles.ProfileRunner:31",
+    "terminal_classification": null,
+    "replacement_mode": null,
+    "proof_scope": "Reviewed source-linked plan and mock control flow; no runtime equivalence claim"
+  },
+  {
+    "mode": "31.1",
+    "classification": "ACTIVE",
+    "runner_archetype": "validation",
+    "motion_capable": false,
+    "interactive": true,
+    "dynamic_inputs": [
+      {
+        "name": "arguments",
+        "type": "ARGUMENTS",
+        "required": false,
+        "default": [],
+        "source": "legacy forwarded positional arguments; never shell evaluated"
+      }
+    ],
+    "requires_ros": true,
+    "requires_hardware": false,
+    "static_migratable": true,
+    "migration_status": "STATICALLY_MIGRATED",
+    "static_parity": "STATIC_KNOWN_DIFFERENCE",
+    "runtime_status": "WAITING_FOR_RUNTIME_VALIDATION",
+    "block_reason": "WAITING_FOR_RUNTIME_VALIDATION",
+    "legacy_handler": "debug_mapping_validation_run",
+    "target_v2_handler": "static_profiles.ProfileRunner:31.1",
+    "terminal_classification": null,
+    "replacement_mode": null,
+    "proof_scope": "Reviewed source-linked plan and mock control flow; no runtime equivalence claim"
+  },
+  {
+    "mode": "31.2",
+    "classification": "ACTIVE",
+    "runner_archetype": "validation",
+    "motion_capable": false,
+    "interactive": true,
+    "dynamic_inputs": [
+      {
+        "name": "arguments",
+        "type": "ARGUMENTS",
+        "required": false,
+        "default": [],
+        "source": "legacy forwarded positional arguments; never shell evaluated"
+      }
+    ],
+    "requires_ros": true,
+    "requires_hardware": false,
+    "static_migratable": true,
+    "migration_status": "STATICALLY_MIGRATED",
+    "static_parity": "STATIC_KNOWN_DIFFERENCE",
+    "runtime_status": "WAITING_FOR_RUNTIME_VALIDATION",
+    "block_reason": "WAITING_FOR_RUNTIME_VALIDATION",
+    "legacy_handler": "debug_mapping_validation_run",
+    "target_v2_handler": "static_profiles.ProfileRunner:31.2",
+    "terminal_classification": null,
+    "replacement_mode": null,
+    "proof_scope": "Reviewed source-linked plan and mock control flow; no runtime equivalence claim"
+  },
+  {
+    "mode": "31.3",
+    "classification": "ACTIVE",
+    "runner_archetype": "validation",
+    "motion_capable": false,
+    "interactive": true,
+    "dynamic_inputs": [
+      {
+        "name": "arguments",
+        "type": "ARGUMENTS",
+        "required": false,
+        "default": [],
+        "source": "legacy forwarded positional arguments; never shell evaluated"
+      }
+    ],
+    "requires_ros": true,
+    "requires_hardware": false,
+    "static_migratable": true,
+    "migration_status": "STATICALLY_MIGRATED",
+    "static_parity": "STATIC_KNOWN_DIFFERENCE",
+    "runtime_status": "WAITING_FOR_RUNTIME_VALIDATION",
+    "block_reason": "WAITING_FOR_RUNTIME_VALIDATION",
+    "legacy_handler": "debug_mapping_validation_run",
+    "target_v2_handler": "static_profiles.ProfileRunner:31.3",
+    "terminal_classification": null,
+    "replacement_mode": null,
+    "proof_scope": "Reviewed source-linked plan and mock control flow; no runtime equivalence claim"
+  },
+  {
+    "mode": "31.4",
+    "classification": "ACTIVE",
+    "runner_archetype": "validation",
+    "motion_capable": false,
+    "interactive": true,
+    "dynamic_inputs": [
+      {
+        "name": "arguments",
+        "type": "ARGUMENTS",
+        "required": false,
+        "default": [],
+        "source": "legacy forwarded positional arguments; never shell evaluated"
+      }
+    ],
+    "requires_ros": true,
+    "requires_hardware": false,
+    "static_migratable": true,
+    "migration_status": "STATICALLY_MIGRATED",
+    "static_parity": "STATIC_KNOWN_DIFFERENCE",
+    "runtime_status": "WAITING_FOR_RUNTIME_VALIDATION",
+    "block_reason": "WAITING_FOR_RUNTIME_VALIDATION",
+    "legacy_handler": "debug_mapping_validation_run",
+    "target_v2_handler": "static_profiles.ProfileRunner:31.4",
+    "terminal_classification": null,
+    "replacement_mode": null,
+    "proof_scope": "Reviewed source-linked plan and mock control flow; no runtime equivalence claim"
+  },
+  {
+    "mode": "31.5",
+    "classification": "ACTIVE",
+    "runner_archetype": "validation",
+    "motion_capable": false,
+    "interactive": true,
+    "dynamic_inputs": [
+      {
+        "name": "arguments",
+        "type": "ARGUMENTS",
+        "required": false,
+        "default": [],
+        "source": "legacy forwarded positional arguments; never shell evaluated"
+      }
+    ],
+    "requires_ros": true,
+    "requires_hardware": false,
+    "static_migratable": true,
+    "migration_status": "STATICALLY_MIGRATED",
+    "static_parity": "STATIC_KNOWN_DIFFERENCE",
+    "runtime_status": "WAITING_FOR_RUNTIME_VALIDATION",
+    "block_reason": "WAITING_FOR_RUNTIME_VALIDATION",
+    "legacy_handler": "debug_mapping_validation_run",
+    "target_v2_handler": "static_profiles.ProfileRunner:31.5",
+    "terminal_classification": null,
+    "replacement_mode": null,
+    "proof_scope": "Reviewed source-linked plan and mock control flow; no runtime equivalence claim"
+  },
+  {
+    "mode": "31.6",
+    "classification": "ACTIVE",
+    "runner_archetype": "validation",
+    "motion_capable": false,
+    "interactive": true,
+    "dynamic_inputs": [
+      {
+        "name": "arguments",
+        "type": "ARGUMENTS",
+        "required": false,
+        "default": [],
+        "source": "legacy forwarded positional arguments; never shell evaluated"
+      }
+    ],
+    "requires_ros": true,
+    "requires_hardware": false,
+    "static_migratable": true,
+    "migration_status": "STATICALLY_MIGRATED",
+    "static_parity": "STATIC_KNOWN_DIFFERENCE",
+    "runtime_status": "WAITING_FOR_RUNTIME_VALIDATION",
+    "block_reason": "WAITING_FOR_RUNTIME_VALIDATION",
+    "legacy_handler": "debug_mapping_validation_run",
+    "target_v2_handler": "static_profiles.ProfileRunner:31.6",
+    "terminal_classification": null,
+    "replacement_mode": null,
+    "proof_scope": "Reviewed source-linked plan and mock control flow; no runtime equivalence claim"
+  },
+  {
+    "mode": "32",
+    "classification": "ACTIVE",
+    "runner_archetype": "validation",
+    "motion_capable": false,
+    "interactive": true,
+    "dynamic_inputs": [
+      {
+        "name": "subcommand",
+        "type": "CHOICE",
+        "choices": [
+          "synthetic",
+          "tf",
+          "planner",
+          "rviz",
+          "benchmark",
+          "diagnostics",
+          "real-camera",
+          "ground-mount"
+        ]
+      },
+      {
+        "name": "arguments",
+        "type": "ARGUMENTS",
+        "required": false,
+        "default": [],
+        "source": "legacy forwarded positional arguments; never shell evaluated"
+      }
+    ],
+    "requires_ros": true,
+    "requires_hardware": false,
+    "static_migratable": true,
+    "migration_status": "STATICALLY_MIGRATED",
+    "static_parity": "STATIC_KNOWN_DIFFERENCE",
+    "runtime_status": "WAITING_FOR_RUNTIME_VALIDATION",
+    "block_reason": "WAITING_FOR_RUNTIME_VALIDATION",
+    "legacy_handler": "debug_vision_geometry_run",
+    "target_v2_handler": "static_profiles.ProfileRunner:32",
+    "terminal_classification": null,
+    "replacement_mode": null,
+    "proof_scope": "Reviewed source-linked plan and mock control flow; no runtime equivalence claim"
+  },
+  {
+    "mode": "32.1",
+    "classification": "ACTIVE",
+    "runner_archetype": "validation",
+    "motion_capable": false,
+    "interactive": true,
+    "dynamic_inputs": [
+      {
+        "name": "arguments",
+        "type": "ARGUMENTS",
+        "required": false,
+        "default": [],
+        "source": "legacy forwarded positional arguments; never shell evaluated"
+      }
+    ],
+    "requires_ros": true,
+    "requires_hardware": false,
+    "static_migratable": true,
+    "migration_status": "STATICALLY_MIGRATED",
+    "static_parity": "STATIC_KNOWN_DIFFERENCE",
+    "runtime_status": "WAITING_FOR_RUNTIME_VALIDATION",
+    "block_reason": "WAITING_FOR_RUNTIME_VALIDATION",
+    "legacy_handler": "debug_vision_geometry_run",
+    "target_v2_handler": "static_profiles.ProfileRunner:32.1",
+    "terminal_classification": null,
+    "replacement_mode": null,
+    "proof_scope": "Reviewed source-linked plan and mock control flow; no runtime equivalence claim"
+  },
+  {
+    "mode": "32.2",
+    "classification": "ACTIVE",
+    "runner_archetype": "validation",
+    "motion_capable": false,
+    "interactive": true,
+    "dynamic_inputs": [
+      {
+        "name": "arguments",
+        "type": "ARGUMENTS",
+        "required": false,
+        "default": [],
+        "source": "legacy forwarded positional arguments; never shell evaluated"
+      }
+    ],
+    "requires_ros": true,
+    "requires_hardware": false,
+    "static_migratable": true,
+    "migration_status": "STATICALLY_MIGRATED",
+    "static_parity": "STATIC_KNOWN_DIFFERENCE",
+    "runtime_status": "WAITING_FOR_RUNTIME_VALIDATION",
+    "block_reason": "WAITING_FOR_RUNTIME_VALIDATION",
+    "legacy_handler": "debug_vision_geometry_run",
+    "target_v2_handler": "static_profiles.ProfileRunner:32.2",
+    "terminal_classification": null,
+    "replacement_mode": null,
+    "proof_scope": "Reviewed source-linked plan and mock control flow; no runtime equivalence claim"
+  },
+  {
+    "mode": "32.3",
+    "classification": "ACTIVE",
+    "runner_archetype": "validation",
+    "motion_capable": false,
+    "interactive": true,
+    "dynamic_inputs": [
+      {
+        "name": "arguments",
+        "type": "ARGUMENTS",
+        "required": false,
+        "default": [],
+        "source": "legacy forwarded positional arguments; never shell evaluated"
+      }
+    ],
+    "requires_ros": true,
+    "requires_hardware": false,
+    "static_migratable": true,
+    "migration_status": "STATICALLY_MIGRATED",
+    "static_parity": "STATIC_KNOWN_DIFFERENCE",
+    "runtime_status": "WAITING_FOR_RUNTIME_VALIDATION",
+    "block_reason": "WAITING_FOR_RUNTIME_VALIDATION",
+    "legacy_handler": "debug_vision_geometry_run",
+    "target_v2_handler": "static_profiles.ProfileRunner:32.3",
+    "terminal_classification": null,
+    "replacement_mode": null,
+    "proof_scope": "Reviewed source-linked plan and mock control flow; no runtime equivalence claim"
+  },
+  {
+    "mode": "32.4",
+    "classification": "ACTIVE",
+    "runner_archetype": "validation",
+    "motion_capable": false,
+    "interactive": true,
+    "dynamic_inputs": [
+      {
+        "name": "arguments",
+        "type": "ARGUMENTS",
+        "required": false,
+        "default": [],
+        "source": "legacy forwarded positional arguments; never shell evaluated"
+      }
+    ],
+    "requires_ros": true,
+    "requires_hardware": false,
+    "static_migratable": true,
+    "migration_status": "STATICALLY_MIGRATED",
+    "static_parity": "STATIC_KNOWN_DIFFERENCE",
+    "runtime_status": "WAITING_FOR_RUNTIME_VALIDATION",
+    "block_reason": "WAITING_FOR_RUNTIME_VALIDATION",
+    "legacy_handler": "debug_vision_geometry_run",
+    "target_v2_handler": "static_profiles.ProfileRunner:32.4",
+    "terminal_classification": null,
+    "replacement_mode": null,
+    "proof_scope": "Reviewed source-linked plan and mock control flow; no runtime equivalence claim"
+  },
+  {
+    "mode": "32.5",
+    "classification": "ACTIVE",
+    "runner_archetype": "validation",
+    "motion_capable": false,
+    "interactive": true,
+    "dynamic_inputs": [
+      {
+        "name": "arguments",
+        "type": "ARGUMENTS",
+        "required": false,
+        "default": [],
+        "source": "legacy forwarded positional arguments; never shell evaluated"
+      }
+    ],
+    "requires_ros": true,
+    "requires_hardware": false,
+    "static_migratable": true,
+    "migration_status": "STATICALLY_MIGRATED",
+    "static_parity": "STATIC_KNOWN_DIFFERENCE",
+    "runtime_status": "WAITING_FOR_RUNTIME_VALIDATION",
+    "block_reason": "WAITING_FOR_RUNTIME_VALIDATION",
+    "legacy_handler": "debug_vision_geometry_run",
+    "target_v2_handler": "static_profiles.ProfileRunner:32.5",
+    "terminal_classification": null,
+    "replacement_mode": null,
+    "proof_scope": "Reviewed source-linked plan and mock control flow; no runtime equivalence claim"
+  },
+  {
+    "mode": "32.6",
+    "classification": "ACTIVE",
+    "runner_archetype": "validation",
+    "motion_capable": false,
+    "interactive": true,
+    "dynamic_inputs": [
+      {
+        "name": "arguments",
+        "type": "ARGUMENTS",
+        "required": false,
+        "default": [],
+        "source": "legacy forwarded positional arguments; never shell evaluated"
+      }
+    ],
+    "requires_ros": true,
+    "requires_hardware": false,
+    "static_migratable": true,
+    "migration_status": "STATICALLY_MIGRATED",
+    "static_parity": "STATIC_KNOWN_DIFFERENCE",
+    "runtime_status": "WAITING_FOR_RUNTIME_VALIDATION",
+    "block_reason": "WAITING_FOR_RUNTIME_VALIDATION",
+    "legacy_handler": "debug_vision_geometry_run",
+    "target_v2_handler": "static_profiles.ProfileRunner:32.6",
+    "terminal_classification": null,
+    "replacement_mode": null,
+    "proof_scope": "Reviewed source-linked plan and mock control flow; no runtime equivalence claim"
+  },
+  {
+    "mode": "32.7",
+    "classification": "ACTIVE",
+    "runner_archetype": "validation",
+    "motion_capable": false,
+    "interactive": true,
+    "dynamic_inputs": [
+      {
+        "name": "arguments",
+        "type": "ARGUMENTS",
+        "required": false,
+        "default": [],
+        "source": "legacy forwarded positional arguments; never shell evaluated"
+      }
+    ],
+    "requires_ros": true,
+    "requires_hardware": true,
+    "static_migratable": true,
+    "migration_status": "STATICALLY_MIGRATED",
+    "static_parity": "STATIC_KNOWN_DIFFERENCE",
+    "runtime_status": "WAITING_FOR_RUNTIME_VALIDATION",
+    "block_reason": "WAITING_FOR_RUNTIME_VALIDATION",
+    "legacy_handler": "debug_vision_geometry_run",
+    "target_v2_handler": "static_profiles.ProfileRunner:32.7",
+    "terminal_classification": null,
+    "replacement_mode": null,
+    "proof_scope": "Reviewed source-linked plan and mock control flow; no runtime equivalence claim"
+  },
+  {
+    "mode": "32.8",
+    "classification": "ACTIVE",
+    "runner_archetype": "validation",
+    "motion_capable": false,
+    "interactive": true,
+    "dynamic_inputs": [
+      {
+        "name": "arguments",
+        "type": "ARGUMENTS",
+        "required": false,
+        "default": [],
+        "source": "legacy forwarded positional arguments; never shell evaluated"
+      }
+    ],
+    "requires_ros": true,
+    "requires_hardware": true,
+    "static_migratable": true,
+    "migration_status": "STATICALLY_MIGRATED",
+    "static_parity": "STATIC_KNOWN_DIFFERENCE",
+    "runtime_status": "WAITING_FOR_RUNTIME_VALIDATION",
+    "block_reason": "WAITING_FOR_RUNTIME_VALIDATION",
+    "legacy_handler": "debug_vision_geometry_run",
+    "target_v2_handler": "static_profiles.ProfileRunner:32.8",
+    "terminal_classification": null,
+    "replacement_mode": null,
+    "proof_scope": "Reviewed source-linked plan and mock control flow; no runtime equivalence claim"
+  },
+  {
+    "mode": "33",
+    "classification": "ACTIVE",
+    "runner_archetype": "validation",
+    "motion_capable": false,
+    "interactive": true,
+    "dynamic_inputs": [
+      {
+        "name": "subcommand",
+        "type": "CHOICE",
+        "choices": [
+          "static",
+          "dynamic",
+          "mapping",
+          "planner",
+          "rviz",
+          "diagnostics",
+          "rosbag",
+          "real"
+        ]
+      },
+      {
+        "name": "arguments",
+        "type": "ARGUMENTS",
+        "required": false,
+        "default": [],
+        "source": "legacy forwarded positional arguments; never shell evaluated"
+      }
+    ],
+    "requires_ros": true,
+    "requires_hardware": false,
+    "static_migratable": true,
+    "migration_status": "STATICALLY_MIGRATED",
+    "static_parity": "STATIC_KNOWN_DIFFERENCE",
+    "runtime_status": "WAITING_FOR_RUNTIME_VALIDATION",
+    "block_reason": "WAITING_FOR_RUNTIME_VALIDATION",
+    "legacy_handler": "debug_perception_integration_run",
+    "target_v2_handler": "static_profiles.ProfileRunner:33",
+    "terminal_classification": null,
+    "replacement_mode": null,
+    "proof_scope": "Reviewed source-linked plan and mock control flow; no runtime equivalence claim"
+  },
+  {
+    "mode": "33.1",
+    "classification": "ACTIVE",
+    "runner_archetype": "validation",
+    "motion_capable": false,
+    "interactive": true,
+    "dynamic_inputs": [
+      {
+        "name": "arguments",
+        "type": "ARGUMENTS",
+        "required": false,
+        "default": [],
+        "source": "legacy forwarded positional arguments; never shell evaluated"
+      }
+    ],
+    "requires_ros": true,
+    "requires_hardware": false,
+    "static_migratable": true,
+    "migration_status": "STATICALLY_MIGRATED",
+    "static_parity": "STATIC_KNOWN_DIFFERENCE",
+    "runtime_status": "WAITING_FOR_RUNTIME_VALIDATION",
+    "block_reason": "WAITING_FOR_RUNTIME_VALIDATION",
+    "legacy_handler": "debug_perception_integration_run",
+    "target_v2_handler": "static_profiles.ProfileRunner:33.1",
+    "terminal_classification": null,
+    "replacement_mode": null,
+    "proof_scope": "Reviewed source-linked plan and mock control flow; no runtime equivalence claim"
+  },
+  {
+    "mode": "33.2",
+    "classification": "ACTIVE",
+    "runner_archetype": "validation",
+    "motion_capable": false,
+    "interactive": true,
+    "dynamic_inputs": [
+      {
+        "name": "arguments",
+        "type": "ARGUMENTS",
+        "required": false,
+        "default": [],
+        "source": "legacy forwarded positional arguments; never shell evaluated"
+      }
+    ],
+    "requires_ros": true,
+    "requires_hardware": false,
+    "static_migratable": true,
+    "migration_status": "STATICALLY_MIGRATED",
+    "static_parity": "STATIC_KNOWN_DIFFERENCE",
+    "runtime_status": "WAITING_FOR_RUNTIME_VALIDATION",
+    "block_reason": "WAITING_FOR_RUNTIME_VALIDATION",
+    "legacy_handler": "debug_perception_integration_run",
+    "target_v2_handler": "static_profiles.ProfileRunner:33.2",
+    "terminal_classification": null,
+    "replacement_mode": null,
+    "proof_scope": "Reviewed source-linked plan and mock control flow; no runtime equivalence claim"
+  },
+  {
+    "mode": "33.3",
+    "classification": "ACTIVE",
+    "runner_archetype": "validation",
+    "motion_capable": false,
+    "interactive": true,
+    "dynamic_inputs": [
+      {
+        "name": "arguments",
+        "type": "ARGUMENTS",
+        "required": false,
+        "default": [],
+        "source": "legacy forwarded positional arguments; never shell evaluated"
+      }
+    ],
+    "requires_ros": true,
+    "requires_hardware": false,
+    "static_migratable": true,
+    "migration_status": "STATICALLY_MIGRATED",
+    "static_parity": "STATIC_KNOWN_DIFFERENCE",
+    "runtime_status": "WAITING_FOR_RUNTIME_VALIDATION",
+    "block_reason": "WAITING_FOR_RUNTIME_VALIDATION",
+    "legacy_handler": "debug_perception_integration_run",
+    "target_v2_handler": "static_profiles.ProfileRunner:33.3",
+    "terminal_classification": null,
+    "replacement_mode": null,
+    "proof_scope": "Reviewed source-linked plan and mock control flow; no runtime equivalence claim"
+  },
+  {
+    "mode": "33.4",
+    "classification": "ACTIVE",
+    "runner_archetype": "validation",
+    "motion_capable": false,
+    "interactive": true,
+    "dynamic_inputs": [
+      {
+        "name": "arguments",
+        "type": "ARGUMENTS",
+        "required": false,
+        "default": [],
+        "source": "legacy forwarded positional arguments; never shell evaluated"
+      }
+    ],
+    "requires_ros": true,
+    "requires_hardware": false,
+    "static_migratable": true,
+    "migration_status": "STATICALLY_MIGRATED",
+    "static_parity": "STATIC_KNOWN_DIFFERENCE",
+    "runtime_status": "WAITING_FOR_RUNTIME_VALIDATION",
+    "block_reason": "WAITING_FOR_RUNTIME_VALIDATION",
+    "legacy_handler": "debug_perception_integration_run",
+    "target_v2_handler": "static_profiles.ProfileRunner:33.4",
+    "terminal_classification": null,
+    "replacement_mode": null,
+    "proof_scope": "Reviewed source-linked plan and mock control flow; no runtime equivalence claim"
+  },
+  {
+    "mode": "33.5",
+    "classification": "ACTIVE",
+    "runner_archetype": "validation",
+    "motion_capable": false,
+    "interactive": true,
+    "dynamic_inputs": [
+      {
+        "name": "arguments",
+        "type": "ARGUMENTS",
+        "required": false,
+        "default": [],
+        "source": "legacy forwarded positional arguments; never shell evaluated"
+      }
+    ],
+    "requires_ros": true,
+    "requires_hardware": false,
+    "static_migratable": true,
+    "migration_status": "STATICALLY_MIGRATED",
+    "static_parity": "STATIC_KNOWN_DIFFERENCE",
+    "runtime_status": "WAITING_FOR_RUNTIME_VALIDATION",
+    "block_reason": "WAITING_FOR_RUNTIME_VALIDATION",
+    "legacy_handler": "debug_perception_integration_run",
+    "target_v2_handler": "static_profiles.ProfileRunner:33.5",
+    "terminal_classification": null,
+    "replacement_mode": null,
+    "proof_scope": "Reviewed source-linked plan and mock control flow; no runtime equivalence claim"
+  },
+  {
+    "mode": "33.6",
+    "classification": "ACTIVE",
+    "runner_archetype": "validation",
+    "motion_capable": false,
+    "interactive": true,
+    "dynamic_inputs": [
+      {
+        "name": "arguments",
+        "type": "ARGUMENTS",
+        "required": false,
+        "default": [],
+        "source": "legacy forwarded positional arguments; never shell evaluated"
+      }
+    ],
+    "requires_ros": true,
+    "requires_hardware": false,
+    "static_migratable": true,
+    "migration_status": "STATICALLY_MIGRATED",
+    "static_parity": "STATIC_KNOWN_DIFFERENCE",
+    "runtime_status": "WAITING_FOR_RUNTIME_VALIDATION",
+    "block_reason": "WAITING_FOR_RUNTIME_VALIDATION",
+    "legacy_handler": "debug_perception_integration_run",
+    "target_v2_handler": "static_profiles.ProfileRunner:33.6",
+    "terminal_classification": null,
+    "replacement_mode": null,
+    "proof_scope": "Reviewed source-linked plan and mock control flow; no runtime equivalence claim"
+  },
+  {
+    "mode": "33.7",
+    "classification": "ACTIVE",
+    "runner_archetype": "validation",
+    "motion_capable": false,
+    "interactive": true,
+    "dynamic_inputs": [
+      {
+        "name": "arguments",
+        "type": "ARGUMENTS",
+        "required": false,
+        "default": [],
+        "source": "legacy forwarded positional arguments; never shell evaluated"
+      }
+    ],
+    "requires_ros": true,
+    "requires_hardware": false,
+    "static_migratable": true,
+    "migration_status": "STATICALLY_MIGRATED",
+    "static_parity": "STATIC_KNOWN_DIFFERENCE",
+    "runtime_status": "WAITING_FOR_RUNTIME_VALIDATION",
+    "block_reason": "WAITING_FOR_RUNTIME_VALIDATION",
+    "legacy_handler": "debug_perception_integration_run",
+    "target_v2_handler": "static_profiles.ProfileRunner:33.7",
+    "terminal_classification": null,
+    "replacement_mode": null,
+    "proof_scope": "Reviewed source-linked plan and mock control flow; no runtime equivalence claim"
+  },
+  {
+    "mode": "33.8",
+    "classification": "ACTIVE",
+    "runner_archetype": "validation",
+    "motion_capable": false,
+    "interactive": true,
+    "dynamic_inputs": [
+      {
+        "name": "arguments",
+        "type": "ARGUMENTS",
+        "required": false,
+        "default": [],
+        "source": "legacy forwarded positional arguments; never shell evaluated"
+      }
+    ],
+    "requires_ros": true,
+    "requires_hardware": false,
+    "static_migratable": true,
+    "migration_status": "STATICALLY_MIGRATED",
+    "static_parity": "STATIC_KNOWN_DIFFERENCE",
+    "runtime_status": "WAITING_FOR_RUNTIME_VALIDATION",
+    "block_reason": "WAITING_FOR_RUNTIME_VALIDATION",
+    "legacy_handler": "debug_perception_integration_run",
+    "target_v2_handler": "static_profiles.ProfileRunner:33.8",
+    "terminal_classification": null,
+    "replacement_mode": null,
+    "proof_scope": "Reviewed source-linked plan and mock control flow; no runtime equivalence claim"
+  },
+  {
+    "mode": "34",
+    "classification": "ACTIVE",
+    "runner_archetype": "validation",
+    "motion_capable": false,
+    "interactive": true,
+    "dynamic_inputs": [
+      {
+        "name": "scenario",
+        "type": "CHOICE",
+        "choices": [
+          "rectangle",
+          "trapezoid"
+        ]
+      },
+      {
+        "name": "arguments",
+        "type": "ARGUMENTS",
+        "required": false,
+        "default": []
+      }
+    ],
+    "requires_ros": true,
+    "requires_hardware": false,
+    "static_migratable": true,
+    "migration_status": "STATICALLY_MIGRATED",
+    "static_parity": "STATICALLY_MIGRATED_RUNTIME_PENDING",
+    "runtime_status": "WAITING_FOR_RUNTIME_VALIDATION",
+    "block_reason": "WAITING_FOR_RUNTIME_VALIDATION",
+    "legacy_handler": "debug_path_planner_run",
+    "target_v2_handler": "static_profiles.ProfileRunner:34",
+    "terminal_classification": null,
+    "replacement_mode": null,
+    "proof_scope": "Reviewed source-linked plan and mock control flow; no runtime equivalence claim"
+  },
+  {
+    "mode": "34.1",
+    "classification": "ACTIVE",
+    "runner_archetype": "validation",
+    "motion_capable": false,
+    "interactive": true,
+    "dynamic_inputs": [
+      {
+        "name": "arguments",
+        "type": "ARGUMENTS",
+        "required": false,
+        "default": []
+      }
+    ],
+    "requires_ros": true,
+    "requires_hardware": false,
+    "static_migratable": true,
+    "migration_status": "STATICALLY_MIGRATED",
+    "static_parity": "STATICALLY_MIGRATED_RUNTIME_PENDING",
+    "runtime_status": "WAITING_FOR_RUNTIME_VALIDATION",
+    "block_reason": "WAITING_FOR_RUNTIME_VALIDATION",
+    "legacy_handler": "debug_path_planner_run",
+    "target_v2_handler": "static_profiles.ProfileRunner:34.1",
+    "terminal_classification": null,
+    "replacement_mode": null,
+    "proof_scope": "Reviewed source-linked plan and mock control flow; no runtime equivalence claim"
+  },
+  {
+    "mode": "34.2",
+    "classification": "ACTIVE",
+    "runner_archetype": "validation",
+    "motion_capable": false,
+    "interactive": true,
+    "dynamic_inputs": [
+      {
+        "name": "arguments",
+        "type": "ARGUMENTS",
+        "required": false,
+        "default": []
+      }
+    ],
+    "requires_ros": true,
+    "requires_hardware": false,
+    "static_migratable": true,
+    "migration_status": "STATICALLY_MIGRATED",
+    "static_parity": "STATICALLY_MIGRATED_RUNTIME_PENDING",
+    "runtime_status": "WAITING_FOR_RUNTIME_VALIDATION",
+    "block_reason": "WAITING_FOR_RUNTIME_VALIDATION",
+    "legacy_handler": "debug_path_planner_run",
+    "target_v2_handler": "static_profiles.ProfileRunner:34.2",
+    "terminal_classification": null,
+    "replacement_mode": null,
+    "proof_scope": "Reviewed source-linked plan and mock control flow; no runtime equivalence claim"
+  },
+  {
+    "mode": "35",
+    "classification": "UTILITY",
+    "runner_archetype": "acceptance",
+    "motion_capable": false,
+    "interactive": false,
+    "dynamic_inputs": [],
+    "requires_ros": false,
+    "requires_hardware": false,
+    "static_migratable": true,
+    "migration_status": "NATIVE_V2",
+    "static_parity": "STATIC_PASS",
+    "runtime_status": "NATIVE_IMPLEMENTATION_NOT_HARDWARE_VALIDATED",
+    "block_reason": "NATIVE_IMPLEMENTATION_NOT_HARDWARE_VALIDATED",
+    "legacy_handler": "debug_protocol44_prerequisite_gate",
+    "target_v2_handler": "v2",
+    "terminal_classification": null,
+    "replacement_mode": null,
+    "proof_scope": "Reviewed source-linked plan and mock control flow; no runtime equivalence claim"
+  },
+  {
+    "mode": "36",
+    "classification": "ACTIVE",
+    "runner_archetype": "acceptance",
+    "motion_capable": true,
+    "interactive": true,
+    "dynamic_inputs": [
+      {
+        "name": "scope",
+        "type": "CHOICE",
+        "choices": [
+          "local",
+          "real"
+        ],
+        "default": "local"
+      },
+      {
+        "name": "isolation",
+        "type": "CHOICE",
+        "choices": [
+          "wheels_raised",
+          "drive_disabled",
+          "mechanically_disconnected"
+        ],
+        "default": "wheels_raised"
+      }
+    ],
+    "requires_ros": true,
+    "requires_hardware": true,
+    "static_migratable": true,
+    "migration_status": "STATICALLY_MIGRATED",
+    "static_parity": "STATICALLY_MIGRATED_RUNTIME_PENDING",
+    "runtime_status": "RUNTIME_BLOCKED: real branch needs mechanical isolation proof, real UDP packet capture and owned process groups",
+    "block_reason": "RUNTIME_BLOCKED: real branch needs mechanical isolation proof, real UDP packet capture and owned process groups",
+    "legacy_handler": "debug_protocol44_step41",
+    "target_v2_handler": "static_profiles.ProfileRunner:36",
+    "terminal_classification": null,
+    "replacement_mode": null,
+    "proof_scope": "Reviewed source-linked plan and mock control flow; no runtime equivalence claim"
+  },
+  {
+    "mode": "37",
+    "classification": "ACTIVE",
+    "runner_archetype": "acceptance",
+    "motion_capable": false,
+    "interactive": true,
+    "dynamic_inputs": [
+      {
+        "name": "scope",
+        "type": "CHOICE",
+        "default": "local",
+        "choices": [
+          "local",
+          "review"
+        ]
+      },
+      {
+        "name": "review",
+        "type": "FILE",
+        "required": false,
+        "must_exist": true
+      }
+    ],
+    "requires_ros": false,
+    "requires_hardware": false,
+    "static_migratable": true,
+    "migration_status": "STATICALLY_MIGRATED",
+    "static_parity": "STATIC_KNOWN_DIFFERENCE",
+    "runtime_status": "WAITING_FOR_RUNTIME_VALIDATION",
+    "block_reason": "WAITING_FOR_RUNTIME_VALIDATION",
+    "legacy_handler": "debug_protocol44_step42",
+    "target_v2_handler": "static_profiles.ProfileRunner:37",
+    "terminal_classification": null,
+    "replacement_mode": null,
+    "proof_scope": "Reviewed source-linked plan and mock control flow; no runtime equivalence claim"
+  },
+  {
+    "mode": "38",
+    "classification": "ACTIVE",
+    "runner_archetype": "acceptance",
+    "motion_capable": false,
+    "interactive": true,
+    "dynamic_inputs": [
+      {
+        "name": "scope",
+        "type": "CHOICE",
+        "default": "local",
+        "choices": [
+          "local",
+          "review"
+        ]
+      },
+      {
+        "name": "review",
+        "type": "FILE",
+        "required": false,
+        "must_exist": true
+      }
+    ],
+    "requires_ros": false,
+    "requires_hardware": false,
+    "static_migratable": true,
+    "migration_status": "STATICALLY_MIGRATED",
+    "static_parity": "STATIC_KNOWN_DIFFERENCE",
+    "runtime_status": "WAITING_FOR_RUNTIME_VALIDATION",
+    "block_reason": "WAITING_FOR_RUNTIME_VALIDATION",
+    "legacy_handler": "debug_protocol44_step43",
+    "target_v2_handler": "static_profiles.ProfileRunner:38",
+    "terminal_classification": null,
+    "replacement_mode": null,
+    "proof_scope": "Reviewed source-linked plan and mock control flow; no runtime equivalence claim"
+  },
+  {
+    "mode": "39",
+    "classification": "ACTIVE",
+    "runner_archetype": "acceptance",
+    "motion_capable": true,
+    "interactive": true,
+    "dynamic_inputs": [
+      {
+        "name": "scope",
+        "type": "CHOICE",
+        "default": "local",
+        "choices": [
+          "local",
+          "review"
+        ]
+      },
+      {
+        "name": "review",
+        "type": "FILE",
+        "required": false,
+        "must_exist": true
+      }
+    ],
+    "requires_ros": false,
+    "requires_hardware": false,
+    "static_migratable": true,
+    "migration_status": "STATICALLY_MIGRATED",
+    "static_parity": "STATIC_KNOWN_DIFFERENCE",
+    "runtime_status": "WAITING_FOR_RUNTIME_VALIDATION",
+    "block_reason": "WAITING_FOR_RUNTIME_VALIDATION",
+    "legacy_handler": "debug_protocol44_step44",
+    "target_v2_handler": "static_profiles.ProfileRunner:39",
+    "terminal_classification": null,
+    "replacement_mode": null,
+    "proof_scope": "Reviewed source-linked plan and mock control flow; no runtime equivalence claim"
+  },
+  {
+    "mode": "40",
+    "classification": "UTILITY",
+    "runner_archetype": "acceptance",
+    "motion_capable": false,
+    "interactive": true,
+    "dynamic_inputs": [
+      {
+        "name": "mcu_ip",
+        "type": "STRING",
+        "required": false,
+        "source": "prompt_base_udp_endpoint/BASE_MCU_IP"
+      },
+      {
+        "name": "mcu_port",
+        "type": "INTEGER",
+        "minimum": 1,
+        "maximum": 65535,
+        "required": false,
+        "source": "BASE_MCU_PORT"
+      },
+      {
+        "name": "local_port",
+        "type": "INTEGER",
+        "minimum": 1,
+        "maximum": 65535,
+        "required": false,
+        "source": "BASE_LOCAL_PORT"
+      }
+    ],
+    "requires_ros": true,
+    "requires_hardware": true,
+    "static_migratable": true,
+    "migration_status": "STATICALLY_MIGRATED",
+    "static_parity": "STATICALLY_MIGRATED_RUNTIME_PENDING",
+    "runtime_status": "RUNTIME_BLOCKED: IMU sensor sampling/graph publisher identity and owned base-driver lifecycle",
+    "block_reason": "RUNTIME_BLOCKED: IMU sensor sampling/graph publisher identity and owned base-driver lifecycle",
+    "legacy_handler": "debug_protocol5_imu_static_acceptance",
+    "target_v2_handler": "static_profiles.ProfileRunner:40",
+    "terminal_classification": null,
+    "replacement_mode": null,
+    "proof_scope": "Reviewed source-linked plan and mock control flow; no runtime equivalence claim"
+  },
+  {
+    "mode": "43",
+    "classification": "ACTIVE",
+    "runner_archetype": "calibration",
+    "motion_capable": true,
+    "interactive": true,
+    "dynamic_inputs": [
+      {
+        "name": "mcu_ip",
+        "type": "STRING",
+        "required": false,
+        "source": "prompt_base_udp_endpoint/BASE_MCU_IP"
+      },
+      {
+        "name": "mcu_port",
+        "type": "INTEGER",
+        "minimum": 1,
+        "maximum": 65535,
+        "required": false,
+        "source": "BASE_MCU_PORT"
+      },
+      {
+        "name": "local_port",
+        "type": "INTEGER",
+        "minimum": 1,
+        "maximum": 65535,
+        "required": false,
+        "source": "BASE_LOCAL_PORT"
+      }
+    ],
+    "requires_ros": true,
+    "requires_hardware": true,
+    "static_migratable": true,
+    "migration_status": "STATICALLY_MIGRATED",
+    "static_parity": "STATIC_KNOWN_DIFFERENCE",
+    "runtime_status": "RUNTIME_BLOCKED: real sensor sampling, supervised guided TTY/slow phase and owned driver identity",
+    "block_reason": "RUNTIME_BLOCKED: real sensor sampling, supervised guided TTY/slow phase and owned driver identity",
+    "legacy_handler": "debug_protocol5_imu_axis_calibration",
+    "target_v2_handler": "static_profiles.ProfileRunner:43",
+    "terminal_classification": null,
+    "replacement_mode": null,
+    "proof_scope": "Reviewed source-linked plan and mock control flow; no runtime equivalence claim"
+  },
+  {
+    "mode": "44",
+    "classification": "ACTIVE",
+    "runner_archetype": "calibration",
+    "motion_capable": true,
+    "interactive": true,
+    "dynamic_inputs": [
+      {
+        "name": "mcu_ip",
+        "type": "STRING",
+        "required": false,
+        "source": "prompt_base_udp_endpoint/BASE_MCU_IP"
+      },
+      {
+        "name": "mcu_port",
+        "type": "INTEGER",
+        "minimum": 1,
+        "maximum": 65535,
+        "required": false,
+        "source": "BASE_MCU_PORT"
+      },
+      {
+        "name": "local_port",
+        "type": "INTEGER",
+        "minimum": 1,
+        "maximum": 65535,
+        "required": false,
+        "source": "BASE_LOCAL_PORT"
+      },
+      {
+        "name": "phase",
+        "type": "CHOICE",
+        "choices": [
+          "static",
+          "slow",
+          "merge"
+        ],
+        "default": "static"
+      },
+      {
+        "name": "static_json",
+        "type": "ARTIFACT_REFERENCE",
+        "required": false
+      },
+      {
+        "name": "slow_json",
+        "type": "ARTIFACT_REFERENCE",
+        "required": false
+      },
+      {
+        "name": "apply_yaml",
+        "type": "BOOLEAN",
+        "default": false
+      },
+      {
+        "name": "apply_confirmation",
+        "type": "CONFIRMATION",
+        "required": false,
+        "default": "APPLY",
+        "source": "independent persistent-write confirmation"
+      }
+    ],
+    "requires_ros": true,
+    "requires_hardware": true,
+    "static_migratable": true,
+    "migration_status": "STATICALLY_MIGRATED",
+    "static_parity": "STATIC_KNOWN_DIFFERENCE",
+    "runtime_status": "RUNTIME_BLOCKED: real sensor sampling, supervised guided TTY/slow phase and owned driver identity",
+    "block_reason": "RUNTIME_BLOCKED: real sensor sampling, supervised guided TTY/slow phase and owned driver identity",
+    "legacy_handler": "debug_protocol5_imu_covariance_calibration",
+    "target_v2_handler": "static_profiles.ProfileRunner:44",
+    "terminal_classification": null,
+    "replacement_mode": null,
+    "proof_scope": "Reviewed source-linked plan and mock control flow; no runtime equivalence claim"
+  },
+  {
+    "mode": "45",
+    "classification": "ACTIVE",
+    "runner_archetype": "manual_control",
+    "motion_capable": true,
+    "interactive": false,
+    "dynamic_inputs": [],
+    "requires_ros": true,
+    "requires_hardware": true,
+    "static_migratable": true,
+    "migration_status": "STATICALLY_MIGRATED",
+    "static_parity": "STATICALLY_MIGRATED_RUNTIME_PENDING",
+    "runtime_status": "RUNTIME_BLOCKED: original tool requires supervised TTY, hardware telemetry and motion authority",
+    "block_reason": "RUNTIME_BLOCKED: original tool requires supervised TTY, hardware telemetry and motion authority",
+    "legacy_handler": "debug_protocol5_odom_trust_live",
+    "target_v2_handler": "static_profiles.ProfileRunner:45",
+    "terminal_classification": null,
+    "replacement_mode": null,
+    "proof_scope": "Reviewed source-linked plan and mock control flow; no runtime equivalence claim"
+  },
+  {
+    "mode": "46",
+    "classification": "ACTIVE",
+    "runner_archetype": "manual_control",
+    "motion_capable": true,
+    "interactive": true,
+    "dynamic_inputs": [
+      {
+        "name": "arguments",
+        "type": "ARGUMENTS",
+        "default": [],
+        "required": false
+      },
+      {
+        "name": "start",
+        "type": "START_GATE",
+        "required": false,
+        "source": "Explicit V2 execution gate; never grants rearm or motion authority"
+      }
+    ],
+    "requires_ros": true,
+    "requires_hardware": true,
+    "static_migratable": true,
+    "migration_status": "STATICALLY_MIGRATED",
+    "static_parity": "STATIC_KNOWN_DIFFERENCE",
+    "runtime_status": "RUNTIME_BLOCKED_BY_PROCESS_OWNERSHIP: frozen DriverStack.cleanup uses pkill/fuser; TTY and owned process-group adapter required",
+    "block_reason": "RUNTIME_BLOCKED_BY_PROCESS_OWNERSHIP: frozen DriverStack.cleanup uses pkill/fuser; TTY and owned process-group adapter required",
+    "legacy_handler": "debug_simple_chassis_teleop",
+    "target_v2_handler": "static_profiles.ProfileRunner:46",
+    "terminal_classification": null,
+    "replacement_mode": null,
+    "proof_scope": "Reviewed source-linked plan and mock control flow; no runtime equivalence claim"
+  },
+  {
+    "mode": "46.1",
+    "classification": "ACTIVE",
+    "runner_archetype": "manual_control",
+    "motion_capable": true,
+    "interactive": true,
+    "dynamic_inputs": [
+      {
+        "name": "arguments",
+        "type": "ARGUMENTS",
+        "default": [],
+        "required": false
+      },
+      {
+        "name": "start",
+        "type": "START_GATE",
+        "required": false,
+        "source": "Explicit V2 execution gate; never grants rearm or motion authority"
+      }
+    ],
+    "requires_ros": true,
+    "requires_hardware": true,
+    "static_migratable": true,
+    "migration_status": "STATICALLY_MIGRATED",
+    "static_parity": "STATIC_KNOWN_DIFFERENCE",
+    "runtime_status": "RUNTIME_BLOCKED_BY_PROCESS_OWNERSHIP: frozen DriverStack.cleanup uses pkill/fuser; TTY and owned process-group adapter required",
+    "block_reason": "RUNTIME_BLOCKED_BY_PROCESS_OWNERSHIP: frozen DriverStack.cleanup uses pkill/fuser; TTY and owned process-group adapter required",
+    "legacy_handler": "debug_simple_chassis_straight_traj",
+    "target_v2_handler": "static_profiles.ProfileRunner:46.1",
+    "terminal_classification": null,
+    "replacement_mode": null,
+    "proof_scope": "Reviewed source-linked plan and mock control flow; no runtime equivalence claim"
+  },
+  {
+    "mode": "47",
+    "classification": "ACTIVE",
+    "runner_archetype": "multistage_mapping",
+    "motion_capable": true,
+    "interactive": true,
+    "dynamic_inputs": [
+      {
+        "name": "serial",
+        "type": "DEVICE",
+        "required": false,
+        "source": "resolve_c1_serial_port: C1_SERIAL_PORT -> recorded component -> unique detected device -> explicit selection; ambiguous selection must prompt"
+      },
+      {
+        "name": "mcu_ip",
+        "type": "STRING",
+        "required": false,
+        "source": "prompt_base_udp_endpoint/BASE_MCU_IP"
+      },
+      {
+        "name": "mcu_port",
+        "type": "INTEGER",
+        "minimum": 1,
+        "maximum": 65535,
+        "required": false,
+        "source": "BASE_MCU_PORT"
+      },
+      {
+        "name": "local_port",
+        "type": "INTEGER",
+        "minimum": 1,
+        "maximum": 65535,
+        "required": false,
+        "source": "BASE_LOCAL_PORT"
+      },
+      {
+        "name": "startup_only",
+        "type": "BOOLEAN",
+        "default": false
+      },
+      {
+        "name": "start",
+        "type": "START_GATE",
+        "required": false,
+        "source": "Explicit V2 execution gate; never grants rearm or motion authority"
+      }
+    ],
+    "requires_ros": true,
+    "requires_hardware": true,
+    "static_migratable": true,
+    "migration_status": "STATICALLY_MIGRATED",
+    "static_parity": "STATIC_KNOWN_DIFFERENCE",
+    "runtime_status": "RUNTIME_BLOCKED: Linux process identity/TTY, coherent ultrasonic safety recovery, sensor graph and retained process handoff",
+    "block_reason": "RUNTIME_BLOCKED: Linux process identity/TTY, coherent ultrasonic safety recovery, sensor graph and retained process handoff",
+    "legacy_handler": "debug_rtabmap_washbot_topics_test",
+    "target_v2_handler": "static_profiles.ProfileRunner:47",
+    "terminal_classification": null,
+    "replacement_mode": null,
+    "proof_scope": "Reviewed source-linked plan and mock control flow; no runtime equivalence claim"
+  },
+  {
+    "mode": "41",
+    "classification": "ACTIVE",
+    "runner_archetype": "mapping",
+    "motion_capable": true,
+    "interactive": true,
+    "dynamic_inputs": [
+      {
+        "name": "mode",
+        "type": "CHOICE",
+        "choices": [
+          "41.1",
+          "41.2",
+          "41.3",
+          "41.4",
+          "41.5"
+        ]
+      }
+    ],
+    "requires_ros": false,
+    "requires_hardware": false,
+    "static_migratable": true,
+    "migration_status": "STATICALLY_MIGRATED",
+    "static_parity": "STATIC_KNOWN_DIFFERENCE",
+    "runtime_status": "WAITING_FOR_RUNTIME_VALIDATION",
+    "block_reason": "WAITING_FOR_RUNTIME_VALIDATION",
+    "legacy_handler": "debug_mapping_semantic_run",
+    "target_v2_handler": "static_profiles.ProfileRunner:41",
+    "terminal_classification": null,
+    "replacement_mode": null,
+    "proof_scope": "Reviewed source-linked plan and mock control flow; no runtime equivalence claim"
+  },
+  {
+    "mode": "41.1",
+    "classification": "ACTIVE",
+    "runner_archetype": "mapping",
+    "motion_capable": false,
+    "interactive": false,
+    "dynamic_inputs": [],
+    "requires_ros": true,
+    "requires_hardware": false,
+    "static_migratable": true,
+    "migration_status": "STATICALLY_MIGRATED",
+    "static_parity": "STATICALLY_MIGRATED_RUNTIME_PENDING",
+    "runtime_status": "WAITING_FOR_RUNTIME_VALIDATION",
+    "block_reason": "WAITING_FOR_RUNTIME_VALIDATION",
+    "legacy_handler": "debug_mapping_semantic_run",
+    "target_v2_handler": "static_profiles.ProfileRunner:41.1",
+    "terminal_classification": null,
+    "replacement_mode": null,
+    "proof_scope": "Reviewed source-linked plan and mock control flow; no runtime equivalence claim"
+  },
+  {
+    "mode": "41.2",
+    "classification": "ACTIVE",
+    "runner_archetype": "mapping",
+    "motion_capable": false,
+    "interactive": false,
+    "dynamic_inputs": [],
+    "requires_ros": true,
+    "requires_hardware": false,
+    "static_migratable": true,
+    "migration_status": "STATICALLY_MIGRATED",
+    "static_parity": "STATICALLY_MIGRATED_RUNTIME_PENDING",
+    "runtime_status": "WAITING_FOR_RUNTIME_VALIDATION",
+    "block_reason": "WAITING_FOR_RUNTIME_VALIDATION",
+    "legacy_handler": "debug_mapping_semantic_run",
+    "target_v2_handler": "static_profiles.ProfileRunner:41.2",
+    "terminal_classification": null,
+    "replacement_mode": null,
+    "proof_scope": "Reviewed source-linked plan and mock control flow; no runtime equivalence claim"
+  },
+  {
+    "mode": "41.3",
+    "classification": "ACTIVE",
+    "runner_archetype": "mapping",
+    "motion_capable": false,
+    "interactive": false,
+    "dynamic_inputs": [],
+    "requires_ros": true,
+    "requires_hardware": false,
+    "static_migratable": true,
+    "migration_status": "STATICALLY_MIGRATED",
+    "static_parity": "STATICALLY_MIGRATED_RUNTIME_PENDING",
+    "runtime_status": "WAITING_FOR_RUNTIME_VALIDATION",
+    "block_reason": "WAITING_FOR_RUNTIME_VALIDATION",
+    "legacy_handler": "debug_mapping_semantic_run",
+    "target_v2_handler": "static_profiles.ProfileRunner:41.3",
+    "terminal_classification": null,
+    "replacement_mode": null,
+    "proof_scope": "Reviewed source-linked plan and mock control flow; no runtime equivalence claim"
+  },
+  {
+    "mode": "41.4",
+    "classification": "ACTIVE",
+    "runner_archetype": "mapping",
+    "motion_capable": true,
+    "interactive": true,
+    "dynamic_inputs": [
+      {
+        "name": "motion",
+        "type": "CHOICE",
+        "choices": [
+          "manual",
+          "follow"
+        ]
+      },
+      {
+        "name": "nfc",
+        "type": "BOOLEAN",
+        "default": true
+      },
+      {
+        "name": "start",
+        "type": "START_GATE",
+        "required": false,
+        "source": "Explicit V2 execution gate; never grants rearm or motion authority"
+      }
+    ],
+    "requires_ros": true,
+    "requires_hardware": true,
+    "static_migratable": true,
+    "migration_status": "STATICALLY_MIGRATED",
+    "static_parity": "STATICALLY_MIGRATED_RUNTIME_PENDING",
+    "runtime_status": "RUNTIME_BLOCKED: service response, manual-control process ownership/TTY and follow graph",
+    "block_reason": "RUNTIME_BLOCKED: service response, manual-control process ownership/TTY and follow graph",
+    "legacy_handler": "debug_mapping_semantic_motion_choice",
+    "target_v2_handler": "static_profiles.ProfileRunner:41.4",
+    "terminal_classification": null,
+    "replacement_mode": null,
+    "proof_scope": "Reviewed source-linked plan and mock control flow; no runtime equivalence claim"
+  },
+  {
+    "mode": "41.5",
+    "classification": "ACTIVE",
+    "runner_archetype": "artifact_export",
+    "motion_capable": false,
+    "interactive": false,
+    "dynamic_inputs": [],
+    "requires_ros": true,
+    "requires_hardware": false,
+    "static_migratable": true,
+    "migration_status": "STATICALLY_MIGRATED",
+    "static_parity": "STATIC_KNOWN_DIFFERENCE",
+    "runtime_status": "WAITING_FOR_RUNTIME_VALIDATION",
+    "block_reason": "WAITING_FOR_RUNTIME_VALIDATION",
+    "legacy_handler": "debug_mapping_semantic_export_cloud",
+    "target_v2_handler": "static_profiles.ProfileRunner:41.5",
+    "terminal_classification": null,
+    "replacement_mode": null,
+    "proof_scope": "Reviewed source-linked plan and mock control flow; no runtime equivalence claim"
+  },
+  {
+    "mode": "42",
+    "classification": "ACTIVE",
+    "runner_archetype": "workbay_follow",
+    "motion_capable": true,
+    "interactive": true,
+    "dynamic_inputs": [
+      {
+        "name": "mode",
+        "type": "CHOICE",
+        "choices": [
+          "42.1",
+          "42.2",
+          "42.3",
+          "42.4",
+          "42.5"
+        ]
+      }
+    ],
+    "requires_ros": false,
+    "requires_hardware": false,
+    "static_migratable": true,
+    "migration_status": "STATICALLY_MIGRATED",
+    "static_parity": "STATIC_KNOWN_DIFFERENCE",
+    "runtime_status": "WAITING_FOR_RUNTIME_VALIDATION",
+    "block_reason": "WAITING_FOR_RUNTIME_VALIDATION",
+    "legacy_handler": "debug_vehicle_lidar_follow_run",
+    "target_v2_handler": "static_profiles.ProfileRunner:42",
+    "terminal_classification": null,
+    "replacement_mode": null,
+    "proof_scope": "Reviewed source-linked plan and mock control flow; no runtime equivalence claim"
+  },
+  {
+    "mode": "42.1",
+    "classification": "ACTIVE",
+    "runner_archetype": "workbay_follow",
+    "motion_capable": true,
+    "interactive": true,
+    "dynamic_inputs": [
+      {
+        "name": "serial",
+        "type": "DEVICE",
+        "required": false,
+        "source": "resolve_c1_serial_port: C1_SERIAL_PORT -> recorded component -> unique detected device -> explicit selection; ambiguous selection must prompt"
+      }
+    ],
+    "requires_ros": true,
+    "requires_hardware": true,
+    "static_migratable": true,
+    "migration_status": "STATICALLY_MIGRATED",
+    "static_parity": "STATIC_KNOWN_DIFFERENCE",
+    "runtime_status": "WAITING_FOR_RUNTIME_VALIDATION",
+    "block_reason": "WAITING_FOR_RUNTIME_VALIDATION",
+    "legacy_handler": "debug_lap1_follow_stack_start",
+    "target_v2_handler": "static_profiles.ProfileRunner:42.1",
+    "terminal_classification": null,
+    "replacement_mode": null,
+    "proof_scope": "Reviewed source-linked plan and mock control flow; no runtime equivalence claim"
+  },
+  {
+    "mode": "42.2",
+    "classification": "ACTIVE",
+    "runner_archetype": "workbay_follow",
+    "motion_capable": true,
+    "interactive": true,
+    "dynamic_inputs": [
+      {
+        "name": "serial",
+        "type": "DEVICE",
+        "required": false,
+        "source": "resolve_c1_serial_port: C1_SERIAL_PORT -> recorded component -> unique detected device -> explicit selection; ambiguous selection must prompt"
+      }
+    ],
+    "requires_ros": true,
+    "requires_hardware": true,
+    "static_migratable": true,
+    "migration_status": "STATICALLY_MIGRATED",
+    "static_parity": "STATIC_KNOWN_DIFFERENCE",
+    "runtime_status": "WAITING_FOR_RUNTIME_VALIDATION",
+    "block_reason": "WAITING_FOR_RUNTIME_VALIDATION",
+    "legacy_handler": "debug_lap1_follow_stack_start",
+    "target_v2_handler": "static_profiles.ProfileRunner:42.2",
+    "terminal_classification": null,
+    "replacement_mode": null,
+    "proof_scope": "Reviewed source-linked plan and mock control flow; no runtime equivalence claim"
+  },
+  {
+    "mode": "42.3",
+    "classification": "ACTIVE",
+    "runner_archetype": "validation",
+    "motion_capable": false,
+    "interactive": false,
+    "dynamic_inputs": [],
+    "requires_ros": true,
+    "requires_hardware": false,
+    "static_migratable": true,
+    "migration_status": "STATICALLY_MIGRATED",
+    "static_parity": "STATICALLY_MIGRATED_RUNTIME_PENDING",
+    "runtime_status": "WAITING_FOR_RUNTIME_VALIDATION",
+    "block_reason": "WAITING_FOR_RUNTIME_VALIDATION",
+    "legacy_handler": "debug_vehicle_lidar_follow_run",
+    "target_v2_handler": "static_profiles.ProfileRunner:42.3",
+    "terminal_classification": null,
+    "replacement_mode": null,
+    "proof_scope": "Reviewed source-linked plan and mock control flow; no runtime equivalence claim"
+  },
+  {
+    "mode": "42.4",
+    "classification": "UTILITY",
+    "runner_archetype": "utility",
+    "motion_capable": false,
+    "interactive": false,
+    "dynamic_inputs": [],
+    "requires_ros": true,
+    "requires_hardware": false,
+    "static_migratable": true,
+    "migration_status": "STATICALLY_MIGRATED",
+    "static_parity": "STATICALLY_MIGRATED_RUNTIME_PENDING",
+    "runtime_status": "WAITING_FOR_RUNTIME_VALIDATION",
+    "block_reason": "WAITING_FOR_RUNTIME_VALIDATION",
+    "legacy_handler": "debug_vehicle_lidar_follow_execute_locked",
+    "target_v2_handler": "static_profiles.ProfileRunner:42.4",
+    "terminal_classification": null,
+    "replacement_mode": null,
+    "proof_scope": "Reviewed source-linked plan and mock control flow; no runtime equivalence claim"
+  },
+  {
+    "mode": "42.5",
+    "classification": "ALIAS",
+    "runner_archetype": "manual_control",
+    "motion_capable": true,
+    "interactive": true,
+    "dynamic_inputs": [
+      {
+        "name": "arguments",
+        "type": "ARGUMENTS",
+        "default": [],
+        "required": false
+      },
+      {
+        "name": "start",
+        "type": "START_GATE",
+        "required": false,
+        "source": "Explicit V2 execution gate; never grants rearm or motion authority"
+      }
+    ],
+    "requires_ros": true,
+    "requires_hardware": true,
+    "static_migratable": true,
+    "migration_status": "STATICALLY_MIGRATED",
+    "static_parity": "STATIC_KNOWN_DIFFERENCE",
+    "runtime_status": "RUNTIME_BLOCKED_BY_PROCESS_OWNERSHIP: frozen DriverStack.cleanup uses pkill/fuser; TTY and owned process-group adapter required",
+    "block_reason": "RUNTIME_BLOCKED_BY_PROCESS_OWNERSHIP: frozen DriverStack.cleanup uses pkill/fuser; TTY and owned process-group adapter required",
+    "legacy_handler": "debug_simple_chassis_teleop",
+    "target_v2_handler": "static_profiles.ProfileRunner:42.5",
+    "terminal_classification": null,
+    "replacement_mode": null,
+    "proof_scope": "Reviewed source-linked plan and mock control flow; no runtime equivalence claim"
+  },
+  {
+    "mode": "48",
+    "classification": "ACTIVE",
+    "runner_archetype": "workbay_follow",
+    "motion_capable": true,
+    "interactive": true,
+    "dynamic_inputs": [
+      {
+        "name": "mode",
+        "type": "CHOICE",
+        "choices": [
+          "48.1",
+          "48.2",
+          "48.3"
+        ]
+      }
+    ],
+    "requires_ros": false,
+    "requires_hardware": false,
+    "static_migratable": true,
+    "migration_status": "STATICALLY_MIGRATED",
+    "static_parity": "STATIC_KNOWN_DIFFERENCE",
+    "runtime_status": "WAITING_FOR_RUNTIME_VALIDATION",
+    "block_reason": "WAITING_FOR_RUNTIME_VALIDATION",
+    "legacy_handler": "debug_wheel_stop_modes_run",
+    "target_v2_handler": "static_profiles.ProfileRunner:48",
+    "terminal_classification": null,
+    "replacement_mode": null,
+    "proof_scope": "Reviewed source-linked plan and mock control flow; no runtime equivalence claim"
+  },
+  {
+    "mode": "48.1",
+    "classification": "ACTIVE",
+    "runner_archetype": "workbay_follow",
+    "motion_capable": true,
+    "interactive": true,
+    "dynamic_inputs": [
+      {
+        "name": "nfc",
+        "type": "BOOLEAN",
+        "default": false
+      },
+      {
+        "name": "serial",
+        "type": "DEVICE",
+        "required": false,
+        "source": "resolve_c1_serial_port: C1_SERIAL_PORT -> recorded component -> unique detected device -> explicit selection; ambiguous selection must prompt"
+      },
+      {
+        "name": "start",
+        "type": "START_GATE",
+        "required": false,
+        "source": "Explicit V2 execution gate; never grants rearm or motion authority"
+      }
+    ],
+    "requires_ros": true,
+    "requires_hardware": true,
+    "static_migratable": true,
+    "migration_status": "STATICALLY_MIGRATED",
+    "static_parity": "STATIC_KNOWN_DIFFERENCE",
+    "runtime_status": "RUNTIME_BLOCKED: Protocol5 readiness lease, monitor/abort response, TTY and long-lived process handoff",
+    "block_reason": "RUNTIME_BLOCKED: Protocol5 readiness lease, monitor/abort response, TTY and long-lived process handoff",
+    "legacy_handler": "debug_wheel_stop_modes_run",
+    "target_v2_handler": "static_profiles.ProfileRunner:48.1",
+    "terminal_classification": null,
+    "replacement_mode": null,
+    "proof_scope": "Reviewed source-linked plan and mock control flow; no runtime equivalence claim"
+  },
+  {
+    "mode": "48.1-legacy",
+    "classification": "LEGACY",
+    "runner_archetype": "workbay_follow",
+    "motion_capable": true,
+    "interactive": true,
+    "dynamic_inputs": [
+      {
+        "name": "nfc",
+        "type": "BOOLEAN",
+        "default": false
+      },
+      {
+        "name": "serial",
+        "type": "DEVICE",
+        "required": false,
+        "source": "resolve_c1_serial_port: C1_SERIAL_PORT -> recorded component -> unique detected device -> explicit selection; ambiguous selection must prompt"
+      },
+      {
+        "name": "start",
+        "type": "START_GATE",
+        "required": false,
+        "source": "Explicit V2 execution gate; never grants rearm or motion authority"
+      }
+    ],
+    "requires_ros": true,
+    "requires_hardware": true,
+    "static_migratable": true,
+    "migration_status": "STATICALLY_MIGRATED",
+    "static_parity": "STATIC_KNOWN_DIFFERENCE",
+    "runtime_status": "RUNTIME_BLOCKED: Protocol5 readiness lease, monitor/abort response, TTY and long-lived process handoff",
+    "block_reason": "RUNTIME_BLOCKED: Protocol5 readiness lease, monitor/abort response, TTY and long-lived process handoff",
+    "legacy_handler": "debug_wheel_stop_follow_session",
+    "target_v2_handler": "static_profiles.ProfileRunner:48.1-legacy",
+    "terminal_classification": null,
+    "replacement_mode": null,
+    "proof_scope": "Reviewed source-linked plan and mock control flow; no runtime equivalence claim"
+  },
+  {
+    "mode": "48.2",
+    "classification": "ACTIVE",
+    "runner_archetype": "workbay_follow",
+    "motion_capable": true,
+    "interactive": true,
+    "dynamic_inputs": [
+      {
+        "name": "nfc",
+        "type": "BOOLEAN",
+        "default": false
+      },
+      {
+        "name": "serial",
+        "type": "DEVICE",
+        "required": false,
+        "source": "resolve_c1_serial_port: C1_SERIAL_PORT -> recorded component -> unique detected device -> explicit selection; ambiguous selection must prompt"
+      },
+      {
+        "name": "start",
+        "type": "START_GATE",
+        "required": false,
+        "source": "Explicit V2 execution gate; never grants rearm or motion authority"
+      }
+    ],
+    "requires_ros": true,
+    "requires_hardware": true,
+    "static_migratable": true,
+    "migration_status": "STATICALLY_MIGRATED",
+    "static_parity": "STATIC_KNOWN_DIFFERENCE",
+    "runtime_status": "RUNTIME_BLOCKED: Protocol5 readiness lease, monitor/abort response, TTY and long-lived process handoff",
+    "block_reason": "RUNTIME_BLOCKED: Protocol5 readiness lease, monitor/abort response, TTY and long-lived process handoff",
+    "legacy_handler": "debug_wheel_stop_modes_run",
+    "target_v2_handler": "static_profiles.ProfileRunner:48.2",
+    "terminal_classification": null,
+    "replacement_mode": null,
+    "proof_scope": "Reviewed source-linked plan and mock control flow; no runtime equivalence claim"
+  },
+  {
+    "mode": "48.3",
+    "classification": "ACTIVE",
+    "runner_archetype": "artifact_export",
+    "motion_capable": false,
+    "interactive": false,
+    "dynamic_inputs": [],
+    "requires_ros": true,
+    "requires_hardware": false,
+    "static_migratable": true,
+    "migration_status": "NATIVE_V2",
+    "static_parity": "STATIC_KNOWN_DIFFERENCE",
+    "runtime_status": "NATIVE_IMPLEMENTATION_NOT_HARDWARE_VALIDATED",
+    "block_reason": "NATIVE_IMPLEMENTATION_NOT_HARDWARE_VALIDATED",
+    "legacy_handler": "debug_wheel_stop_export",
+    "target_v2_handler": "v2",
+    "terminal_classification": null,
+    "replacement_mode": null,
+    "proof_scope": "Reviewed source-linked plan and mock control flow; no runtime equivalence claim"
+  },
+  {
+    "mode": "50",
+    "classification": "ACTIVE",
+    "runner_archetype": "acceptance",
+    "motion_capable": false,
+    "interactive": true,
+    "dynamic_inputs": [
+      {
+        "name": "mode",
+        "type": "CHOICE",
+        "choices": [
+          "50.1",
+          "50.2",
+          "50.3"
+        ]
+      }
+    ],
+    "requires_ros": false,
+    "requires_hardware": false,
+    "static_migratable": true,
+    "migration_status": "STATICALLY_MIGRATED",
+    "static_parity": "STATIC_KNOWN_DIFFERENCE",
+    "runtime_status": "WAITING_FOR_RUNTIME_VALIDATION",
+    "block_reason": "WAITING_FOR_RUNTIME_VALIDATION",
+    "legacy_handler": "debug_protocol5_spray_run",
+    "target_v2_handler": "static_profiles.ProfileRunner:50",
+    "terminal_classification": null,
+    "replacement_mode": null,
+    "proof_scope": "Reviewed source-linked plan and mock control flow; no runtime equivalence claim"
+  },
+  {
+    "mode": "50.1",
+    "classification": "UTILITY",
+    "runner_archetype": "utility",
+    "motion_capable": false,
+    "interactive": false,
+    "dynamic_inputs": [],
+    "requires_ros": true,
+    "requires_hardware": false,
+    "static_migratable": true,
+    "migration_status": "NATIVE_V2",
+    "static_parity": "STATIC_KNOWN_DIFFERENCE",
+    "runtime_status": "NATIVE_IMPLEMENTATION_NOT_HARDWARE_VALIDATED",
+    "block_reason": "NATIVE_IMPLEMENTATION_NOT_HARDWARE_VALIDATED",
+    "legacy_handler": "debug_protocol5_spray_run",
+    "target_v2_handler": "v2",
+    "terminal_classification": null,
+    "replacement_mode": null,
+    "proof_scope": "Reviewed source-linked plan and mock control flow; no runtime equivalence claim"
+  },
+  {
+    "mode": "50.2",
+    "classification": "UTILITY",
+    "runner_archetype": "utility",
+    "motion_capable": false,
+    "interactive": false,
+    "dynamic_inputs": [],
+    "requires_ros": true,
+    "requires_hardware": false,
+    "static_migratable": true,
+    "migration_status": "NATIVE_V2",
+    "static_parity": "STATIC_KNOWN_DIFFERENCE",
+    "runtime_status": "NATIVE_IMPLEMENTATION_NOT_HARDWARE_VALIDATED",
+    "block_reason": "NATIVE_IMPLEMENTATION_NOT_HARDWARE_VALIDATED",
+    "legacy_handler": "debug_protocol5_spray_run",
+    "target_v2_handler": "v2",
+    "terminal_classification": null,
+    "replacement_mode": null,
+    "proof_scope": "Reviewed source-linked plan and mock control flow; no runtime equivalence claim"
+  },
+  {
+    "mode": "50.3",
+    "classification": "UTILITY",
+    "runner_archetype": "utility",
+    "motion_capable": false,
+    "interactive": false,
+    "dynamic_inputs": [],
+    "requires_ros": false,
+    "requires_hardware": false,
+    "static_migratable": true,
+    "migration_status": "NATIVE_V2",
+    "static_parity": "STATIC_PASS",
+    "runtime_status": "NATIVE_IMPLEMENTATION_NOT_HARDWARE_VALIDATED",
+    "block_reason": "NATIVE_IMPLEMENTATION_NOT_HARDWARE_VALIDATED",
+    "legacy_handler": "debug_protocol5_spray_run",
+    "target_v2_handler": "v2",
+    "terminal_classification": null,
+    "replacement_mode": null,
+    "proof_scope": "Reviewed source-linked plan and mock control flow; no runtime equivalence claim"
+  },
+  {
+    "mode": "49",
+    "classification": "ACTIVE",
+    "runner_archetype": "navigation",
+    "motion_capable": true,
+    "interactive": true,
+    "dynamic_inputs": [
+      {
+        "name": "posegraph",
+        "type": "ARTIFACT_REFERENCE"
+      },
+      {
+        "name": "serial",
+        "type": "DEVICE",
+        "required": false,
+        "source": "resolve_c1_serial_port: C1_SERIAL_PORT -> recorded component -> unique detected device -> explicit selection; ambiguous selection must prompt"
+      },
+      {
+        "name": "start_lidar",
+        "type": "BOOLEAN",
+        "default": true
+      },
+      {
+        "name": "start_rsp",
+        "type": "BOOLEAN",
+        "default": true
+      },
+      {
+        "name": "start_ekf",
+        "type": "BOOLEAN",
+        "default": true
+      },
+      {
+        "name": "start_localization",
+        "type": "BOOLEAN",
+        "default": true
+      },
+      {
+        "name": "start_nav2",
+        "type": "BOOLEAN",
+        "default": true
+      },
+      {
+        "name": "start_rviz",
+        "type": "BOOLEAN",
+        "default": false
+      },
+      {
+        "name": "wheel_stops",
+        "type": "ARTIFACT_REFERENCE"
+      },
+      {
+        "name": "start_x",
+        "type": "FLOAT",
+        "default": 0.0,
+        "source": "debug_nav2_follow_48_export prompt"
+      },
+      {
+        "name": "start_y",
+        "type": "FLOAT",
+        "default": 0.0,
+        "source": "debug_nav2_follow_48_export prompt"
+      },
+      {
+        "name": "execution_enabled",
+        "type": "BOOLEAN",
+        "default": false
+      },
+      {
+        "name": "call_execute",
+        "type": "BOOLEAN",
+        "default": true
+      }
+    ],
+    "requires_ros": true,
+    "requires_hardware": true,
+    "static_migratable": true,
+    "migration_status": "STATICALLY_MIGRATED",
+    "static_parity": "STATIC_KNOWN_DIFFERENCE",
+    "runtime_status": "RUNTIME_BLOCKED: ROS lifecycle/action graph, real sensor stream and retained Nav2 ownership",
+    "block_reason": "RUNTIME_BLOCKED: ROS lifecycle/action graph, real sensor stream and retained Nav2 ownership",
+    "legacy_handler": "debug_nav2_follow_48_export",
+    "target_v2_handler": "static_profiles.ProfileRunner:49",
+    "terminal_classification": null,
+    "replacement_mode": null,
+    "proof_scope": "Reviewed source-linked plan and mock control flow; no runtime equivalence claim"
+  },
+  {
+    "mode": "90",
+    "classification": "UTILITY",
+    "runner_archetype": "utility",
+    "motion_capable": false,
+    "interactive": false,
+    "dynamic_inputs": [],
+    "requires_ros": false,
+    "requires_hardware": false,
+    "static_migratable": true,
+    "migration_status": "STATICALLY_MIGRATED",
+    "static_parity": "STATICALLY_MIGRATED_RUNTIME_PENDING",
+    "runtime_status": "WAITING_FOR_RUNTIME_VALIDATION",
+    "block_reason": "WAITING_FOR_RUNTIME_VALIDATION",
+    "legacy_handler": "legacy_show_commands",
+    "target_v2_handler": "static_profiles.ProfileRunner:90",
+    "terminal_classification": null,
+    "replacement_mode": null,
+    "proof_scope": "Reviewed source-linked plan and mock control flow; no runtime equivalence claim"
+  }
+]

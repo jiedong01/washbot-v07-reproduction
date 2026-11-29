@@ -1,0 +1,844 @@
+[
+  {
+    "mode": "35",
+    "implementation": "native_v2",
+    "program": {
+      "archetype": "acceptance",
+      "operations": [
+        {
+          "action": "validate_files",
+          "component": "",
+          "data": {
+            "paths": [
+              "E:\\干活\\washbot_ros2-protocol5\\src\\washbot_base_driver\\tools\\protocol44_prerequisite_check.py",
+              "E:\\干活\\washbot_ros2-protocol5\\acceptance\\protocol44\\prerequisite_stage02_acceptance.json",
+              "E:\\干活\\washbot_ros2-protocol5\\acceptance\\protocol44\\prerequisite_stage03_acceptance.json",
+              "E:\\干活\\washbot_ros2-protocol5\\acceptance\\protocol44\\prerequisite_latest.json",
+              "E:\\干活\\washbot_ros2-protocol5\\docs\\protocol4_4_wire_addendum.md",
+              "E:\\干活\\washbot_ros2-protocol5\\src\\washbot_base_driver\\test\\data\\protocol44_golden_frames.yaml"
+            ]
+          }
+        },
+        {
+          "action": "start",
+          "component": "acceptance",
+          "data": {
+            "argv": [
+              "E:\\干活\\washbot_debug_v2_work\\venv\\Scripts\\python.exe",
+              "E:\\干活\\washbot_ros2-protocol5\\src\\washbot_base_driver\\tools\\protocol44_prerequisite_check.py",
+              "--stage02",
+              "E:\\干活\\washbot_ros2-protocol5\\acceptance\\protocol44\\prerequisite_stage02_acceptance.json",
+              "--stage03",
+              "E:\\干活\\washbot_ros2-protocol5\\acceptance\\protocol44\\prerequisite_stage03_acceptance.json",
+              "--prerequisite",
+              "E:\\干活\\washbot_ros2-protocol5\\acceptance\\protocol44\\prerequisite_latest.json",
+              "--addendum",
+              "E:\\干活\\washbot_ros2-protocol5\\docs\\protocol4_4_wire_addendum.md",
+              "--golden",
+              "E:\\干活\\washbot_ros2-protocol5\\src\\washbot_base_driver\\test\\data\\protocol44_golden_frames.yaml",
+              "--repository",
+              "E:\\干活\\washbot_ros2-protocol5"
+            ],
+            "report_argument": "--output",
+            "report_filename": "acceptance_report.json"
+          }
+        },
+        {
+          "action": "wait",
+          "component": "acceptance",
+          "data": {
+            "accepted_exit_codes": [
+              0,
+              1
+            ]
+          }
+        },
+        {
+          "action": "acceptance_result",
+          "component": "",
+          "data": {
+            "filename": "acceptance_report.json"
+          }
+        }
+      ],
+      "stop_service": null,
+      "retain_on_success": [],
+      "blockers": []
+    }
+  },
+  {
+    "mode": "46",
+    "implementation": "legacy_passthrough",
+    "program": {
+      "archetype": "manual_motion",
+      "operations": [
+        {
+          "action": "manual_preflight",
+          "component": "",
+          "data": {
+            "existing": "FINAL_MOTION_CHAIN_READY=0; existing tool checks"
+          }
+        },
+        {
+          "action": "gate",
+          "component": "",
+          "data": {
+            "confirmation": "START",
+            "difference": "Additional explicit V2 operator confirmation before existing tool"
+          }
+        },
+        {
+          "action": "start",
+          "component": "manual_control",
+          "data": {
+            "argv": [
+              "ros2",
+              "run",
+              "washbot_base_driver",
+              "simple_chassis_teleop",
+              "--max-vx",
+              "0.20",
+              "--max-wz",
+              "0.40"
+            ],
+            "terminal": "required"
+          }
+        },
+        {
+          "action": "wait",
+          "component": "manual_control",
+          "data": {}
+        }
+      ],
+      "stop_service": null,
+      "retain_on_success": [],
+      "blockers": [
+        "Frozen DriverStack.cleanup uses pkill/fuser; scoped cleanup adapter required",
+        "Interactive PTY/session handoff required"
+      ]
+    }
+  },
+  {
+    "mode": "46.1",
+    "implementation": "legacy_passthrough",
+    "program": {
+      "archetype": "manual_motion",
+      "operations": [
+        {
+          "action": "manual_preflight",
+          "component": "",
+          "data": {
+            "existing": "FINAL_MOTION_CHAIN_READY=0; existing tool checks"
+          }
+        },
+        {
+          "action": "gate",
+          "component": "",
+          "data": {
+            "confirmation": "START",
+            "difference": "Additional explicit V2 operator confirmation before existing tool"
+          }
+        },
+        {
+          "action": "start",
+          "component": "manual_control",
+          "data": {
+            "argv": [
+              "ros2",
+              "run",
+              "washbot_base_driver",
+              "simple_chassis_straight_traj",
+              "--max-vx",
+              "0.20",
+              "--max-wz",
+              "0.40",
+              "--cruise-vx",
+              "0.10",
+              "--total-distance-m",
+              "1.6",
+              "--stop-distance-m",
+              "0",
+              "--stop-dwell-sec",
+              "2.0"
+            ],
+            "terminal": "required"
+          }
+        },
+        {
+          "action": "wait",
+          "component": "manual_control",
+          "data": {}
+        }
+      ],
+      "stop_service": null,
+      "retain_on_success": [],
+      "blockers": [
+        "Frozen DriverStack.cleanup uses pkill/fuser; scoped cleanup adapter required",
+        "Interactive PTY/session handoff required"
+      ]
+    }
+  },
+  {
+    "mode": "47",
+    "implementation": "legacy_passthrough",
+    "program": {
+      "archetype": "multistage_mapping",
+      "operations": [
+        {
+          "action": "ensure_protocol5",
+          "component": "base_driver",
+          "data": {
+            "persistent_write": false,
+            "source": "debug_rtabmap_washbot_topics_test"
+          }
+        },
+        {
+          "action": "ensure_command",
+          "component": "mapping_sensors",
+          "data": {
+            "argv": [
+              "ros2",
+              "launch",
+              "washbot_bringup",
+              "washbot_mapping.launch.py",
+              "protocol_profile:=5.0",
+              "require_protocol5_inertial:=true",
+              "start_protocol5_task_coordinator:=false",
+              "use_sim_time:=false",
+              "start_lidar:=${start_lidar}",
+              "start_robot_state_publisher:=${start_rsp}",
+              "start_ekf:=false",
+              "start_slam:=false",
+              "rviz:=false",
+              "serial_port:=${c1_serial_port}"
+            ]
+          }
+        },
+        {
+          "action": "existing_check",
+          "component": "",
+          "data": {
+            "source": "postcheck_real_joint"
+          }
+        },
+        {
+          "action": "ensure_command",
+          "component": "ekf",
+          "data": {
+            "argv": [
+              "ros2",
+              "launch",
+              "washbot_bringup",
+              "washbot_mapping.launch.py",
+              "protocol_profile:=5.0",
+              "require_protocol5_inertial:=true",
+              "start_protocol5_task_coordinator:=false",
+              "use_sim_time:=false",
+              "start_lidar:=false",
+              "start_robot_state_publisher:=false",
+              "start_ekf:=true",
+              "start_slam:=false",
+              "rviz:=false",
+              "serial_port:=${c1_serial_port}"
+            ]
+          }
+        },
+        {
+          "action": "existing_check",
+          "component": "",
+          "data": {
+            "source": "postcheck_mapping_ekf"
+          }
+        },
+        {
+          "action": "ensure_command",
+          "component": "oak_camera",
+          "data": {
+            "argv": [
+              "ros2",
+              "launch",
+              "washbot_sight",
+              "oak_usb2_rgbd.launch.py"
+            ]
+          }
+        },
+        {
+          "action": "existing_check",
+          "component": "",
+          "data": {
+            "source": "wait_for_oak_rgbd_topics"
+          }
+        },
+        {
+          "action": "ensure_command",
+          "component": "semantic_stack",
+          "data": {
+            "argv": [
+              "ros2",
+              "launch",
+              "washbot_sight",
+              "tagged_keyframe.launch.py"
+            ]
+          }
+        },
+        {
+          "action": "start",
+          "component": "rtabmap",
+          "data": {
+            "argv": [
+              "ros2",
+              "launch",
+              "washbot_mapping",
+              "rtabmap_mapping.launch.py",
+              "use_sim_time:=false",
+              "database_path:=${rtab_db}",
+              "odom_topic:=/odom",
+              "frame_id:=base_footprint",
+              "approx_sync:=true"
+            ]
+          }
+        },
+        {
+          "action": "gate",
+          "component": "",
+          "data": {
+            "confirmation": "START",
+            "difference": "Explicit V2 operator gate"
+          }
+        },
+        {
+          "action": "start",
+          "component": "manual_control",
+          "data": {
+            "argv": [
+              "ros2",
+              "run",
+              "washbot_base_driver",
+              "simple_chassis_teleop",
+              "--max-vx",
+              "0.20",
+              "--max-wz",
+              "0.40",
+              "--auto-capture-interval-m",
+              "0.5"
+            ]
+          }
+        },
+        {
+          "action": "wait",
+          "component": "manual_control",
+          "data": {}
+        },
+        {
+          "action": "stop",
+          "component": "rtabmap",
+          "data": {}
+        },
+        {
+          "action": "export_rtab",
+          "component": "",
+          "data": {
+            "tool": "src/washbot_mapping/tools/export_rtabmap_cloud.sh"
+          }
+        }
+      ],
+      "stop_service": null,
+      "retain_on_success": [
+        "base_driver",
+        "mapping_sensors",
+        "ekf",
+        "oak_camera",
+        "semantic_stack"
+      ],
+      "blockers": [
+        "Manual tool scoped cleanup/PTY and staged Protocol5/sensor checks pending"
+      ]
+    }
+  },
+  {
+    "mode": "48.1",
+    "implementation": "legacy_passthrough",
+    "program": {
+      "archetype": "workbay_follow",
+      "operations": [
+        {
+          "action": "ensure_protocol5",
+          "component": "base_driver",
+          "data": {
+            "source": "ensure_protocol5_base_for_follow48",
+            "command_topic": "/cmd_vel_real_test",
+            "profile": "motion_only"
+          }
+        },
+        {
+          "action": "persistent_mutation",
+          "component": "",
+          "data": {
+            "classification": "PERSISTENT_HARDWARE_MUTATION",
+            "source": "apply_protocol5_hard_stop_distance",
+            "condition": "existing helper skip policy"
+          }
+        },
+        {
+          "action": "replace_owned_workbay",
+          "component": "workbay_mapping",
+          "data": {}
+        },
+        {
+          "action": "preflight_vehicle_follow",
+          "component": "",
+          "data": {}
+        },
+        {
+          "action": "start",
+          "component": "workbay_mapping",
+          "data": {
+            "argv": [
+              "ros2",
+              "launch",
+              "washbot_bringup",
+              "washbot_workbay_mapping.launch.py",
+              "protocol_profile:=5.0",
+              "require_protocol5_inertial:=true",
+              "use_sim_time:=false",
+              "start_lidar:=true",
+              "start_robot_state_publisher:=true",
+              "start_ekf:=true",
+              "start_slam:=true",
+              "start_nav2:=true",
+              "autostart_nav2:=true",
+              "plan_only:=false",
+              "allow_autonomous_motion:=false",
+              "start_semantic:=false",
+              "start_nfc_sim:=USER_INPUT",
+              "follow_cmd_vel_topic:=/cmd_vel_real_test",
+              "follow_motion_allow_topic:=/washbot/follow/allow_motion",
+              "rviz:=false",
+              "serial_port:=${c1_serial_port}",
+              "follow_controller_profile:=mode48_1_nav2",
+              "max_mapping_linear_speed:=0.025",
+              "max_mapping_angular_speed:=0.12"
+            ]
+          }
+        },
+        {
+          "action": "start",
+          "component": "existing_readiness",
+          "data": {
+            "argv": [
+              "python3",
+              "-m",
+              "washbot_decision.mode48_1_readiness"
+            ]
+          }
+        },
+        {
+          "action": "wait",
+          "component": "existing_readiness",
+          "data": {}
+        },
+        {
+          "action": "start",
+          "component": "motion_bridge",
+          "data": {
+            "argv": [
+              "ros2",
+              "run",
+              "washbot_decision",
+              "follow_debug_motion_bridge",
+              "--ros-args",
+              "-p",
+              "allow_topic:=/washbot/follow/allow_motion",
+              "-p",
+              "mode:=1",
+              "-p",
+              "rate_hz:=10.0"
+            ]
+          }
+        },
+        {
+          "action": "gate",
+          "component": "",
+          "data": {
+            "confirmation": "START"
+          }
+        },
+        {
+          "action": "service",
+          "component": "",
+          "data": {
+            "name": "/workbay_mapping/start",
+            "type": "std_srvs/srv/Trigger"
+          }
+        },
+        {
+          "action": "follow_monitor",
+          "component": "",
+          "data": {
+            "existing": "watch_mode48_1_until_done"
+          }
+        },
+        {
+          "action": "stop",
+          "component": "motion_bridge",
+          "data": {}
+        }
+      ],
+      "stop_service": "/workbay_mapping/abort",
+      "retain_on_success": [
+        "base_driver",
+        "workbay_mapping"
+      ],
+      "blockers": [
+        "Typed Protocol5 verification/persistent skip policy not yet ported",
+        "Retention handoff and existing monitor control semantics pending"
+      ]
+    }
+  },
+  {
+    "mode": "48.1-legacy",
+    "implementation": "legacy_passthrough",
+    "program": {
+      "archetype": "workbay_follow",
+      "operations": [
+        {
+          "action": "ensure_protocol5",
+          "component": "base_driver",
+          "data": {
+            "source": "ensure_protocol5_base_for_follow48",
+            "command_topic": "/cmd_vel_real_test",
+            "profile": "motion_only"
+          }
+        },
+        {
+          "action": "persistent_mutation",
+          "component": "",
+          "data": {
+            "classification": "PERSISTENT_HARDWARE_MUTATION",
+            "source": "apply_protocol5_hard_stop_distance",
+            "condition": "existing helper skip policy"
+          }
+        },
+        {
+          "action": "replace_owned_workbay",
+          "component": "workbay_mapping",
+          "data": {}
+        },
+        {
+          "action": "preflight_vehicle_follow",
+          "component": "",
+          "data": {}
+        },
+        {
+          "action": "start",
+          "component": "workbay_mapping",
+          "data": {
+            "argv": [
+              "ros2",
+              "launch",
+              "washbot_bringup",
+              "washbot_workbay_mapping.launch.py",
+              "protocol_profile:=5.0",
+              "require_protocol5_inertial:=true",
+              "use_sim_time:=false",
+              "start_lidar:=true",
+              "start_robot_state_publisher:=true",
+              "start_ekf:=true",
+              "start_slam:=true",
+              "start_nav2:=false",
+              "autostart_nav2:=false",
+              "plan_only:=false",
+              "allow_autonomous_motion:=false",
+              "start_semantic:=false",
+              "start_nfc_sim:=USER_INPUT",
+              "follow_cmd_vel_topic:=/cmd_vel_real_test",
+              "follow_motion_allow_topic:=/washbot/follow/allow_motion",
+              "rviz:=false",
+              "serial_port:=${c1_serial_port}",
+              "follow_controller_profile:=mode48_1_geometry"
+            ]
+          }
+        },
+        {
+          "action": "start",
+          "component": "motion_bridge",
+          "data": {
+            "argv": [
+              "ros2",
+              "run",
+              "washbot_decision",
+              "follow_debug_motion_bridge",
+              "--ros-args",
+              "-p",
+              "allow_topic:=/washbot/follow/allow_motion",
+              "-p",
+              "mode:=1",
+              "-p",
+              "rate_hz:=10.0"
+            ]
+          }
+        },
+        {
+          "action": "gate",
+          "component": "",
+          "data": {
+            "confirmation": "START"
+          }
+        },
+        {
+          "action": "service",
+          "component": "",
+          "data": {
+            "name": "/workbay_mapping/start",
+            "type": "std_srvs/srv/Trigger"
+          }
+        },
+        {
+          "action": "follow_monitor",
+          "component": "",
+          "data": {
+            "existing": "watch_mode48_1_until_done"
+          }
+        },
+        {
+          "action": "stop",
+          "component": "motion_bridge",
+          "data": {}
+        }
+      ],
+      "stop_service": "/workbay_mapping/abort",
+      "retain_on_success": [
+        "base_driver",
+        "workbay_mapping"
+      ],
+      "blockers": [
+        "Typed Protocol5 verification/persistent skip policy not yet ported",
+        "Retention handoff and existing monitor control semantics pending"
+      ]
+    }
+  },
+  {
+    "mode": "48.2",
+    "implementation": "legacy_passthrough",
+    "program": {
+      "archetype": "workbay_follow",
+      "operations": [
+        {
+          "action": "ensure_protocol5",
+          "component": "base_driver",
+          "data": {
+            "source": "ensure_protocol5_base_for_follow48",
+            "command_topic": "/cmd_vel_real_test",
+            "profile": "motion_only"
+          }
+        },
+        {
+          "action": "persistent_mutation",
+          "component": "",
+          "data": {
+            "classification": "PERSISTENT_HARDWARE_MUTATION",
+            "source": "apply_protocol5_hard_stop_distance",
+            "condition": "existing helper skip policy"
+          }
+        },
+        {
+          "action": "replace_owned_workbay",
+          "component": "workbay_mapping",
+          "data": {}
+        },
+        {
+          "action": "preflight_vehicle_follow",
+          "component": "",
+          "data": {}
+        },
+        {
+          "action": "start",
+          "component": "workbay_mapping",
+          "data": {
+            "argv": [
+              "ros2",
+              "launch",
+              "washbot_bringup",
+              "washbot_workbay_mapping.launch.py",
+              "protocol_profile:=5.0",
+              "require_protocol5_inertial:=true",
+              "use_sim_time:=false",
+              "start_lidar:=true",
+              "start_robot_state_publisher:=true",
+              "start_ekf:=true",
+              "start_slam:=true",
+              "start_nav2:=false",
+              "autostart_nav2:=false",
+              "plan_only:=false",
+              "allow_autonomous_motion:=false",
+              "start_semantic:=true",
+              "start_nfc_sim:=USER_INPUT",
+              "follow_cmd_vel_topic:=/cmd_vel_real_test",
+              "follow_motion_allow_topic:=/washbot/follow/allow_motion",
+              "rviz:=false",
+              "serial_port:=${c1_serial_port}"
+            ]
+          }
+        },
+        {
+          "action": "start",
+          "component": "motion_bridge",
+          "data": {
+            "argv": [
+              "ros2",
+              "run",
+              "washbot_decision",
+              "follow_debug_motion_bridge",
+              "--ros-args",
+              "-p",
+              "allow_topic:=/washbot/follow/allow_motion",
+              "-p",
+              "mode:=1",
+              "-p",
+              "rate_hz:=10.0"
+            ]
+          }
+        },
+        {
+          "action": "gate",
+          "component": "",
+          "data": {
+            "confirmation": "START"
+          }
+        },
+        {
+          "action": "service",
+          "component": "",
+          "data": {
+            "name": "/workbay_mapping/start",
+            "type": "std_srvs/srv/Trigger"
+          }
+        },
+        {
+          "action": "follow_monitor",
+          "component": "",
+          "data": {
+            "existing": "watch_follow48_until_done"
+          }
+        },
+        {
+          "action": "stop",
+          "component": "motion_bridge",
+          "data": {}
+        }
+      ],
+      "stop_service": "/workbay_mapping/abort",
+      "retain_on_success": [
+        "base_driver",
+        "workbay_mapping"
+      ],
+      "blockers": [
+        "Typed Protocol5 verification/persistent skip policy not yet ported",
+        "Retention handoff and existing monitor control semantics pending"
+      ]
+    }
+  },
+  {
+    "mode": "48.3",
+    "implementation": "native_v2",
+    "program": {
+      "archetype": "artifact_export",
+      "operations": [
+        {
+          "action": "artifact_export",
+          "component": "",
+          "data": {
+            "source": "debug_wheel_stop_export"
+          }
+        }
+      ],
+      "stop_service": null,
+      "retain_on_success": [],
+      "blockers": []
+    }
+  },
+  {
+    "mode": "49",
+    "implementation": "legacy_passthrough",
+    "program": {
+      "archetype": "navigation",
+      "operations": [
+        {
+          "action": "artifact_binding",
+          "component": "",
+          "data": {}
+        },
+        {
+          "action": "navigation_preflight",
+          "component": "",
+          "data": {}
+        },
+        {
+          "action": "ensure_command",
+          "component": "nav2",
+          "data": {
+            "argv": [
+              "ros2",
+              "launch",
+              "washbot_bringup",
+              "washbot_navigation.launch.py",
+              "protocol_profile:=5.0",
+              "require_protocol5_inertial:=true",
+              "use_sim_time:=false",
+              "start_lidar:=${start_lidar}",
+              "start_robot_state_publisher:=${start_rsp}",
+              "start_ekf:=${start_ekf}",
+              "start_localization:=${start_localization}",
+              "start_nav2:=${start_nav2}",
+              "autostart:=false",
+              "posegraph_path:=${posegraph_path}",
+              "rviz:=${start_rviz}",
+              "serial_port:=${c1_serial_port}"
+            ]
+          }
+        },
+        {
+          "action": "replace_owned_planner",
+          "component": "planner_follow",
+          "data": {}
+        },
+        {
+          "action": "start",
+          "component": "planner_follow",
+          "data": {
+            "argv": [
+              "ros2",
+              "launch",
+              "washbot_mapping",
+              "washbot_planner_follow.launch.py",
+              "frame_id:=map",
+              "use_envelope:=true",
+              "use_prescribed_start:=true",
+              "start_x:=${start_x}",
+              "start_y:=${start_y}",
+              "snapshot_file:=${wheel_stops_yaml}",
+              "execution_enabled:=${execution_enabled}",
+              "start_adapter:=true"
+            ]
+          }
+        },
+        {
+          "action": "optional_execute",
+          "component": "",
+          "data": {
+            "name": "/washbot_planner/execute_path",
+            "default": false
+          }
+        }
+      ],
+      "stop_service": "/washbot_planner/cancel_path",
+      "retain_on_success": [
+        "nav2",
+        "planner_follow"
+      ],
+      "blockers": [
+        "Retention handoff, parameter binding and navigation framework checks pending"
+      ]
+    }
+  }
+]

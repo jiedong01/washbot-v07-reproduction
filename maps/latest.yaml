@@ -1,0 +1,7 @@
+id: 20261124_site_v1
+directory: real_world/20261124_site_v1
+map_yaml: real_world/20261124_site_v1/occupancy/map.yaml
+tf_urdf: real_world/20261124_site_v1/calibration/washbot_navigation.urdf
+metadata: real_world/20261124_site_v1/metadata.yaml
+status: latest_verified_saved_session_on_rdk
+inventory_cutoff_utc: '2026-11-25T08:34:19.959862+00:00'

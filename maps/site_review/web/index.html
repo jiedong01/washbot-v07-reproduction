@@ -1,0 +1,230 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>WashBot · 工位确认</title>
+    <link rel="stylesheet" href="/style.css" />
+    <link rel="stylesheet" href="/vehicle.css" />
+  </head>
+  <body>
+    <header>
+      <div class="brand">
+        <span class="mark" aria-hidden="true">W</span>
+        <div>
+          <b>WashBot</b><span class="divider"></span>
+          <nav aria-label="工作视图">
+            <button id="view-bays" aria-pressed="true">工位确认</button
+            ><button id="view-car" aria-pressed="false">车辆与作业点</button>
+          </nav>
+        </div>
+      </div>
+      <div class="head-meta">
+        <span id="map-id"></span><span id="model-state"></span
+        ><span id="save-state" role="status">载入中</span>
+      </div>
+    </header>
+    <main>
+      <aside class="layers panel">
+        <section class="car-only">
+          <h2>停车工况</h2>
+          <select id="car-case" aria-label="停车工况"></select>
+          <p id="car-binding" class="scope-note"></p>
+          <h2>地图图层</h2>
+          <div id="car-layers"></div>
+          <div class="map-meta">
+            <span>地图坐标系</span><b>map · m</b><span>栅格分辨率</span
+            ><b id="car-resolution"></b>
+          </div>
+        </section>
+        <section class="bay-only">
+          <h2>地图图层</h2>
+          <div id="layer-controls"></div>
+          <h2>工位列表</h2>
+          <div id="bay-list"></div>
+          <button id="add" class="full">＋ 新增工位</button>
+          <div class="map-meta">
+            <span>地图坐标系</span><b>map · m</b><span>栅格分辨率</span
+            ><b id="resolution"></b>
+          </div>
+        </section>
+      </aside>
+      <section class="workspace">
+        <div class="canvas-bar">
+          <h2 id="map-heading">场地俯视图</h2>
+          <div class="car-only status-key" id="car-summary"></div>
+          <div class="seg bay-only" aria-label="地图工具">
+            <button data-tool="box" aria-pressed="false">框选边界</button>
+            <button data-tool="edit" class="active" aria-pressed="true">编辑</button>
+            <button data-tool="pan" aria-pressed="false">平移</button>
+            <button data-tool="lookup" aria-pressed="false">查找关键帧</button>
+          </div>
+        </div>
+        <div id="map-host">
+          <canvas
+            id="map"
+            tabindex="0"
+            aria-label="工位地图，可框选边界、编辑角点或拖动作业点"
+          ></canvas>
+          <div class="zoom">
+            <button id="zoom-in" title="放大" aria-label="放大">＋</button
+            ><button id="zoom-out" title="缩小" aria-label="缩小">−</button
+            ><button id="fit">全图</button>
+          </div>
+        </div>
+        <div class="readout">
+          <span id="mouse">X —　Y —</span>
+          <div class="bay-only bay-map-legend" role="group" aria-label="工位图例">
+            <span><i class="swatch" data-outline="geometry" aria-hidden="true"></i>地图候选工位</span>
+            <span><i class="swatch" data-outline="manual" aria-hidden="true"></i>人工工位</span>
+            <span><i class="swatch" data-outline="vehicle" aria-hidden="true"></i><span id="bay-vehicle-legend">雷达拟合车身</span></span>
+          </div>
+          <span id="map-tip">滚轮缩放 · 拖动空白处平移 · 圆柄旋转</span>
+        </div>
+        <div class="car-only evidence-band">
+          <div class="evidence-title">
+            <h2>真实图像检测</h2>
+            <span>独立视觉验证 · ONNX</span>
+          </div>
+          <div id="car-gallery"></div>
+        </div>
+        <div class="evidence-band bay-only">
+          <div class="evidence-title">
+            <h2>原始 RGB 关键帧</h2>
+            <span id="frame-scope"></span
+            ><button id="compare" class="text">几何 / AI 对比图</button>
+          </div>
+          <div id="frames" aria-live="polite"></div>
+        </div>
+      </section>
+      <aside class="details panel">
+        <section class="car-only">
+          <h2>车辆空间模型</h2>
+          <div id="car-stats"></div>
+          <h2 class="section-title">六个作业点</h2>
+          <div id="car-points"></div>
+          <div id="point-detail" aria-live="polite"></div>
+        </section>
+        <section class="bay-only">
+          <div class="detail-top">
+            <h2>工位详情</h2>
+            <button id="remove" class="text danger">删除</button>
+          </div>
+          <div id="detail-content">
+            <div class="bay-head">
+              <h3 id="bay-name">—</h3>
+              <span class="badge" id="bay-status"></span>
+            </div>
+            <section id="bay-workpoints" aria-labelledby="bay-workpoint-title">
+              <h3 id="bay-workpoint-title" class="section-title">六个作业点</h3>
+              <div id="bay-workpoint-mode-control" hidden>
+                <label for="bay-workpoint-mode">生成方式</label>
+                <select id="bay-workpoint-mode">
+                  <option value="observation">雷达定位</option>
+                  <option value="layout">跟随工位框规划</option>
+                </select>
+              </div>
+              <label id="bay-observation-label" for="bay-observation">车辆雷达观测</label>
+              <select id="bay-observation"></select>
+              <p id="bay-layout-hint" class="hint" hidden>
+                规划车身跟随工位框。四个侧点沿车身平行停靠，优先选靠近车侧的有效位置。
+              </p>
+              <button id="calculate-workpoints" class="full" disabled>预览六点</button>
+              <p id="bay-workpoint-status" class="status-note" role="status"></p>
+              <p id="bay-workpoint-hint" class="hint" hidden>
+                在「编辑」模式拖动圆点，松手后吸附到对应车身面最近的有效位置。
+              </p>
+              <ul id="bay-workpoint-list"></ul>
+            </section>
+            <label for="mode">角点编辑</label
+            ><select id="mode">
+              <option value="rect">矩形约束</option>
+              <option value="free">自由四边形</option>
+            </select>
+            <div class="metrics">
+              <label
+                >长 / m<input
+                  id="length"
+                  type="number"
+                  min=".05"
+                  step=".05" /></label
+              ><label
+                >宽 / m<input
+                  id="width"
+                  type="number"
+                  min=".05"
+                  step=".05" /></label
+              ><label
+                >朝向 / °<input id="angle" type="number" step="1"
+              /></label>
+            </div>
+            <dl>
+              <dt>中心 (x, y)</dt>
+              <dd id="center">—</dd>
+              <dt>面积</dt>
+              <dd id="area">—</dd>
+            </dl>
+            <table>
+              <thead>
+                <tr>
+                  <th>角点</th>
+                  <th>X / m</th>
+                  <th>Y / m</th>
+                </tr>
+              </thead>
+              <tbody id="corners"></tbody>
+            </table>
+            <h3 class="section-title">栅格覆盖</h3>
+            <div id="coverage-bar"></div>
+            <dl id="coverage"></dl>
+            <p class="hint">框选范围用于定位车辆。作业点按车身观测和底盘净空判定。</p>
+            <h3 class="section-title">编辑差异</h3>
+            <div id="changes" class="copy"></div>
+            <h3 class="section-title">几何与视觉依据</h3>
+            <div id="reason" class="copy"></div>
+            <div id="quality-text" class="copy"></div>
+            <button id="model-input" class="full" hidden>
+              查看模型使用的现场图像
+            </button>
+          </div>
+        </section>
+      </aside>
+    </main>
+    <footer class="car-only">
+      <span id="car-live" role="status"></span
+      ><span>有效性仅覆盖目标位姿的局部空间</span>
+    </footer>
+    <footer class="bay-only">
+      <div class="actions">
+        <button id="undo" disabled>撤销</button
+        ><button id="restore-geo">恢复几何结果</button
+        ><button id="restore-ai">恢复 AI 结果</button>
+      </div>
+      <span id="notice" role="status"></span>
+      <div class="actions">
+        <button id="draft">保存草稿</button
+        ><button id="confirm" class="primary">确认并保存</button>
+      </div>
+    </footer>
+    <dialog id="photo">
+      <div class="dialog-head">
+        <h2>原始 RGB 关键帧</h2>
+        <button id="close-photo">关闭</button>
+      </div>
+      <img alt="选中的原始 RGB 关键帧" />
+      <p></p>
+    </dialog>
+    <dialog id="confirm-dialog">
+      <h2>确认当前工位边界</h2>
+      <p id="confirm-description"></p>
+      <p>确认时间、地图校验值和四个角点会写入本地语义地图。</p>
+      <p id="confirm-observation" hidden></p>
+      <div class="actions">
+        <button id="cancel-confirm">继续核对</button
+        ><button id="apply-confirm" class="primary">保存为人工已确认</button>
+      </div>
+    </dialog>
+    <script src="/vehicle.js" defer></script>
+    <script src="/app.js" defer></script>
+  </body>
+</html>

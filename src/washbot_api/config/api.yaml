@@ -1,0 +1,13 @@
+host: 0.0.0.0
+port: 8000
+robot_id: washbot-001
+robot_name: WashBot
+state_hz: 1.0
+ros_command_timeout_s: 3.0
+robot_state_topic: /robot/state
+mdns_enabled: true
+mdns_service_type: _washbot._tcp.local.
+udp_discovery_enabled: true
+udp_discovery_port: 37020
+udp_discovery_throttle_s: 0.2
+log_level: info

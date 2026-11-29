@@ -1,0 +1,79 @@
+{
+  "schema": "washbot.protocol44.step44-review.v1",
+  "result": "NOT_TESTED",
+  "real_hardware": false,
+  "real_motion": false,
+  "supervised": false,
+  "protocol44_base_link_accepted": false,
+  "p44_base_ready": false,
+  "final_motion_chain_ready": false,
+  "nav2_autostart": false,
+  "campaign_id": "NOT_RECORDED",
+  "reviewed_at": "NOT_RECORDED",
+  "software_baseline": "NOT_RECORDED",
+  "lower_firmware_id": "NOT_RECORDED",
+  "configuration_sha256": "NOT_RECORDED",
+  "parameter_version": 0,
+  "hardware_id": "NOT_RECORDED",
+  "prerequisites": {
+    "step41": {"path": "", "sha256": ""},
+    "step42": {"path": "", "sha256": ""},
+    "step43": {"path": "", "sha256": ""}
+  },
+  "records": [],
+  "test_cases": [
+    {"case_id": "wire_version_and_regression", "result": "NOT_TESTED", "evidence_refs": []},
+    {"case_id": "session_sequence_boot_echo", "result": "NOT_TESTED", "evidence_refs": []},
+    {"case_id": "stop_quick_stop_disable", "result": "NOT_TESTED", "evidence_refs": []},
+    {"case_id": "three_layer_watchdogs", "result": "NOT_TESTED", "evidence_refs": []},
+    {"case_id": "ultrasonic_safety_matrix", "result": "NOT_TESTED", "evidence_refs": []},
+    {"case_id": "parameter_version_and_rollback", "result": "NOT_TESTED", "evidence_refs": []},
+    {"case_id": "maintenance_transactions_and_flash", "result": "NOT_TESTED", "evidence_refs": []},
+    {"case_id": "fault_clearance_boundaries", "result": "NOT_TESTED", "evidence_refs": []},
+    {"case_id": "state_diagnostics_odometry_range", "result": "NOT_TESTED", "evidence_refs": []},
+    {"case_id": "unique_cmd_vel_final_chain", "result": "NOT_TESTED", "evidence_refs": []},
+    {"case_id": "upper_and_lower_restart", "result": "NOT_TESTED", "evidence_refs": []},
+    {"case_id": "loss_delay_reorder_invalid_frames", "result": "NOT_TESTED", "evidence_refs": []},
+    {"case_id": "multi_hour_soak_and_log_rotation", "result": "NOT_TESTED", "evidence_refs": []},
+    {"case_id": "physical_estop_and_interlock", "result": "NOT_TESTED", "evidence_refs": []},
+    {"case_id": "failure_relocks_output", "result": "NOT_TESTED", "evidence_refs": []}
+  ],
+  "topic_graph": {
+    "base_driver_velocity_subscriptions": [],
+    "cmd_vel_final_publishers": [],
+    "controlled_input_topics": [],
+    "bypass_velocity_publishers": [],
+    "navigation_nodes": []
+  },
+  "soak": {
+    "duration_s": 0,
+    "protocol_error_delta": 0,
+    "unexplained_stop_count": 0,
+    "old_command_resume_count": 0,
+    "unexpected_nonzero_after_inhibit": 0,
+    "bypass_command_count": 0,
+    "dropped_evidence_records": 0,
+    "log_rotation_passed": false,
+    "memory_growth_mb": 0,
+    "approved_memory_growth_mb": 0
+  },
+  "artifacts": [
+    {"kind": "topic_graph", "path": "", "sha256": ""},
+    {"kind": "wire_capture", "path": "", "sha256": ""},
+    {"kind": "ros_record", "path": "", "sha256": ""},
+    {"kind": "diagnostic_log", "path": "", "sha256": ""},
+    {"kind": "soak_log", "path": "", "sha256": ""},
+    {"kind": "resource_usage_log", "path": "", "sha256": ""},
+    {"kind": "restart_fault_log", "path": "", "sha256": ""},
+    {"kind": "estop_interlock_record", "path": "", "sha256": ""},
+    {"kind": "command_source_inventory", "path": "", "sha256": ""},
+    {"kind": "configuration_snapshot", "path": "", "sha256": ""}
+  ],
+  "signoff": {
+    "upper_software": {"status": "NOT_SIGNED", "reviewed_by": ""},
+    "lower_firmware": {"status": "NOT_SIGNED", "reviewed_by": ""},
+    "hardware_safety": {"status": "NOT_SIGNED", "reviewed_by": ""},
+    "field_test": {"status": "NOT_SIGNED", "reviewed_by": ""}
+  },
+  "notes": "Copy for one approved base-only campaign. The launch creates no command publisher; a supervised low-speed source and every fault injection must follow the signed runbook."
+}

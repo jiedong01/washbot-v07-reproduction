@@ -1,0 +1,176 @@
+{
+  "schema": "washbot.field.takeover_delta.v1",
+  "recorded_date": "2026-10-12",
+  "cloud_baseline": {
+    "modes": 97,
+    "baseline_unchanged": true,
+    "checkpoint": "762763863eebee45a1234a015f965813e85ccb81",
+    "note": "Additive field register; never imported into the frozen mode registry or freeze manifest."
+  },
+  "source": {
+    "observation_date": "2026-10-08",
+    "workspace": "/home/sunrise/ros2_ws",
+    "branch": "protocol5",
+    "commit": "4b88a768d4c1714c5b07d55e5388e8d8b9837f32",
+    "evidence_directory": "/home/sunrise/washbot_audit/20261008T161704+0800",
+    "source_manifest": "source-sha256.json",
+    "source_manifest_sha256": "78d1109f796af523e9b35b8e1129821e5ce7e7d255c9729beda02c6942d13d27",
+    "archive": "field-source.tar.gz",
+    "archive_sha256": "8b379164a8527bb369ddb839afd5181eac3f0b05f3b35772da79b7ae4d8e5405",
+    "fresh_field_audit_this_round": false
+  },
+  "entries": [
+    {
+      "path": "debug.sh",
+      "sha256": "85be7ba58a42d03adc2b83efa45d015936e3d53562d403da560491b9c5197716",
+      "origin": "field dirty tracked file",
+      "feature": "photo capture dispatch",
+      "v2_takeover": "NOT_IMPLEMENTED",
+      "compatibility_validation": "NOT_TESTED",
+      "remaining_validation": [
+        "V2 dispatch and same capture storage behavior",
+        "actual camera acquisition and motion/photo sequencing under separately authorized hardware test",
+        "existing photo unit/integration tests against V2; source/install provenance"
+      ]
+    },
+    {
+      "path": "scripts/photo_capture/README.md",
+      "sha256": "21648512bed14aba4ffb667257ac5ba2fa71ddf8730364e0b3085c4d86e19ddc",
+      "origin": "field untracked source",
+      "feature": "photo capture implementation/documentation/test",
+      "v2_takeover": "NOT_IMPLEMENTED",
+      "compatibility_validation": "NOT_TESTED",
+      "remaining_validation": [
+        "V2 dispatch and same capture storage behavior",
+        "actual camera acquisition and motion/photo sequencing under separately authorized hardware test",
+        "existing photo unit/integration tests against V2; source/install provenance"
+      ]
+    },
+    {
+      "path": "scripts/photo_capture/__init__.py",
+      "sha256": "c6bf2bff50622d5af6e84e82c8823c9ddae567d01b9ef666b4ed7d7086ff6390",
+      "origin": "field untracked source",
+      "feature": "photo capture implementation/documentation/test",
+      "v2_takeover": "NOT_IMPLEMENTED",
+      "compatibility_validation": "NOT_TESTED",
+      "remaining_validation": [
+        "V2 dispatch and same capture storage behavior",
+        "actual camera acquisition and motion/photo sequencing under separately authorized hardware test",
+        "existing photo unit/integration tests against V2; source/install provenance"
+      ]
+    },
+    {
+      "path": "scripts/photo_capture/motion.py",
+      "sha256": "3d795084ec4ae7d5e5b47aacd083b78af0696bd59aca4f0886c75df9a7557637",
+      "origin": "field untracked source",
+      "feature": "photo capture implementation/documentation/test",
+      "v2_takeover": "NOT_IMPLEMENTED",
+      "compatibility_validation": "NOT_TESTED",
+      "remaining_validation": [
+        "V2 dispatch and same capture storage behavior",
+        "actual camera acquisition and motion/photo sequencing under separately authorized hardware test",
+        "existing photo unit/integration tests against V2; source/install provenance"
+      ]
+    },
+    {
+      "path": "scripts/photo_capture/storage.py",
+      "sha256": "197e738197800c9106e95b7bc001fd5b3c8dd38b5b495adebe41a2cacd09b4e8",
+      "origin": "field untracked source",
+      "feature": "photo capture implementation/documentation/test",
+      "v2_takeover": "NOT_IMPLEMENTED",
+      "compatibility_validation": "NOT_TESTED",
+      "remaining_validation": [
+        "V2 dispatch and same capture storage behavior",
+        "actual camera acquisition and motion/photo sequencing under separately authorized hardware test",
+        "existing photo unit/integration tests against V2; source/install provenance"
+      ]
+    },
+    {
+      "path": "scripts/photo_capture_mode.py",
+      "sha256": "5ee629e325640c5b0c89579b3d55f4972064a90dcb437a57f575b14c9935a1d9",
+      "origin": "field untracked source",
+      "feature": "photo capture implementation/documentation/test",
+      "v2_takeover": "NOT_IMPLEMENTED",
+      "compatibility_validation": "NOT_TESTED",
+      "remaining_validation": [
+        "V2 dispatch and same capture storage behavior",
+        "actual camera acquisition and motion/photo sequencing under separately authorized hardware test",
+        "existing photo unit/integration tests against V2; source/install provenance"
+      ]
+    },
+    {
+      "path": "scripts/test_photo_capture.py",
+      "sha256": "64262c63e853201bcbc5e563e95ae1737d80b9b29cccfe13cdc58fa2d35bddbb",
+      "origin": "field untracked source",
+      "feature": "photo capture implementation/documentation/test",
+      "v2_takeover": "NOT_IMPLEMENTED",
+      "compatibility_validation": "NOT_TESTED",
+      "remaining_validation": [
+        "V2 dispatch and same capture storage behavior",
+        "actual camera acquisition and motion/photo sequencing under separately authorized hardware test",
+        "existing photo unit/integration tests against V2; source/install provenance"
+      ]
+    },
+    {
+      "path": "scripts/test_photo_capture_integration.py",
+      "sha256": "c746eb34af2489eeae08a6fcefdac20f3f61ab726ddd2212c106b044f479430e",
+      "origin": "field untracked source",
+      "feature": "photo capture implementation/documentation/test",
+      "v2_takeover": "NOT_IMPLEMENTED",
+      "compatibility_validation": "NOT_TESTED",
+      "remaining_validation": [
+        "V2 dispatch and same capture storage behavior",
+        "actual camera acquisition and motion/photo sequencing under separately authorized hardware test",
+        "existing photo unit/integration tests against V2; source/install provenance"
+      ]
+    },
+    {
+      "path": "src/washbot_sight/config/oak_usb2_rgbd.yaml",
+      "sha256": "8b66a566ddbb2085b39be7d9d08d8efba1c2448e7ecbe84cc407668e4c3c0697",
+      "origin": "field dirty tracked file",
+      "feature": "OAK / DepthAI compatibility",
+      "v2_takeover": "NOT_IMPLEMENTED",
+      "compatibility_validation": "NOT_TESTED",
+      "remaining_validation": [
+        "DepthAI 2.32 runtime import and camera device selection",
+        "640x480 depth, reliable QoS and RGB/depth alignment",
+        "V2 isolated launch compatibility and installed-source provenance; hardware image acquisition"
+      ]
+    },
+    {
+      "path": "src/washbot_sight/washbot_sight/geometry/oak_usb2_rgbd_node.py",
+      "sha256": "bc59c9951c34814bd5b12a942a4489c4392392db7cf306f1afe683a06e999437",
+      "origin": "field dirty tracked file",
+      "feature": "OAK / DepthAI compatibility",
+      "v2_takeover": "NOT_IMPLEMENTED",
+      "compatibility_validation": "NOT_TESTED",
+      "remaining_validation": [
+        "DepthAI 2.32 runtime import and camera device selection",
+        "640x480 depth, reliable QoS and RGB/depth alignment",
+        "V2 isolated launch compatibility and installed-source provenance; hardware image acquisition"
+      ]
+    },
+    {
+      "path": ".gitignore",
+      "sha256": "047c1cb10b89ec67503c78b26d91659535a5c46bfd725fe54faf46009c405d5b",
+      "origin": "field dirty tracked file; preserved 2026-10-08 snapshot",
+      "feature": "photo capture output exclusion /captures/photo_mode/",
+      "v2_takeover": "NOT_IMPLEMENTED",
+      "compatibility_validation": "NOT_TESTED",
+      "remaining_validation": [
+        "Verify V2 capture output paths preserve field data exclusion before future photo-mode takeover"
+      ]
+    }
+  ],
+  "field_entry": {
+    "menu": "51",
+    "aliases": [
+      "photo_capture",
+      "rgbd_capture"
+    ],
+    "handler": "debug_photo_capture",
+    "source": "2026-10-08 preserved unstaged.patch",
+    "behavior": "R/P/C capture; --motion requests gated WASD; not enabled by V2",
+    "cloud_registry_added": false
+  }
+}

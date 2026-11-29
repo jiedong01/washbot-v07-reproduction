@@ -1,0 +1,1728 @@
+{
+  "map_sha256": {
+    "occupancy/map.yaml": "215144bfbeae6461868aa53660d253b1306556a21ece93488de9c89890b89df9",
+    "occupancy/map.pgm": "dc2b7ad8197d9ffd5836614de183957dfab1b15ae8cba05f2ec510c41458e34c"
+  },
+  "studies": [
+    {
+      "size_factor": 1.0,
+      "vehicle_dimensions_m": {
+        "length_m": 4.15,
+        "width_m": 1.78,
+        "height_m": 1.43,
+        "wheelbase_m": 2.35,
+        "track_m": 1.49,
+        "tyre_radius_m": 0.32,
+        "tyre_width_m": 0.18
+      },
+      "angle_step_deg": 3,
+      "center_step_m": 0.05000000074505806,
+      "tested_grid_pose_count": 2034060,
+      "raster_vehicle_fit_count": 2638,
+      "exact_candidate_count": 158,
+      "found_locally_valid_six": 0,
+      "found_connected_six": 0,
+      "best": {
+        "center_m": [
+          1.2000000178813934,
+          0.9500000141561031
+        ],
+        "yaw_rad": 0.20943951023931956,
+        "body_clearance_m": 0.008886122210301996,
+        "locally_valid": 4,
+        "swept_component_count": 2,
+        "min_pivot_clearance_lower_m": -0.36769552727067595,
+        "euclidean_tour_lower_m": null,
+        "measured_room_m": {
+          "S1": 0.1625000024214387,
+          "S2": 0.06250000093132257,
+          "S3": 0.8875000132247806,
+          "S4": 0.9250000137835741,
+          "E1": 1.1250000167638063,
+          "E2": 1.9500000290572643
+        },
+        "required_at_pose_m": 0.76,
+        "additional_room_at_pose_m": {
+          "S1": 0.5974999975785613,
+          "S2": 0.6974999990686774,
+          "S3": 0,
+          "S4": 0,
+          "E1": 0,
+          "E2": 0
+        },
+        "required_with_pivot_m": 0.84698484809835,
+        "workpoints": [
+          {
+            "id": "S1",
+            "feature": "wheel",
+            "wheel_id": "W1",
+            "feature_position_m": [
+              -0.10421762264005885,
+              1.4344237399919209
+            ],
+            "body_surface_m": [
+              -0.13436481780863377,
+              1.576255142098323
+            ],
+            "normal_m": [
+              -0.2079116908177594,
+              0.9781476007338056
+            ],
+            "nozzle_position_m": [
+              -0.21129214341120472,
+              1.9381697543698309
+            ],
+            "target_pose": {
+              "x": -0.24871624775840148,
+              "y": 2.114236322501916,
+              "yaw": -2.9321531433504733
+            },
+            "footprint_m": [
+              [
+                -0.40276342974161067,
+                1.8770244641916027
+              ],
+              [
+                -0.48592810606871456,
+                2.268283504485125
+              ],
+              [
+                -0.0946690657751923,
+                2.3514481808122287
+              ],
+              [
+                -0.011504389448088403,
+                1.9601891405187066
+              ]
+            ],
+            "working_distance_m": 0.36999999999999966,
+            "feature_distance_m": 0.515,
+            "heading_error_rad": 6.661338147750939e-16,
+            "clearance_m": 0.056659918686807746,
+            "clearances_m": {
+              "vehicle": 0.3499999999999994,
+              "static": 0.056659918686807746,
+              "dynamic": null
+            },
+            "nearest_static_pixel_uv": [
+              100,
+              39
+            ],
+            "nearest_dynamic_id": null,
+            "coverage": {
+              "free_ratio": 0.0,
+              "occupied_ratio": 0.0,
+              "unknown_ratio": 1.0,
+              "outside_map_ratio": 0.0
+            },
+            "status": "unknown",
+            "reason": "footprint_in_unknown",
+            "reasons": [
+              "footprint_in_unknown"
+            ],
+            "legacy_name": "inner_left_wheel",
+            "source": "design_fixture",
+            "surface_evidence": {
+              "face": "y+",
+              "face_status": "supplied_geometry",
+              "dimension_source": "design_fixture"
+            }
+          },
+          {
+            "id": "S2",
+            "feature": "wheel",
+            "wheel_id": "W2",
+            "feature_position_m": [
+              2.1944292390843843,
+              1.9230162134136557
+            ],
+            "body_surface_m": [
+              2.164282043915809,
+              2.0648476155200575
+            ],
+            "normal_m": [
+              -0.2079116908177594,
+              0.9781476007338056
+            ],
+            "nozzle_position_m": [
+              2.0873547183132377,
+              2.4267622277915657
+            ],
+            "target_pose": {
+              "x": 2.049930613966041,
+              "y": 2.6028287959236507,
+              "yaw": -2.9321531433504733
+            },
+            "footprint_m": [
+              [
+                1.8958834319828317,
+                2.365616937613338
+              ],
+              [
+                1.8127187556557278,
+                2.75687597790686
+              ],
+              [
+                2.20397779594925,
+                2.8400406542339636
+              ],
+              [
+                2.287142472276354,
+                2.4487816139404415
+              ]
+            ],
+            "working_distance_m": 0.37000000000000016,
+            "feature_distance_m": 0.5150000000000002,
+            "heading_error_rad": 4.440892098500626e-16,
+            "clearance_m": 0.1435997563470185,
+            "clearances_m": {
+              "vehicle": 0.35000000000000026,
+              "static": 0.1435997563470185,
+              "dynamic": null
+            },
+            "nearest_static_pixel_uv": [
+              146,
+              31
+            ],
+            "nearest_dynamic_id": null,
+            "coverage": {
+              "free_ratio": 0.0,
+              "occupied_ratio": 0.0,
+              "unknown_ratio": 1.0,
+              "outside_map_ratio": 0.0
+            },
+            "status": "unknown",
+            "reason": "footprint_in_unknown",
+            "reasons": [
+              "footprint_in_unknown"
+            ],
+            "legacy_name": "entrance_left_wheel",
+            "source": "design_fixture",
+            "surface_evidence": {
+              "face": "y+",
+              "face_status": "supplied_geometry",
+              "dimension_source": "design_fixture"
+            }
+          },
+          {
+            "id": "S3",
+            "feature": "wheel",
+            "wheel_id": "W3",
+            "feature_position_m": [
+              0.2055707966784026,
+              -0.023016185101449316
+            ],
+            "body_surface_m": [
+              0.23571799184697798,
+              -0.1648475872078511
+            ],
+            "normal_m": [
+              0.2079116908177594,
+              -0.9781476007338056
+            ],
+            "nozzle_position_m": [
+              0.31264531744954893,
+              -0.5267621994793592
+            ],
+            "target_pose": {
+              "x": 0.3500694217967456,
+              "y": -0.7028287676114442,
+              "yaw": 0.20943951023931962
+            },
+            "footprint_m": [
+              [
+                0.5041166037799548,
+                -0.4656169093011312
+              ],
+              [
+                0.5872812801070586,
+                -0.8568759495946534
+              ],
+              [
+                0.19602223981353636,
+                -0.9400406259217572
+              ],
+              [
+                0.11285756348643258,
+                -0.548781585628235
+              ]
+            ],
+            "working_distance_m": 0.37,
+            "feature_distance_m": 0.515,
+            "heading_error_rad": 4.440892098500626e-16,
+            "clearance_m": 0.08495938935193303,
+            "clearances_m": {
+              "vehicle": 0.35000000000000003,
+              "static": 0.08495938935193303,
+              "dynamic": null
+            },
+            "nearest_static_pixel_uv": [
+              111,
+              96
+            ],
+            "nearest_dynamic_id": null,
+            "coverage": {
+              "free_ratio": 1.0,
+              "occupied_ratio": 0.0,
+              "unknown_ratio": 0.0,
+              "outside_map_ratio": 0.0
+            },
+            "status": "valid",
+            "reason": "known_free",
+            "reasons": [],
+            "legacy_name": "inner_right_wheel",
+            "source": "design_fixture",
+            "surface_evidence": {
+              "face": "y-",
+              "face_status": "supplied_geometry",
+              "dimension_source": "design_fixture"
+            }
+          },
+          {
+            "id": "S4",
+            "feature": "wheel",
+            "wheel_id": "W4",
+            "feature_position_m": [
+              2.5042176584028457,
+              0.4655762883202853
+            ],
+            "body_surface_m": [
+              2.5343648535714207,
+              0.3237448862138833
+            ],
+            "normal_m": [
+              0.2079116908177594,
+              -0.9781476007338056
+            ],
+            "nozzle_position_m": [
+              2.611292179173992,
+              -0.03816972605762475
+            ],
+            "target_pose": {
+              "x": 2.6487162835211886,
+              "y": -0.21423629418970974,
+              "yaw": 0.20943951023931962
+            },
+            "footprint_m": [
+              [
+                2.802763465504398,
+                0.02297556412060328
+              ],
+              [
+                2.8859281418315015,
+                -0.368283476172919
+              ],
+              [
+                2.4946691015379794,
+                -0.4514481525000228
+              ],
+              [
+                2.4115044252108757,
+                -0.0601891122065005
+              ]
+            ],
+            "working_distance_m": 0.37,
+            "feature_distance_m": 0.5150000000000001,
+            "heading_error_rad": 0.0,
+            "clearance_m": 0.14062423519459058,
+            "clearances_m": {
+              "vehicle": 0.35,
+              "static": 0.14062423519459058,
+              "dynamic": null
+            },
+            "nearest_static_pixel_uv": [
+              164,
+              86
+            ],
+            "nearest_dynamic_id": null,
+            "coverage": {
+              "free_ratio": 1.0,
+              "occupied_ratio": 0.0,
+              "unknown_ratio": 0.0,
+              "outside_map_ratio": 0.0
+            },
+            "status": "valid",
+            "reason": "known_free",
+            "reasons": [],
+            "legacy_name": "entrance_right_wheel",
+            "source": "design_fixture",
+            "surface_evidence": {
+              "face": "y-",
+              "face_status": "supplied_geometry",
+              "dimension_source": "design_fixture"
+            }
+          },
+          {
+            "id": "E1",
+            "feature": "end",
+            "wheel_id": null,
+            "feature_position_m": [
+              3.22965628940404,
+              1.3814167726029538
+            ],
+            "body_surface_m": [
+              3.22965628940404,
+              1.3814167726029538
+            ],
+            "normal_m": [
+              0.9781476007338056,
+              0.2079116908177594
+            ],
+            "nozzle_position_m": [
+              3.5915709016755484,
+              1.4583440982055247
+            ],
+            "target_pose": {
+              "x": 3.7676374698076334,
+              "y": 1.4957682025527212,
+              "yaw": 1.7802358370342155
+            },
+            "footprint_m": [
+              [
+                3.5304256114973205,
+                1.6498153845359307
+              ],
+              [
+                3.9216846517908426,
+                1.7329800608630341
+              ],
+              [
+                4.004849328117946,
+                1.3417210205695118
+              ],
+              [
+                3.613590287824424,
+                1.2585563442424084
+              ]
+            ],
+            "working_distance_m": 0.3700000000000001,
+            "feature_distance_m": 0.3700000000000001,
+            "heading_error_rad": 0.0,
+            "clearance_m": 0.34999999999999964,
+            "clearances_m": {
+              "vehicle": 0.34999999999999964,
+              "static": 0.35126052184332357,
+              "dynamic": null
+            },
+            "nearest_static_pixel_uv": [
+              194,
+              44
+            ],
+            "nearest_dynamic_id": null,
+            "coverage": {
+              "free_ratio": 1.0,
+              "occupied_ratio": 0.0,
+              "unknown_ratio": 0.0,
+              "outside_map_ratio": 0.0
+            },
+            "status": "valid",
+            "reason": "known_free",
+            "reasons": [],
+            "legacy_name": "entrance_end",
+            "source": "design_fixture",
+            "surface_evidence": {
+              "face": "x+",
+              "face_status": "supplied_geometry",
+              "dimension_source": "design_fixture"
+            }
+          },
+          {
+            "id": "E2",
+            "feature": "end",
+            "wheel_id": null,
+            "feature_position_m": [
+              -0.8296562536412533,
+              0.5185832557092523
+            ],
+            "body_surface_m": [
+              -0.8296562536412533,
+              0.5185832557092523
+            ],
+            "normal_m": [
+              -0.9781476007338056,
+              -0.2079116908177594
+            ],
+            "nozzle_position_m": [
+              -1.1915708659127613,
+              0.44165593010668136
+            ],
+            "target_pose": {
+              "x": -1.3676374340448463,
+              "y": 0.4042318257594847,
+              "yaw": -1.361356816555577
+            },
+            "footprint_m": [
+              [
+                -1.1304255757345332,
+                0.2501846437762755
+              ],
+              [
+                -1.5216846160280555,
+                0.16701996744917166
+              ],
+              [
+                -1.6048492923551594,
+                0.5582790077426939
+              ],
+              [
+                -1.213590252061637,
+                0.6414436840697977
+              ]
+            ],
+            "working_distance_m": 0.3699999999999999,
+            "feature_distance_m": 0.36999999999999994,
+            "heading_error_rad": 5.551115123125783e-17,
+            "clearance_m": 0.34999999999999926,
+            "clearances_m": {
+              "vehicle": 0.34999999999999926,
+              "static": 0.9635625253605021,
+              "dynamic": null
+            },
+            "nearest_static_pixel_uv": [
+              88,
+              43
+            ],
+            "nearest_dynamic_id": null,
+            "coverage": {
+              "free_ratio": 1.0,
+              "occupied_ratio": 0.0,
+              "unknown_ratio": 0.0,
+              "outside_map_ratio": 0.0
+            },
+            "status": "valid",
+            "reason": "known_free",
+            "reasons": [],
+            "legacy_name": "inner_end",
+            "source": "design_fixture",
+            "surface_evidence": {
+              "face": "x-",
+              "face_status": "supplied_geometry",
+              "dimension_source": "design_fixture"
+            }
+          }
+        ],
+        "car_corners_m": [
+          [
+            -0.644614848813448,
+            -0.3519681089438347
+          ],
+          [
+            3.4146976942318465,
+            0.5108654079498668
+          ],
+          [
+            3.0446148845762346,
+            2.251968137256041
+          ],
+          [
+            -1.0146976584690597,
+            1.3891346203623396
+          ]
+        ]
+      }
+    },
+    {
+      "size_factor": 0.95,
+      "vehicle_dimensions_m": {
+        "length_m": 3.9425000000000003,
+        "width_m": 1.6909999999999998,
+        "height_m": 1.3584999999999998,
+        "wheelbase_m": 2.2325,
+        "track_m": 1.4155,
+        "tyre_radius_m": 0.304,
+        "tyre_width_m": 0.17099999999999999
+      },
+      "angle_step_deg": 3,
+      "center_step_m": 0.05000000074505806,
+      "tested_grid_pose_count": 2034060,
+      "raster_vehicle_fit_count": 3867,
+      "exact_candidate_count": 172,
+      "found_locally_valid_six": 0,
+      "found_connected_six": 0,
+      "best": {
+        "center_m": [
+          1.4000000208616257,
+          1.0500000156462193
+        ],
+        "yaw_rad": 0.15707963267948966,
+        "body_clearance_m": 0.015735430626044936,
+        "locally_valid": 4,
+        "swept_component_count": 4,
+        "min_pivot_clearance_lower_m": -0.36769552727067595,
+        "euclidean_tour_lower_m": null,
+        "measured_room_m": {
+          "S1": 0.07500000111758709,
+          "S2": 0.12500000186264515,
+          "S3": 1.0375000154599547,
+          "S4": 0.9875000147148967,
+          "E1": 1.0500000156462193,
+          "E2": 2.5625000381842256
+        },
+        "required_at_pose_m": 0.76,
+        "additional_room_at_pose_m": {
+          "S1": 0.6849999988824129,
+          "S2": 0.6349999981373549,
+          "S3": 0,
+          "S4": 0,
+          "E1": 0,
+          "E2": 0
+        },
+        "required_with_pivot_m": 0.84698484809835,
+        "workpoints": [
+          {
+            "id": "S1",
+            "feature": "wheel",
+            "wheel_id": "W1",
+            "feature_position_m": [
+              0.18677641804007972,
+              1.5744164671012704
+            ],
+            "body_surface_m": [
+              0.16522757048078804,
+              1.7104705360182504
+            ],
+            "normal_m": [
+              -0.15643446504023087,
+              0.9876883405951378
+            ],
+            "nozzle_position_m": [
+              0.10734681841590261,
+              2.0759152220384514
+            ],
+            "target_pose": {
+              "x": 0.07918861470866104,
+              "y": 2.253699123345576,
+              "yaw": -2.9845130209103035
+            },
+            "footprint_m": [
+              [
+                -0.08706216040232032,
+                2.0248745622185025
+              ],
+              [
+                -0.14963594641841269,
+                2.4199498984565575
+              ],
+              [
+                0.2454393898196424,
+                2.4825236844726497
+              ],
+              [
+                0.30801317583573473,
+                2.0874483482345947
+              ]
+            ],
+            "working_distance_m": 0.37000000000000005,
+            "feature_distance_m": 0.5077499999999998,
+            "heading_error_rad": 2.220446049250313e-16,
+            "clearance_m": 0.14987453427882524,
+            "clearances_m": {
+              "vehicle": 0.35,
+              "static": 0.14987453427882524,
+              "dynamic": null
+            },
+            "nearest_static_pixel_uv": [
+              105,
+              38
+            ],
+            "nearest_dynamic_id": null,
+            "coverage": {
+              "free_ratio": 0.0,
+              "occupied_ratio": 0.0,
+              "unknown_ratio": 1.0,
+              "outside_map_ratio": 0.0
+            },
+            "status": "unknown",
+            "reason": "footprint_in_unknown",
+            "reasons": [
+              "footprint_in_unknown"
+            ],
+            "legacy_name": "inner_left_wheel",
+            "source": "design_fixture",
+            "surface_evidence": {
+              "face": "y+",
+              "face_status": "supplied_geometry",
+              "dimension_source": "design_fixture"
+            }
+          },
+          {
+            "id": "S2",
+            "feature": "wheel",
+            "wheel_id": "W2",
+            "feature_position_m": [
+              2.391790638418725,
+              1.9236564103035856
+            ],
+            "body_surface_m": [
+              2.370241790859433,
+              2.059710479220566
+            ],
+            "normal_m": [
+              -0.15643446504023087,
+              0.9876883405951378
+            ],
+            "nozzle_position_m": [
+              2.3123610387945477,
+              2.425155165240767
+            ],
+            "target_pose": {
+              "x": 2.284202835087306,
+              "y": 2.6029390665478918,
+              "yaw": -2.9845130209103035
+            },
+            "footprint_m": [
+              [
+                2.1179520599763246,
+                2.374114505420818
+              ],
+              [
+                2.0553782739602324,
+                2.769189841658873
+              ],
+              [
+                2.4504536101982874,
+                2.8317636276749654
+              ],
+              [
+                2.5130273962143796,
+                2.4366882914369103
+              ]
+            ],
+            "working_distance_m": 0.3700000000000003,
+            "feature_distance_m": 0.5077500000000003,
+            "heading_error_rad": 2.220446049250313e-16,
+            "clearance_m": 0.11218612276882474,
+            "clearances_m": {
+              "vehicle": 0.35000000000000037,
+              "static": 0.11218612276882474,
+              "dynamic": null
+            },
+            "nearest_static_pixel_uv": [
+              158,
+              29
+            ],
+            "nearest_dynamic_id": null,
+            "coverage": {
+              "free_ratio": 0.0,
+              "occupied_ratio": 0.0,
+              "unknown_ratio": 1.0,
+              "outside_map_ratio": 0.0
+            },
+            "status": "unknown",
+            "reason": "footprint_in_unknown",
+            "reasons": [
+              "footprint_in_unknown"
+            ],
+            "legacy_name": "entrance_left_wheel",
+            "source": "design_fixture",
+            "surface_evidence": {
+              "face": "y+",
+              "face_status": "supplied_geometry",
+              "dimension_source": "design_fixture"
+            }
+          },
+          {
+            "id": "S3",
+            "feature": "wheel",
+            "wheel_id": "W3",
+            "feature_position_m": [
+              0.4082094033045266,
+              0.1763436209888528
+            ],
+            "body_surface_m": [
+              0.42975825086381836,
+              0.04028955207187268
+            ],
+            "normal_m": [
+              0.15643446504023087,
+              -0.9876883405951378
+            ],
+            "nozzle_position_m": [
+              0.48763900292870377,
+              -0.32515513394832823
+            ],
+            "target_pose": {
+              "x": 0.5157972066359453,
+              "y": -0.502939035255453,
+              "yaw": 0.15707963267948966
+            },
+            "footprint_m": [
+              [
+                0.6820479817469267,
+                -0.2741144741283793
+              ],
+              [
+                0.744621767763019,
+                -0.6691898103664344
+              ],
+              [
+                0.3495464315249639,
+                -0.7317635963825267
+              ],
+              [
+                0.2869726455088716,
+                -0.3366882601444716
+              ]
+            ],
+            "working_distance_m": 0.37,
+            "feature_distance_m": 0.5077499999999998,
+            "heading_error_rad": 0.0,
+            "clearance_m": 0.2598670371900633,
+            "clearances_m": {
+              "vehicle": 0.35,
+              "static": 0.2598670371900633,
+              "dynamic": null
+            },
+            "nearest_static_pixel_uv": [
+              117,
+              95
+            ],
+            "nearest_dynamic_id": null,
+            "coverage": {
+              "free_ratio": 1.0,
+              "occupied_ratio": 0.0,
+              "unknown_ratio": 0.0,
+              "outside_map_ratio": 0.0
+            },
+            "status": "valid",
+            "reason": "known_free",
+            "reasons": [],
+            "legacy_name": "inner_right_wheel",
+            "source": "design_fixture",
+            "surface_evidence": {
+              "face": "y-",
+              "face_status": "supplied_geometry",
+              "dimension_source": "design_fixture"
+            }
+          },
+          {
+            "id": "S4",
+            "feature": "wheel",
+            "wheel_id": "W4",
+            "feature_position_m": [
+              2.6132236236831714,
+              0.5255835641911683
+            ],
+            "body_surface_m": [
+              2.634772471242463,
+              0.389529495274188
+            ],
+            "normal_m": [
+              0.15643446504023087,
+              -0.9876883405951378
+            ],
+            "nozzle_position_m": [
+              2.6926532233073486,
+              0.02408480925398704
+            ],
+            "target_pose": {
+              "x": 2.7208114270145902,
+              "y": -0.15369909205313775,
+              "yaw": 0.15707963267948966
+            },
+            "footprint_m": [
+              [
+                2.8870622021255716,
+                0.075125469073936
+              ],
+              [
+                2.949635988141664,
+                -0.3199498671641191
+              ],
+              [
+                2.554560651903609,
+                -0.38252365318021153
+              ],
+              [
+                2.4919868658875166,
+                0.012551683057843627
+              ]
+            ],
+            "working_distance_m": 0.37000000000000005,
+            "feature_distance_m": 0.50775,
+            "heading_error_rad": 0.0,
+            "clearance_m": 0.1723957278036025,
+            "clearances_m": {
+              "vehicle": 0.3500000000000001,
+              "static": 0.1723957278036025,
+              "dynamic": null
+            },
+            "nearest_static_pixel_uv": [
+              168,
+              85
+            ],
+            "nearest_dynamic_id": null,
+            "coverage": {
+              "free_ratio": 0.9999999999999997,
+              "occupied_ratio": 0.0,
+              "unknown_ratio": 3.3306690738754696e-16,
+              "outside_map_ratio": 3.3306690738754696e-16
+            },
+            "status": "valid",
+            "reason": "known_free",
+            "reasons": [],
+            "legacy_name": "entrance_right_wheel",
+            "source": "design_fixture",
+            "surface_evidence": {
+              "face": "y-",
+              "face_status": "supplied_geometry",
+              "dimension_source": "design_fixture"
+            }
+          },
+          {
+            "id": "E1",
+            "feature": "end",
+            "wheel_id": null,
+            "feature_position_m": [
+              3.3469806622597913,
+              1.3583714548567745
+            ],
+            "body_surface_m": [
+              3.3469806622597913,
+              1.3583714548567745
+            ],
+            "normal_m": [
+              0.9876883405951378,
+              0.15643446504023087
+            ],
+            "nozzle_position_m": [
+              3.712425348279992,
+              1.4162522069216599
+            ],
+            "target_pose": {
+              "x": 3.890209249587117,
+              "y": 1.4444104106289015,
+              "yaw": 1.7278759594743862
+            },
+            "footprint_m": [
+              [
+                3.661384688460043,
+                1.610661185739883
+              ],
+              [
+                4.056460024698098,
+                1.6732349717559751
+              ],
+              [
+                4.119033810714191,
+                1.2781596355179201
+              ],
+              [
+                3.7239584744761354,
+                1.215585849501828
+              ]
+            ],
+            "working_distance_m": 0.36999999999999983,
+            "feature_distance_m": 0.3699999999999998,
+            "heading_error_rad": 0.0,
+            "clearance_m": 0.2420448112914202,
+            "clearances_m": {
+              "vehicle": 0.35000000000000003,
+              "static": 0.2420448112914202,
+              "dynamic": null
+            },
+            "nearest_static_pixel_uv": [
+              194,
+              44
+            ],
+            "nearest_dynamic_id": null,
+            "coverage": {
+              "free_ratio": 1.0,
+              "occupied_ratio": 0.0,
+              "unknown_ratio": 0.0,
+              "outside_map_ratio": 0.0
+            },
+            "status": "valid",
+            "reason": "known_free",
+            "reasons": [],
+            "legacy_name": "entrance_end",
+            "source": "design_fixture",
+            "surface_evidence": {
+              "face": "x+",
+              "face_status": "supplied_geometry",
+              "dimension_source": "design_fixture"
+            }
+          },
+          {
+            "id": "E2",
+            "feature": "end",
+            "wheel_id": null,
+            "feature_position_m": [
+              -0.5469806205365397,
+              0.741628576435664
+            ],
+            "body_surface_m": [
+              -0.5469806205365397,
+              0.741628576435664
+            ],
+            "normal_m": [
+              -0.9876883405951378,
+              -0.15643446504023087
+            ],
+            "nozzle_position_m": [
+              -0.9124253065567407,
+              0.6837478243707786
+            ],
+            "target_pose": {
+              "x": -1.0902092078638654,
+              "y": 0.6555896206635371,
+              "yaw": -1.413716694115407
+            },
+            "footprint_m": [
+              [
+                -0.8613846467367917,
+                0.4893388455525557
+              ],
+              [
+                -1.2564599829748468,
+                0.4267650595364634
+              ],
+              [
+                -1.3190337689909393,
+                0.8218403957745185
+              ],
+              [
+                -0.923958432752884,
+                0.8844141817906108
+              ]
+            ],
+            "working_distance_m": 0.37000000000000005,
+            "feature_distance_m": 0.37,
+            "heading_error_rad": 2.7755575615628914e-17,
+            "clearance_m": 0.35000000000000003,
+            "clearances_m": {
+              "vehicle": 0.35000000000000003,
+              "static": 0.6905866271642878,
+              "dynamic": null
+            },
+            "nearest_static_pixel_uv": [
+              88,
+              43
+            ],
+            "nearest_dynamic_id": null,
+            "coverage": {
+              "free_ratio": 1.0,
+              "occupied_ratio": 0.0,
+              "unknown_ratio": 0.0,
+              "outside_map_ratio": 0.0
+            },
+            "status": "valid",
+            "reason": "known_free",
+            "reasons": [],
+            "legacy_name": "inner_end",
+            "source": "design_fixture",
+            "surface_evidence": {
+              "face": "x-",
+              "face_status": "supplied_geometry",
+              "dimension_source": "design_fixture"
+            }
+          }
+        ],
+        "car_corners_m": [
+          [
+            -0.4147152803450245,
+            -0.0934619155375247
+          ],
+          [
+            3.479246002451306,
+            0.5232809628835855
+          ],
+          [
+            3.214715322068276,
+            2.193461946829963
+          ],
+          [
+            -0.6792459607280548,
+            1.576719068408853
+          ]
+        ]
+      }
+    },
+    {
+      "size_factor": 0.9,
+      "vehicle_dimensions_m": {
+        "length_m": 3.7350000000000003,
+        "width_m": 1.602,
+        "height_m": 1.287,
+        "wheelbase_m": 2.115,
+        "track_m": 1.341,
+        "tyre_radius_m": 0.28800000000000003,
+        "tyre_width_m": 0.162
+      },
+      "angle_step_deg": 3,
+      "center_step_m": 0.05000000074505806,
+      "tested_grid_pose_count": 2034060,
+      "raster_vehicle_fit_count": 5500,
+      "exact_candidate_count": 194,
+      "found_locally_valid_six": 0,
+      "found_connected_six": 0,
+      "best": {
+        "center_m": [
+          1.3500000201165676,
+          1.1000000163912773
+        ],
+        "yaw_rad": 0.15707963267948966,
+        "body_clearance_m": 0.0030292894918384394,
+        "locally_valid": 4,
+        "swept_component_count": 4,
+        "min_pivot_clearance_lower_m": -0.36769552727067595,
+        "euclidean_tour_lower_m": null,
+        "measured_room_m": {
+          "S1": 0.05000000074505806,
+          "S2": 0.07500000111758709,
+          "S3": 1.1375000169500709,
+          "S4": 1.0625000158324838,
+          "E1": 1.1500000171363354,
+          "E2": 2.625000039115548
+        },
+        "required_at_pose_m": 0.76,
+        "additional_room_at_pose_m": {
+          "S1": 0.709999999254942,
+          "S2": 0.6849999988824129,
+          "S3": 0,
+          "S4": 0,
+          "E1": 0,
+          "E2": 0
+        },
+        "required_with_pivot_m": 0.84698484809835,
+        "workpoints": [
+          {
+            "id": "S1",
+            "feature": "wheel",
+            "wheel_id": "W1",
+            "feature_position_m": [
+              0.20063029112773445,
+              1.596815601980273
+            ],
+            "body_surface_m": [
+              0.1802155934399842,
+              1.7257089304279385
+            ],
+            "normal_m": [
+              -0.15643446504023087,
+              0.9876883405951378
+            ],
+            "nozzle_position_m": [
+              0.12233484137509877,
+              2.0911536164481395
+            ],
+            "target_pose": {
+              "x": 0.0941766376678572,
+              "y": 2.268937517755264,
+              "yaw": -2.9845130209103035
+            },
+            "footprint_m": [
+              [
+                -0.07207413744312416,
+                2.0401129566281906
+              ],
+              [
+                -0.13464792345921653,
+                2.4351882928662456
+              ],
+              [
+                0.2604274127788385,
+                2.497762078882338
+              ],
+              [
+                0.32300119879493094,
+                2.102686742644283
+              ]
+            ],
+            "working_distance_m": 0.37000000000000005,
+            "feature_distance_m": 0.5005,
+            "heading_error_rad": 2.220446049250313e-16,
+            "clearance_m": 0.16511292868851335,
+            "clearances_m": {
+              "vehicle": 0.34999999999999987,
+              "static": 0.16511292868851335,
+              "dynamic": null
+            },
+            "nearest_static_pixel_uv": [
+              106,
+              38
+            ],
+            "nearest_dynamic_id": null,
+            "coverage": {
+              "free_ratio": 0.0,
+              "occupied_ratio": 0.0,
+              "unknown_ratio": 1.0,
+              "outside_map_ratio": 0.0
+            },
+            "status": "unknown",
+            "reason": "footprint_in_unknown",
+            "reasons": [
+              "footprint_in_unknown"
+            ],
+            "legacy_name": "inner_left_wheel",
+            "source": "design_fixture",
+            "surface_evidence": {
+              "face": "y+",
+              "face_status": "supplied_geometry",
+              "dimension_source": "design_fixture"
+            }
+          },
+          {
+            "id": "S2",
+            "feature": "wheel",
+            "wheel_id": "W2",
+            "feature_position_m": [
+              2.289591131486451,
+              1.9276744955403613
+            ],
+            "body_surface_m": [
+              2.2691764337987013,
+              2.056567823988027
+            ],
+            "normal_m": [
+              -0.15643446504023087,
+              0.9876883405951378
+            ],
+            "nozzle_position_m": [
+              2.211295681733816,
+              2.422012510008228
+            ],
+            "target_pose": {
+              "x": 2.183137478026574,
+              "y": 2.599796411315353,
+              "yaw": -2.9845130209103035
+            },
+            "footprint_m": [
+              [
+                2.016886702915593,
+                2.3709718501882793
+              ],
+              [
+                1.9543129168995006,
+                2.7660471864263343
+              ],
+              [
+                2.3493882531375556,
+                2.8286209724424265
+              ],
+              [
+                2.411962039153648,
+                2.4335456362043715
+              ]
+            ],
+            "working_distance_m": 0.3700000000000003,
+            "feature_distance_m": 0.5005000000000004,
+            "heading_error_rad": 6.661338147750939e-16,
+            "clearance_m": 0.13516806482585186,
+            "clearances_m": {
+              "vehicle": 0.3500000000000002,
+              "static": 0.13516806482585186,
+              "dynamic": null
+            },
+            "nearest_static_pixel_uv": [
+              153,
+              30
+            ],
+            "nearest_dynamic_id": null,
+            "coverage": {
+              "free_ratio": 0.0,
+              "occupied_ratio": 0.0,
+              "unknown_ratio": 1.0,
+              "outside_map_ratio": 0.0
+            },
+            "status": "unknown",
+            "reason": "footprint_in_unknown",
+            "reasons": [
+              "footprint_in_unknown"
+            ],
+            "legacy_name": "entrance_left_wheel",
+            "source": "design_fixture",
+            "surface_evidence": {
+              "face": "y+",
+              "face_status": "supplied_geometry",
+              "dimension_source": "design_fixture"
+            }
+          },
+          {
+            "id": "S3",
+            "feature": "wheel",
+            "wheel_id": "W3",
+            "feature_position_m": [
+              0.4104089087466841,
+              0.2723255372421933
+            ],
+            "body_surface_m": [
+              0.43082360643443407,
+              0.14343220879452767
+            ],
+            "normal_m": [
+              0.15643446504023087,
+              -0.9876883405951378
+            ],
+            "nozzle_position_m": [
+              0.4887043584993195,
+              -0.2220124772256733
+            ],
+            "target_pose": {
+              "x": 0.516862562206561,
+              "y": -0.3997963785327981,
+              "yaw": 0.15707963267948966
+            },
+            "footprint_m": [
+              [
+                0.6831133373175424,
+                -0.17097181740572434
+              ],
+              [
+                0.7456871233336347,
+                -0.5660471536437794
+              ],
+              [
+                0.3506117870955796,
+                -0.6286209396598719
+              ],
+              [
+                0.2880380010794873,
+                -0.2335456034218167
+              ]
+            ],
+            "working_distance_m": 0.37000000000000005,
+            "feature_distance_m": 0.5005000000000002,
+            "heading_error_rad": 4.440892098500626e-16,
+            "clearance_m": 0.35,
+            "clearances_m": {
+              "vehicle": 0.35,
+              "static": 0.3615731783242694,
+              "dynamic": null
+            },
+            "nearest_static_pixel_uv": [
+              117,
+              95
+            ],
+            "nearest_dynamic_id": null,
+            "coverage": {
+              "free_ratio": 1.0,
+              "occupied_ratio": 0.0,
+              "unknown_ratio": 0.0,
+              "outside_map_ratio": 0.0
+            },
+            "status": "valid",
+            "reason": "known_free",
+            "reasons": [],
+            "legacy_name": "inner_right_wheel",
+            "source": "design_fixture",
+            "surface_evidence": {
+              "face": "y-",
+              "face_status": "supplied_geometry",
+              "dimension_source": "design_fixture"
+            }
+          },
+          {
+            "id": "S4",
+            "feature": "wheel",
+            "wheel_id": "W4",
+            "feature_position_m": [
+              2.4993697491054006,
+              0.6031844308022816
+            ],
+            "body_surface_m": [
+              2.5197844467931505,
+              0.474291102354616
+            ],
+            "normal_m": [
+              0.15643446504023087,
+              -0.9876883405951378
+            ],
+            "nozzle_position_m": [
+              2.577665198858036,
+              0.10884641633441505
+            ],
+            "target_pose": {
+              "x": 2.6058234025652776,
+              "y": -0.06893748497270974,
+              "yaw": 0.15707963267948966
+            },
+            "footprint_m": [
+              [
+                2.772074177676259,
+                0.159887076154364
+              ],
+              [
+                2.834647963692351,
+                -0.23518826008369112
+              ],
+              [
+                2.439572627454296,
+                -0.2977620460997835
+              ],
+              [
+                2.376998841438204,
+                0.09731329013827164
+              ]
+            ],
+            "working_distance_m": 0.37000000000000005,
+            "feature_distance_m": 0.5005000000000001,
+            "heading_error_rad": 4.440892098500626e-16,
+            "clearance_m": 0.2847344167560133,
+            "clearances_m": {
+              "vehicle": 0.35,
+              "static": 0.2847344167560133,
+              "dynamic": null
+            },
+            "nearest_static_pixel_uv": [
+              164,
+              86
+            ],
+            "nearest_dynamic_id": null,
+            "coverage": {
+              "free_ratio": 0.999999999999999,
+              "occupied_ratio": 0.0,
+              "unknown_ratio": 9.992007221626409e-16,
+              "outside_map_ratio": 9.992007221626409e-16
+            },
+            "status": "valid",
+            "reason": "known_free",
+            "reasons": [],
+            "legacy_name": "entrance_right_wheel",
+            "source": "design_fixture",
+            "surface_evidence": {
+              "face": "y-",
+              "face_status": "supplied_geometry",
+              "dimension_source": "design_fixture"
+            }
+          },
+          {
+            "id": "E1",
+            "feature": "end",
+            "wheel_id": null,
+            "feature_position_m": [
+              3.194507996177988,
+              1.3921413798539084
+            ],
+            "body_surface_m": [
+              3.194507996177988,
+              1.3921413798539084
+            ],
+            "normal_m": [
+              0.9876883405951378,
+              0.15643446504023087
+            ],
+            "nozzle_position_m": [
+              3.5599526821981886,
+              1.4500221319187938
+            ],
+            "target_pose": {
+              "x": 3.7377365835053133,
+              "y": 1.4781803356260355,
+              "yaw": 1.7278759594743862
+            },
+            "footprint_m": [
+              [
+                3.5089120223782397,
+                1.6444311107370169
+              ],
+              [
+                3.9039873586162948,
+                1.707004896753109
+              ],
+              [
+                3.966561144632387,
+                1.311929560515054
+              ],
+              [
+                3.571485808394332,
+                1.2493557744989618
+              ]
+            ],
+            "working_distance_m": 0.36999999999999983,
+            "feature_distance_m": 0.3699999999999998,
+            "heading_error_rad": 0.0,
+            "clearance_m": 0.34999999999999976,
+            "clearances_m": {
+              "vehicle": 0.34999999999999976,
+              "static": 0.387357505688498,
+              "dynamic": null
+            },
+            "nearest_static_pixel_uv": [
+              194,
+              44
+            ],
+            "nearest_dynamic_id": null,
+            "coverage": {
+              "free_ratio": 0.9999999999999994,
+              "occupied_ratio": 0.0,
+              "unknown_ratio": 5.551115123125783e-16,
+              "outside_map_ratio": 5.551115123125783e-16
+            },
+            "status": "valid",
+            "reason": "known_free",
+            "reasons": [],
+            "legacy_name": "entrance_end",
+            "source": "design_fixture",
+            "surface_evidence": {
+              "face": "x+",
+              "face_status": "supplied_geometry",
+              "dimension_source": "design_fixture"
+            }
+          },
+          {
+            "id": "E2",
+            "feature": "end",
+            "wheel_id": null,
+            "feature_position_m": [
+              -0.4945079559448524,
+              0.8078586529286461
+            ],
+            "body_surface_m": [
+              -0.4945079559448524,
+              0.8078586529286461
+            ],
+            "normal_m": [
+              -0.9876883405951378,
+              -0.15643446504023087
+            ],
+            "nozzle_position_m": [
+              -0.8599526419650534,
+              0.7499779008637607
+            ],
+            "target_pose": {
+              "x": -1.0377365432721781,
+              "y": 0.7218196971565192,
+              "yaw": -1.413716694115407
+            },
+            "footprint_m": [
+              [
+                -0.8089119821451044,
+                0.5555689220455378
+              ],
+              [
+                -1.2039873183831595,
+                0.49299513602944545
+              ],
+              [
+                -1.266561104399252,
+                0.8880704722675006
+              ],
+              [
+                -0.8714857681611967,
+                0.9506442582835929
+              ]
+            ],
+            "working_distance_m": 0.37000000000000005,
+            "feature_distance_m": 0.37,
+            "heading_error_rad": 2.7755575615628914e-17,
+            "clearance_m": 0.3499999999999999,
+            "clearances_m": {
+              "vehicle": 0.3499999999999999,
+              "static": 0.6266449521102025,
+              "dynamic": null
+            },
+            "nearest_static_pixel_uv": [
+              88,
+              43
+            ],
+            "nearest_dynamic_id": null,
+            "coverage": {
+              "free_ratio": 1.0,
+              "occupied_ratio": 0.0,
+              "unknown_ratio": 0.0,
+              "outside_map_ratio": 0.0
+            },
+            "status": "valid",
+            "reason": "known_free",
+            "reasons": [],
+            "legacy_name": "inner_end",
+            "source": "design_fixture",
+            "surface_evidence": {
+              "face": "x-",
+              "face_status": "supplied_geometry",
+              "dimension_source": "design_fixture"
+            }
+          }
+        ],
+        "car_corners_m": [
+          [
+            -0.3692039494476276,
+            0.016720292111940704
+          ],
+          [
+            3.3198120026752127,
+            0.6010030190372031
+          ],
+          [
+            3.069203989680763,
+            2.183279740670614
+          ],
+          [
+            -0.6198119624420773,
+            1.5989970137453515
+          ]
+        ]
+      }
+    }
+  ],
+  "original_bay": {
+    "center": [
+      1.4074428931927836,
+      0.5854611626544426
+    ],
+    "yaw": 0.1789338540176968,
+    "length_m": 6.000000000000001,
+    "width_m": 2.664996399755396,
+    "polygon": [
+      [
+        -1.3075003589349967,
+        -1.2597040306014717
+      ],
+      [
+        4.59670367263089,
+        -0.19182072534703953
+      ],
+      [
+        4.122386145320565,
+        2.4306263559103574
+      ],
+      [
+        -1.7818178862453222,
+        1.362743050655925
+      ]
+    ]
+  },
+  "archive_V07_replay": [
+    {
+      "station": "all",
+      "view_count": 3,
+      "vehicle": {
+        "length_m": 4.149411864170156,
+        "width_m": 1.780128267598479,
+        "yaw_rad": 0.17865369925028007,
+        "fit_quality": {
+          "observed_faces": 4,
+          "total_faces": 4,
+          "visible_perimeter_ratio": 0.6259296646438637,
+          "uses_size_prior": false,
+          "p95_normal_error_m": 0.010422399365910884,
+          "ray_supported_dimensions": 2,
+          "uncertainty": "scan_sampling_and_map_registration"
+        },
+        "dimension_sources": {
+          "length_m": "opposing_scan_faces",
+          "width_m": "opposing_scan_faces"
+        }
+      },
+      "metrics": {
+        "center_error_m": 0.0020427971350768116,
+        "undirected_yaw_error_deg": 0.016051685783633207,
+        "length_error_m": -0.0005881358298447381,
+        "width_error_m": 0.00012826759847905933,
+        "contour_iou": 0.99756740228666
+      },
+      "summary": {
+        "generated_count": 6,
+        "valid_count": 1,
+        "blocked_count": 4,
+        "unknown_count": 1
+      }
+    },
+    {
+      "station": "northwest",
+      "view_count": 1,
+      "vehicle": {
+        "length_m": 4.6,
+        "width_m": 1.7627357068982303,
+        "yaw_rad": 0.18195974774929202,
+        "fit_quality": {
+          "observed_faces": 2,
+          "total_faces": 4,
+          "visible_perimeter_ratio": 0.32790963671280277,
+          "uses_size_prior": true,
+          "p95_normal_error_m": 0.015939635105766882,
+          "ray_supported_dimensions": 1,
+          "uncertainty": "unseen_extent_prior_dependent"
+        },
+        "dimension_sources": {
+          "length_m": "size_prior_from_visible_face",
+          "width_m": "scan_and_ray_bracket"
+        }
+      },
+      "metrics": {
+        "center_error_m": 0.2267283638525144,
+        "undirected_yaw_error_deg": 0.17337094007531217,
+        "length_error_m": 0.4499999999999993,
+        "width_error_m": -0.01726429310176969,
+        "contour_iou": 0.8909754798643631
+      },
+      "summary": {
+        "generated_count": 6,
+        "valid_count": 0,
+        "blocked_count": 5,
+        "unknown_count": 1
+      }
+    },
+    {
+      "station": "southwest",
+      "view_count": 1,
+      "vehicle": {
+        "length_m": 4.6,
+        "width_m": 1.77781888459775,
+        "yaw_rad": 0.17270095568948118,
+        "fit_quality": {
+          "observed_faces": 2,
+          "total_faces": 4,
+          "visible_perimeter_ratio": 0.251493780812116,
+          "uses_size_prior": true,
+          "p95_normal_error_m": 0.011798953953687009,
+          "ray_supported_dimensions": 1,
+          "uncertainty": "unseen_extent_prior_dependent"
+        },
+        "dimension_sources": {
+          "length_m": "size_prior_from_visible_face",
+          "width_m": "scan_and_ray_bracket"
+        }
+      },
+      "metrics": {
+        "center_error_m": 0.22730169318903928,
+        "undirected_yaw_error_deg": 0.35711876834108697,
+        "length_error_m": 0.4499999999999993,
+        "width_error_m": -0.002181115402249967,
+        "contour_iou": 0.8911412356496317
+      },
+      "summary": {
+        "generated_count": 6,
+        "valid_count": 0,
+        "blocked_count": 5,
+        "unknown_count": 1
+      }
+    },
+    {
+      "station": "east",
+      "view_count": 1,
+      "vehicle": {
+        "length_m": 4.6,
+        "width_m": 1.762358759611192,
+        "yaw_rad": 0.17900141640495515,
+        "fit_quality": {
+          "observed_faces": 1,
+          "total_faces": 4,
+          "visible_perimeter_ratio": 0.13423074082389058,
+          "uses_size_prior": true,
+          "p95_normal_error_m": 0.005194887449786466,
+          "ray_supported_dimensions": 1,
+          "uncertainty": "unseen_extent_prior_dependent"
+        },
+        "dimension_sources": {
+          "length_m": "size_prior_from_visible_face",
+          "width_m": "scan_and_ray_bracket"
+        }
+      },
+      "metrics": {
+        "center_error_m": 0.22516582292565243,
+        "undirected_yaw_error_deg": 0.0038710396435462716,
+        "length_error_m": 0.4499999999999993,
+        "width_error_m": -0.01764124038880799,
+        "contour_iou": 0.8926238582896655
+      },
+      "summary": {
+        "generated_count": 6,
+        "valid_count": 1,
+        "blocked_count": 4,
+        "unknown_count": 1
+      }
+    }
+  ]
+}

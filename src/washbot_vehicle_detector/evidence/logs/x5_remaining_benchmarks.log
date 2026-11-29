@@ -1,0 +1,184 @@
+[BPU_PLAT]BPU Platform Version(1.3.6)! soc info(x5)
+[HBRT] set log level as 0. version = 3.15.55.0
+[DNN] Runtime version = 1.24.5_(3.15.55 HBRT)
+[A][DNN][packed_model.cpp:247][Model](2026-10-31,14:57:02.272.429) [HorizonRT] The model builder version = 1.24.3
+{"iteration": 1000, "rss_before_gc_kib": 99744, "rss_after_gc_kib": 99744, "python_collected": 0}
+{"iteration": 2000, "rss_before_gc_kib": 99744, "rss_after_gc_kib": 99744, "python_collected": 0}
+{"iteration": 3000, "rss_before_gc_kib": 99744, "rss_after_gc_kib": 99744, "python_collected": 0}
+{"iteration": 4000, "rss_before_gc_kib": 99744, "rss_after_gc_kib": 99744, "python_collected": 0}
+{"iteration": 5000, "rss_before_gc_kib": 99744, "rss_after_gc_kib": 99744, "python_collected": 0}
+[BPU_PLAT]BPU Platform Version(1.3.6)! soc info(x5)
+[HBRT] set log level as 0. version = 3.15.55.0
+[DNN] Runtime version = 1.24.5_(3.15.55 HBRT)
+[A][DNN][packed_model.cpp:247][Model](2026-10-31,15:00:00.484.178) [HorizonRT] The model builder version = 1.23.8
+{
+  "platform": {
+    "system": "Linux",
+    "node": "washbot",
+    "release": "6.1.83",
+    "version": "#4 SMP PREEMPT Fri Dec 19 10:54:38 CST 2025",
+    "machine": "aarch64",
+    "processor": "aarch64"
+  },
+  "runtime": "X5 BPU, original 80-class COCO baseline, vehicle class filter",
+  "threshold": 0.4,
+  "load_ms": 266.4409059943864,
+  "metrics": {
+    "images": 100,
+    "positive_images": 50,
+    "negative_images": 50,
+    "image_tp": 32,
+    "image_fp": 0,
+    "image_tn": 50,
+    "image_fn": 18,
+    "image_precision": 1.0,
+    "image_recall": 0.64,
+    "negative_false_positive_rate": 0.0,
+    "box_tp_iou50": 58,
+    "box_fp_iou50": 11,
+    "box_fn_iou50": 149,
+    "box_precision_iou50": 0.8405797101449275,
+    "box_recall_iou50": 0.28019323671497587,
+    "box_f1_iou50": 0.42028985507246375,
+    "metric_note": "Fixed confidence threshold; IoU=.50; not COCO mAP; public subset only"
+  },
+  "repeat_count": 1000,
+  "repeat_wall_seconds": 35.60428167300415,
+  "process_cpu_seconds": 32.278090276,
+  "cpu_percent_one_core": 90.65788933041125,
+  "cpu_percent_entire_8_core_board": 11.332236166301406,
+  "timing_ms": {
+    "preprocess": {
+      "mean": 14.916032524153707,
+      "p50": 14.909063997038174,
+      "p95": 14.992123803676805,
+      "min": 14.83214799372945,
+      "max": 15.152189007494599
+    },
+    "bpu_runtime_call": {
+      "mean": 12.108043273896328,
+      "p50": 12.040900997817516,
+      "p95": 12.368363156565465,
+      "min": 11.889276007423177,
+      "max": 12.575733009725809
+    },
+    "postprocess": {
+      "mean": 8.516906724922592,
+      "p50": 8.519363997038454,
+      "p95": 8.562576158874435,
+      "min": 8.389447000809014,
+      "max": 8.915279991924763
+    },
+    "end_to_end": {
+      "mean": 35.54098252297263,
+      "p50": 35.49874549935339,
+      "p95": 35.82671345939161,
+      "min": 35.231454006861895,
+      "max": 36.25441099575255
+    }
+  },
+  "rss_kib": {
+    "before_loading": 55860,
+    "after_loading": 83728,
+    "after_warmup": 102916,
+    "after_repeat": 103836,
+    "repeat_growth": 920,
+    "peak": 104092
+  },
+  "bpu_ratio_summary": {
+    "mean": 10.1437125748503,
+    "p50": 10.0,
+    "p95": 11.0,
+    "min": 10.0,
+    "max": 12.0
+  },
+  "measurement_note": "CPU occupancy during back-to-back stress calls; default ROS operation is on-demand. RSS includes Python/OpenCV/runtime, not only weights. bpu_runtime_call includes binding/DDR transfers, distinct from pure hardware task time."
+}
+[W][DNN]bpu_model_info.cpp:491][Version](2026-10-31,15:00:00.558.92) Model: yolov5n_tag_v7.0_detect_640x640_bayese_nv12. Inconsistency between the hbrt library version 3.15.55.0 and the model build version 3.15.54.0 detected, in order to ensure correct model results, it is recommended to use compilation tools and the BPU SDK from the same OpenExplorer package.
+[BPU_PLAT]BPU Platform Version(1.3.6)! soc info(x5)
+[HBRT] set log level as 0. version = 3.15.55.0
+[DNN] Runtime version = 1.24.5_(3.15.55 HBRT)
+[A][DNN][packed_model.cpp:247][Model](2026-10-31,15:00:44.222.44) [HorizonRT] The model builder version = 1.24.3
+{
+  "platform": {
+    "system": "Linux",
+    "node": "washbot",
+    "release": "6.1.83",
+    "version": "#4 SMP PREEMPT Fri Dec 19 10:54:38 CST 2025",
+    "machine": "aarch64",
+    "processor": "aarch64"
+  },
+  "runtime": "hobot_dnn.pyeasy_dnn / X5 BPU",
+  "threshold": 0.4,
+  "load_ms": 291.6410379984882,
+  "metrics": {
+    "images": 100,
+    "positive_images": 50,
+    "negative_images": 50,
+    "image_tp": 32,
+    "image_fp": 1,
+    "image_tn": 49,
+    "image_fn": 18,
+    "image_precision": 0.9696969696969697,
+    "image_recall": 0.64,
+    "negative_false_positive_rate": 0.02,
+    "box_tp_iou50": 57,
+    "box_fp_iou50": 19,
+    "box_fn_iou50": 150,
+    "box_precision_iou50": 0.75,
+    "box_recall_iou50": 0.2753623188405797,
+    "box_f1_iou50": 0.40282685512367494,
+    "metric_note": "Fixed confidence threshold; IoU=.50; not COCO mAP; public subset only"
+  },
+  "repeat_count": 1000,
+  "repeat_wall_seconds": 21.88706477099913,
+  "process_cpu_seconds": 19.638511215999998,
+  "cpu_percent_one_core": 89.72656416689313,
+  "cpu_percent_entire_8_core_board": 11.21582052086164,
+  "timing_ms": {
+    "preprocess": {
+      "mean": 14.902751510089729,
+      "p50": 14.895376509230118,
+      "p95": 14.978641057678033,
+      "min": 14.8244390002219,
+      "max": 15.24185499874875
+    },
+    "bpu_runtime_call": {
+      "mean": 4.085395899834111,
+      "p50": 4.082349005329888,
+      "p95": 4.126542897574836,
+      "min": 4.0349119954044,
+      "max": 4.190660998574458
+    },
+    "postprocess": {
+      "mean": 2.823922149167629,
+      "p50": 2.790266997180879,
+      "p95": 3.1545935969916172,
+      "min": 2.7573719999054447,
+      "max": 3.2259540021186695
+    },
+    "end_to_end": {
+      "mean": 21.81206955909147,
+      "p50": 21.786575496662408,
+      "p95": 22.133112357551,
+      "min": 21.672970993677154,
+      "max": 22.27788799791597
+    }
+  },
+  "rss_kib": {
+    "before_loading": 55860,
+    "after_loading": 88052,
+    "after_warmup": 93572,
+    "after_repeat": 94348,
+    "repeat_growth": 776,
+    "peak": 94348
+  },
+  "bpu_ratio_summary": {
+    "mean": 10.455813953488372,
+    "p50": 10.0,
+    "p95": 11.0,
+    "min": 10.0,
+    "max": 11.0
+  },
+  "measurement_note": "CPU occupancy during back-to-back stress calls; default ROS operation is on-demand. RSS includes Python/OpenCV/runtime, not only weights. bpu_runtime_call includes binding/DDR transfers, distinct from pure hardware task time."
+}

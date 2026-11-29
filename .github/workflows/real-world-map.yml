@@ -1,0 +1,42 @@
+name: Real-world map on ROS 2 Humble
+on:
+  push:
+    branches: ['archive/real-world-map-20261124', 'refactor/debug-control-plane-v2-delivery']
+    tags: ['washbot-offline-sim-*']
+    paths: ['maps/**', '.github/workflows/real-world-map.yml']
+  pull_request:
+    paths: ['maps/**', '.github/workflows/real-world-map.yml']
+permissions:
+  contents: read
+jobs:
+  map-server:
+    runs-on: ubuntu-22.04
+    timeout-minutes: 15
+    container: ros:humble-ros-base-jammy
+    env:
+      GIT_LFS_SKIP_SMUDGE: '1'
+      ROS_LOCALHOST_ONLY: '1'
+      ROS_DOMAIN_ID: '73'
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.pull_request.head.sha || github.sha }}
+          persist-credentials: false
+      - name: Check retrieval, asset hashes and field source entry points
+        shell: bash
+        run: |
+          set -euo pipefail
+          test -s src/washbot_debug_control/scripts/debug-v2
+          test -s src/washbot_description/urdf/washbot_navigation.urdf.xacro
+          test -s src/washbot_mapping/config/rtabmap_mapping.yaml
+          cd maps/real_world/20261124_site_v1
+          sha256sum --strict -c SHA256SUMS
+          gzip -t pointcloud/*.gz calibration/*.gz
+      - name: Load the occupancy grid and check every cell through DDS
+        shell: bash
+        run: |
+          set -eo pipefail
+          apt-get -qq update
+          apt-get -qq install -y --no-install-recommends ros-humble-nav2-map-server
+          source /opt/ros/humble/setup.bash
+          python3 maps/verify_nav2.py maps/real_world/20261124_site_v1

@@ -1,0 +1,2038 @@
+{
+  "base_commit": "03525797576be397787f8c85027b452d8bf3058c",
+  "implementation_commit": "0399e2b5048ca86ab8c7f01e877b74adab59e13c",
+  "native_definition": "Entry with at least one real native execution branch; NOT complete branch/hardware equivalence",
+  "bash_dependency_metric": "Number of entry configuration views actually reading debug.sh; source dependency, not shell execution",
+  "LEGACY_BASH_DEPENDENCIES_BEFORE": 98,
+  "LEGACY_BASH_DEPENDENCIES_AFTER": 82,
+  "legacy_execution_fallbacks_before": 0,
+  "legacy_execution_fallbacks_after": 0,
+  "counts_before": {
+    "NATIVE_BOUNDED": 14,
+    "LEGACY_ONLY": 8,
+    "STATIC_ONLY": 73,
+    "LOCKED": 3
+  },
+  "counts_after": {
+    "NATIVE_BOUNDED": 22,
+    "LEGACY_ONLY": 8,
+    "STATIC_ONLY": 65,
+    "LOCKED": 3
+  },
+  "rows": [
+    {
+      "mode": "1",
+      "label": "环境与组件检查",
+      "runner": "utility",
+      "before": "NATIVE_BOUNDED",
+      "after": "NATIVE_BOUNDED",
+      "config_reads_debug_sh_before": true,
+      "config_reads_debug_sh_after": false,
+      "hardware_acceptance": "NOT_GRANTED",
+      "partial_branch_blockers": null
+    },
+    {
+      "mode": "2",
+      "label": "无车RTAB-Map建图",
+      "runner": "legacy_terminal",
+      "before": "LEGACY_ONLY",
+      "after": "LEGACY_ONLY",
+      "config_reads_debug_sh_before": true,
+      "config_reads_debug_sh_after": true,
+      "hardware_acceptance": "NOT_GRANTED",
+      "partial_branch_blockers": null,
+      "code_gap": "Native execution binding for legacy_terminal; source/readiness/cleanup branches not yet executable",
+      "declared_runtime_blocker": "Detached terminal / original acquisition semantics not migrated"
+    },
+    {
+      "mode": "3",
+      "label": "保存旧2D地图",
+      "runner": "legacy_terminal",
+      "before": "LEGACY_ONLY",
+      "after": "LEGACY_ONLY",
+      "config_reads_debug_sh_before": true,
+      "config_reads_debug_sh_after": true,
+      "hardware_acceptance": "NOT_GRANTED",
+      "partial_branch_blockers": null,
+      "code_gap": "Native execution binding for legacy_terminal; source/readiness/cleanup branches not yet executable",
+      "declared_runtime_blocker": "Detached terminal / original acquisition semantics not migrated"
+    },
+    {
+      "mode": "4",
+      "label": "仿真Nav2",
+      "runner": "legacy_terminal",
+      "before": "LEGACY_ONLY",
+      "after": "LEGACY_ONLY",
+      "config_reads_debug_sh_before": true,
+      "config_reads_debug_sh_after": true,
+      "hardware_acceptance": "NOT_GRANTED",
+      "partial_branch_blockers": null,
+      "code_gap": "Native execution binding for legacy_terminal; source/readiness/cleanup branches not yet executable",
+      "declared_runtime_blocker": "Detached terminal / original acquisition semantics not migrated"
+    },
+    {
+      "mode": "5",
+      "label": "/cmd_vel键盘控制（请确认控制目标）",
+      "runner": "legacy_terminal",
+      "before": "LEGACY_ONLY",
+      "after": "LEGACY_ONLY",
+      "config_reads_debug_sh_before": true,
+      "config_reads_debug_sh_after": true,
+      "hardware_acceptance": "NOT_GRANTED",
+      "partial_branch_blockers": null,
+      "code_gap": "Native execution binding for legacy_terminal; source/readiness/cleanup branches not yet executable",
+      "declared_runtime_blocker": "Detached terminal / original acquisition semantics not migrated"
+    },
+    {
+      "mode": "6",
+      "label": "RViz入口",
+      "runner": "legacy_terminal",
+      "before": "LEGACY_ONLY",
+      "after": "LEGACY_ONLY",
+      "config_reads_debug_sh_before": true,
+      "config_reads_debug_sh_after": true,
+      "hardware_acceptance": "NOT_GRANTED",
+      "partial_branch_blockers": null,
+      "code_gap": "Native execution binding for legacy_terminal; source/readiness/cleanup branches not yet executable",
+      "declared_runtime_blocker": "Detached terminal / original acquisition semantics not migrated"
+    },
+    {
+      "mode": "7",
+      "label": "系统状态和导航健康检查",
+      "runner": "utility",
+      "before": "STATIC_ONLY",
+      "after": "STATIC_ONLY",
+      "config_reads_debug_sh_before": true,
+      "config_reads_debug_sh_after": true,
+      "hardware_acceptance": "NOT_GRANTED",
+      "partial_branch_blockers": null,
+      "code_gap": "Native execution binding for utility; source/readiness/cleanup branches not yet executable",
+      "declared_runtime_blocker": "RUNTIME_BLOCKED: actual ROS graph, TF GIDs, stream rates and lifecycle state observation"
+    },
+    {
+      "mode": "8",
+      "label": "安全清理debug.sh记录的进程",
+      "runner": "utility",
+      "before": "STATIC_ONLY",
+      "after": "STATIC_ONLY",
+      "config_reads_debug_sh_before": true,
+      "config_reads_debug_sh_after": true,
+      "hardware_acceptance": "NOT_GRANTED",
+      "partial_branch_blockers": null,
+      "code_gap": "Native execution binding for utility; source/readiness/cleanup branches not yet executable",
+      "declared_runtime_blocker": "RUNTIME_BLOCKED: Linux process identity and long-lived legacy ownership required"
+    },
+    {
+      "mode": "9",
+      "label": "快速驾驶（请确认控制目标）",
+      "runner": "legacy_terminal",
+      "before": "LEGACY_ONLY",
+      "after": "LEGACY_ONLY",
+      "config_reads_debug_sh_before": true,
+      "config_reads_debug_sh_after": true,
+      "hardware_acceptance": "NOT_GRANTED",
+      "partial_branch_blockers": null,
+      "code_gap": "Native execution binding for legacy_terminal; source/readiness/cleanup branches not yet executable",
+      "declared_runtime_blocker": "Detached terminal / original acquisition semantics not migrated"
+    },
+    {
+      "mode": "10",
+      "label": "RTAB-Map数据库查看",
+      "runner": "legacy_terminal",
+      "before": "LEGACY_ONLY",
+      "after": "LEGACY_ONLY",
+      "config_reads_debug_sh_before": true,
+      "config_reads_debug_sh_after": true,
+      "hardware_acceptance": "NOT_GRANTED",
+      "partial_branch_blockers": null,
+      "code_gap": "Native execution binding for legacy_terminal; source/readiness/cleanup branches not yet executable",
+      "declared_runtime_blocker": "Detached terminal / original acquisition semantics not migrated"
+    },
+    {
+      "mode": "11",
+      "label": "有车融合建图",
+      "runner": "legacy_terminal",
+      "before": "LEGACY_ONLY",
+      "after": "LEGACY_ONLY",
+      "config_reads_debug_sh_before": true,
+      "config_reads_debug_sh_after": true,
+      "hardware_acceptance": "NOT_GRANTED",
+      "partial_branch_blockers": null,
+      "code_gap": "Native execution binding for legacy_terminal; source/readiness/cleanup branches not yet executable",
+      "declared_runtime_blocker": "Detached terminal / original acquisition semantics not migrated"
+    },
+    {
+      "mode": "12",
+      "label": "Protocol 5真实下位机+四路超声+IMU无运动通信",
+      "runner": "base_session",
+      "before": "STATIC_ONLY",
+      "after": "STATIC_ONLY",
+      "config_reads_debug_sh_before": true,
+      "config_reads_debug_sh_after": true,
+      "hardware_acceptance": "NOT_GRANTED",
+      "partial_branch_blockers": null,
+      "code_gap": "Native execution binding for base_session; source/readiness/cleanup branches not yet executable",
+      "declared_runtime_blocker": "RUNTIME_BLOCKED: hardware UDP/serial telemetry, TF graph and retained base ownership"
+    },
+    {
+      "mode": "13",
+      "label": "Protocol 5真实下位机+四路超声+C1+IMU无运动联合检查",
+      "runner": "base_session",
+      "before": "STATIC_ONLY",
+      "after": "STATIC_ONLY",
+      "config_reads_debug_sh_before": true,
+      "config_reads_debug_sh_after": true,
+      "hardware_acceptance": "NOT_GRANTED",
+      "partial_branch_blockers": null,
+      "code_gap": "Native execution binding for base_session; source/readiness/cleanup branches not yet executable",
+      "declared_runtime_blocker": "RUNTIME_BLOCKED: hardware UDP/serial telemetry, TF graph and retained base ownership"
+    },
+    {
+      "mode": "14",
+      "label": "工位建图子菜单（14.1/14.2/14.3/14.4）",
+      "runner": "mapping",
+      "before": "STATIC_ONLY",
+      "after": "STATIC_ONLY",
+      "config_reads_debug_sh_before": true,
+      "config_reads_debug_sh_after": true,
+      "hardware_acceptance": "NOT_GRANTED",
+      "partial_branch_blockers": null,
+      "code_gap": "Native execution binding for mapping; source/readiness/cleanup branches not yet executable",
+      "declared_runtime_blocker": "WAITING_FOR_RUNTIME_VALIDATION"
+    },
+    {
+      "mode": "14.1",
+      "label": "debug_mapping_new ",
+      "runner": "mapping",
+      "before": "STATIC_ONLY",
+      "after": "STATIC_ONLY",
+      "config_reads_debug_sh_before": true,
+      "config_reads_debug_sh_after": true,
+      "hardware_acceptance": "NOT_GRANTED",
+      "partial_branch_blockers": null,
+      "code_gap": "Native execution binding for mapping; source/readiness/cleanup branches not yet executable",
+      "declared_runtime_blocker": "RUNTIME_BLOCKED: ROS graph/sensor/TF checks, safety lease, supervised TTY and retained process handoff"
+    },
+    {
+      "mode": "14.2",
+      "label": "debug_workbay_mapping_preview ",
+      "runner": "mapping",
+      "before": "STATIC_ONLY",
+      "after": "STATIC_ONLY",
+      "config_reads_debug_sh_before": true,
+      "config_reads_debug_sh_after": true,
+      "hardware_acceptance": "NOT_GRANTED",
+      "partial_branch_blockers": null,
+      "code_gap": "Native execution binding for mapping; source/readiness/cleanup branches not yet executable",
+      "declared_runtime_blocker": "WAITING_FOR_RUNTIME_VALIDATION"
+    },
+    {
+      "mode": "14.3",
+      "label": "debug_workbay_mapping_execute_locked ",
+      "runner": "locked",
+      "before": "LOCKED",
+      "after": "LOCKED",
+      "config_reads_debug_sh_before": true,
+      "config_reads_debug_sh_after": true,
+      "hardware_acceptance": "NOT_GRANTED",
+      "partial_branch_blockers": null
+    },
+    {
+      "mode": "14.4",
+      "label": "debug_protocol43_mapping_new ",
+      "runner": "mapping",
+      "before": "STATIC_ONLY",
+      "after": "STATIC_ONLY",
+      "config_reads_debug_sh_before": true,
+      "config_reads_debug_sh_after": true,
+      "hardware_acceptance": "NOT_GRANTED",
+      "partial_branch_blockers": null,
+      "code_gap": "Native execution binding for mapping; source/readiness/cleanup branches not yet executable",
+      "declared_runtime_blocker": "RUNTIME_BLOCKED: ROS graph/sensor/TF checks, safety lease, supervised TTY and retained process handoff"
+    },
+    {
+      "mode": "15",
+      "label": "新版定位和Nav2未激活框架",
+      "runner": "navigation",
+      "before": "STATIC_ONLY",
+      "after": "STATIC_ONLY",
+      "config_reads_debug_sh_before": true,
+      "config_reads_debug_sh_after": true,
+      "hardware_acceptance": "NOT_GRANTED",
+      "partial_branch_blockers": null,
+      "code_gap": "Native execution binding for navigation; source/readiness/cleanup branches not yet executable",
+      "declared_runtime_blocker": "RUNTIME_BLOCKED: ROS lifecycle/action graph, real sensor stream and retained Nav2 ownership"
+    },
+    {
+      "mode": "16",
+      "label": "旧矩形巡航（安全锁定）",
+      "runner": "locked",
+      "before": "LOCKED",
+      "after": "LOCKED",
+      "config_reads_debug_sh_before": true,
+      "config_reads_debug_sh_after": true,
+      "hardware_acceptance": "NOT_GRANTED",
+      "partial_branch_blockers": null
+    },
+    {
+      "mode": "17",
+      "label": "旧行为树/洗车总任务（安全锁定）",
+      "runner": "locked",
+      "before": "LOCKED",
+      "after": "LOCKED",
+      "config_reads_debug_sh_before": true,
+      "config_reads_debug_sh_after": true,
+      "hardware_acceptance": "NOT_GRANTED",
+      "partial_branch_blockers": null
+    },
+    {
+      "mode": "18",
+      "label": "Protocol 4/5软件回归测试",
+      "runner": "utility",
+      "before": "STATIC_ONLY",
+      "after": "STATIC_ONLY",
+      "config_reads_debug_sh_before": true,
+      "config_reads_debug_sh_after": true,
+      "hardware_acceptance": "NOT_GRANTED",
+      "partial_branch_blockers": null,
+      "code_gap": "Native execution binding for utility; source/readiness/cleanup branches not yet executable",
+      "declared_runtime_blocker": "RUNTIME_BLOCKED: Linux PTY/process semantics and built ROS driver"
+    },
+    {
+      "mode": "19",
+      "label": "导航框架静态检查",
+      "runner": "utility",
+      "before": "STATIC_ONLY",
+      "after": "STATIC_ONLY",
+      "config_reads_debug_sh_before": true,
+      "config_reads_debug_sh_after": true,
+      "hardware_acceptance": "NOT_GRANTED",
+      "partial_branch_blockers": null,
+      "code_gap": "Native execution binding for utility; source/readiness/cleanup branches not yet executable",
+      "declared_runtime_blocker": "WAITING_FOR_RUNTIME_VALIDATION"
+    },
+    {
+      "mode": "20",
+      "label": "日志和PID查看",
+      "runner": "utility",
+      "before": "STATIC_ONLY",
+      "after": "NATIVE_BOUNDED",
+      "config_reads_debug_sh_before": true,
+      "config_reads_debug_sh_after": false,
+      "hardware_acceptance": "NOT_GRANTED",
+      "partial_branch_blockers": null
+    },
+    {
+      "mode": "21",
+      "label": "cmd_vel_arbiter独立启动（不接底盘）",
+      "runner": "base_session",
+      "before": "STATIC_ONLY",
+      "after": "STATIC_ONLY",
+      "config_reads_debug_sh_before": true,
+      "config_reads_debug_sh_after": true,
+      "hardware_acceptance": "NOT_GRANTED",
+      "partial_branch_blockers": null,
+      "code_gap": "Native execution binding for base_session; source/readiness/cleanup branches not yet executable",
+      "declared_runtime_blocker": "WAITING_FOR_RUNTIME_VALIDATION"
+    },
+    {
+      "mode": "22",
+      "label": "Protocol 4.1键盘底盘控制",
+      "runner": "manual_control",
+      "before": "STATIC_ONLY",
+      "after": "STATIC_ONLY",
+      "config_reads_debug_sh_before": true,
+      "config_reads_debug_sh_after": true,
+      "hardware_acceptance": "NOT_GRANTED",
+      "partial_branch_blockers": null,
+      "code_gap": "Native execution binding for manual_control; source/readiness/cleanup branches not yet executable",
+      "declared_runtime_blocker": "RUNTIME_BLOCKED: interactive terminal, real/fake base telemetry and owned process-group cleanup"
+    },
+    {
+      "mode": "23",
+      "label": "Protocol 4.2轮式里程计验收与标定记录（不驱动）",
+      "runner": "utility",
+      "before": "STATIC_ONLY",
+      "after": "STATIC_ONLY",
+      "config_reads_debug_sh_before": true,
+      "config_reads_debug_sh_after": true,
+      "hardware_acceptance": "NOT_GRANTED",
+      "partial_branch_blockers": null,
+      "code_gap": "Native execution binding for utility; source/readiness/cleanup branches not yet executable",
+      "declared_runtime_blocker": "WAITING_FOR_RUNTIME_VALIDATION"
+    },
+    {
+      "mode": "24",
+      "label": "Protocol 5建图固定低速键盘控制（需已有建图模式）",
+      "runner": "manual_control",
+      "before": "STATIC_ONLY",
+      "after": "STATIC_ONLY",
+      "config_reads_debug_sh_before": true,
+      "config_reads_debug_sh_after": true,
+      "hardware_acceptance": "NOT_GRANTED",
+      "partial_branch_blockers": null,
+      "code_gap": "Native execution binding for manual_control; source/readiness/cleanup branches not yet executable",
+      "declared_runtime_blocker": "RUNTIME_BLOCKED: supervised keyboard TTY, mapping readiness lease and retained stack identity"
+    },
+    {
+      "mode": "25",
+      "label": "四路超声波无运动兼容验收（Protocol 4.3 profile）",
+      "runner": "utility",
+      "before": "STATIC_ONLY",
+      "after": "STATIC_ONLY",
+      "config_reads_debug_sh_before": true,
+      "config_reads_debug_sh_after": true,
+      "hardware_acceptance": "NOT_GRANTED",
+      "partial_branch_blockers": null,
+      "code_gap": "Native execution binding for utility; source/readiness/cleanup branches not yet executable",
+      "declared_runtime_blocker": "WAITING_FOR_RUNTIME_VALIDATION"
+    },
+    {
+      "mode": "26",
+      "label": "Protocol 5四路超声受监督低速障碍停车兼容验收",
+      "runner": "manual_control",
+      "before": "STATIC_ONLY",
+      "after": "STATIC_ONLY",
+      "config_reads_debug_sh_before": true,
+      "config_reads_debug_sh_after": true,
+      "hardware_acceptance": "NOT_GRANTED",
+      "partial_branch_blockers": null,
+      "code_gap": "Native execution binding for manual_control; source/readiness/cleanup branches not yet executable",
+      "declared_runtime_blocker": "RUNTIME_BLOCKED: real safety lease/system feedback, supervised TTY and owned recorder/base cleanup"
+    },
+    {
+      "mode": "27",
+      "label": "Protocol 4.3地图与pose graph成套保存",
+      "runner": "utility",
+      "before": "STATIC_ONLY",
+      "after": "STATIC_ONLY",
+      "config_reads_debug_sh_before": true,
+      "config_reads_debug_sh_after": true,
+      "hardware_acceptance": "NOT_GRANTED",
+      "partial_branch_blockers": null,
+      "code_gap": "Native execution binding for utility; source/readiness/cleanup branches not yet executable",
+      "declared_runtime_blocker": "WAITING_FOR_RUNTIME_VALIDATION"
+    },
+    {
+      "mode": "28",
+      "label": "Protocol 4.3保存地图定位验收（Nav2不启动）",
+      "runner": "navigation",
+      "before": "STATIC_ONLY",
+      "after": "STATIC_ONLY",
+      "config_reads_debug_sh_before": true,
+      "config_reads_debug_sh_after": true,
+      "hardware_acceptance": "NOT_GRANTED",
+      "partial_branch_blockers": null,
+      "code_gap": "Native execution binding for navigation; source/readiness/cleanup branches not yet executable",
+      "declared_runtime_blocker": "WAITING_FOR_RUNTIME_VALIDATION"
+    },
+    {
+      "mode": "29",
+      "label": "阶段D软件运动链隔离检查（不接底盘）",
+      "runner": "utility",
+      "before": "STATIC_ONLY",
+      "after": "STATIC_ONLY",
+      "config_reads_debug_sh_before": true,
+      "config_reads_debug_sh_after": true,
+      "hardware_acceptance": "NOT_GRANTED",
+      "partial_branch_blockers": null,
+      "code_gap": "Native execution binding for utility; source/readiness/cleanup branches not yet executable",
+      "declared_runtime_blocker": "RUNTIME_BLOCKED: ROS graph endpoint counts, lifecycle state and process ownership"
+    },
+    {
+      "mode": "30",
+      "label": "阶段F真实上位机无运动门控回审（输出锁定）",
+      "runner": "utility",
+      "before": "STATIC_ONLY",
+      "after": "STATIC_ONLY",
+      "config_reads_debug_sh_before": true,
+      "config_reads_debug_sh_after": true,
+      "hardware_acceptance": "NOT_GRANTED",
+      "partial_branch_blockers": null,
+      "code_gap": "Native execution binding for utility; source/readiness/cleanup branches not yet executable",
+      "declared_runtime_blocker": "RUNTIME_BLOCKED: actual zero-speed telemetry, graph endpoint contracts, gate parameters and owned base/gate retention"
+    },
+    {
+      "mode": "31",
+      "label": "bringup离线建图定位验证（真机建图用14.4）",
+      "runner": "validation",
+      "before": "STATIC_ONLY",
+      "after": "STATIC_ONLY",
+      "config_reads_debug_sh_before": true,
+      "config_reads_debug_sh_after": true,
+      "hardware_acceptance": "NOT_GRANTED",
+      "partial_branch_blockers": null,
+      "code_gap": "Native execution binding for validation; source/readiness/cleanup branches not yet executable",
+      "declared_runtime_blocker": "WAITING_FOR_RUNTIME_VALIDATION"
+    },
+    {
+      "mode": "31.1",
+      "label": "debug_mapping_validation_run static \"$@\"",
+      "runner": "validation",
+      "before": "NATIVE_BOUNDED",
+      "after": "NATIVE_BOUNDED",
+      "config_reads_debug_sh_before": true,
+      "config_reads_debug_sh_after": false,
+      "hardware_acceptance": "NOT_GRANTED",
+      "partial_branch_blockers": null
+    },
+    {
+      "mode": "31.2",
+      "label": "debug_mapping_validation_run synthetic \"$@\"",
+      "runner": "validation",
+      "before": "STATIC_ONLY",
+      "after": "STATIC_ONLY",
+      "config_reads_debug_sh_before": true,
+      "config_reads_debug_sh_after": true,
+      "hardware_acceptance": "NOT_GRANTED",
+      "partial_branch_blockers": null,
+      "code_gap": "Native execution binding for validation; source/readiness/cleanup branches not yet executable",
+      "declared_runtime_blocker": "WAITING_FOR_RUNTIME_VALIDATION"
+    },
+    {
+      "mode": "31.3",
+      "label": "debug_mapping_validation_run diagnostics \"$@\"",
+      "runner": "validation",
+      "before": "STATIC_ONLY",
+      "after": "NATIVE_BOUNDED",
+      "config_reads_debug_sh_before": true,
+      "config_reads_debug_sh_after": false,
+      "hardware_acceptance": "NOT_GRANTED",
+      "partial_branch_blockers": null
+    },
+    {
+      "mode": "31.4",
+      "label": "debug_mapping_validation_run rviz \"$@\"",
+      "runner": "validation",
+      "before": "STATIC_ONLY",
+      "after": "STATIC_ONLY",
+      "config_reads_debug_sh_before": true,
+      "config_reads_debug_sh_after": true,
+      "hardware_acceptance": "NOT_GRANTED",
+      "partial_branch_blockers": null,
+      "code_gap": "Native execution binding for validation; source/readiness/cleanup branches not yet executable",
+      "declared_runtime_blocker": "WAITING_FOR_RUNTIME_VALIDATION"
+    },
+    {
+      "mode": "31.5",
+      "label": "debug_mapping_validation_run cleanup \"$@\"",
+      "runner": "validation",
+      "before": "STATIC_ONLY",
+      "after": "STATIC_ONLY",
+      "config_reads_debug_sh_before": true,
+      "config_reads_debug_sh_after": true,
+      "hardware_acceptance": "NOT_GRANTED",
+      "partial_branch_blockers": null,
+      "code_gap": "Native execution binding for validation; source/readiness/cleanup branches not yet executable",
+      "declared_runtime_blocker": "WAITING_FOR_RUNTIME_VALIDATION"
+    },
+    {
+      "mode": "31.6",
+      "label": "debug_mapping_validation_run real",
+      "runner": "validation",
+      "before": "STATIC_ONLY",
+      "after": "STATIC_ONLY",
+      "config_reads_debug_sh_before": true,
+      "config_reads_debug_sh_after": true,
+      "hardware_acceptance": "NOT_GRANTED",
+      "partial_branch_blockers": null,
+      "code_gap": "Native execution binding for validation; source/readiness/cleanup branches not yet executable",
+      "declared_runtime_blocker": "WAITING_FOR_RUNTIME_VALIDATION"
+    },
+    {
+      "mode": "32",
+      "label": "视觉几何验证（washbot_sight geometry / PIDNet；TF/规划见33/34）",
+      "runner": "validation",
+      "before": "STATIC_ONLY",
+      "after": "STATIC_ONLY",
+      "config_reads_debug_sh_before": true,
+      "config_reads_debug_sh_after": true,
+      "hardware_acceptance": "NOT_GRANTED",
+      "partial_branch_blockers": null,
+      "code_gap": "Native execution binding for validation; source/readiness/cleanup branches not yet executable",
+      "declared_runtime_blocker": "WAITING_FOR_RUNTIME_VALIDATION"
+    },
+    {
+      "mode": "32.1",
+      "label": "debug_vision_geometry_run synthetic \"$@\"",
+      "runner": "validation",
+      "before": "STATIC_ONLY",
+      "after": "STATIC_ONLY",
+      "config_reads_debug_sh_before": true,
+      "config_reads_debug_sh_after": true,
+      "hardware_acceptance": "NOT_GRANTED",
+      "partial_branch_blockers": null,
+      "code_gap": "Native execution binding for validation; source/readiness/cleanup branches not yet executable",
+      "declared_runtime_blocker": "WAITING_FOR_RUNTIME_VALIDATION"
+    },
+    {
+      "mode": "32.2",
+      "label": "debug_vision_geometry_run tf \"$@\"",
+      "runner": "validation",
+      "before": "NATIVE_BOUNDED",
+      "after": "NATIVE_BOUNDED",
+      "config_reads_debug_sh_before": true,
+      "config_reads_debug_sh_after": false,
+      "hardware_acceptance": "NOT_GRANTED",
+      "partial_branch_blockers": null
+    },
+    {
+      "mode": "32.3",
+      "label": "debug_vision_geometry_run planner \"$@\"",
+      "runner": "validation",
+      "before": "NATIVE_BOUNDED",
+      "after": "NATIVE_BOUNDED",
+      "config_reads_debug_sh_before": true,
+      "config_reads_debug_sh_after": false,
+      "hardware_acceptance": "NOT_GRANTED",
+      "partial_branch_blockers": null
+    },
+    {
+      "mode": "32.4",
+      "label": "debug_vision_geometry_run rviz \"$@\"",
+      "runner": "validation",
+      "before": "STATIC_ONLY",
+      "after": "STATIC_ONLY",
+      "config_reads_debug_sh_before": true,
+      "config_reads_debug_sh_after": true,
+      "hardware_acceptance": "NOT_GRANTED",
+      "partial_branch_blockers": null,
+      "code_gap": "Native execution binding for validation; source/readiness/cleanup branches not yet executable",
+      "declared_runtime_blocker": "WAITING_FOR_RUNTIME_VALIDATION"
+    },
+    {
+      "mode": "32.5",
+      "label": "debug_vision_geometry_run benchmark \"$@\"",
+      "runner": "validation",
+      "before": "STATIC_ONLY",
+      "after": "STATIC_ONLY",
+      "config_reads_debug_sh_before": true,
+      "config_reads_debug_sh_after": true,
+      "hardware_acceptance": "NOT_GRANTED",
+      "partial_branch_blockers": null,
+      "code_gap": "Native execution binding for validation; source/readiness/cleanup branches not yet executable",
+      "declared_runtime_blocker": "WAITING_FOR_RUNTIME_VALIDATION"
+    },
+    {
+      "mode": "32.6",
+      "label": "debug_vision_geometry_run diagnostics \"$@\"",
+      "runner": "validation",
+      "before": "STATIC_ONLY",
+      "after": "NATIVE_BOUNDED",
+      "config_reads_debug_sh_before": true,
+      "config_reads_debug_sh_after": false,
+      "hardware_acceptance": "NOT_GRANTED",
+      "partial_branch_blockers": null
+    },
+    {
+      "mode": "32.7",
+      "label": "debug_vision_geometry_run real-camera \"$@\"",
+      "runner": "validation",
+      "before": "STATIC_ONLY",
+      "after": "STATIC_ONLY",
+      "config_reads_debug_sh_before": true,
+      "config_reads_debug_sh_after": true,
+      "hardware_acceptance": "NOT_GRANTED",
+      "partial_branch_blockers": null,
+      "code_gap": "Native execution binding for validation; source/readiness/cleanup branches not yet executable",
+      "declared_runtime_blocker": "WAITING_FOR_RUNTIME_VALIDATION"
+    },
+    {
+      "mode": "32.8",
+      "label": "debug_vision_geometry_run ground-mount \"$@\"",
+      "runner": "validation",
+      "before": "STATIC_ONLY",
+      "after": "STATIC_ONLY",
+      "config_reads_debug_sh_before": true,
+      "config_reads_debug_sh_after": true,
+      "hardware_acceptance": "NOT_GRANTED",
+      "partial_branch_blockers": null,
+      "code_gap": "Native execution binding for validation; source/readiness/cleanup branches not yet executable",
+      "declared_runtime_blocker": "WAITING_FOR_RUNTIME_VALIDATION"
+    },
+    {
+      "mode": "33",
+      "label": "感知TF验证（washbot_sight perception）",
+      "runner": "validation",
+      "before": "STATIC_ONLY",
+      "after": "STATIC_ONLY",
+      "config_reads_debug_sh_before": true,
+      "config_reads_debug_sh_after": true,
+      "hardware_acceptance": "NOT_GRANTED",
+      "partial_branch_blockers": null,
+      "code_gap": "Native execution binding for validation; source/readiness/cleanup branches not yet executable",
+      "declared_runtime_blocker": "WAITING_FOR_RUNTIME_VALIDATION"
+    },
+    {
+      "mode": "33.1",
+      "label": "debug_perception_integration_run static \"$@\"",
+      "runner": "validation",
+      "before": "STATIC_ONLY",
+      "after": "STATIC_ONLY",
+      "config_reads_debug_sh_before": true,
+      "config_reads_debug_sh_after": true,
+      "hardware_acceptance": "NOT_GRANTED",
+      "partial_branch_blockers": null,
+      "code_gap": "Native execution binding for validation; source/readiness/cleanup branches not yet executable",
+      "declared_runtime_blocker": "WAITING_FOR_RUNTIME_VALIDATION"
+    },
+    {
+      "mode": "33.2",
+      "label": "debug_perception_integration_run dynamic \"$@\"",
+      "runner": "validation",
+      "before": "STATIC_ONLY",
+      "after": "STATIC_ONLY",
+      "config_reads_debug_sh_before": true,
+      "config_reads_debug_sh_after": true,
+      "hardware_acceptance": "NOT_GRANTED",
+      "partial_branch_blockers": null,
+      "code_gap": "Native execution binding for validation; source/readiness/cleanup branches not yet executable",
+      "declared_runtime_blocker": "WAITING_FOR_RUNTIME_VALIDATION"
+    },
+    {
+      "mode": "33.3",
+      "label": "debug_perception_integration_run mapping \"$@\"",
+      "runner": "validation",
+      "before": "STATIC_ONLY",
+      "after": "STATIC_ONLY",
+      "config_reads_debug_sh_before": true,
+      "config_reads_debug_sh_after": true,
+      "hardware_acceptance": "NOT_GRANTED",
+      "partial_branch_blockers": null,
+      "code_gap": "Native execution binding for validation; source/readiness/cleanup branches not yet executable",
+      "declared_runtime_blocker": "WAITING_FOR_RUNTIME_VALIDATION"
+    },
+    {
+      "mode": "33.4",
+      "label": "debug_perception_integration_run planner \"$@\"",
+      "runner": "validation",
+      "before": "STATIC_ONLY",
+      "after": "STATIC_ONLY",
+      "config_reads_debug_sh_before": true,
+      "config_reads_debug_sh_after": true,
+      "hardware_acceptance": "NOT_GRANTED",
+      "partial_branch_blockers": null,
+      "code_gap": "Native execution binding for validation; source/readiness/cleanup branches not yet executable",
+      "declared_runtime_blocker": "WAITING_FOR_RUNTIME_VALIDATION"
+    },
+    {
+      "mode": "33.5",
+      "label": "debug_perception_integration_run rviz \"$@\"",
+      "runner": "validation",
+      "before": "STATIC_ONLY",
+      "after": "STATIC_ONLY",
+      "config_reads_debug_sh_before": true,
+      "config_reads_debug_sh_after": true,
+      "hardware_acceptance": "NOT_GRANTED",
+      "partial_branch_blockers": null,
+      "code_gap": "Native execution binding for validation; source/readiness/cleanup branches not yet executable",
+      "declared_runtime_blocker": "WAITING_FOR_RUNTIME_VALIDATION"
+    },
+    {
+      "mode": "33.6",
+      "label": "debug_perception_integration_run diagnostics \"$@\"",
+      "runner": "validation",
+      "before": "STATIC_ONLY",
+      "after": "NATIVE_BOUNDED",
+      "config_reads_debug_sh_before": true,
+      "config_reads_debug_sh_after": false,
+      "hardware_acceptance": "NOT_GRANTED",
+      "partial_branch_blockers": null
+    },
+    {
+      "mode": "33.7",
+      "label": "debug_perception_integration_run rosbag \"$@\"",
+      "runner": "validation",
+      "before": "STATIC_ONLY",
+      "after": "STATIC_ONLY",
+      "config_reads_debug_sh_before": true,
+      "config_reads_debug_sh_after": true,
+      "hardware_acceptance": "NOT_GRANTED",
+      "partial_branch_blockers": null,
+      "code_gap": "Native execution binding for validation; source/readiness/cleanup branches not yet executable",
+      "declared_runtime_blocker": "WAITING_FOR_RUNTIME_VALIDATION"
+    },
+    {
+      "mode": "33.8",
+      "label": "debug_perception_integration_run real",
+      "runner": "validation",
+      "before": "STATIC_ONLY",
+      "after": "STATIC_ONLY",
+      "config_reads_debug_sh_before": true,
+      "config_reads_debug_sh_after": true,
+      "hardware_acceptance": "NOT_GRANTED",
+      "partial_branch_blockers": null,
+      "code_gap": "Native execution binding for validation; source/readiness/cleanup branches not yet executable",
+      "declared_runtime_blocker": "WAITING_FOR_RUNTIME_VALIDATION"
+    },
+    {
+      "mode": "34",
+      "label": "路径规划验证（washbot_decision planner，execution锁定）",
+      "runner": "validation",
+      "before": "STATIC_ONLY",
+      "after": "STATIC_ONLY",
+      "config_reads_debug_sh_before": true,
+      "config_reads_debug_sh_after": true,
+      "hardware_acceptance": "NOT_GRANTED",
+      "partial_branch_blockers": null,
+      "code_gap": "Native execution binding for validation; source/readiness/cleanup branches not yet executable",
+      "declared_runtime_blocker": "WAITING_FOR_RUNTIME_VALIDATION"
+    },
+    {
+      "mode": "34.1",
+      "label": "debug_path_planner_run rectangle \"$@\"",
+      "runner": "validation",
+      "before": "STATIC_ONLY",
+      "after": "STATIC_ONLY",
+      "config_reads_debug_sh_before": true,
+      "config_reads_debug_sh_after": true,
+      "hardware_acceptance": "NOT_GRANTED",
+      "partial_branch_blockers": null,
+      "code_gap": "Native execution binding for validation; source/readiness/cleanup branches not yet executable",
+      "declared_runtime_blocker": "WAITING_FOR_RUNTIME_VALIDATION"
+    },
+    {
+      "mode": "34.2",
+      "label": "debug_path_planner_run trapezoid \"$@\"",
+      "runner": "validation",
+      "before": "STATIC_ONLY",
+      "after": "STATIC_ONLY",
+      "config_reads_debug_sh_before": true,
+      "config_reads_debug_sh_after": true,
+      "hardware_acceptance": "NOT_GRANTED",
+      "partial_branch_blockers": null,
+      "code_gap": "Native execution binding for validation; source/readiness/cleanup branches not yet executable",
+      "declared_runtime_blocker": "WAITING_FOR_RUNTIME_VALIDATION"
+    },
+    {
+      "mode": "35",
+      "label": "Protocol 4.4阶段0完整签署验收（只读、零运动）",
+      "runner": "acceptance",
+      "before": "NATIVE_BOUNDED",
+      "after": "NATIVE_BOUNDED",
+      "config_reads_debug_sh_before": true,
+      "config_reads_debug_sh_after": true,
+      "hardware_acceptance": "NOT_GRANTED",
+      "partial_branch_blockers": null
+    },
+    {
+      "mode": "36",
+      "label": "Protocol 4.4步骤4.1台架（默认local；real需机械隔离授权）",
+      "runner": "acceptance",
+      "before": "STATIC_ONLY",
+      "after": "NATIVE_BOUNDED",
+      "config_reads_debug_sh_before": true,
+      "config_reads_debug_sh_after": false,
+      "hardware_acceptance": "NOT_GRANTED",
+      "partial_branch_blockers": "local only; real joint bench adapter NOT_IMPLEMENTED"
+    },
+    {
+      "mode": "37",
+      "label": "Protocol 4.4步骤4.2标定工具（默认local；review只读复核）",
+      "runner": "acceptance",
+      "before": "NATIVE_BOUNDED",
+      "after": "NATIVE_BOUNDED",
+      "config_reads_debug_sh_before": true,
+      "config_reads_debug_sh_after": false,
+      "hardware_acceptance": "NOT_GRANTED",
+      "partial_branch_blockers": null
+    },
+    {
+      "mode": "38",
+      "label": "Protocol 4.4步骤4.3维护/Flash工具（默认local；review只读复核）",
+      "runner": "acceptance",
+      "before": "NATIVE_BOUNDED",
+      "after": "NATIVE_BOUNDED",
+      "config_reads_debug_sh_before": true,
+      "config_reads_debug_sh_after": false,
+      "hardware_acceptance": "NOT_GRANTED",
+      "partial_branch_blockers": null
+    },
+    {
+      "mode": "39",
+      "label": "Protocol 4.4步骤4.4 base-only闭环工具（默认local；review只读复核）",
+      "runner": "acceptance",
+      "before": "NATIVE_BOUNDED",
+      "after": "NATIVE_BOUNDED",
+      "config_reads_debug_sh_before": true,
+      "config_reads_debug_sh_after": false,
+      "hardware_acceptance": "NOT_GRANTED",
+      "partial_branch_blockers": "local only; review promotion NOT_IMPLEMENTED"
+    },
+    {
+      "mode": "40",
+      "label": "Protocol 5 IMU水平静态验收（只读/无运动）",
+      "runner": "acceptance",
+      "before": "STATIC_ONLY",
+      "after": "STATIC_ONLY",
+      "config_reads_debug_sh_before": true,
+      "config_reads_debug_sh_after": true,
+      "hardware_acceptance": "NOT_GRANTED",
+      "partial_branch_blockers": null,
+      "code_gap": "Native execution binding for acceptance; source/readiness/cleanup branches not yet executable",
+      "declared_runtime_blocker": "RUNTIME_BLOCKED: IMU sensor sampling/graph publisher identity and owned base-driver lifecycle"
+    },
+    {
+      "mode": "43",
+      "label": "Protocol 5 IMU轴向标定（静置+前冲+逆时针；映射改MCU）",
+      "runner": "calibration",
+      "before": "STATIC_ONLY",
+      "after": "STATIC_ONLY",
+      "config_reads_debug_sh_before": true,
+      "config_reads_debug_sh_after": true,
+      "hardware_acceptance": "NOT_GRANTED",
+      "partial_branch_blockers": null,
+      "code_gap": "Native execution binding for calibration; source/readiness/cleanup branches not yet executable",
+      "declared_runtime_blocker": "RUNTIME_BLOCKED: real sensor sampling, supervised guided TTY/slow phase and owned driver identity"
+    },
+    {
+      "mode": "44",
+      "label": "Protocol 5 IMU协方差标定（PHASE=static|slow|merge；APPLY=1写入）",
+      "runner": "calibration",
+      "before": "STATIC_ONLY",
+      "after": "NATIVE_BOUNDED",
+      "config_reads_debug_sh_before": true,
+      "config_reads_debug_sh_after": false,
+      "hardware_acceptance": "NOT_GRANTED",
+      "partial_branch_blockers": "merge only; static/slow acquisition and YAML apply NOT_IMPLEMENTED"
+    },
+    {
+      "mode": "45",
+      "label": "Protocol 5 odom衔接自适应信任（straight/turn on/off对比）",
+      "runner": "manual_control",
+      "before": "STATIC_ONLY",
+      "after": "STATIC_ONLY",
+      "config_reads_debug_sh_before": true,
+      "config_reads_debug_sh_after": true,
+      "hardware_acceptance": "NOT_GRANTED",
+      "partial_branch_blockers": null,
+      "code_gap": "Native execution binding for manual_control; source/readiness/cleanup branches not yet executable",
+      "declared_runtime_blocker": "RUNTIME_BLOCKED: original tool requires supervised TTY, hardware telemetry and motion authority"
+    },
+    {
+      "mode": "46",
+      "label": "Protocol 5简易底盘键盘（WASD点按累加，无超声门控；41.4①/42.5同此）",
+      "runner": "manual_control",
+      "before": "STATIC_ONLY",
+      "after": "STATIC_ONLY",
+      "config_reads_debug_sh_before": true,
+      "config_reads_debug_sh_after": true,
+      "hardware_acceptance": "NOT_GRANTED",
+      "partial_branch_blockers": null,
+      "code_gap": "Native execution binding for manual_control; source/readiness/cleanup branches not yet executable",
+      "declared_runtime_blocker": "RUNTIME_BLOCKED_BY_PROCESS_OWNERSHIP: frozen DriverStack.cleanup uses pkill/fuser; TTY and owned process-group adapter required"
+    },
+    {
+      "mode": "46.1",
+      "label": "debug_simple_chassis_straight_traj ",
+      "runner": "manual_control",
+      "before": "STATIC_ONLY",
+      "after": "STATIC_ONLY",
+      "config_reads_debug_sh_before": true,
+      "config_reads_debug_sh_after": true,
+      "hardware_acceptance": "NOT_GRANTED",
+      "partial_branch_blockers": null,
+      "code_gap": "Native execution binding for manual_control; source/readiness/cleanup branches not yet executable",
+      "declared_runtime_blocker": "RUNTIME_BLOCKED_BY_PROCESS_OWNERSHIP: frozen DriverStack.cleanup uses pkill/fuser; TTY and owned process-group adapter required"
+    },
+    {
+      "mode": "47",
+      "label": "一键：…+RTAB+语义0.5m捕获+键盘；退出导出PLY",
+      "runner": "multistage_mapping",
+      "before": "STATIC_ONLY",
+      "after": "STATIC_ONLY",
+      "config_reads_debug_sh_before": true,
+      "config_reads_debug_sh_after": true,
+      "hardware_acceptance": "NOT_GRANTED",
+      "partial_branch_blockers": null,
+      "code_gap": "Native execution binding for multistage_mapping; source/readiness/cleanup branches not yet executable",
+      "declared_runtime_blocker": "RUNTIME_BLOCKED: Linux process identity/TTY, coherent ultrasonic safety recovery, sensor graph and retained process handoff"
+    },
+    {
+      "mode": "41",
+      "label": "建图+分割（41.4 自动实机起栈；41.1 隔离域可用 WASHBOT_SEMANTIC_REAL=1）",
+      "runner": "mapping",
+      "before": "STATIC_ONLY",
+      "after": "STATIC_ONLY",
+      "config_reads_debug_sh_before": true,
+      "config_reads_debug_sh_after": true,
+      "hardware_acceptance": "NOT_GRANTED",
+      "partial_branch_blockers": null,
+      "code_gap": "Native execution binding for mapping; source/readiness/cleanup branches not yet executable",
+      "declared_runtime_blocker": "WAITING_FOR_RUNTIME_VALIDATION"
+    },
+    {
+      "mode": "41.1",
+      "label": "debug_mapping_semantic_run 41.1",
+      "runner": "mapping",
+      "before": "STATIC_ONLY",
+      "after": "STATIC_ONLY",
+      "config_reads_debug_sh_before": true,
+      "config_reads_debug_sh_after": true,
+      "hardware_acceptance": "NOT_GRANTED",
+      "partial_branch_blockers": null,
+      "code_gap": "Native execution binding for mapping; source/readiness/cleanup branches not yet executable",
+      "declared_runtime_blocker": "WAITING_FOR_RUNTIME_VALIDATION"
+    },
+    {
+      "mode": "41.2",
+      "label": "debug_mapping_semantic_run 41.2",
+      "runner": "mapping",
+      "before": "STATIC_ONLY",
+      "after": "STATIC_ONLY",
+      "config_reads_debug_sh_before": true,
+      "config_reads_debug_sh_after": true,
+      "hardware_acceptance": "NOT_GRANTED",
+      "partial_branch_blockers": null,
+      "code_gap": "Native execution binding for mapping; source/readiness/cleanup branches not yet executable",
+      "declared_runtime_blocker": "WAITING_FOR_RUNTIME_VALIDATION"
+    },
+    {
+      "mode": "41.3",
+      "label": "debug_mapping_semantic_run 41.3",
+      "runner": "mapping",
+      "before": "STATIC_ONLY",
+      "after": "STATIC_ONLY",
+      "config_reads_debug_sh_before": true,
+      "config_reads_debug_sh_after": true,
+      "hardware_acceptance": "NOT_GRANTED",
+      "partial_branch_blockers": null,
+      "code_gap": "Native execution binding for mapping; source/readiness/cleanup branches not yet executable",
+      "declared_runtime_blocker": "WAITING_FOR_RUNTIME_VALIDATION"
+    },
+    {
+      "mode": "41.4",
+      "label": "debug_mapping_semantic_motion_choice ",
+      "runner": "mapping",
+      "before": "STATIC_ONLY",
+      "after": "STATIC_ONLY",
+      "config_reads_debug_sh_before": true,
+      "config_reads_debug_sh_after": true,
+      "hardware_acceptance": "NOT_GRANTED",
+      "partial_branch_blockers": null,
+      "code_gap": "Native execution binding for mapping; source/readiness/cleanup branches not yet executable",
+      "declared_runtime_blocker": "RUNTIME_BLOCKED: service response, manual-control process ownership/TTY and follow graph"
+    },
+    {
+      "mode": "41.5",
+      "label": "debug_mapping_semantic_export_cloud ",
+      "runner": "artifact_export",
+      "before": "STATIC_ONLY",
+      "after": "STATIC_ONLY",
+      "config_reads_debug_sh_before": true,
+      "config_reads_debug_sh_after": true,
+      "hardware_acceptance": "NOT_GRANTED",
+      "partial_branch_blockers": null,
+      "code_gap": "Native execution binding for artifact_export; source/readiness/cleanup branches not yet executable",
+      "declared_runtime_blocker": "WAITING_FOR_RUNTIME_VALIDATION"
+    },
+    {
+      "mode": "42",
+      "label": "贴车绕圈子菜单（42.1–42.5；默认矩形停点）",
+      "runner": "workbay_follow",
+      "before": "STATIC_ONLY",
+      "after": "STATIC_ONLY",
+      "config_reads_debug_sh_before": true,
+      "config_reads_debug_sh_after": true,
+      "hardware_acceptance": "NOT_GRANTED",
+      "partial_branch_blockers": null,
+      "code_gap": "Native execution binding for workbay_follow; source/readiness/cleanup branches not yet executable",
+      "declared_runtime_blocker": "WAITING_FOR_RUNTIME_VALIDATION"
+    },
+    {
+      "mode": "42.1",
+      "label": "debug_lap1_follow_stack_start false false",
+      "runner": "workbay_follow",
+      "before": "STATIC_ONLY",
+      "after": "STATIC_ONLY",
+      "config_reads_debug_sh_before": true,
+      "config_reads_debug_sh_after": true,
+      "hardware_acceptance": "NOT_GRANTED",
+      "partial_branch_blockers": null,
+      "code_gap": "Native execution binding for workbay_follow; source/readiness/cleanup branches not yet executable",
+      "declared_runtime_blocker": "WAITING_FOR_RUNTIME_VALIDATION"
+    },
+    {
+      "mode": "42.2",
+      "label": "debug_lap1_follow_stack_start true false",
+      "runner": "workbay_follow",
+      "before": "STATIC_ONLY",
+      "after": "STATIC_ONLY",
+      "config_reads_debug_sh_before": true,
+      "config_reads_debug_sh_after": true,
+      "hardware_acceptance": "NOT_GRANTED",
+      "partial_branch_blockers": null,
+      "code_gap": "Native execution binding for workbay_follow; source/readiness/cleanup branches not yet executable",
+      "declared_runtime_blocker": "WAITING_FOR_RUNTIME_VALIDATION"
+    },
+    {
+      "mode": "42.3",
+      "label": "debug_vehicle_lidar_follow_run 42.3",
+      "runner": "validation",
+      "before": "NATIVE_BOUNDED",
+      "after": "NATIVE_BOUNDED",
+      "config_reads_debug_sh_before": true,
+      "config_reads_debug_sh_after": false,
+      "hardware_acceptance": "NOT_GRANTED",
+      "partial_branch_blockers": null
+    },
+    {
+      "mode": "42.4",
+      "label": "debug_vehicle_lidar_follow_execute_locked ",
+      "runner": "utility",
+      "before": "STATIC_ONLY",
+      "after": "NATIVE_BOUNDED",
+      "config_reads_debug_sh_before": true,
+      "config_reads_debug_sh_after": false,
+      "hardware_acceptance": "NOT_GRANTED",
+      "partial_branch_blockers": null
+    },
+    {
+      "mode": "42.5",
+      "label": "debug_simple_chassis_teleop ",
+      "runner": "manual_control",
+      "before": "STATIC_ONLY",
+      "after": "STATIC_ONLY",
+      "config_reads_debug_sh_before": true,
+      "config_reads_debug_sh_after": true,
+      "hardware_acceptance": "NOT_GRANTED",
+      "partial_branch_blockers": null,
+      "code_gap": "Native execution binding for manual_control; source/readiness/cleanup branches not yet executable",
+      "declared_runtime_blocker": "RUNTIME_BLOCKED_BY_PROCESS_OWNERSHIP: frozen DriverStack.cleanup uses pkill/fuser; TTY and owned process-group adapter required"
+    },
+    {
+      "mode": "48",
+      "label": "轮停点流程：自动底盘→确认绕圈→导出（见 docs/WHEEL_STOP_MODES.md）",
+      "runner": "workbay_follow",
+      "before": "STATIC_ONLY",
+      "after": "STATIC_ONLY",
+      "config_reads_debug_sh_before": true,
+      "config_reads_debug_sh_after": true,
+      "hardware_acceptance": "NOT_GRANTED",
+      "partial_branch_blockers": null,
+      "code_gap": "Native execution binding for workbay_follow; source/readiness/cleanup branches not yet executable",
+      "declared_runtime_blocker": "WAITING_FOR_RUNTIME_VALIDATION"
+    },
+    {
+      "mode": "48.1",
+      "label": "debug_wheel_stop_modes_run 48.1",
+      "runner": "workbay_follow",
+      "before": "STATIC_ONLY",
+      "after": "STATIC_ONLY",
+      "config_reads_debug_sh_before": true,
+      "config_reads_debug_sh_after": true,
+      "hardware_acceptance": "NOT_GRANTED",
+      "partial_branch_blockers": null,
+      "code_gap": "Native execution binding for workbay_follow; source/readiness/cleanup branches not yet executable",
+      "declared_runtime_blocker": "RUNTIME_BLOCKED: Protocol5 readiness lease, monitor/abort response, TTY and long-lived process handoff"
+    },
+    {
+      "mode": "48.1-legacy",
+      "label": "debug_wheel_stop_follow_session false mode48_1_geometry",
+      "runner": "workbay_follow",
+      "before": "STATIC_ONLY",
+      "after": "STATIC_ONLY",
+      "config_reads_debug_sh_before": true,
+      "config_reads_debug_sh_after": true,
+      "hardware_acceptance": "NOT_GRANTED",
+      "partial_branch_blockers": null,
+      "code_gap": "Native execution binding for workbay_follow; source/readiness/cleanup branches not yet executable",
+      "declared_runtime_blocker": "RUNTIME_BLOCKED: Protocol5 readiness lease, monitor/abort response, TTY and long-lived process handoff"
+    },
+    {
+      "mode": "48.2",
+      "label": "debug_wheel_stop_modes_run 48.2",
+      "runner": "workbay_follow",
+      "before": "STATIC_ONLY",
+      "after": "STATIC_ONLY",
+      "config_reads_debug_sh_before": true,
+      "config_reads_debug_sh_after": true,
+      "hardware_acceptance": "NOT_GRANTED",
+      "partial_branch_blockers": null,
+      "code_gap": "Native execution binding for workbay_follow; source/readiness/cleanup branches not yet executable",
+      "declared_runtime_blocker": "RUNTIME_BLOCKED: Protocol5 readiness lease, monitor/abort response, TTY and long-lived process handoff"
+    },
+    {
+      "mode": "48.3",
+      "label": "debug_wheel_stop_export ",
+      "runner": "artifact_export",
+      "before": "NATIVE_BOUNDED",
+      "after": "NATIVE_BOUNDED",
+      "config_reads_debug_sh_before": true,
+      "config_reads_debug_sh_after": true,
+      "hardware_acceptance": "NOT_GRANTED",
+      "partial_branch_blockers": null
+    },
+    {
+      "mode": "50",
+      "label": "Protocol 5喷头只读验收（50.1自动环境匹配 /50.2 UDP纯接收 /50.3人工动作清单）",
+      "runner": "acceptance",
+      "before": "STATIC_ONLY",
+      "after": "STATIC_ONLY",
+      "config_reads_debug_sh_before": true,
+      "config_reads_debug_sh_after": true,
+      "hardware_acceptance": "NOT_GRANTED",
+      "partial_branch_blockers": null,
+      "code_gap": "Native execution binding for acceptance; source/readiness/cleanup branches not yet executable",
+      "declared_runtime_blocker": "WAITING_FOR_RUNTIME_VALIDATION"
+    },
+    {
+      "mode": "50.1",
+      "label": "debug_protocol5_spray_run 50.1",
+      "runner": "utility",
+      "before": "NATIVE_BOUNDED",
+      "after": "NATIVE_BOUNDED",
+      "config_reads_debug_sh_before": true,
+      "config_reads_debug_sh_after": true,
+      "hardware_acceptance": "NOT_GRANTED",
+      "partial_branch_blockers": null
+    },
+    {
+      "mode": "50.2",
+      "label": "debug_protocol5_spray_run 50.2",
+      "runner": "utility",
+      "before": "NATIVE_BOUNDED",
+      "after": "NATIVE_BOUNDED",
+      "config_reads_debug_sh_before": true,
+      "config_reads_debug_sh_after": true,
+      "hardware_acceptance": "NOT_GRANTED",
+      "partial_branch_blockers": null
+    },
+    {
+      "mode": "50.3",
+      "label": "debug_protocol5_spray_run 50.3",
+      "runner": "utility",
+      "before": "NATIVE_BOUNDED",
+      "after": "NATIVE_BOUNDED",
+      "config_reads_debug_sh_before": true,
+      "config_reads_debug_sh_after": true,
+      "hardware_acceptance": "NOT_GRANTED",
+      "partial_branch_blockers": null
+    },
+    {
+      "mode": "49",
+      "label": "Nav2跟随48导出绕车路径（posegraph+wheel_stops→FollowPath；默认不接底盘）",
+      "runner": "navigation",
+      "before": "STATIC_ONLY",
+      "after": "STATIC_ONLY",
+      "config_reads_debug_sh_before": true,
+      "config_reads_debug_sh_after": true,
+      "hardware_acceptance": "NOT_GRANTED",
+      "partial_branch_blockers": null,
+      "code_gap": "Native execution binding for navigation; source/readiness/cleanup branches not yet executable",
+      "declared_runtime_blocker": "RUNTIME_BLOCKED: ROS lifecycle/action graph, real sensor stream and retained Nav2 ownership"
+    },
+    {
+      "mode": "90",
+      "label": "Legacy旧命令只读查看",
+      "runner": "utility",
+      "before": "STATIC_ONLY",
+      "after": "NATIVE_BOUNDED",
+      "config_reads_debug_sh_before": true,
+      "config_reads_debug_sh_after": false,
+      "hardware_acceptance": "NOT_GRANTED",
+      "partial_branch_blockers": null
+    },
+    {
+      "mode": "51",
+      "label": "现场 RGB-D 拍照（V2 相机会话；运动需要独立验收）",
+      "runner": "utility",
+      "before": "NATIVE_BOUNDED",
+      "after": "NATIVE_BOUNDED",
+      "config_reads_debug_sh_before": true,
+      "config_reads_debug_sh_after": true,
+      "hardware_acceptance": "NOT_GRANTED",
+      "partial_branch_blockers": "camera only; motion NOT_IMPLEMENTED"
+    }
+  ],
+  "configuration_read_audit": {
+    "before": {
+      "1": {
+        "reads_debug_sh": true,
+        "error": null
+      },
+      "2": {
+        "reads_debug_sh": true,
+        "error": null
+      },
+      "3": {
+        "reads_debug_sh": true,
+        "error": null
+      },
+      "4": {
+        "reads_debug_sh": true,
+        "error": null
+      },
+      "5": {
+        "reads_debug_sh": true,
+        "error": null
+      },
+      "6": {
+        "reads_debug_sh": true,
+        "error": null
+      },
+      "7": {
+        "reads_debug_sh": true,
+        "error": null
+      },
+      "8": {
+        "reads_debug_sh": true,
+        "error": null
+      },
+      "9": {
+        "reads_debug_sh": true,
+        "error": null
+      },
+      "10": {
+        "reads_debug_sh": true,
+        "error": null
+      },
+      "11": {
+        "reads_debug_sh": true,
+        "error": null
+      },
+      "12": {
+        "reads_debug_sh": true,
+        "error": null
+      },
+      "13": {
+        "reads_debug_sh": true,
+        "error": null
+      },
+      "14": {
+        "reads_debug_sh": true,
+        "error": null
+      },
+      "14.1": {
+        "reads_debug_sh": true,
+        "error": null
+      },
+      "14.2": {
+        "reads_debug_sh": true,
+        "error": null
+      },
+      "14.3": {
+        "reads_debug_sh": true,
+        "error": null
+      },
+      "14.4": {
+        "reads_debug_sh": true,
+        "error": null
+      },
+      "15": {
+        "reads_debug_sh": true,
+        "error": null
+      },
+      "16": {
+        "reads_debug_sh": true,
+        "error": null
+      },
+      "17": {
+        "reads_debug_sh": true,
+        "error": null
+      },
+      "18": {
+        "reads_debug_sh": true,
+        "error": null
+      },
+      "19": {
+        "reads_debug_sh": true,
+        "error": null
+      },
+      "20": {
+        "reads_debug_sh": true,
+        "error": null
+      },
+      "21": {
+        "reads_debug_sh": true,
+        "error": null
+      },
+      "22": {
+        "reads_debug_sh": true,
+        "error": null
+      },
+      "23": {
+        "reads_debug_sh": true,
+        "error": null
+      },
+      "24": {
+        "reads_debug_sh": true,
+        "error": null
+      },
+      "25": {
+        "reads_debug_sh": true,
+        "error": null
+      },
+      "26": {
+        "reads_debug_sh": true,
+        "error": null
+      },
+      "27": {
+        "reads_debug_sh": true,
+        "error": null
+      },
+      "28": {
+        "reads_debug_sh": true,
+        "error": null
+      },
+      "29": {
+        "reads_debug_sh": true,
+        "error": null
+      },
+      "30": {
+        "reads_debug_sh": true,
+        "error": null
+      },
+      "31": {
+        "reads_debug_sh": true,
+        "error": null
+      },
+      "31.1": {
+        "reads_debug_sh": true,
+        "error": null
+      },
+      "31.2": {
+        "reads_debug_sh": true,
+        "error": null
+      },
+      "31.3": {
+        "reads_debug_sh": true,
+        "error": null
+      },
+      "31.4": {
+        "reads_debug_sh": true,
+        "error": null
+      },
+      "31.5": {
+        "reads_debug_sh": true,
+        "error": null
+      },
+      "31.6": {
+        "reads_debug_sh": true,
+        "error": null
+      },
+      "32": {
+        "reads_debug_sh": true,
+        "error": null
+      },
+      "32.1": {
+        "reads_debug_sh": true,
+        "error": null
+      },
+      "32.2": {
+        "reads_debug_sh": true,
+        "error": null
+      },
+      "32.3": {
+        "reads_debug_sh": true,
+        "error": null
+      },
+      "32.4": {
+        "reads_debug_sh": true,
+        "error": null
+      },
+      "32.5": {
+        "reads_debug_sh": true,
+        "error": null
+      },
+      "32.6": {
+        "reads_debug_sh": true,
+        "error": null
+      },
+      "32.7": {
+        "reads_debug_sh": true,
+        "error": null
+      },
+      "32.8": {
+        "reads_debug_sh": true,
+        "error": null
+      },
+      "33": {
+        "reads_debug_sh": true,
+        "error": null
+      },
+      "33.1": {
+        "reads_debug_sh": true,
+        "error": null
+      },
+      "33.2": {
+        "reads_debug_sh": true,
+        "error": null
+      },
+      "33.3": {
+        "reads_debug_sh": true,
+        "error": null
+      },
+      "33.4": {
+        "reads_debug_sh": true,
+        "error": null
+      },
+      "33.5": {
+        "reads_debug_sh": true,
+        "error": null
+      },
+      "33.6": {
+        "reads_debug_sh": true,
+        "error": null
+      },
+      "33.7": {
+        "reads_debug_sh": true,
+        "error": null
+      },
+      "33.8": {
+        "reads_debug_sh": true,
+        "error": null
+      },
+      "34": {
+        "reads_debug_sh": true,
+        "error": null
+      },
+      "34.1": {
+        "reads_debug_sh": true,
+        "error": null
+      },
+      "34.2": {
+        "reads_debug_sh": true,
+        "error": null
+      },
+      "35": {
+        "reads_debug_sh": true,
+        "error": null
+      },
+      "36": {
+        "reads_debug_sh": true,
+        "error": null
+      },
+      "37": {
+        "reads_debug_sh": true,
+        "error": null
+      },
+      "38": {
+        "reads_debug_sh": true,
+        "error": null
+      },
+      "39": {
+        "reads_debug_sh": true,
+        "error": null
+      },
+      "40": {
+        "reads_debug_sh": true,
+        "error": null
+      },
+      "43": {
+        "reads_debug_sh": true,
+        "error": null
+      },
+      "44": {
+        "reads_debug_sh": true,
+        "error": null
+      },
+      "45": {
+        "reads_debug_sh": true,
+        "error": null
+      },
+      "46": {
+        "reads_debug_sh": true,
+        "error": null
+      },
+      "46.1": {
+        "reads_debug_sh": true,
+        "error": null
+      },
+      "47": {
+        "reads_debug_sh": true,
+        "error": null
+      },
+      "41": {
+        "reads_debug_sh": true,
+        "error": null
+      },
+      "41.1": {
+        "reads_debug_sh": true,
+        "error": null
+      },
+      "41.2": {
+        "reads_debug_sh": true,
+        "error": null
+      },
+      "41.3": {
+        "reads_debug_sh": true,
+        "error": null
+      },
+      "41.4": {
+        "reads_debug_sh": true,
+        "error": null
+      },
+      "41.5": {
+        "reads_debug_sh": true,
+        "error": null
+      },
+      "42": {
+        "reads_debug_sh": true,
+        "error": null
+      },
+      "42.1": {
+        "reads_debug_sh": true,
+        "error": null
+      },
+      "42.2": {
+        "reads_debug_sh": true,
+        "error": null
+      },
+      "42.3": {
+        "reads_debug_sh": true,
+        "error": null
+      },
+      "42.4": {
+        "reads_debug_sh": true,
+        "error": null
+      },
+      "42.5": {
+        "reads_debug_sh": true,
+        "error": null
+      },
+      "48": {
+        "reads_debug_sh": true,
+        "error": null
+      },
+      "48.1": {
+        "reads_debug_sh": true,
+        "error": null
+      },
+      "48.1-legacy": {
+        "reads_debug_sh": true,
+        "error": null
+      },
+      "48.2": {
+        "reads_debug_sh": true,
+        "error": null
+      },
+      "48.3": {
+        "reads_debug_sh": true,
+        "error": null
+      },
+      "50": {
+        "reads_debug_sh": true,
+        "error": null
+      },
+      "50.1": {
+        "reads_debug_sh": true,
+        "error": null
+      },
+      "50.2": {
+        "reads_debug_sh": true,
+        "error": null
+      },
+      "50.3": {
+        "reads_debug_sh": true,
+        "error": null
+      },
+      "49": {
+        "reads_debug_sh": true,
+        "error": null
+      },
+      "90": {
+        "reads_debug_sh": true,
+        "error": null
+      },
+      "51": {
+        "reads_debug_sh": true,
+        "error": null
+      }
+    },
+    "after": {
+      "1": {
+        "reads_debug_sh": false,
+        "error": null
+      },
+      "2": {
+        "reads_debug_sh": true,
+        "error": null
+      },
+      "3": {
+        "reads_debug_sh": true,
+        "error": null
+      },
+      "4": {
+        "reads_debug_sh": true,
+        "error": null
+      },
+      "5": {
+        "reads_debug_sh": true,
+        "error": null
+      },
+      "6": {
+        "reads_debug_sh": true,
+        "error": null
+      },
+      "7": {
+        "reads_debug_sh": true,
+        "error": null
+      },
+      "8": {
+        "reads_debug_sh": true,
+        "error": null
+      },
+      "9": {
+        "reads_debug_sh": true,
+        "error": null
+      },
+      "10": {
+        "reads_debug_sh": true,
+        "error": null
+      },
+      "11": {
+        "reads_debug_sh": true,
+        "error": null
+      },
+      "12": {
+        "reads_debug_sh": true,
+        "error": null
+      },
+      "13": {
+        "reads_debug_sh": true,
+        "error": null
+      },
+      "14": {
+        "reads_debug_sh": true,
+        "error": null
+      },
+      "14.1": {
+        "reads_debug_sh": true,
+        "error": null
+      },
+      "14.2": {
+        "reads_debug_sh": true,
+        "error": null
+      },
+      "14.3": {
+        "reads_debug_sh": true,
+        "error": null
+      },
+      "14.4": {
+        "reads_debug_sh": true,
+        "error": null
+      },
+      "15": {
+        "reads_debug_sh": true,
+        "error": null
+      },
+      "16": {
+        "reads_debug_sh": true,
+        "error": null
+      },
+      "17": {
+        "reads_debug_sh": true,
+        "error": null
+      },
+      "18": {
+        "reads_debug_sh": true,
+        "error": null
+      },
+      "19": {
+        "reads_debug_sh": true,
+        "error": null
+      },
+      "20": {
+        "reads_debug_sh": false,
+        "error": null
+      },
+      "21": {
+        "reads_debug_sh": true,
+        "error": null
+      },
+      "22": {
+        "reads_debug_sh": true,
+        "error": null
+      },
+      "23": {
+        "reads_debug_sh": true,
+        "error": null
+      },
+      "24": {
+        "reads_debug_sh": true,
+        "error": null
+      },
+      "25": {
+        "reads_debug_sh": true,
+        "error": null
+      },
+      "26": {
+        "reads_debug_sh": true,
+        "error": null
+      },
+      "27": {
+        "reads_debug_sh": true,
+        "error": null
+      },
+      "28": {
+        "reads_debug_sh": true,
+        "error": null
+      },
+      "29": {
+        "reads_debug_sh": true,
+        "error": null
+      },
+      "30": {
+        "reads_debug_sh": true,
+        "error": null
+      },
+      "31": {
+        "reads_debug_sh": true,
+        "error": null
+      },
+      "31.1": {
+        "reads_debug_sh": false,
+        "error": null
+      },
+      "31.2": {
+        "reads_debug_sh": true,
+        "error": null
+      },
+      "31.3": {
+        "reads_debug_sh": false,
+        "error": null
+      },
+      "31.4": {
+        "reads_debug_sh": true,
+        "error": null
+      },
+      "31.5": {
+        "reads_debug_sh": true,
+        "error": null
+      },
+      "31.6": {
+        "reads_debug_sh": true,
+        "error": null
+      },
+      "32": {
+        "reads_debug_sh": true,
+        "error": null
+      },
+      "32.1": {
+        "reads_debug_sh": true,
+        "error": null
+      },
+      "32.2": {
+        "reads_debug_sh": false,
+        "error": null
+      },
+      "32.3": {
+        "reads_debug_sh": false,
+        "error": null
+      },
+      "32.4": {
+        "reads_debug_sh": true,
+        "error": null
+      },
+      "32.5": {
+        "reads_debug_sh": true,
+        "error": null
+      },
+      "32.6": {
+        "reads_debug_sh": false,
+        "error": null
+      },
+      "32.7": {
+        "reads_debug_sh": true,
+        "error": null
+      },
+      "32.8": {
+        "reads_debug_sh": true,
+        "error": null
+      },
+      "33": {
+        "reads_debug_sh": true,
+        "error": null
+      },
+      "33.1": {
+        "reads_debug_sh": true,
+        "error": null
+      },
+      "33.2": {
+        "reads_debug_sh": true,
+        "error": null
+      },
+      "33.3": {
+        "reads_debug_sh": true,
+        "error": null
+      },
+      "33.4": {
+        "reads_debug_sh": true,
+        "error": null
+      },
+      "33.5": {
+        "reads_debug_sh": true,
+        "error": null
+      },
+      "33.6": {
+        "reads_debug_sh": false,
+        "error": null
+      },
+      "33.7": {
+        "reads_debug_sh": true,
+        "error": null
+      },
+      "33.8": {
+        "reads_debug_sh": true,
+        "error": null
+      },
+      "34": {
+        "reads_debug_sh": true,
+        "error": null
+      },
+      "34.1": {
+        "reads_debug_sh": true,
+        "error": null
+      },
+      "34.2": {
+        "reads_debug_sh": true,
+        "error": null
+      },
+      "35": {
+        "reads_debug_sh": true,
+        "error": null
+      },
+      "36": {
+        "reads_debug_sh": false,
+        "error": null
+      },
+      "37": {
+        "reads_debug_sh": false,
+        "error": null
+      },
+      "38": {
+        "reads_debug_sh": false,
+        "error": null
+      },
+      "39": {
+        "reads_debug_sh": false,
+        "error": null
+      },
+      "40": {
+        "reads_debug_sh": true,
+        "error": null
+      },
+      "43": {
+        "reads_debug_sh": true,
+        "error": null
+      },
+      "44": {
+        "reads_debug_sh": false,
+        "error": null
+      },
+      "45": {
+        "reads_debug_sh": true,
+        "error": null
+      },
+      "46": {
+        "reads_debug_sh": true,
+        "error": null
+      },
+      "46.1": {
+        "reads_debug_sh": true,
+        "error": null
+      },
+      "47": {
+        "reads_debug_sh": true,
+        "error": null
+      },
+      "41": {
+        "reads_debug_sh": true,
+        "error": null
+      },
+      "41.1": {
+        "reads_debug_sh": true,
+        "error": null
+      },
+      "41.2": {
+        "reads_debug_sh": true,
+        "error": null
+      },
+      "41.3": {
+        "reads_debug_sh": true,
+        "error": null
+      },
+      "41.4": {
+        "reads_debug_sh": true,
+        "error": null
+      },
+      "41.5": {
+        "reads_debug_sh": true,
+        "error": null
+      },
+      "42": {
+        "reads_debug_sh": true,
+        "error": null
+      },
+      "42.1": {
+        "reads_debug_sh": true,
+        "error": null
+      },
+      "42.2": {
+        "reads_debug_sh": true,
+        "error": null
+      },
+      "42.3": {
+        "reads_debug_sh": false,
+        "error": null
+      },
+      "42.4": {
+        "reads_debug_sh": false,
+        "error": null
+      },
+      "42.5": {
+        "reads_debug_sh": true,
+        "error": null
+      },
+      "48": {
+        "reads_debug_sh": true,
+        "error": null
+      },
+      "48.1": {
+        "reads_debug_sh": true,
+        "error": null
+      },
+      "48.1-legacy": {
+        "reads_debug_sh": true,
+        "error": null
+      },
+      "48.2": {
+        "reads_debug_sh": true,
+        "error": null
+      },
+      "48.3": {
+        "reads_debug_sh": true,
+        "error": null
+      },
+      "50": {
+        "reads_debug_sh": true,
+        "error": null
+      },
+      "50.1": {
+        "reads_debug_sh": true,
+        "error": null
+      },
+      "50.2": {
+        "reads_debug_sh": true,
+        "error": null
+      },
+      "50.3": {
+        "reads_debug_sh": true,
+        "error": null
+      },
+      "49": {
+        "reads_debug_sh": true,
+        "error": null
+      },
+      "90": {
+        "reads_debug_sh": false,
+        "error": null
+      },
+      "51": {
+        "reads_debug_sh": true,
+        "error": null
+      }
+    }
+  }
+}

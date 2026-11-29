@@ -1,0 +1,12 @@
+# SYNTHETIC ONLY. Use solely inside washbot_sim isolation; state_dir is test-owned.
+/**:
+  ros__parameters:
+    protocol_version: "6.0-rc1"
+    transport: "udp"
+    state_dir: ""
+    local_ip: "127.0.0.1"
+    local_port: 32002
+    mcu_ip: "127.0.0.2"
+    mcu_port: 32001
+    odom_frame: "odom"
+    base_frame: "base_link"

@@ -1,0 +1,70 @@
+{
+  "schema": "washbot.protocol44.prerequisite_acceptance.v1",
+  "step": "stage0",
+  "step_result": "NOT_TESTED",
+  "stage0_release": "NO_GO",
+  "generated_at": "",
+  "last_updated_at": "",
+  "stage_status": {
+    "0.1": "NOT_TESTED",
+    "0.2": "NOT_TESTED",
+    "0.3": "NOT_TESTED"
+  },
+  "stage02_acceptance": {
+    "file": "acceptance/protocol44/prerequisite_stage02_acceptance.json",
+    "sha256": "",
+    "evidence_mode": "",
+    "raw_records_copied_into_workspace": false
+  },
+  "upper_software": {
+    "repository": "",
+    "branch": "",
+    "head_sha": "0000000000000000000000000000000000000000",
+    "worktree_dirty": true,
+    "protocol_core_matches_head": false,
+    "dirty_worktree_not_claimed_as_clean_reproduction": true
+  },
+  "lower_firmware": {
+    "unique_identity": "",
+    "identity_type": "",
+    "identity_status": "PENDING",
+    "binary_sha256": "NOT_AVAILABLE",
+    "binding_evidence_ids": []
+  },
+  "configuration": {
+    "effective_config_file": "",
+    "effective_config_sha256": ""
+  },
+  "robot_hardware": {
+    "acceptance_asset_id": "",
+    "upper_hostname": "",
+    "upper_machine_id": "",
+    "upper_base_nic_mac": "",
+    "lower_endpoint": "",
+    "physical_serial": "NOT_RECORDED",
+    "load_condition": "NOT_RECORDED",
+    "ground_condition": "NOT_RECORDED"
+  },
+  "capabilities": [],
+  "capability_summary": {
+    "PASS": 0,
+    "FAIL": 0,
+    "NOT_TESTED": 0
+  },
+  "historical_failures": [],
+  "evidence_inventory_file": "acceptance/protocol44/evidence_inventory.json",
+  "signatures": [
+    {
+      "role": "upper_computer_responsible",
+      "status": "UNSIGNED"
+    },
+    {
+      "role": "lower_computer_responsible",
+      "status": "UNSIGNED"
+    },
+    {
+      "role": "test_responsible",
+      "status": "UNSIGNED"
+    }
+  ]
+}

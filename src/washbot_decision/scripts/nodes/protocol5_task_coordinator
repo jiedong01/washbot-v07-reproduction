@@ -1,0 +1,6 @@
+#!/usr/bin/env python3
+from washbot_decision.protocol5_task_coordinator import main
+import sys
+
+if __name__ == '__main__':
+    sys.exit(main() or 0)

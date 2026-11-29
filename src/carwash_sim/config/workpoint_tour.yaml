@@ -1,0 +1,25 @@
+# Experiment parameters for the Gazebo six-point tour.
+vehicle_case: V07
+dwell_seconds: 5.0
+confirmed:
+  home_m_rad: [4.10, 0.25, 1.628564682287]
+  visit_order: [E1, S2, S1, E2, S3, S4]
+  chassis_length_width_m: [0.24, 0.18]
+  navigation_subdivisions: 10
+tool:
+  source: simulation_reference_left_nozzle
+  offset_base_m: [0.0, 0.18]
+  axis_yaw_base_rad: 1.5707963267948966
+standard:
+  bay_size_m: [5.60, 3.00]
+  start_m_rad: [3.70, -2.40, 1.5707963267948966]
+  stations:
+    front_left: [3.80, 2.80, 0.0]
+    front_right: [3.80, -2.80, 0.0]
+    rear_left: [-3.80, 2.80, 0.0]
+    rear_right: [-3.80, -2.80, 0.0]
+navigation:
+  # Nav2 Humble default footprint padding, used explicitly in the study.
+  footprint_padding_m: 0.01
+  inflation_radius_m: 0.55
+  cost_scaling_factor: 3.0

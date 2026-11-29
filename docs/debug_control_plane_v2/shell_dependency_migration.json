@@ -1,0 +1,2126 @@
+{
+  "classification": "MIGRATION_AUDIT_SOURCE",
+  "source_commit": "4b88a768d4c1714c5b07d55e5388e8d8b9837f32",
+  "source_sha256": "dc07a6ed234f3e41d46710cfb504b67cbafd8811fc20029b82a92eb3cf53b854",
+  "entries": [
+    {
+      "name": "38cc37cd8256.c1_serial_port",
+      "old_source": "debug.sh:c1_serial_port",
+      "source_commit": "4b88a768d4c1714c5b07d55e5388e8d8b9837f32",
+      "original_expression": "${C1_SERIAL_PORT:-/dev/ttyUSB0}",
+      "new_source": "runtime_bindings.yaml:source_scalars.38cc37cd8256.c1_serial_port",
+      "override_order": "typed stage binding > declared environment override > reviewed default; fixed assignments ignore environment",
+      "expression_tree": {
+        "environment": "C1_SERIAL_PORT",
+        "default": "/dev/ttyUSB0"
+      },
+      "behavior_difference": "none for deterministic values; unresolved values remain blocked",
+      "used_by_modes": [
+        "42.1",
+        "42.2"
+      ],
+      "validation": "fixed Git symbolic argv equality; deterministic/override parity; no-Shell CLI tests",
+      "actual_default": "/dev/ttyUSB0"
+    },
+    {
+      "name": "38cc37cd8256.follow_allow",
+      "old_source": "debug.sh:follow_allow",
+      "source_commit": "4b88a768d4c1714c5b07d55e5388e8d8b9837f32",
+      "original_expression": "${4:-/motion_gate/allow_motion}",
+      "new_source": "runtime_bindings.yaml:source_scalars.38cc37cd8256.follow_allow",
+      "override_order": "typed stage binding > declared environment override > reviewed default; fixed assignments ignore environment",
+      "expression_tree": {
+        "dynamic": "unsupported variable expression"
+      },
+      "behavior_difference": "none for deterministic values; unresolved values remain blocked",
+      "used_by_modes": [
+        "42.1",
+        "42.2"
+      ],
+      "validation": "fixed Git symbolic argv equality; deterministic/override parity; no-Shell CLI tests",
+      "actual_default": "DYNAMIC_RESOLUTION_REQUIRED: CONFIG_ERROR: DYNAMIC_RESOLUTION_REQUIRED: unsupported variable expression"
+    },
+    {
+      "name": "38cc37cd8256.follow_cmd_vel",
+      "old_source": "debug.sh:follow_cmd_vel",
+      "source_commit": "4b88a768d4c1714c5b07d55e5388e8d8b9837f32",
+      "original_expression": "${3:-/cmd_vel_task}",
+      "new_source": "runtime_bindings.yaml:source_scalars.38cc37cd8256.follow_cmd_vel",
+      "override_order": "typed stage binding > declared environment override > reviewed default; fixed assignments ignore environment",
+      "expression_tree": {
+        "dynamic": "unsupported variable expression"
+      },
+      "behavior_difference": "none for deterministic values; unresolved values remain blocked",
+      "used_by_modes": [
+        "42.1",
+        "42.2"
+      ],
+      "validation": "fixed Git symbolic argv equality; deterministic/override parity; no-Shell CLI tests",
+      "actual_default": "DYNAMIC_RESOLUTION_REQUIRED: CONFIG_ERROR: DYNAMIC_RESOLUTION_REQUIRED: unsupported variable expression"
+    },
+    {
+      "name": "38cc37cd8256.nfc_sim",
+      "old_source": "debug.sh:nfc_sim",
+      "source_commit": "4b88a768d4c1714c5b07d55e5388e8d8b9837f32",
+      "original_expression": "${1:-false}",
+      "new_source": "runtime_bindings.yaml:source_scalars.38cc37cd8256.nfc_sim",
+      "override_order": "typed stage binding > declared environment override > reviewed default; fixed assignments ignore environment",
+      "expression_tree": {
+        "dynamic": "unsupported variable expression"
+      },
+      "behavior_difference": "none for deterministic values; unresolved values remain blocked",
+      "used_by_modes": [
+        "42.1",
+        "42.2"
+      ],
+      "validation": "fixed Git symbolic argv equality; deterministic/override parity; no-Shell CLI tests",
+      "actual_default": "DYNAMIC_RESOLUTION_REQUIRED: CONFIG_ERROR: DYNAMIC_RESOLUTION_REQUIRED: unsupported variable expression"
+    },
+    {
+      "name": "38cc37cd8256.start_semantic",
+      "old_source": "debug.sh:start_semantic",
+      "source_commit": "4b88a768d4c1714c5b07d55e5388e8d8b9837f32",
+      "original_expression": "${2:-false}",
+      "new_source": "runtime_bindings.yaml:source_scalars.38cc37cd8256.start_semantic",
+      "override_order": "typed stage binding > declared environment override > reviewed default; fixed assignments ignore environment",
+      "expression_tree": {
+        "dynamic": "unsupported variable expression"
+      },
+      "behavior_difference": "none for deterministic values; unresolved values remain blocked",
+      "used_by_modes": [
+        "42.1",
+        "42.2"
+      ],
+      "validation": "fixed Git symbolic argv equality; deterministic/override parity; no-Shell CLI tests",
+      "actual_default": "DYNAMIC_RESOLUTION_REQUIRED: CONFIG_ERROR: DYNAMIC_RESOLUTION_REQUIRED: unsupported variable expression"
+    },
+    {
+      "name": "debug_lap1_follow_stack_start.command",
+      "old_source": "debug.sh:debug_lap1_follow_stack_start:command",
+      "source_commit": "4b88a768d4c1714c5b07d55e5388e8d8b9837f32",
+      "function_sha256": "38cc37cd8256a4f532f0aa39009aca9e3f24612dddf3d74e4ec24892024f08e1",
+      "new_source": "runtime_bindings.yaml:commands.debug_lap1_follow_stack_start.command",
+      "original_argv": [
+        "ros2",
+        "launch",
+        "washbot_bringup",
+        "washbot_workbay_mapping.launch.py",
+        "protocol_profile:=5.0",
+        "require_protocol5_inertial:=true",
+        "use_sim_time:=false",
+        "start_lidar:=true",
+        "start_robot_state_publisher:=true",
+        "start_ekf:=true",
+        "start_slam:=true",
+        "start_nav2:=false",
+        "autostart_nav2:=false",
+        "plan_only:=false",
+        "allow_autonomous_motion:=false",
+        "start_semantic:=${start_semantic}",
+        "start_nfc_sim:=${nfc_sim}",
+        "follow_cmd_vel_topic:=${follow_cmd_vel}",
+        "follow_motion_allow_topic:=${follow_allow}",
+        "rviz:=false",
+        "serial_port:=${c1_serial_port}"
+      ],
+      "override_order": "typed stage bindings > reviewed parameter expressions",
+      "behavior_difference": "none; dynamic parameters remain explicitly unresolved",
+      "used_by_modes": [
+        "42.1",
+        "42.2"
+      ],
+      "validation": "fixed Git symbolic argv equality; deterministic/override parity; no-Shell CLI tests"
+    },
+    {
+      "name": "f0d5c11a8427.c1_serial_port",
+      "old_source": "debug.sh:c1_serial_port",
+      "source_commit": "4b88a768d4c1714c5b07d55e5388e8d8b9837f32",
+      "original_expression": "${C1_SERIAL_PORT:-/dev/ttyUSB0}",
+      "new_source": "runtime_bindings.yaml:source_scalars.f0d5c11a8427.c1_serial_port",
+      "override_order": "typed stage binding > declared environment override > reviewed default; fixed assignments ignore environment",
+      "expression_tree": {
+        "environment": "C1_SERIAL_PORT",
+        "default": "/dev/ttyUSB0"
+      },
+      "behavior_difference": "none for deterministic values; unresolved values remain blocked",
+      "used_by_modes": [
+        "14.1"
+      ],
+      "validation": "fixed Git symbolic argv equality; deterministic/override parity; no-Shell CLI tests",
+      "actual_default": "/dev/ttyUSB0"
+    },
+    {
+      "name": "f0d5c11a8427.start_lidar",
+      "old_source": "debug.sh:start_lidar",
+      "source_commit": "4b88a768d4c1714c5b07d55e5388e8d8b9837f32",
+      "original_expression": "true",
+      "new_source": "runtime_bindings.yaml:source_scalars.f0d5c11a8427.start_lidar",
+      "override_order": "typed stage binding > declared environment override > reviewed default; fixed assignments ignore environment",
+      "expression_tree": "true",
+      "behavior_difference": "none for deterministic values; unresolved values remain blocked",
+      "used_by_modes": [
+        "14.1"
+      ],
+      "validation": "fixed Git symbolic argv equality; deterministic/override parity; no-Shell CLI tests",
+      "actual_default": "true"
+    },
+    {
+      "name": "f0d5c11a8427.start_rsp",
+      "old_source": "debug.sh:start_rsp",
+      "source_commit": "4b88a768d4c1714c5b07d55e5388e8d8b9837f32",
+      "original_expression": "true",
+      "new_source": "runtime_bindings.yaml:source_scalars.f0d5c11a8427.start_rsp",
+      "override_order": "typed stage binding > declared environment override > reviewed default; fixed assignments ignore environment",
+      "expression_tree": "true",
+      "behavior_difference": "none for deterministic values; unresolved values remain blocked",
+      "used_by_modes": [
+        "14.1"
+      ],
+      "validation": "fixed Git symbolic argv equality; deterministic/override parity; no-Shell CLI tests",
+      "actual_default": "true"
+    },
+    {
+      "name": "debug_mapping_new.sensor_command",
+      "old_source": "debug.sh:debug_mapping_new:sensor_command",
+      "source_commit": "4b88a768d4c1714c5b07d55e5388e8d8b9837f32",
+      "function_sha256": "f0d5c11a842731b16dd0db53539063c20cefaf9681b545c84acf1b223e7ae156",
+      "new_source": "runtime_bindings.yaml:commands.debug_mapping_new.sensor_command",
+      "original_argv": [
+        "ros2",
+        "launch",
+        "washbot_bringup",
+        "washbot_mapping.launch.py",
+        "protocol_profile:=5.0",
+        "require_protocol5_inertial:=true",
+        "use_sim_time:=false",
+        "start_lidar:=${start_lidar}",
+        "start_robot_state_publisher:=${start_rsp}",
+        "start_ekf:=false",
+        "start_slam:=false",
+        "rviz:=false",
+        "serial_port:=${c1_serial_port}"
+      ],
+      "override_order": "typed stage bindings > reviewed parameter expressions",
+      "behavior_difference": "none; dynamic parameters remain explicitly unresolved",
+      "used_by_modes": [
+        "14.1"
+      ],
+      "validation": "fixed Git symbolic argv equality; deterministic/override parity; no-Shell CLI tests"
+    },
+    {
+      "name": "debug_mapping_new.ekf_command",
+      "old_source": "debug.sh:debug_mapping_new:ekf_command",
+      "source_commit": "4b88a768d4c1714c5b07d55e5388e8d8b9837f32",
+      "function_sha256": "f0d5c11a842731b16dd0db53539063c20cefaf9681b545c84acf1b223e7ae156",
+      "new_source": "runtime_bindings.yaml:commands.debug_mapping_new.ekf_command",
+      "original_argv": [
+        "ros2",
+        "launch",
+        "washbot_bringup",
+        "washbot_mapping.launch.py",
+        "protocol_profile:=5.0",
+        "require_protocol5_inertial:=true",
+        "start_protocol5_task_coordinator:=false",
+        "use_sim_time:=false",
+        "start_lidar:=false",
+        "start_robot_state_publisher:=false",
+        "start_ekf:=true",
+        "start_slam:=false",
+        "rviz:=false",
+        "serial_port:=${c1_serial_port}"
+      ],
+      "override_order": "typed stage bindings > reviewed parameter expressions",
+      "behavior_difference": "none; dynamic parameters remain explicitly unresolved",
+      "used_by_modes": [
+        "14.1"
+      ],
+      "validation": "fixed Git symbolic argv equality; deterministic/override parity; no-Shell CLI tests"
+    },
+    {
+      "name": "debug_mapping_new.slam_command",
+      "old_source": "debug.sh:debug_mapping_new:slam_command",
+      "source_commit": "4b88a768d4c1714c5b07d55e5388e8d8b9837f32",
+      "function_sha256": "f0d5c11a842731b16dd0db53539063c20cefaf9681b545c84acf1b223e7ae156",
+      "new_source": "runtime_bindings.yaml:commands.debug_mapping_new.slam_command",
+      "original_argv": [
+        "ros2",
+        "launch",
+        "washbot_bringup",
+        "washbot_mapping.launch.py",
+        "protocol_profile:=5.0",
+        "require_protocol5_inertial:=true",
+        "start_protocol5_task_coordinator:=false",
+        "use_sim_time:=false",
+        "start_lidar:=false",
+        "start_robot_state_publisher:=false",
+        "start_ekf:=false",
+        "start_slam:=true",
+        "rviz:=${start_rviz}",
+        "serial_port:=${c1_serial_port}"
+      ],
+      "override_order": "typed stage bindings > reviewed parameter expressions",
+      "behavior_difference": "none; dynamic parameters remain explicitly unresolved",
+      "used_by_modes": [
+        "14.1"
+      ],
+      "validation": "fixed Git symbolic argv equality; deterministic/override parity; no-Shell CLI tests"
+    },
+    {
+      "name": "debug_protocol43_mapping_new.sensor_command",
+      "old_source": "debug.sh:debug_protocol43_mapping_new:sensor_command",
+      "source_commit": "4b88a768d4c1714c5b07d55e5388e8d8b9837f32",
+      "function_sha256": "2b01ee38bbeef059421b1b872ccb502b0e0094eb8d8972925fe9a119a063bc75",
+      "new_source": "runtime_bindings.yaml:commands.debug_protocol43_mapping_new.sensor_command",
+      "original_argv": [
+        "ros2",
+        "launch",
+        "washbot_bringup",
+        "washbot_mapping.launch.py",
+        "use_sim_time:=false",
+        "start_lidar:=true",
+        "start_robot_state_publisher:=true",
+        "start_ekf:=false",
+        "start_slam:=false",
+        "rviz:=false",
+        "serial_port:=${c1_serial_port}"
+      ],
+      "override_order": "typed stage bindings > reviewed parameter expressions",
+      "behavior_difference": "none; dynamic parameters remain explicitly unresolved",
+      "used_by_modes": [
+        "14.4"
+      ],
+      "validation": "fixed Git symbolic argv equality; deterministic/override parity; no-Shell CLI tests"
+    },
+    {
+      "name": "debug_protocol43_mapping_new.ekf_command",
+      "old_source": "debug.sh:debug_protocol43_mapping_new:ekf_command",
+      "source_commit": "4b88a768d4c1714c5b07d55e5388e8d8b9837f32",
+      "function_sha256": "2b01ee38bbeef059421b1b872ccb502b0e0094eb8d8972925fe9a119a063bc75",
+      "new_source": "runtime_bindings.yaml:commands.debug_protocol43_mapping_new.ekf_command",
+      "original_argv": [
+        "ros2",
+        "launch",
+        "washbot_bringup",
+        "washbot_mapping.launch.py",
+        "use_sim_time:=false",
+        "start_lidar:=false",
+        "start_robot_state_publisher:=false",
+        "start_ekf:=true",
+        "start_slam:=false",
+        "rviz:=false",
+        "serial_port:=${c1_serial_port}"
+      ],
+      "override_order": "typed stage bindings > reviewed parameter expressions",
+      "behavior_difference": "none; dynamic parameters remain explicitly unresolved",
+      "used_by_modes": [
+        "14.4"
+      ],
+      "validation": "fixed Git symbolic argv equality; deterministic/override parity; no-Shell CLI tests"
+    },
+    {
+      "name": "debug_protocol43_mapping_new.slam_command",
+      "old_source": "debug.sh:debug_protocol43_mapping_new:slam_command",
+      "source_commit": "4b88a768d4c1714c5b07d55e5388e8d8b9837f32",
+      "function_sha256": "2b01ee38bbeef059421b1b872ccb502b0e0094eb8d8972925fe9a119a063bc75",
+      "new_source": "runtime_bindings.yaml:commands.debug_protocol43_mapping_new.slam_command",
+      "original_argv": [
+        "ros2",
+        "launch",
+        "washbot_bringup",
+        "washbot_mapping.launch.py",
+        "use_sim_time:=false",
+        "start_lidar:=false",
+        "start_robot_state_publisher:=false",
+        "start_ekf:=false",
+        "start_slam:=true",
+        "rviz:=${start_rviz}",
+        "serial_port:=${c1_serial_port}"
+      ],
+      "override_order": "typed stage bindings > reviewed parameter expressions",
+      "behavior_difference": "none; dynamic parameters remain explicitly unresolved",
+      "used_by_modes": [
+        "14.4"
+      ],
+      "validation": "fixed Git symbolic argv equality; deterministic/override parity; no-Shell CLI tests"
+    },
+    {
+      "name": "debug_protocol43_mapping_new.bag_command",
+      "old_source": "debug.sh:debug_protocol43_mapping_new:bag_command",
+      "source_commit": "4b88a768d4c1714c5b07d55e5388e8d8b9837f32",
+      "function_sha256": "2b01ee38bbeef059421b1b872ccb502b0e0094eb8d8972925fe9a119a063bc75",
+      "new_source": "runtime_bindings.yaml:commands.debug_protocol43_mapping_new.bag_command",
+      "original_argv": [
+        "ros2",
+        "bag",
+        "record",
+        "-o",
+        "${bag_path}",
+        "/wheel/odom",
+        "/odom",
+        "/scan",
+        "/map",
+        "/tf",
+        "/tf_static",
+        "/base/state",
+        "/base/ultrasonic_state",
+        "/base/safety_state",
+        "/diagnostics"
+      ],
+      "override_order": "typed stage bindings > reviewed parameter expressions",
+      "behavior_difference": "none; dynamic parameters remain explicitly unresolved",
+      "used_by_modes": [
+        "14.4"
+      ],
+      "validation": "fixed Git symbolic argv equality; deterministic/override parity; no-Shell CLI tests"
+    },
+    {
+      "name": "99d1c1a9b898.c1_serial_port",
+      "old_source": "debug.sh:c1_serial_port",
+      "source_commit": "4b88a768d4c1714c5b07d55e5388e8d8b9837f32",
+      "original_expression": "${C1_SERIAL_PORT:-/dev/ttyUSB0}",
+      "new_source": "runtime_bindings.yaml:source_scalars.99d1c1a9b898.c1_serial_port",
+      "override_order": "typed stage binding > declared environment override > reviewed default; fixed assignments ignore environment",
+      "expression_tree": {
+        "environment": "C1_SERIAL_PORT",
+        "default": "/dev/ttyUSB0"
+      },
+      "behavior_difference": "none for deterministic values; unresolved values remain blocked",
+      "used_by_modes": [
+        "14.2"
+      ],
+      "validation": "fixed Git symbolic argv equality; deterministic/override parity; no-Shell CLI tests",
+      "actual_default": "/dev/ttyUSB0"
+    },
+    {
+      "name": "99d1c1a9b898.map_name",
+      "old_source": "debug.sh:map_name",
+      "source_commit": "4b88a768d4c1714c5b07d55e5388e8d8b9837f32",
+      "original_expression": "${WORKBAY_MAP_NAME:-workbay_map}",
+      "new_source": "runtime_bindings.yaml:source_scalars.99d1c1a9b898.map_name",
+      "override_order": "typed stage binding > declared environment override > reviewed default; fixed assignments ignore environment",
+      "expression_tree": {
+        "environment": "WORKBAY_MAP_NAME",
+        "default": "workbay_map"
+      },
+      "behavior_difference": "none for deterministic values; unresolved values remain blocked",
+      "used_by_modes": [
+        "14.2"
+      ],
+      "validation": "fixed Git symbolic argv equality; deterministic/override parity; no-Shell CLI tests",
+      "actual_default": "workbay_map"
+    },
+    {
+      "name": "MAP_DIR",
+      "old_source": "debug.sh:MAP_DIR",
+      "source_commit": "4b88a768d4c1714c5b07d55e5388e8d8b9837f32",
+      "original_expression": "${WS_DIR}/maps",
+      "new_source": "runtime_bindings.yaml:source_scalars.MAP_DIR",
+      "override_order": "typed stage binding > declared environment override > reviewed default; fixed assignments ignore environment",
+      "expression_tree": {
+        "concat": [
+          {
+            "workspace": true
+          },
+          "/maps"
+        ]
+      },
+      "behavior_difference": "none for deterministic values; unresolved values remain blocked",
+      "used_by_modes": [
+        "14.2"
+      ],
+      "validation": "fixed Git symbolic argv equality; deterministic/override parity; no-Shell CLI tests",
+      "actual_default": "<WORKSPACE>/maps"
+    },
+    {
+      "name": "99d1c1a9b898.output_directory",
+      "old_source": "debug.sh:output_directory",
+      "source_commit": "4b88a768d4c1714c5b07d55e5388e8d8b9837f32",
+      "original_expression": "${WORKBAY_MAP_OUTPUT_DIRECTORY:-${MAP_DIR}}",
+      "new_source": "runtime_bindings.yaml:source_scalars.99d1c1a9b898.output_directory",
+      "override_order": "typed stage binding > declared environment override > reviewed default; fixed assignments ignore environment",
+      "expression_tree": {
+        "environment": "WORKBAY_MAP_OUTPUT_DIRECTORY",
+        "default": {
+          "scalar": "MAP_DIR"
+        }
+      },
+      "behavior_difference": "none for deterministic values; unresolved values remain blocked",
+      "used_by_modes": [
+        "14.2"
+      ],
+      "validation": "fixed Git symbolic argv equality; deterministic/override parity; no-Shell CLI tests",
+      "actual_default": "<WORKSPACE>/maps"
+    },
+    {
+      "name": "debug_workbay_mapping_preview.command",
+      "old_source": "debug.sh:debug_workbay_mapping_preview:command",
+      "source_commit": "4b88a768d4c1714c5b07d55e5388e8d8b9837f32",
+      "function_sha256": "99d1c1a9b898661670596e2a3bf8a0f43dd0e7e5d5b52e827953f1a44632dd66",
+      "new_source": "runtime_bindings.yaml:commands.debug_workbay_mapping_preview.command",
+      "original_argv": [
+        "ros2",
+        "launch",
+        "washbot_bringup",
+        "washbot_workbay_mapping.launch.py",
+        "use_sim_time:=false",
+        "start_lidar:=false",
+        "start_robot_state_publisher:=true",
+        "start_ekf:=false",
+        "start_slam:=false",
+        "start_nav2:=false",
+        "autostart_nav2:=false",
+        "plan_only:=true",
+        "allow_autonomous_motion:=false",
+        "max_mapping_linear_speed:=0.12",
+        "max_mapping_angular_speed:=0.30",
+        "output_directory:=${output_directory}",
+        "map_name:=${map_name}",
+        "serial_port:=${c1_serial_port}",
+        "rviz:=false"
+      ],
+      "override_order": "typed stage bindings > reviewed parameter expressions",
+      "behavior_difference": "Old V2 left output_directory/map_name unresolved; declared Bash defaults and environment overrides now resolved explicitly. Actual Bash defaults unchanged.",
+      "used_by_modes": [
+        "14.2"
+      ],
+      "validation": "fixed Git symbolic argv equality; deterministic/override parity; no-Shell CLI tests"
+    },
+    {
+      "name": "5945ce85eb58.c1_serial_port",
+      "old_source": "debug.sh:c1_serial_port",
+      "source_commit": "4b88a768d4c1714c5b07d55e5388e8d8b9837f32",
+      "original_expression": "${C1_SERIAL_PORT:-/dev/ttyUSB0}",
+      "new_source": "runtime_bindings.yaml:source_scalars.5945ce85eb58.c1_serial_port",
+      "override_order": "typed stage binding > declared environment override > reviewed default; fixed assignments ignore environment",
+      "expression_tree": {
+        "environment": "C1_SERIAL_PORT",
+        "default": "/dev/ttyUSB0"
+      },
+      "behavior_difference": "none for deterministic values; unresolved values remain blocked",
+      "used_by_modes": [
+        "15"
+      ],
+      "validation": "fixed Git symbolic argv equality; deterministic/override parity; no-Shell CLI tests",
+      "actual_default": "/dev/ttyUSB0"
+    },
+    {
+      "name": "debug_navigation_new.command",
+      "old_source": "debug.sh:debug_navigation_new:command",
+      "source_commit": "4b88a768d4c1714c5b07d55e5388e8d8b9837f32",
+      "function_sha256": "5945ce85eb58ac5f50ae0ba452791e40efa338071485bc02798b6192a602e88c",
+      "new_source": "runtime_bindings.yaml:commands.debug_navigation_new.command",
+      "original_argv": [
+        "ros2",
+        "launch",
+        "washbot_bringup",
+        "washbot_navigation.launch.py",
+        "protocol_profile:=5.0",
+        "require_protocol5_inertial:=true",
+        "use_sim_time:=false",
+        "start_lidar:=${start_lidar}",
+        "start_robot_state_publisher:=${start_rsp}",
+        "start_ekf:=${start_ekf}",
+        "start_localization:=${start_localization}",
+        "start_nav2:=${start_nav2}",
+        "autostart:=false",
+        "posegraph_path:=${posegraph_path}",
+        "rviz:=${start_rviz}",
+        "serial_port:=${c1_serial_port}"
+      ],
+      "override_order": "typed stage bindings > reviewed parameter expressions",
+      "behavior_difference": "none; dynamic parameters remain explicitly unresolved",
+      "used_by_modes": [
+        "15"
+      ],
+      "validation": "fixed Git symbolic argv equality; deterministic/override parity; no-Shell CLI tests"
+    },
+    {
+      "name": "f7a0829f282e.c1_serial_port",
+      "old_source": "debug.sh:c1_serial_port",
+      "source_commit": "4b88a768d4c1714c5b07d55e5388e8d8b9837f32",
+      "original_expression": "${C1_SERIAL_PORT:-/dev/ttyUSB0}",
+      "new_source": "runtime_bindings.yaml:source_scalars.f7a0829f282e.c1_serial_port",
+      "override_order": "typed stage binding > declared environment override > reviewed default; fixed assignments ignore environment",
+      "expression_tree": {
+        "environment": "C1_SERIAL_PORT",
+        "default": "/dev/ttyUSB0"
+      },
+      "behavior_difference": "none for deterministic values; unresolved values remain blocked",
+      "used_by_modes": [
+        "49"
+      ],
+      "validation": "fixed Git symbolic argv equality; deterministic/override parity; no-Shell CLI tests",
+      "actual_default": "/dev/ttyUSB0"
+    },
+    {
+      "name": "debug_nav2_follow_48_export.nav_command",
+      "old_source": "debug.sh:debug_nav2_follow_48_export:nav_command",
+      "source_commit": "4b88a768d4c1714c5b07d55e5388e8d8b9837f32",
+      "function_sha256": "f7a0829f282e6ac644570d9d1858dfe214a54f997f5241528d3c9e839dcd5264",
+      "new_source": "runtime_bindings.yaml:commands.debug_nav2_follow_48_export.nav_command",
+      "original_argv": [
+        "ros2",
+        "launch",
+        "washbot_bringup",
+        "washbot_navigation.launch.py",
+        "protocol_profile:=5.0",
+        "require_protocol5_inertial:=true",
+        "use_sim_time:=false",
+        "start_lidar:=${start_lidar}",
+        "start_robot_state_publisher:=${start_rsp}",
+        "start_ekf:=${start_ekf}",
+        "start_localization:=${start_localization}",
+        "start_nav2:=${start_nav2}",
+        "autostart:=false",
+        "posegraph_path:=${posegraph_path}",
+        "rviz:=${start_rviz}",
+        "serial_port:=${c1_serial_port}"
+      ],
+      "override_order": "typed stage bindings > reviewed parameter expressions",
+      "behavior_difference": "none; dynamic parameters remain explicitly unresolved",
+      "used_by_modes": [
+        "49"
+      ],
+      "validation": "fixed Git symbolic argv equality; deterministic/override parity; no-Shell CLI tests"
+    },
+    {
+      "name": "debug_nav2_follow_48_export.follow_command",
+      "old_source": "debug.sh:debug_nav2_follow_48_export:follow_command",
+      "source_commit": "4b88a768d4c1714c5b07d55e5388e8d8b9837f32",
+      "function_sha256": "f7a0829f282e6ac644570d9d1858dfe214a54f997f5241528d3c9e839dcd5264",
+      "new_source": "runtime_bindings.yaml:commands.debug_nav2_follow_48_export.follow_command",
+      "original_argv": [
+        "ros2",
+        "launch",
+        "washbot_mapping",
+        "washbot_planner_follow.launch.py",
+        "frame_id:=map",
+        "use_envelope:=true",
+        "use_prescribed_start:=true",
+        "start_x:=${start_x}",
+        "start_y:=${start_y}",
+        "snapshot_file:=${wheel_stops_yaml}",
+        "execution_enabled:=${execution_enabled}",
+        "start_adapter:=true"
+      ],
+      "override_order": "typed stage bindings > reviewed parameter expressions",
+      "behavior_difference": "none; dynamic parameters remain explicitly unresolved",
+      "used_by_modes": [
+        "49"
+      ],
+      "validation": "fixed Git symbolic argv equality; deterministic/override parity; no-Shell CLI tests"
+    },
+    {
+      "name": "1fbac1c54cda.allow_topic",
+      "old_source": "debug.sh:allow_topic",
+      "source_commit": "4b88a768d4c1714c5b07d55e5388e8d8b9837f32",
+      "original_expression": "${1:-/washbot/follow/allow_motion}",
+      "new_source": "runtime_bindings.yaml:source_scalars.1fbac1c54cda.allow_topic",
+      "override_order": "typed stage binding > declared environment override > reviewed default; fixed assignments ignore environment",
+      "expression_tree": {
+        "dynamic": "unsupported variable expression"
+      },
+      "behavior_difference": "none for deterministic values; unresolved values remain blocked",
+      "used_by_modes": [
+        "48.1",
+        "48.1-legacy",
+        "48.2"
+      ],
+      "validation": "fixed Git symbolic argv equality; deterministic/override parity; no-Shell CLI tests",
+      "actual_default": "DYNAMIC_RESOLUTION_REQUIRED: CONFIG_ERROR: DYNAMIC_RESOLUTION_REQUIRED: unsupported variable expression"
+    },
+    {
+      "name": "start_follow48_motion_bridge.command",
+      "old_source": "debug.sh:start_follow48_motion_bridge:command",
+      "source_commit": "4b88a768d4c1714c5b07d55e5388e8d8b9837f32",
+      "function_sha256": "1fbac1c54cda68b74b9f93a431b1b1850896d2bd7a2f6e680f31c4e6b34a50be",
+      "new_source": "runtime_bindings.yaml:commands.start_follow48_motion_bridge.command",
+      "original_argv": [
+        "ros2",
+        "run",
+        "washbot_decision",
+        "follow_debug_motion_bridge",
+        "--ros-args",
+        "-p",
+        "allow_topic:=${allow_topic}",
+        "-p",
+        "mode:=1",
+        "-p",
+        "rate_hz:=10.0"
+      ],
+      "override_order": "typed stage bindings > reviewed parameter expressions",
+      "behavior_difference": "none; dynamic parameters remain explicitly unresolved",
+      "used_by_modes": [
+        "48.1",
+        "48.1-legacy",
+        "48.2"
+      ],
+      "validation": "fixed Git symbolic argv equality; deterministic/override parity; no-Shell CLI tests"
+    },
+    {
+      "name": "dc5f29129349.c1_serial_port",
+      "old_source": "debug.sh:c1_serial_port",
+      "source_commit": "4b88a768d4c1714c5b07d55e5388e8d8b9837f32",
+      "original_expression": "${C1_SERIAL_PORT:-/dev/ttyUSB0}",
+      "new_source": "runtime_bindings.yaml:source_scalars.dc5f29129349.c1_serial_port",
+      "override_order": "typed stage binding > declared environment override > reviewed default; fixed assignments ignore environment",
+      "expression_tree": {
+        "environment": "C1_SERIAL_PORT",
+        "default": "/dev/ttyUSB0"
+      },
+      "behavior_difference": "none for deterministic values; unresolved values remain blocked",
+      "used_by_modes": [
+        "47"
+      ],
+      "validation": "fixed Git symbolic argv equality; deterministic/override parity; no-Shell CLI tests",
+      "actual_default": "/dev/ttyUSB0"
+    },
+    {
+      "name": "debug_rtabmap_washbot_topics_test.sensor_command",
+      "old_source": "debug.sh:debug_rtabmap_washbot_topics_test:sensor_command",
+      "source_commit": "4b88a768d4c1714c5b07d55e5388e8d8b9837f32",
+      "function_sha256": "dc5f29129349ac80092539c549cf69010a1d6b163a89bd13435ad2bb77c668d9",
+      "new_source": "runtime_bindings.yaml:commands.debug_rtabmap_washbot_topics_test.sensor_command",
+      "original_argv": [
+        "ros2",
+        "launch",
+        "washbot_bringup",
+        "washbot_mapping.launch.py",
+        "protocol_profile:=5.0",
+        "require_protocol5_inertial:=true",
+        "start_protocol5_task_coordinator:=false",
+        "use_sim_time:=false",
+        "start_lidar:=${start_lidar}",
+        "start_robot_state_publisher:=${start_rsp}",
+        "start_ekf:=false",
+        "start_slam:=false",
+        "rviz:=false",
+        "serial_port:=${c1_serial_port}"
+      ],
+      "override_order": "typed stage bindings > reviewed parameter expressions",
+      "behavior_difference": "none; dynamic parameters remain explicitly unresolved",
+      "used_by_modes": [
+        "47"
+      ],
+      "validation": "fixed Git symbolic argv equality; deterministic/override parity; no-Shell CLI tests"
+    },
+    {
+      "name": "debug_rtabmap_washbot_topics_test.ekf_command",
+      "old_source": "debug.sh:debug_rtabmap_washbot_topics_test:ekf_command",
+      "source_commit": "4b88a768d4c1714c5b07d55e5388e8d8b9837f32",
+      "function_sha256": "dc5f29129349ac80092539c549cf69010a1d6b163a89bd13435ad2bb77c668d9",
+      "new_source": "runtime_bindings.yaml:commands.debug_rtabmap_washbot_topics_test.ekf_command",
+      "original_argv": [
+        "ros2",
+        "launch",
+        "washbot_bringup",
+        "washbot_mapping.launch.py",
+        "protocol_profile:=5.0",
+        "require_protocol5_inertial:=true",
+        "start_protocol5_task_coordinator:=false",
+        "use_sim_time:=false",
+        "start_lidar:=false",
+        "start_robot_state_publisher:=false",
+        "start_ekf:=true",
+        "start_slam:=false",
+        "rviz:=false",
+        "serial_port:=${c1_serial_port}"
+      ],
+      "override_order": "typed stage bindings > reviewed parameter expressions",
+      "behavior_difference": "none; dynamic parameters remain explicitly unresolved",
+      "used_by_modes": [
+        "47"
+      ],
+      "validation": "fixed Git symbolic argv equality; deterministic/override parity; no-Shell CLI tests"
+    },
+    {
+      "name": "debug_rtabmap_washbot_topics_test.oak_command",
+      "old_source": "debug.sh:debug_rtabmap_washbot_topics_test:oak_command",
+      "source_commit": "4b88a768d4c1714c5b07d55e5388e8d8b9837f32",
+      "function_sha256": "dc5f29129349ac80092539c549cf69010a1d6b163a89bd13435ad2bb77c668d9",
+      "new_source": "runtime_bindings.yaml:commands.debug_rtabmap_washbot_topics_test.oak_command",
+      "original_argv": [
+        "ros2",
+        "launch",
+        "washbot_sight",
+        "oak_usb2_rgbd.launch.py"
+      ],
+      "override_order": "typed stage bindings > reviewed parameter expressions",
+      "behavior_difference": "none; dynamic parameters remain explicitly unresolved",
+      "used_by_modes": [
+        "47"
+      ],
+      "validation": "fixed Git symbolic argv equality; deterministic/override parity; no-Shell CLI tests"
+    },
+    {
+      "name": "debug_rtabmap_washbot_topics_test.rtab_command",
+      "old_source": "debug.sh:debug_rtabmap_washbot_topics_test:rtab_command",
+      "source_commit": "4b88a768d4c1714c5b07d55e5388e8d8b9837f32",
+      "function_sha256": "dc5f29129349ac80092539c549cf69010a1d6b163a89bd13435ad2bb77c668d9",
+      "new_source": "runtime_bindings.yaml:commands.debug_rtabmap_washbot_topics_test.rtab_command",
+      "original_argv": [
+        "ros2",
+        "launch",
+        "washbot_mapping",
+        "rtabmap_mapping.launch.py",
+        "use_sim_time:=false",
+        "database_path:=${rtab_db}",
+        "odom_topic:=/odom",
+        "frame_id:=base_footprint",
+        "approx_sync:=true"
+      ],
+      "override_order": "typed stage bindings > reviewed parameter expressions",
+      "behavior_difference": "none; dynamic parameters remain explicitly unresolved",
+      "used_by_modes": [
+        "47"
+      ],
+      "validation": "fixed Git symbolic argv equality; deterministic/override parity; no-Shell CLI tests"
+    },
+    {
+      "name": "PROTOCOL5_IMU_AXIS_DURATION",
+      "old_source": "debug.sh:PROTOCOL5_IMU_AXIS_DURATION",
+      "source_commit": "4b88a768d4c1714c5b07d55e5388e8d8b9837f32",
+      "original_expression": "${PROTOCOL5_IMU_AXIS_DURATION:-8}",
+      "new_source": "runtime_bindings.yaml:source_scalars.PROTOCOL5_IMU_AXIS_DURATION",
+      "override_order": "typed stage binding > declared environment override > reviewed default; fixed assignments ignore environment",
+      "expression_tree": {
+        "environment": "PROTOCOL5_IMU_AXIS_DURATION",
+        "default": "8"
+      },
+      "behavior_difference": "none for deterministic values; unresolved values remain blocked",
+      "used_by_modes": [
+        "43"
+      ],
+      "validation": "fixed Git symbolic argv equality; deterministic/override parity; no-Shell CLI tests",
+      "actual_default": "8"
+    },
+    {
+      "name": "PROTOCOL5_IMU_TOPIC",
+      "old_source": "debug.sh:PROTOCOL5_IMU_TOPIC",
+      "source_commit": "4b88a768d4c1714c5b07d55e5388e8d8b9837f32",
+      "original_expression": "${PROTOCOL5_IMU_TOPIC:-/imu/data}",
+      "new_source": "runtime_bindings.yaml:source_scalars.PROTOCOL5_IMU_TOPIC",
+      "override_order": "typed stage binding > declared environment override > reviewed default; fixed assignments ignore environment",
+      "expression_tree": {
+        "environment": "PROTOCOL5_IMU_TOPIC",
+        "default": "/imu/data"
+      },
+      "behavior_difference": "none for deterministic values; unresolved values remain blocked",
+      "used_by_modes": [
+        "40",
+        "43",
+        "44"
+      ],
+      "validation": "fixed Git symbolic argv equality; deterministic/override parity; no-Shell CLI tests",
+      "actual_default": "/imu/data"
+    },
+    {
+      "name": "debug_protocol5_imu_axis_calibration.checker_args",
+      "old_source": "debug.sh:debug_protocol5_imu_axis_calibration:checker_args",
+      "source_commit": "4b88a768d4c1714c5b07d55e5388e8d8b9837f32",
+      "function_sha256": "5076621210b26ddc9e8180c639e2e4c6cc915301283bb439d0abd8e710324c33",
+      "new_source": "runtime_bindings.yaml:commands.debug_protocol5_imu_axis_calibration.checker_args",
+      "original_argv": [
+        "${checker}",
+        "--phase",
+        "guided",
+        "--topic",
+        "${PROTOCOL5_IMU_TOPIC}",
+        "--duration",
+        "${PROTOCOL5_IMU_AXIS_DURATION}",
+        "--output",
+        "${output}"
+      ],
+      "override_order": "typed stage bindings > reviewed parameter expressions",
+      "behavior_difference": "none; dynamic parameters remain explicitly unresolved",
+      "used_by_modes": [
+        "43"
+      ],
+      "validation": "fixed Git symbolic argv equality; deterministic/override parity; no-Shell CLI tests"
+    },
+    {
+      "name": "PROTOCOL5_IMU_COV_DURATION",
+      "old_source": "debug.sh:PROTOCOL5_IMU_COV_DURATION",
+      "source_commit": "4b88a768d4c1714c5b07d55e5388e8d8b9837f32",
+      "original_expression": "${PROTOCOL5_IMU_COV_DURATION:-30}",
+      "new_source": "runtime_bindings.yaml:source_scalars.PROTOCOL5_IMU_COV_DURATION",
+      "override_order": "typed stage binding > declared environment override > reviewed default; fixed assignments ignore environment",
+      "expression_tree": {
+        "environment": "PROTOCOL5_IMU_COV_DURATION",
+        "default": "30"
+      },
+      "behavior_difference": "none for deterministic values; unresolved values remain blocked",
+      "used_by_modes": [
+        "44"
+      ],
+      "validation": "fixed Git symbolic argv equality; deterministic/override parity; no-Shell CLI tests",
+      "actual_default": "30"
+    },
+    {
+      "name": "PROTOCOL5_IMU_COV_FORWARD_SEC",
+      "old_source": "debug.sh:PROTOCOL5_IMU_COV_FORWARD_SEC",
+      "source_commit": "4b88a768d4c1714c5b07d55e5388e8d8b9837f32",
+      "original_expression": "${PROTOCOL5_IMU_COV_FORWARD_SEC:-8}",
+      "new_source": "runtime_bindings.yaml:source_scalars.PROTOCOL5_IMU_COV_FORWARD_SEC",
+      "override_order": "typed stage binding > declared environment override > reviewed default; fixed assignments ignore environment",
+      "expression_tree": {
+        "environment": "PROTOCOL5_IMU_COV_FORWARD_SEC",
+        "default": "8"
+      },
+      "behavior_difference": "none for deterministic values; unresolved values remain blocked",
+      "used_by_modes": [
+        "44"
+      ],
+      "validation": "fixed Git symbolic argv equality; deterministic/override parity; no-Shell CLI tests",
+      "actual_default": "8"
+    },
+    {
+      "name": "PROTOCOL5_IMU_COV_MINIMUM_SAMPLES",
+      "old_source": "debug.sh:PROTOCOL5_IMU_COV_MINIMUM_SAMPLES",
+      "source_commit": "4b88a768d4c1714c5b07d55e5388e8d8b9837f32",
+      "original_expression": "${PROTOCOL5_IMU_COV_MINIMUM_SAMPLES:-1000}",
+      "new_source": "runtime_bindings.yaml:source_scalars.PROTOCOL5_IMU_COV_MINIMUM_SAMPLES",
+      "override_order": "typed stage binding > declared environment override > reviewed default; fixed assignments ignore environment",
+      "expression_tree": {
+        "environment": "PROTOCOL5_IMU_COV_MINIMUM_SAMPLES",
+        "default": "1000"
+      },
+      "behavior_difference": "none for deterministic values; unresolved values remain blocked",
+      "used_by_modes": [
+        "44"
+      ],
+      "validation": "fixed Git symbolic argv equality; deterministic/override parity; no-Shell CLI tests",
+      "actual_default": "1000"
+    },
+    {
+      "name": "PROTOCOL5_IMU_COV_SPIN_SEC",
+      "old_source": "debug.sh:PROTOCOL5_IMU_COV_SPIN_SEC",
+      "source_commit": "4b88a768d4c1714c5b07d55e5388e8d8b9837f32",
+      "original_expression": "${PROTOCOL5_IMU_COV_SPIN_SEC:-8}",
+      "new_source": "runtime_bindings.yaml:source_scalars.PROTOCOL5_IMU_COV_SPIN_SEC",
+      "override_order": "typed stage binding > declared environment override > reviewed default; fixed assignments ignore environment",
+      "expression_tree": {
+        "environment": "PROTOCOL5_IMU_COV_SPIN_SEC",
+        "default": "8"
+      },
+      "behavior_difference": "none for deterministic values; unresolved values remain blocked",
+      "used_by_modes": [
+        "44"
+      ],
+      "validation": "fixed Git symbolic argv equality; deterministic/override parity; no-Shell CLI tests",
+      "actual_default": "8"
+    },
+    {
+      "name": "debug_protocol5_imu_covariance_calibration.checker_args",
+      "old_source": "debug.sh:debug_protocol5_imu_covariance_calibration:checker_args",
+      "source_commit": "4b88a768d4c1714c5b07d55e5388e8d8b9837f32",
+      "function_sha256": "15247f8ea668eea32a1f7fb7594dc5592f2d1da8771492722e4c587091a508e5",
+      "new_source": "runtime_bindings.yaml:commands.debug_protocol5_imu_covariance_calibration.checker_args",
+      "original_argv": [
+        "${checker}",
+        "--phase",
+        "${phase}",
+        "--topic",
+        "${PROTOCOL5_IMU_TOPIC}",
+        "--cmd-topic",
+        "/cmd_vel_real_test",
+        "--duration",
+        "${PROTOCOL5_IMU_COV_DURATION}",
+        "--minimum-samples",
+        "${PROTOCOL5_IMU_COV_MINIMUM_SAMPLES}",
+        "--forward-sec",
+        "${PROTOCOL5_IMU_COV_FORWARD_SEC}",
+        "--spin-sec",
+        "${PROTOCOL5_IMU_COV_SPIN_SEC}",
+        "--vx",
+        "${PROTOCOL43B_MAX_VX}",
+        "--wz",
+        "${PROTOCOL43B_MAX_WZ}",
+        "--output",
+        "${output}"
+      ],
+      "override_order": "typed stage bindings > reviewed parameter expressions",
+      "behavior_difference": "none; dynamic parameters remain explicitly unresolved",
+      "used_by_modes": [
+        "44"
+      ],
+      "validation": "fixed Git symbolic argv equality; deterministic/override parity; no-Shell CLI tests"
+    },
+    {
+      "name": "debug_real_joint_new.rsp_cmd",
+      "old_source": "debug.sh:debug_real_joint_new:rsp_cmd",
+      "source_commit": "4b88a768d4c1714c5b07d55e5388e8d8b9837f32",
+      "function_sha256": "641aa3911dbfb3d5cc4dc14e3fad12ae5ecd933db89bf8c35d40eee3cbc9374f",
+      "new_source": "runtime_bindings.yaml:commands.debug_real_joint_new.rsp_cmd",
+      "original_argv": [
+        "ros2",
+        "launch",
+        "washbot_bringup",
+        "washbot_mapping.launch.py",
+        "protocol_profile:=5.0",
+        "start_protocol5_task_coordinator:=false",
+        "use_sim_time:=false",
+        "start_lidar:=false",
+        "start_robot_state_publisher:=true",
+        "start_ekf:=false",
+        "start_slam:=false",
+        "rviz:=false"
+      ],
+      "override_order": "typed stage bindings > reviewed parameter expressions",
+      "behavior_difference": "none; dynamic parameters remain explicitly unresolved",
+      "used_by_modes": [
+        "13"
+      ],
+      "validation": "fixed Git symbolic argv equality; deterministic/override parity; no-Shell CLI tests"
+    },
+    {
+      "name": "debug_real_joint_new.lidar_cmd",
+      "old_source": "debug.sh:debug_real_joint_new:lidar_cmd",
+      "source_commit": "4b88a768d4c1714c5b07d55e5388e8d8b9837f32",
+      "function_sha256": "641aa3911dbfb3d5cc4dc14e3fad12ae5ecd933db89bf8c35d40eee3cbc9374f",
+      "new_source": "runtime_bindings.yaml:commands.debug_real_joint_new.lidar_cmd",
+      "original_argv": [
+        "ros2",
+        "launch",
+        "sllidar_ros2",
+        "sllidar_c1_launch.py",
+        "channel_type:=serial",
+        "serial_port:=${c1_serial_port}",
+        "serial_baudrate:=460800",
+        "frame_id:=rplidar_link",
+        "inverted:=false",
+        "angle_compensate:=true",
+        "scan_mode:=Standard"
+      ],
+      "override_order": "typed stage bindings > reviewed parameter expressions",
+      "behavior_difference": "none; dynamic parameters remain explicitly unresolved",
+      "used_by_modes": [
+        "13"
+      ],
+      "validation": "fixed Git symbolic argv equality; deterministic/override parity; no-Shell CLI tests"
+    },
+    {
+      "name": "run_mapping_keyboard_control.command",
+      "old_source": "debug.sh:run_mapping_keyboard_control:command",
+      "source_commit": "4b88a768d4c1714c5b07d55e5388e8d8b9837f32",
+      "function_sha256": "e5019b24a24f11594c45eb9bd4728195b42d32ebdae054dcb3197a340b3dfa8e",
+      "new_source": "runtime_bindings.yaml:commands.run_mapping_keyboard_control.command",
+      "original_argv": [
+        "ros2",
+        "run",
+        "washbot_base_driver",
+        "protocol41_keyboard_teleop",
+        "--topic",
+        "/cmd_vel_real_test",
+        "--linear-speed",
+        "0.05",
+        "--angular-speed",
+        "0.10",
+        "--require-valid-odom",
+        "--fixed-speed"
+      ],
+      "override_order": "typed stage bindings > reviewed parameter expressions",
+      "behavior_difference": "none; dynamic parameters remain explicitly unresolved",
+      "used_by_modes": [
+        "24"
+      ],
+      "validation": "fixed Git symbolic argv equality; deterministic/override parity; no-Shell CLI tests"
+    },
+    {
+      "name": "PROTOCOL5_DIAGNOSTICS_TOPIC",
+      "old_source": "debug.sh:PROTOCOL5_DIAGNOSTICS_TOPIC",
+      "source_commit": "4b88a768d4c1714c5b07d55e5388e8d8b9837f32",
+      "original_expression": "${PROTOCOL5_DIAGNOSTICS_TOPIC:-/diagnostics}",
+      "new_source": "runtime_bindings.yaml:source_scalars.PROTOCOL5_DIAGNOSTICS_TOPIC",
+      "override_order": "typed stage binding > declared environment override > reviewed default; fixed assignments ignore environment",
+      "expression_tree": {
+        "environment": "PROTOCOL5_DIAGNOSTICS_TOPIC",
+        "default": "/diagnostics"
+      },
+      "behavior_difference": "none for deterministic values; unresolved values remain blocked",
+      "used_by_modes": [
+        "40"
+      ],
+      "validation": "fixed Git symbolic argv equality; deterministic/override parity; no-Shell CLI tests",
+      "actual_default": "/diagnostics"
+    },
+    {
+      "name": "PROTOCOL5_IMU_FRAME_ID",
+      "old_source": "debug.sh:PROTOCOL5_IMU_FRAME_ID",
+      "source_commit": "4b88a768d4c1714c5b07d55e5388e8d8b9837f32",
+      "original_expression": "${PROTOCOL5_IMU_FRAME_ID:-base_link}",
+      "new_source": "runtime_bindings.yaml:source_scalars.PROTOCOL5_IMU_FRAME_ID",
+      "override_order": "typed stage binding > declared environment override > reviewed default; fixed assignments ignore environment",
+      "expression_tree": {
+        "environment": "PROTOCOL5_IMU_FRAME_ID",
+        "default": "base_link"
+      },
+      "behavior_difference": "none for deterministic values; unresolved values remain blocked",
+      "used_by_modes": [
+        "40"
+      ],
+      "validation": "fixed Git symbolic argv equality; deterministic/override parity; no-Shell CLI tests",
+      "actual_default": "base_link"
+    },
+    {
+      "name": "PROTOCOL5_IMU_STATIC_DURATION",
+      "old_source": "debug.sh:PROTOCOL5_IMU_STATIC_DURATION",
+      "source_commit": "4b88a768d4c1714c5b07d55e5388e8d8b9837f32",
+      "original_expression": "${PROTOCOL5_IMU_STATIC_DURATION:-30}",
+      "new_source": "runtime_bindings.yaml:source_scalars.PROTOCOL5_IMU_STATIC_DURATION",
+      "override_order": "typed stage binding > declared environment override > reviewed default; fixed assignments ignore environment",
+      "expression_tree": {
+        "environment": "PROTOCOL5_IMU_STATIC_DURATION",
+        "default": "30"
+      },
+      "behavior_difference": "none for deterministic values; unresolved values remain blocked",
+      "used_by_modes": [
+        "40"
+      ],
+      "validation": "fixed Git symbolic argv equality; deterministic/override parity; no-Shell CLI tests",
+      "actual_default": "30"
+    },
+    {
+      "name": "PROTOCOL5_IMU_STATIC_MAXIMUM_ACCEL_XY_ABS_M_S2",
+      "old_source": "debug.sh:PROTOCOL5_IMU_STATIC_MAXIMUM_ACCEL_XY_ABS_M_S2",
+      "source_commit": "4b88a768d4c1714c5b07d55e5388e8d8b9837f32",
+      "original_expression": "${PROTOCOL5_IMU_STATIC_MAXIMUM_ACCEL_XY_ABS_M_S2:-0.75}",
+      "new_source": "runtime_bindings.yaml:source_scalars.PROTOCOL5_IMU_STATIC_MAXIMUM_ACCEL_XY_ABS_M_S2",
+      "override_order": "typed stage binding > declared environment override > reviewed default; fixed assignments ignore environment",
+      "expression_tree": {
+        "environment": "PROTOCOL5_IMU_STATIC_MAXIMUM_ACCEL_XY_ABS_M_S2",
+        "default": "0.75"
+      },
+      "behavior_difference": "none for deterministic values; unresolved values remain blocked",
+      "used_by_modes": [
+        "40"
+      ],
+      "validation": "fixed Git symbolic argv equality; deterministic/override parity; no-Shell CLI tests",
+      "actual_default": "0.75"
+    },
+    {
+      "name": "PROTOCOL5_IMU_STATIC_MAXIMUM_ACCEL_XY_MEAN_ABS_M_S2",
+      "old_source": "debug.sh:PROTOCOL5_IMU_STATIC_MAXIMUM_ACCEL_XY_MEAN_ABS_M_S2",
+      "source_commit": "4b88a768d4c1714c5b07d55e5388e8d8b9837f32",
+      "original_expression": "${PROTOCOL5_IMU_STATIC_MAXIMUM_ACCEL_XY_MEAN_ABS_M_S2:-0.30}",
+      "new_source": "runtime_bindings.yaml:source_scalars.PROTOCOL5_IMU_STATIC_MAXIMUM_ACCEL_XY_MEAN_ABS_M_S2",
+      "override_order": "typed stage binding > declared environment override > reviewed default; fixed assignments ignore environment",
+      "expression_tree": {
+        "environment": "PROTOCOL5_IMU_STATIC_MAXIMUM_ACCEL_XY_MEAN_ABS_M_S2",
+        "default": "0.30"
+      },
+      "behavior_difference": "none for deterministic values; unresolved values remain blocked",
+      "used_by_modes": [
+        "40"
+      ],
+      "validation": "fixed Git symbolic argv equality; deterministic/override parity; no-Shell CLI tests",
+      "actual_default": "0.30"
+    },
+    {
+      "name": "PROTOCOL5_IMU_STATIC_MAXIMUM_ACCEL_XY_STDDEV_M_S2",
+      "old_source": "debug.sh:PROTOCOL5_IMU_STATIC_MAXIMUM_ACCEL_XY_STDDEV_M_S2",
+      "source_commit": "4b88a768d4c1714c5b07d55e5388e8d8b9837f32",
+      "original_expression": "${PROTOCOL5_IMU_STATIC_MAXIMUM_ACCEL_XY_STDDEV_M_S2:-0.15}",
+      "new_source": "runtime_bindings.yaml:source_scalars.PROTOCOL5_IMU_STATIC_MAXIMUM_ACCEL_XY_STDDEV_M_S2",
+      "override_order": "typed stage binding > declared environment override > reviewed default; fixed assignments ignore environment",
+      "expression_tree": {
+        "environment": "PROTOCOL5_IMU_STATIC_MAXIMUM_ACCEL_XY_STDDEV_M_S2",
+        "default": "0.15"
+      },
+      "behavior_difference": "none for deterministic values; unresolved values remain blocked",
+      "used_by_modes": [
+        "40"
+      ],
+      "validation": "fixed Git symbolic argv equality; deterministic/override parity; no-Shell CLI tests",
+      "actual_default": "0.15"
+    },
+    {
+      "name": "PROTOCOL5_IMU_STATIC_MAXIMUM_ACCEL_Z_ERROR_M_S2",
+      "old_source": "debug.sh:PROTOCOL5_IMU_STATIC_MAXIMUM_ACCEL_Z_ERROR_M_S2",
+      "source_commit": "4b88a768d4c1714c5b07d55e5388e8d8b9837f32",
+      "original_expression": "${PROTOCOL5_IMU_STATIC_MAXIMUM_ACCEL_Z_ERROR_M_S2:-0.75}",
+      "new_source": "runtime_bindings.yaml:source_scalars.PROTOCOL5_IMU_STATIC_MAXIMUM_ACCEL_Z_ERROR_M_S2",
+      "override_order": "typed stage binding > declared environment override > reviewed default; fixed assignments ignore environment",
+      "expression_tree": {
+        "environment": "PROTOCOL5_IMU_STATIC_MAXIMUM_ACCEL_Z_ERROR_M_S2",
+        "default": "0.75"
+      },
+      "behavior_difference": "none for deterministic values; unresolved values remain blocked",
+      "used_by_modes": [
+        "40"
+      ],
+      "validation": "fixed Git symbolic argv equality; deterministic/override parity; no-Shell CLI tests",
+      "actual_default": "0.75"
+    },
+    {
+      "name": "PROTOCOL5_IMU_STATIC_MAXIMUM_GAP_SEC",
+      "old_source": "debug.sh:PROTOCOL5_IMU_STATIC_MAXIMUM_GAP_SEC",
+      "source_commit": "4b88a768d4c1714c5b07d55e5388e8d8b9837f32",
+      "original_expression": "${PROTOCOL5_IMU_STATIC_MAXIMUM_GAP_SEC:-0.2}",
+      "new_source": "runtime_bindings.yaml:source_scalars.PROTOCOL5_IMU_STATIC_MAXIMUM_GAP_SEC",
+      "override_order": "typed stage binding > declared environment override > reviewed default; fixed assignments ignore environment",
+      "expression_tree": {
+        "environment": "PROTOCOL5_IMU_STATIC_MAXIMUM_GAP_SEC",
+        "default": "0.2"
+      },
+      "behavior_difference": "none for deterministic values; unresolved values remain blocked",
+      "used_by_modes": [
+        "40"
+      ],
+      "validation": "fixed Git symbolic argv equality; deterministic/override parity; no-Shell CLI tests",
+      "actual_default": "0.2"
+    },
+    {
+      "name": "PROTOCOL5_IMU_STATIC_MAXIMUM_GYRO_ABS_RAD_S",
+      "old_source": "debug.sh:PROTOCOL5_IMU_STATIC_MAXIMUM_GYRO_ABS_RAD_S",
+      "source_commit": "4b88a768d4c1714c5b07d55e5388e8d8b9837f32",
+      "original_expression": "${PROTOCOL5_IMU_STATIC_MAXIMUM_GYRO_ABS_RAD_S:-0.10}",
+      "new_source": "runtime_bindings.yaml:source_scalars.PROTOCOL5_IMU_STATIC_MAXIMUM_GYRO_ABS_RAD_S",
+      "override_order": "typed stage binding > declared environment override > reviewed default; fixed assignments ignore environment",
+      "expression_tree": {
+        "environment": "PROTOCOL5_IMU_STATIC_MAXIMUM_GYRO_ABS_RAD_S",
+        "default": "0.10"
+      },
+      "behavior_difference": "none for deterministic values; unresolved values remain blocked",
+      "used_by_modes": [
+        "40"
+      ],
+      "validation": "fixed Git symbolic argv equality; deterministic/override parity; no-Shell CLI tests",
+      "actual_default": "0.10"
+    },
+    {
+      "name": "PROTOCOL5_IMU_STATIC_MAXIMUM_GYRO_MEAN_ABS_RAD_S",
+      "old_source": "debug.sh:PROTOCOL5_IMU_STATIC_MAXIMUM_GYRO_MEAN_ABS_RAD_S",
+      "source_commit": "4b88a768d4c1714c5b07d55e5388e8d8b9837f32",
+      "original_expression": "${PROTOCOL5_IMU_STATIC_MAXIMUM_GYRO_MEAN_ABS_RAD_S:-0.02}",
+      "new_source": "runtime_bindings.yaml:source_scalars.PROTOCOL5_IMU_STATIC_MAXIMUM_GYRO_MEAN_ABS_RAD_S",
+      "override_order": "typed stage binding > declared environment override > reviewed default; fixed assignments ignore environment",
+      "expression_tree": {
+        "environment": "PROTOCOL5_IMU_STATIC_MAXIMUM_GYRO_MEAN_ABS_RAD_S",
+        "default": "0.02"
+      },
+      "behavior_difference": "none for deterministic values; unresolved values remain blocked",
+      "used_by_modes": [
+        "40"
+      ],
+      "validation": "fixed Git symbolic argv equality; deterministic/override parity; no-Shell CLI tests",
+      "actual_default": "0.02"
+    },
+    {
+      "name": "PROTOCOL5_IMU_STATIC_MAXIMUM_GYRO_STDDEV_RAD_S",
+      "old_source": "debug.sh:PROTOCOL5_IMU_STATIC_MAXIMUM_GYRO_STDDEV_RAD_S",
+      "source_commit": "4b88a768d4c1714c5b07d55e5388e8d8b9837f32",
+      "original_expression": "${PROTOCOL5_IMU_STATIC_MAXIMUM_GYRO_STDDEV_RAD_S:-0.02}",
+      "new_source": "runtime_bindings.yaml:source_scalars.PROTOCOL5_IMU_STATIC_MAXIMUM_GYRO_STDDEV_RAD_S",
+      "override_order": "typed stage binding > declared environment override > reviewed default; fixed assignments ignore environment",
+      "expression_tree": {
+        "environment": "PROTOCOL5_IMU_STATIC_MAXIMUM_GYRO_STDDEV_RAD_S",
+        "default": "0.02"
+      },
+      "behavior_difference": "none for deterministic values; unresolved values remain blocked",
+      "used_by_modes": [
+        "40"
+      ],
+      "validation": "fixed Git symbolic argv equality; deterministic/override parity; no-Shell CLI tests",
+      "actual_default": "0.02"
+    },
+    {
+      "name": "PROTOCOL5_IMU_STATIC_MAXIMUM_QUATERNION_NORM_ERROR",
+      "old_source": "debug.sh:PROTOCOL5_IMU_STATIC_MAXIMUM_QUATERNION_NORM_ERROR",
+      "source_commit": "4b88a768d4c1714c5b07d55e5388e8d8b9837f32",
+      "original_expression": "${PROTOCOL5_IMU_STATIC_MAXIMUM_QUATERNION_NORM_ERROR:-0.02}",
+      "new_source": "runtime_bindings.yaml:source_scalars.PROTOCOL5_IMU_STATIC_MAXIMUM_QUATERNION_NORM_ERROR",
+      "override_order": "typed stage binding > declared environment override > reviewed default; fixed assignments ignore environment",
+      "expression_tree": {
+        "environment": "PROTOCOL5_IMU_STATIC_MAXIMUM_QUATERNION_NORM_ERROR",
+        "default": "0.02"
+      },
+      "behavior_difference": "none for deterministic values; unresolved values remain blocked",
+      "used_by_modes": [
+        "40"
+      ],
+      "validation": "fixed Git symbolic argv equality; deterministic/override parity; no-Shell CLI tests",
+      "actual_default": "0.02"
+    },
+    {
+      "name": "PROTOCOL5_IMU_STATIC_MAXIMUM_YAW_STEP_RAD",
+      "old_source": "debug.sh:PROTOCOL5_IMU_STATIC_MAXIMUM_YAW_STEP_RAD",
+      "source_commit": "4b88a768d4c1714c5b07d55e5388e8d8b9837f32",
+      "original_expression": "${PROTOCOL5_IMU_STATIC_MAXIMUM_YAW_STEP_RAD:-0.10}",
+      "new_source": "runtime_bindings.yaml:source_scalars.PROTOCOL5_IMU_STATIC_MAXIMUM_YAW_STEP_RAD",
+      "override_order": "typed stage binding > declared environment override > reviewed default; fixed assignments ignore environment",
+      "expression_tree": {
+        "environment": "PROTOCOL5_IMU_STATIC_MAXIMUM_YAW_STEP_RAD",
+        "default": "0.10"
+      },
+      "behavior_difference": "none for deterministic values; unresolved values remain blocked",
+      "used_by_modes": [
+        "40"
+      ],
+      "validation": "fixed Git symbolic argv equality; deterministic/override parity; no-Shell CLI tests",
+      "actual_default": "0.10"
+    },
+    {
+      "name": "PROTOCOL5_IMU_STATIC_MINIMUM_RATE_HZ",
+      "old_source": "debug.sh:PROTOCOL5_IMU_STATIC_MINIMUM_RATE_HZ",
+      "source_commit": "4b88a768d4c1714c5b07d55e5388e8d8b9837f32",
+      "original_expression": "${PROTOCOL5_IMU_STATIC_MINIMUM_RATE_HZ:-45}",
+      "new_source": "runtime_bindings.yaml:source_scalars.PROTOCOL5_IMU_STATIC_MINIMUM_RATE_HZ",
+      "override_order": "typed stage binding > declared environment override > reviewed default; fixed assignments ignore environment",
+      "expression_tree": {
+        "environment": "PROTOCOL5_IMU_STATIC_MINIMUM_RATE_HZ",
+        "default": "45"
+      },
+      "behavior_difference": "none for deterministic values; unresolved values remain blocked",
+      "used_by_modes": [
+        "40"
+      ],
+      "validation": "fixed Git symbolic argv equality; deterministic/override parity; no-Shell CLI tests",
+      "actual_default": "45"
+    },
+    {
+      "name": "PROTOCOL5_IMU_STATIC_MINIMUM_SAMPLES",
+      "old_source": "debug.sh:PROTOCOL5_IMU_STATIC_MINIMUM_SAMPLES",
+      "source_commit": "4b88a768d4c1714c5b07d55e5388e8d8b9837f32",
+      "original_expression": "${PROTOCOL5_IMU_STATIC_MINIMUM_SAMPLES:-1350}",
+      "new_source": "runtime_bindings.yaml:source_scalars.PROTOCOL5_IMU_STATIC_MINIMUM_SAMPLES",
+      "override_order": "typed stage binding > declared environment override > reviewed default; fixed assignments ignore environment",
+      "expression_tree": {
+        "environment": "PROTOCOL5_IMU_STATIC_MINIMUM_SAMPLES",
+        "default": "1350"
+      },
+      "behavior_difference": "none for deterministic values; unresolved values remain blocked",
+      "used_by_modes": [
+        "40"
+      ],
+      "validation": "fixed Git symbolic argv equality; deterministic/override parity; no-Shell CLI tests",
+      "actual_default": "1350"
+    },
+    {
+      "name": "debug_protocol5_imu_static_acceptance.checker_args",
+      "old_source": "debug.sh:debug_protocol5_imu_static_acceptance:checker_args",
+      "source_commit": "4b88a768d4c1714c5b07d55e5388e8d8b9837f32",
+      "function_sha256": "c9bd51cb46e93786ea31db89cbb9df819904209b7a8bf48a2bbe3d0e9c0d5612",
+      "new_source": "runtime_bindings.yaml:commands.debug_protocol5_imu_static_acceptance.checker_args",
+      "original_argv": [
+        "${checker}",
+        "--topic",
+        "${PROTOCOL5_IMU_TOPIC}",
+        "--diagnostics-topic",
+        "${PROTOCOL5_DIAGNOSTICS_TOPIC}",
+        "--duration",
+        "${PROTOCOL5_IMU_STATIC_DURATION}",
+        "--minimum-samples",
+        "${PROTOCOL5_IMU_STATIC_MINIMUM_SAMPLES}",
+        "--minimum-rate-hz",
+        "${PROTOCOL5_IMU_STATIC_MINIMUM_RATE_HZ}",
+        "--maximum-gap-sec",
+        "${PROTOCOL5_IMU_STATIC_MAXIMUM_GAP_SEC}",
+        "--frame-id",
+        "${PROTOCOL5_IMU_FRAME_ID}",
+        "--maximum-quaternion-norm-error",
+        "${PROTOCOL5_IMU_STATIC_MAXIMUM_QUATERNION_NORM_ERROR}",
+        "--maximum-yaw-step-rad",
+        "${PROTOCOL5_IMU_STATIC_MAXIMUM_YAW_STEP_RAD}",
+        "--maximum-gyro-abs-rad-s",
+        "${PROTOCOL5_IMU_STATIC_MAXIMUM_GYRO_ABS_RAD_S}",
+        "--maximum-accel-xy-abs-m-s2",
+        "${PROTOCOL5_IMU_STATIC_MAXIMUM_ACCEL_XY_ABS_M_S2}",
+        "--maximum-accel-z-error-m-s2",
+        "${PROTOCOL5_IMU_STATIC_MAXIMUM_ACCEL_Z_ERROR_M_S2}",
+        "--maximum-gyro-mean-abs-rad-s",
+        "${PROTOCOL5_IMU_STATIC_MAXIMUM_GYRO_MEAN_ABS_RAD_S}",
+        "--maximum-gyro-stddev-rad-s",
+        "${PROTOCOL5_IMU_STATIC_MAXIMUM_GYRO_STDDEV_RAD_S}",
+        "--maximum-accel-xy-mean-abs-m-s2",
+        "${PROTOCOL5_IMU_STATIC_MAXIMUM_ACCEL_XY_MEAN_ABS_M_S2}",
+        "--maximum-accel-xy-stddev-m-s2",
+        "${PROTOCOL5_IMU_STATIC_MAXIMUM_ACCEL_XY_STDDEV_M_S2}",
+        "--output",
+        "${output}"
+      ],
+      "override_order": "typed stage bindings > reviewed parameter expressions",
+      "behavior_difference": "none; dynamic parameters remain explicitly unresolved",
+      "used_by_modes": [
+        "40"
+      ],
+      "validation": "fixed Git symbolic argv equality; deterministic/override parity; no-Shell CLI tests"
+    },
+    {
+      "name": "debug_protocol41_bench_new.fake_cmd",
+      "old_source": "debug.sh:debug_protocol41_bench_new:fake_cmd",
+      "source_commit": "4b88a768d4c1714c5b07d55e5388e8d8b9837f32",
+      "function_sha256": "d1b8444a228f7efe932545b906aa60df46590d17b7f770463a251bc4fff8cb28",
+      "new_source": "runtime_bindings.yaml:commands.debug_protocol41_bench_new.fake_cmd",
+      "original_argv": [
+        "python3",
+        "${fake_script}",
+        "--transport",
+        "udp",
+        "--listen-ip",
+        "127.0.0.1",
+        "--listen-port",
+        "${PROTOCOL41_BENCH_FAKE_MCU_PORT}",
+        "--host-ip",
+        "127.0.0.1",
+        "--host-port",
+        "${PROTOCOL41_BENCH_FAKE_HOST_PORT}",
+        "--base-state-rate",
+        "20",
+        "--ultrasonic-rate",
+        "20",
+        "--wheel-separation-m",
+        "0.30",
+        "--protocol41-basic-odom-invalid",
+        "--stats-interval",
+        "0.25",
+        "--log-level",
+        "INFO"
+      ],
+      "override_order": "typed stage bindings > reviewed parameter expressions",
+      "behavior_difference": "none; dynamic parameters remain explicitly unresolved",
+      "used_by_modes": [
+        "22"
+      ],
+      "validation": "fixed Git symbolic argv equality; deterministic/override parity; no-Shell CLI tests"
+    },
+    {
+      "name": "debug_motion_chain_isolated.command",
+      "old_source": "debug.sh:debug_motion_chain_isolated:command",
+      "source_commit": "4b88a768d4c1714c5b07d55e5388e8d8b9837f32",
+      "function_sha256": "1efaf582523f6cac609ba9d80bcc2863b0823c9267c5f68890952f9d969a23b3",
+      "new_source": "runtime_bindings.yaml:commands.debug_motion_chain_isolated.command",
+      "original_argv": [
+        "ros2",
+        "launch",
+        "washbot_bringup",
+        "washbot_motion_chain.launch.py",
+        "start_arbiter:=true",
+        "start_velocity_smoother:=true",
+        "start_collision_monitor:=true",
+        "start_motion_gate:=true",
+        "connect_base_driver:=false"
+      ],
+      "override_order": "typed stage bindings > reviewed parameter expressions",
+      "behavior_difference": "none; dynamic parameters remain explicitly unresolved",
+      "used_by_modes": [
+        "29"
+      ],
+      "validation": "fixed Git symbolic argv equality; deterministic/override parity; no-Shell CLI tests"
+    },
+    {
+      "name": "debug_protocol43_localization_new.sensor_command",
+      "old_source": "debug.sh:debug_protocol43_localization_new:sensor_command",
+      "source_commit": "4b88a768d4c1714c5b07d55e5388e8d8b9837f32",
+      "function_sha256": "6ff8b10dc98ef0b04a0c30c0c287a9e1893c220ffcabd2d7cd0aad0a24f001e3",
+      "new_source": "runtime_bindings.yaml:commands.debug_protocol43_localization_new.sensor_command",
+      "original_argv": [
+        "ros2",
+        "launch",
+        "washbot_bringup",
+        "washbot_navigation.launch.py",
+        "use_sim_time:=false",
+        "start_lidar:=true",
+        "start_robot_state_publisher:=true",
+        "start_ekf:=false",
+        "start_localization:=false",
+        "start_nav2:=false",
+        "autostart:=false",
+        "posegraph_path:=${posegraph_path}",
+        "rviz:=false",
+        "serial_port:=${c1_serial_port}"
+      ],
+      "override_order": "typed stage bindings > reviewed parameter expressions",
+      "behavior_difference": "none; dynamic parameters remain explicitly unresolved",
+      "used_by_modes": [
+        "28"
+      ],
+      "validation": "fixed Git symbolic argv equality; deterministic/override parity; no-Shell CLI tests"
+    },
+    {
+      "name": "debug_protocol43_localization_new.ekf_command",
+      "old_source": "debug.sh:debug_protocol43_localization_new:ekf_command",
+      "source_commit": "4b88a768d4c1714c5b07d55e5388e8d8b9837f32",
+      "function_sha256": "6ff8b10dc98ef0b04a0c30c0c287a9e1893c220ffcabd2d7cd0aad0a24f001e3",
+      "new_source": "runtime_bindings.yaml:commands.debug_protocol43_localization_new.ekf_command",
+      "original_argv": [
+        "ros2",
+        "launch",
+        "washbot_bringup",
+        "washbot_navigation.launch.py",
+        "use_sim_time:=false",
+        "start_lidar:=false",
+        "start_robot_state_publisher:=false",
+        "start_ekf:=true",
+        "start_localization:=false",
+        "start_nav2:=false",
+        "autostart:=false",
+        "posegraph_path:=${posegraph_path}",
+        "rviz:=false",
+        "serial_port:=${c1_serial_port}"
+      ],
+      "override_order": "typed stage bindings > reviewed parameter expressions",
+      "behavior_difference": "none; dynamic parameters remain explicitly unresolved",
+      "used_by_modes": [
+        "28"
+      ],
+      "validation": "fixed Git symbolic argv equality; deterministic/override parity; no-Shell CLI tests"
+    },
+    {
+      "name": "debug_protocol43_localization_new.localization_command",
+      "old_source": "debug.sh:debug_protocol43_localization_new:localization_command",
+      "source_commit": "4b88a768d4c1714c5b07d55e5388e8d8b9837f32",
+      "function_sha256": "6ff8b10dc98ef0b04a0c30c0c287a9e1893c220ffcabd2d7cd0aad0a24f001e3",
+      "new_source": "runtime_bindings.yaml:commands.debug_protocol43_localization_new.localization_command",
+      "original_argv": [
+        "ros2",
+        "launch",
+        "washbot_bringup",
+        "washbot_navigation.launch.py",
+        "use_sim_time:=false",
+        "start_lidar:=false",
+        "start_robot_state_publisher:=false",
+        "start_ekf:=false",
+        "start_localization:=true",
+        "start_nav2:=false",
+        "autostart:=false",
+        "posegraph_path:=${posegraph_path}",
+        "rviz:=${start_rviz}",
+        "serial_port:=${c1_serial_port}"
+      ],
+      "override_order": "typed stage bindings > reviewed parameter expressions",
+      "behavior_difference": "none; dynamic parameters remain explicitly unresolved",
+      "used_by_modes": [
+        "28"
+      ],
+      "validation": "fixed Git symbolic argv equality; deterministic/override parity; no-Shell CLI tests"
+    },
+    {
+      "name": "debug_protocol43_localization_new.bag_command",
+      "old_source": "debug.sh:debug_protocol43_localization_new:bag_command",
+      "source_commit": "4b88a768d4c1714c5b07d55e5388e8d8b9837f32",
+      "function_sha256": "6ff8b10dc98ef0b04a0c30c0c287a9e1893c220ffcabd2d7cd0aad0a24f001e3",
+      "new_source": "runtime_bindings.yaml:commands.debug_protocol43_localization_new.bag_command",
+      "original_argv": [
+        "ros2",
+        "bag",
+        "record",
+        "-o",
+        "${bag_path}",
+        "/wheel/odom",
+        "/odom",
+        "/scan",
+        "/map",
+        "/tf",
+        "/tf_static",
+        "/initialpose",
+        "/base/state",
+        "/base/ultrasonic_state",
+        "/base/safety_state",
+        "/diagnostics"
+      ],
+      "override_order": "typed stage bindings > reviewed parameter expressions",
+      "behavior_difference": "none; dynamic parameters remain explicitly unresolved",
+      "used_by_modes": [
+        "28"
+      ],
+      "validation": "fixed Git symbolic argv equality; deterministic/override parity; no-Shell CLI tests"
+    },
+    {
+      "name": "BASE_MCU_IP",
+      "old_source": "debug.sh:BASE_MCU_IP",
+      "source_commit": "4b88a768d4c1714c5b07d55e5388e8d8b9837f32",
+      "original_expression": "${BASE_MCU_IP:-192.168.10.5}",
+      "new_source": "runtime_bindings.yaml:source_scalars.BASE_MCU_IP",
+      "override_order": "typed stage binding > declared environment override > reviewed default; fixed assignments ignore environment",
+      "expression_tree": {
+        "environment": "BASE_MCU_IP",
+        "default": {
+          "binding": "environment_defaults.BASE_MCU_IP"
+        }
+      },
+      "behavior_difference": "none for deterministic values; unresolved values remain blocked",
+      "used_by_modes": [
+        "36"
+      ],
+      "validation": "fixed Git symbolic argv equality; deterministic/override parity; no-Shell CLI tests",
+      "actual_default": "192.168.10.5"
+    },
+    {
+      "name": "PROTOCOL44_STEP41_INTERFACE",
+      "old_source": "debug.sh:PROTOCOL44_STEP41_INTERFACE",
+      "source_commit": "4b88a768d4c1714c5b07d55e5388e8d8b9837f32",
+      "original_expression": "${PROTOCOL44_STEP41_INTERFACE:-}",
+      "new_source": "runtime_bindings.yaml:source_scalars.PROTOCOL44_STEP41_INTERFACE",
+      "override_order": "typed stage binding > declared environment override > reviewed default; fixed assignments ignore environment",
+      "expression_tree": {
+        "environment": "PROTOCOL44_STEP41_INTERFACE",
+        "default": ""
+      },
+      "behavior_difference": "none for deterministic values; unresolved values remain blocked",
+      "used_by_modes": [
+        "36"
+      ],
+      "validation": "fixed Git symbolic argv equality; deterministic/override parity; no-Shell CLI tests",
+      "actual_default": ""
+    },
+    {
+      "name": "debug_protocol44_step41.pcap_command",
+      "old_source": "debug.sh:debug_protocol44_step41:pcap_command",
+      "source_commit": "4b88a768d4c1714c5b07d55e5388e8d8b9837f32",
+      "function_sha256": "799a32d47a072508d1ef50858f99dbac5d3c8694e1a49fc79898a9553beac8fd",
+      "new_source": "runtime_bindings.yaml:commands.debug_protocol44_step41.pcap_command",
+      "original_argv": [
+        "tcpdump",
+        "-U",
+        "-i",
+        "${PROTOCOL44_STEP41_INTERFACE}",
+        "-w",
+        "${pcap}",
+        "udp and host ${BASE_MCU_IP}"
+      ],
+      "override_order": "typed stage bindings > reviewed parameter expressions",
+      "behavior_difference": "none; dynamic parameters remain explicitly unresolved",
+      "used_by_modes": [
+        "36"
+      ],
+      "validation": "fixed Git symbolic argv equality; deterministic/override parity; no-Shell CLI tests"
+    },
+    {
+      "name": "BASE_LOCAL_IP",
+      "old_source": "debug.sh:BASE_LOCAL_IP",
+      "source_commit": "4b88a768d4c1714c5b07d55e5388e8d8b9837f32",
+      "original_expression": "${BASE_LOCAL_IP:-192.168.10.2}",
+      "new_source": "runtime_bindings.yaml:source_scalars.BASE_LOCAL_IP",
+      "override_order": "typed stage binding > declared environment override > reviewed default; fixed assignments ignore environment",
+      "expression_tree": {
+        "environment": "BASE_LOCAL_IP",
+        "default": {
+          "binding": "environment_defaults.BASE_LOCAL_IP"
+        }
+      },
+      "behavior_difference": "none for deterministic values; unresolved values remain blocked",
+      "used_by_modes": [
+        "36"
+      ],
+      "validation": "fixed Git symbolic argv equality; deterministic/override parity; no-Shell CLI tests",
+      "actual_default": "192.168.10.2"
+    },
+    {
+      "name": "BASE_LOCAL_PORT",
+      "old_source": "debug.sh:BASE_LOCAL_PORT",
+      "source_commit": "4b88a768d4c1714c5b07d55e5388e8d8b9837f32",
+      "original_expression": "${BASE_LOCAL_PORT:-20001}",
+      "new_source": "runtime_bindings.yaml:source_scalars.BASE_LOCAL_PORT",
+      "override_order": "typed stage binding > declared environment override > reviewed default; fixed assignments ignore environment",
+      "expression_tree": {
+        "environment": "BASE_LOCAL_PORT",
+        "default": {
+          "binding": "environment_defaults.BASE_LOCAL_PORT"
+        }
+      },
+      "behavior_difference": "none for deterministic values; unresolved values remain blocked",
+      "used_by_modes": [
+        "36"
+      ],
+      "validation": "fixed Git symbolic argv equality; deterministic/override parity; no-Shell CLI tests",
+      "actual_default": "20001"
+    },
+    {
+      "name": "BASE_MCU_PORT",
+      "old_source": "debug.sh:BASE_MCU_PORT",
+      "source_commit": "4b88a768d4c1714c5b07d55e5388e8d8b9837f32",
+      "original_expression": "${BASE_MCU_PORT:-20001}",
+      "new_source": "runtime_bindings.yaml:source_scalars.BASE_MCU_PORT",
+      "override_order": "typed stage binding > declared environment override > reviewed default; fixed assignments ignore environment",
+      "expression_tree": {
+        "environment": "BASE_MCU_PORT",
+        "default": {
+          "binding": "environment_defaults.BASE_MCU_PORT"
+        }
+      },
+      "behavior_difference": "none for deterministic values; unresolved values remain blocked",
+      "used_by_modes": [
+        "36"
+      ],
+      "validation": "fixed Git symbolic argv equality; deterministic/override parity; no-Shell CLI tests",
+      "actual_default": "20001"
+    },
+    {
+      "name": "PROTOCOL44_STEP41_HARDWARE_ID",
+      "old_source": "debug.sh:PROTOCOL44_STEP41_HARDWARE_ID",
+      "source_commit": "4b88a768d4c1714c5b07d55e5388e8d8b9837f32",
+      "original_expression": "${PROTOCOL44_STEP41_HARDWARE_ID:-NOT_RECORDED}",
+      "new_source": "runtime_bindings.yaml:source_scalars.PROTOCOL44_STEP41_HARDWARE_ID",
+      "override_order": "typed stage binding > declared environment override > reviewed default; fixed assignments ignore environment",
+      "expression_tree": {
+        "environment": "PROTOCOL44_STEP41_HARDWARE_ID",
+        "default": "NOT_RECORDED"
+      },
+      "behavior_difference": "none for deterministic values; unresolved values remain blocked",
+      "used_by_modes": [
+        "36"
+      ],
+      "validation": "fixed Git symbolic argv equality; deterministic/override parity; no-Shell CLI tests",
+      "actual_default": "NOT_RECORDED"
+    },
+    {
+      "name": "PROTOCOL44_STEP41_LOWER_FIRMWARE_ID",
+      "old_source": "debug.sh:PROTOCOL44_STEP41_LOWER_FIRMWARE_ID",
+      "source_commit": "4b88a768d4c1714c5b07d55e5388e8d8b9837f32",
+      "original_expression": "${PROTOCOL44_STEP41_LOWER_FIRMWARE_ID:-NOT_RECORDED}",
+      "new_source": "runtime_bindings.yaml:source_scalars.PROTOCOL44_STEP41_LOWER_FIRMWARE_ID",
+      "override_order": "typed stage binding > declared environment override > reviewed default; fixed assignments ignore environment",
+      "expression_tree": {
+        "environment": "PROTOCOL44_STEP41_LOWER_FIRMWARE_ID",
+        "default": "NOT_RECORDED"
+      },
+      "behavior_difference": "none for deterministic values; unresolved values remain blocked",
+      "used_by_modes": [
+        "36"
+      ],
+      "validation": "fixed Git symbolic argv equality; deterministic/override parity; no-Shell CLI tests",
+      "actual_default": "NOT_RECORDED"
+    },
+    {
+      "name": "PROTOCOL44_STEP41_SOFTWARE_BASELINE",
+      "old_source": "debug.sh:PROTOCOL44_STEP41_SOFTWARE_BASELINE",
+      "source_commit": "4b88a768d4c1714c5b07d55e5388e8d8b9837f32",
+      "original_expression": "${PROTOCOL44_STEP41_SOFTWARE_BASELINE:-local-worktree}",
+      "new_source": "runtime_bindings.yaml:source_scalars.PROTOCOL44_STEP41_SOFTWARE_BASELINE",
+      "override_order": "typed stage binding > declared environment override > reviewed default; fixed assignments ignore environment",
+      "expression_tree": {
+        "environment": "PROTOCOL44_STEP41_SOFTWARE_BASELINE",
+        "default": "local-worktree"
+      },
+      "behavior_difference": "none for deterministic values; unresolved values remain blocked",
+      "used_by_modes": [
+        "36"
+      ],
+      "validation": "fixed Git symbolic argv equality; deterministic/override parity; no-Shell CLI tests",
+      "actual_default": "local-worktree"
+    },
+    {
+      "name": "debug_protocol44_step41.launch_command",
+      "old_source": "debug.sh:debug_protocol44_step41:launch_command",
+      "source_commit": "4b88a768d4c1714c5b07d55e5388e8d8b9837f32",
+      "function_sha256": "799a32d47a072508d1ef50858f99dbac5d3c8694e1a49fc79898a9553beac8fd",
+      "new_source": "runtime_bindings.yaml:commands.debug_protocol44_step41.launch_command",
+      "original_argv": [
+        "ros2",
+        "launch",
+        "washbot_bringup",
+        "washbot_protocol44_joint_bench.launch.py",
+        "hardware_authorized:=true",
+        "mechanical_isolation_confirmed:=true",
+        "isolation_method:=${isolation}",
+        "joint_bench_local_ip:=${BASE_LOCAL_IP}",
+        "joint_bench_mcu_ip:=${BASE_MCU_IP}",
+        "joint_bench_local_port:=${BASE_LOCAL_PORT}",
+        "joint_bench_mcu_port:=${BASE_MCU_PORT}",
+        "hardware_id:=${PROTOCOL44_STEP41_HARDWARE_ID}",
+        "lower_firmware_id:=${PROTOCOL44_STEP41_LOWER_FIRMWARE_ID}",
+        "software_baseline:=${PROTOCOL44_STEP41_SOFTWARE_BASELINE}",
+        "recorder_output:=${record}",
+        "connect_upper_velocity_sources:=false",
+        "enable_motion_gate_output:=false"
+      ],
+      "override_order": "typed stage bindings > reviewed parameter expressions",
+      "behavior_difference": "none; dynamic parameters remain explicitly unresolved",
+      "used_by_modes": [
+        "36"
+      ],
+      "validation": "fixed Git symbolic argv equality; deterministic/override parity; no-Shell CLI tests"
+    },
+    {
+      "name": "PROTOCOL44_STAGE02_ACCEPTANCE_FILE",
+      "old_source": "debug.sh:PROTOCOL44_STAGE02_ACCEPTANCE_FILE",
+      "source_commit": "4b88a768d4c1714c5b07d55e5388e8d8b9837f32",
+      "original_expression": "${PROTOCOL44_STAGE02_ACCEPTANCE_FILE:-${WS_DIR}/acceptance/protocol44/prerequisite_stage02_acceptance.json}",
+      "new_source": "runtime_bindings.yaml:source_scalars.PROTOCOL44_STAGE02_ACCEPTANCE_FILE",
+      "override_order": "typed stage binding > declared environment override > reviewed default; fixed assignments ignore environment",
+      "expression_tree": {
+        "environment": "PROTOCOL44_STAGE02_ACCEPTANCE_FILE",
+        "default": {
+          "concat": [
+            {
+              "workspace": true
+            },
+            "/acceptance/protocol44/prerequisite_stage02_acceptance.json"
+          ]
+        }
+      },
+      "behavior_difference": "none for deterministic values; unresolved values remain blocked",
+      "used_by_modes": [
+        "35"
+      ],
+      "validation": "fixed Git symbolic argv equality; deterministic/override parity; no-Shell CLI tests",
+      "actual_default": "<WORKSPACE>/acceptance/protocol44/prerequisite_stage02_acceptance.json"
+    },
+    {
+      "name": "PROTOCOL44_STAGE03_ACCEPTANCE_FILE",
+      "old_source": "debug.sh:PROTOCOL44_STAGE03_ACCEPTANCE_FILE",
+      "source_commit": "4b88a768d4c1714c5b07d55e5388e8d8b9837f32",
+      "original_expression": "${PROTOCOL44_STAGE03_ACCEPTANCE_FILE:-${WS_DIR}/acceptance/protocol44/prerequisite_stage03_acceptance.json}",
+      "new_source": "runtime_bindings.yaml:source_scalars.PROTOCOL44_STAGE03_ACCEPTANCE_FILE",
+      "override_order": "typed stage binding > declared environment override > reviewed default; fixed assignments ignore environment",
+      "expression_tree": {
+        "environment": "PROTOCOL44_STAGE03_ACCEPTANCE_FILE",
+        "default": {
+          "concat": [
+            {
+              "workspace": true
+            },
+            "/acceptance/protocol44/prerequisite_stage03_acceptance.json"
+          ]
+        }
+      },
+      "behavior_difference": "none for deterministic values; unresolved values remain blocked",
+      "used_by_modes": [
+        "35"
+      ],
+      "validation": "fixed Git symbolic argv equality; deterministic/override parity; no-Shell CLI tests",
+      "actual_default": "<WORKSPACE>/acceptance/protocol44/prerequisite_stage03_acceptance.json"
+    },
+    {
+      "name": "PROTOCOL44_PREREQUISITE_FILE",
+      "old_source": "debug.sh:PROTOCOL44_PREREQUISITE_FILE",
+      "source_commit": "4b88a768d4c1714c5b07d55e5388e8d8b9837f32",
+      "original_expression": "${PROTOCOL44_PREREQUISITE_FILE:-${WS_DIR}/acceptance/protocol44/prerequisite_latest.json}",
+      "new_source": "runtime_bindings.yaml:source_scalars.PROTOCOL44_PREREQUISITE_FILE",
+      "override_order": "typed stage binding > declared environment override > reviewed default; fixed assignments ignore environment",
+      "expression_tree": {
+        "environment": "PROTOCOL44_PREREQUISITE_FILE",
+        "default": {
+          "concat": [
+            {
+              "workspace": true
+            },
+            "/acceptance/protocol44/prerequisite_latest.json"
+          ]
+        }
+      },
+      "behavior_difference": "none for deterministic values; unresolved values remain blocked",
+      "used_by_modes": [
+        "35"
+      ],
+      "validation": "fixed Git symbolic argv equality; deterministic/override parity; no-Shell CLI tests",
+      "actual_default": "<WORKSPACE>/acceptance/protocol44/prerequisite_latest.json"
+    },
+    {
+      "name": "PROTOCOL44_WIRE_ADDENDUM_FILE",
+      "old_source": "debug.sh:PROTOCOL44_WIRE_ADDENDUM_FILE",
+      "source_commit": "4b88a768d4c1714c5b07d55e5388e8d8b9837f32",
+      "original_expression": "${PROTOCOL44_WIRE_ADDENDUM_FILE:-${WS_DIR}/docs/protocol4_4_wire_addendum.md}",
+      "new_source": "runtime_bindings.yaml:source_scalars.PROTOCOL44_WIRE_ADDENDUM_FILE",
+      "override_order": "typed stage binding > declared environment override > reviewed default; fixed assignments ignore environment",
+      "expression_tree": {
+        "environment": "PROTOCOL44_WIRE_ADDENDUM_FILE",
+        "default": {
+          "concat": [
+            {
+              "workspace": true
+            },
+            "/docs/protocol4_4_wire_addendum.md"
+          ]
+        }
+      },
+      "behavior_difference": "none for deterministic values; unresolved values remain blocked",
+      "used_by_modes": [
+        "35"
+      ],
+      "validation": "fixed Git symbolic argv equality; deterministic/override parity; no-Shell CLI tests",
+      "actual_default": "<WORKSPACE>/docs/protocol4_4_wire_addendum.md"
+    },
+    {
+      "name": "PROTOCOL44_GOLDEN_FRAMES_FILE",
+      "old_source": "debug.sh:PROTOCOL44_GOLDEN_FRAMES_FILE",
+      "source_commit": "4b88a768d4c1714c5b07d55e5388e8d8b9837f32",
+      "original_expression": "${PROTOCOL44_GOLDEN_FRAMES_FILE:-${WS_DIR}/src/washbot_base_driver/test/data/protocol44_golden_frames.yaml}",
+      "new_source": "runtime_bindings.yaml:source_scalars.PROTOCOL44_GOLDEN_FRAMES_FILE",
+      "override_order": "typed stage binding > declared environment override > reviewed default; fixed assignments ignore environment",
+      "expression_tree": {
+        "environment": "PROTOCOL44_GOLDEN_FRAMES_FILE",
+        "default": {
+          "concat": [
+            {
+              "workspace": true
+            },
+            "/src/washbot_base_driver/test/data/protocol44_golden_frames.yaml"
+          ]
+        }
+      },
+      "behavior_difference": "none for deterministic values; unresolved values remain blocked",
+      "used_by_modes": [
+        "35"
+      ],
+      "validation": "fixed Git symbolic argv equality; deterministic/override parity; no-Shell CLI tests",
+      "actual_default": "<WORKSPACE>/src/washbot_base_driver/test/data/protocol44_golden_frames.yaml"
+    },
+    {
+      "name": "46:--max-vx",
+      "old_source": "debug.sh:debug_simple_chassis_teleop",
+      "source_commit": "4b88a768d4c1714c5b07d55e5388e8d8b9837f32",
+      "original_expression": "${SIMPLE_CHASSIS_MAX_VX:-0.20}",
+      "actual_default": "0.20",
+      "new_source": {
+        "python_argument_default": {
+          "path": "src/washbot_base_driver/tools/simple_chassis_teleop.py",
+          "flag": "--max-vx"
+        }
+      },
+      "override_order": "nonempty SIMPLE_CHASSIS_MAX_VX > tool argparse default",
+      "behavior_difference": "none; AST comparison required",
+      "used_by_modes": [
+        "46"
+      ],
+      "validation": "fixed Git symbolic argv equality; deterministic/override parity; no-Shell CLI tests"
+    },
+    {
+      "name": "46:--max-wz",
+      "old_source": "debug.sh:debug_simple_chassis_teleop",
+      "source_commit": "4b88a768d4c1714c5b07d55e5388e8d8b9837f32",
+      "original_expression": "${SIMPLE_CHASSIS_MAX_WZ:-0.40}",
+      "actual_default": "0.40",
+      "new_source": {
+        "python_argument_default": {
+          "path": "src/washbot_base_driver/tools/simple_chassis_teleop.py",
+          "flag": "--max-wz"
+        }
+      },
+      "override_order": "nonempty SIMPLE_CHASSIS_MAX_WZ > tool argparse default",
+      "behavior_difference": "none; AST comparison required",
+      "used_by_modes": [
+        "46"
+      ],
+      "validation": "fixed Git symbolic argv equality; deterministic/override parity; no-Shell CLI tests"
+    },
+    {
+      "name": "46.1:--max-vx",
+      "old_source": "debug.sh:debug_simple_chassis_straight_traj",
+      "source_commit": "4b88a768d4c1714c5b07d55e5388e8d8b9837f32",
+      "original_expression": "${SIMPLE_CHASSIS_MAX_VX:-0.20}",
+      "actual_default": "0.20",
+      "new_source": {
+        "python_argument_default": {
+          "path": "src/washbot_base_driver/tools/simple_chassis_straight_traj.py",
+          "flag": "--max-vx"
+        }
+      },
+      "override_order": "nonempty SIMPLE_CHASSIS_MAX_VX > tool argparse default",
+      "behavior_difference": "none; AST comparison required",
+      "used_by_modes": [
+        "46.1"
+      ],
+      "validation": "fixed Git symbolic argv equality; deterministic/override parity; no-Shell CLI tests"
+    },
+    {
+      "name": "46.1:--max-wz",
+      "old_source": "debug.sh:debug_simple_chassis_straight_traj",
+      "source_commit": "4b88a768d4c1714c5b07d55e5388e8d8b9837f32",
+      "original_expression": "${SIMPLE_CHASSIS_MAX_WZ:-0.40}",
+      "actual_default": "0.40",
+      "new_source": {
+        "python_argument_default": {
+          "path": "src/washbot_base_driver/tools/simple_chassis_straight_traj.py",
+          "flag": "--max-wz"
+        }
+      },
+      "override_order": "nonempty SIMPLE_CHASSIS_MAX_WZ > tool argparse default",
+      "behavior_difference": "none; AST comparison required",
+      "used_by_modes": [
+        "46.1"
+      ],
+      "validation": "fixed Git symbolic argv equality; deterministic/override parity; no-Shell CLI tests"
+    },
+    {
+      "name": "46.1:--cruise-vx",
+      "old_source": "debug.sh:debug_simple_chassis_straight_traj",
+      "source_commit": "4b88a768d4c1714c5b07d55e5388e8d8b9837f32",
+      "original_expression": "${SIMPLE_CHASSIS_CRUISE_VX:-0.10}",
+      "actual_default": "0.10",
+      "new_source": {
+        "python_argument_default": {
+          "path": "src/washbot_base_driver/tools/simple_chassis_straight_traj.py",
+          "flag": "--cruise-vx"
+        }
+      },
+      "override_order": "nonempty SIMPLE_CHASSIS_CRUISE_VX > tool argparse default",
+      "behavior_difference": "none; AST comparison required",
+      "used_by_modes": [
+        "46.1"
+      ],
+      "validation": "fixed Git symbolic argv equality; deterministic/override parity; no-Shell CLI tests"
+    },
+    {
+      "name": "46.1:--total-distance-m",
+      "old_source": "debug.sh:debug_simple_chassis_straight_traj",
+      "source_commit": "4b88a768d4c1714c5b07d55e5388e8d8b9837f32",
+      "original_expression": "${STRAIGHT_TRAJ_TOTAL_M:-1.6}",
+      "actual_default": "1.6",
+      "new_source": {
+        "python_argument_default": {
+          "path": "src/washbot_base_driver/tools/simple_chassis_straight_traj.py",
+          "flag": "--total-distance-m"
+        }
+      },
+      "override_order": "nonempty STRAIGHT_TRAJ_TOTAL_M > tool argparse default",
+      "behavior_difference": "none; AST comparison required",
+      "used_by_modes": [
+        "46.1"
+      ],
+      "validation": "fixed Git symbolic argv equality; deterministic/override parity; no-Shell CLI tests"
+    },
+    {
+      "name": "46.1:--stop-distance-m",
+      "old_source": "debug.sh:debug_simple_chassis_straight_traj",
+      "source_commit": "4b88a768d4c1714c5b07d55e5388e8d8b9837f32",
+      "original_expression": "${STRAIGHT_TRAJ_STOP_M:-0}",
+      "actual_default": "0",
+      "new_source": {
+        "python_argument_default": {
+          "path": "src/washbot_base_driver/tools/simple_chassis_straight_traj.py",
+          "flag": "--stop-distance-m",
+          "format": "g"
+        }
+      },
+      "override_order": "nonempty STRAIGHT_TRAJ_STOP_M > tool argparse default",
+      "behavior_difference": "none; AST comparison required",
+      "used_by_modes": [
+        "46.1"
+      ],
+      "validation": "fixed Git symbolic argv equality; deterministic/override parity; no-Shell CLI tests"
+    },
+    {
+      "name": "46.1:--stop-dwell-sec",
+      "old_source": "debug.sh:debug_simple_chassis_straight_traj",
+      "source_commit": "4b88a768d4c1714c5b07d55e5388e8d8b9837f32",
+      "original_expression": "${STRAIGHT_TRAJ_DWELL_SEC:-2.0}",
+      "actual_default": "2.0",
+      "new_source": {
+        "python_argument_default": {
+          "path": "src/washbot_base_driver/tools/simple_chassis_straight_traj.py",
+          "flag": "--stop-dwell-sec"
+        }
+      },
+      "override_order": "nonempty STRAIGHT_TRAJ_DWELL_SEC > tool argparse default",
+      "behavior_difference": "none; AST comparison required",
+      "used_by_modes": [
+        "46.1"
+      ],
+      "validation": "fixed Git symbolic argv equality; deterministic/override parity; no-Shell CLI tests"
+    },
+    {
+      "name": "mapping_capture_interval",
+      "old_source": "debug.sh:debug_rtabmap_washbot_topics_test",
+      "source_commit": "4b88a768d4c1714c5b07d55e5388e8d8b9837f32",
+      "original_expression": "--auto-capture-interval-m 0.5",
+      "actual_default": "0.5",
+      "new_source": "runtime_bindings.yaml:mapping_capture_interval",
+      "override_order": "mode47 explicit argument after mode46 arguments",
+      "used_by_modes": [
+        "47"
+      ],
+      "behavior_difference": "none",
+      "validation": "fixed Git symbolic argv equality; deterministic/override parity; no-Shell CLI tests"
+    }
+  ],
+  "commands_used_by": {
+    "debug_lap1_follow_stack_start.command": [
+      "42.1",
+      "42.2"
+    ],
+    "debug_mapping_new.sensor_command": [
+      "14.1"
+    ],
+    "debug_mapping_new.ekf_command": [
+      "14.1"
+    ],
+    "debug_mapping_new.slam_command": [
+      "14.1"
+    ],
+    "debug_protocol43_mapping_new.sensor_command": [
+      "14.4"
+    ],
+    "debug_protocol43_mapping_new.ekf_command": [
+      "14.4"
+    ],
+    "debug_protocol43_mapping_new.slam_command": [
+      "14.4"
+    ],
+    "debug_protocol43_mapping_new.bag_command": [
+      "14.4"
+    ],
+    "debug_workbay_mapping_preview.command": [
+      "14.2"
+    ],
+    "debug_navigation_new.command": [
+      "15"
+    ],
+    "debug_nav2_follow_48_export.nav_command": [
+      "49"
+    ],
+    "debug_nav2_follow_48_export.follow_command": [
+      "49"
+    ],
+    "start_follow48_motion_bridge.command": [
+      "48.1",
+      "48.1-legacy",
+      "48.2"
+    ],
+    "debug_rtabmap_washbot_topics_test.sensor_command": [
+      "47"
+    ],
+    "debug_rtabmap_washbot_topics_test.ekf_command": [
+      "47"
+    ],
+    "debug_rtabmap_washbot_topics_test.oak_command": [
+      "47"
+    ],
+    "debug_rtabmap_washbot_topics_test.rtab_command": [
+      "47"
+    ],
+    "debug_protocol5_imu_axis_calibration.checker_args": [
+      "43"
+    ],
+    "debug_protocol5_imu_covariance_calibration.checker_args": [
+      "44"
+    ],
+    "debug_real_joint_new.rsp_cmd": [
+      "13"
+    ],
+    "debug_real_joint_new.lidar_cmd": [
+      "13"
+    ],
+    "run_mapping_keyboard_control.command": [
+      "24"
+    ],
+    "debug_protocol5_imu_static_acceptance.checker_args": [
+      "40"
+    ],
+    "debug_protocol41_bench_new.fake_cmd": [
+      "22"
+    ],
+    "debug_motion_chain_isolated.command": [
+      "29"
+    ],
+    "debug_protocol43_localization_new.sensor_command": [
+      "28"
+    ],
+    "debug_protocol43_localization_new.ekf_command": [
+      "28"
+    ],
+    "debug_protocol43_localization_new.localization_command": [
+      "28"
+    ],
+    "debug_protocol43_localization_new.bag_command": [
+      "28"
+    ],
+    "debug_protocol44_step41.pcap_command": [
+      "36"
+    ],
+    "debug_protocol44_step41.launch_command": [
+      "36"
+    ]
+  }
+}

@@ -1,0 +1,96 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://washbot.local/schema/protocol44-step31-acceptance-v1.json",
+  "title": "Washbot Protocol 4.4 step 3.1 local acceptance",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema",
+    "result",
+    "stage",
+    "software_git_sha",
+    "software_worktree_dirty",
+    "real_hardware",
+    "real_motion",
+    "network_configuration_modified",
+    "inputs",
+    "scenario_summary",
+    "requirement_coverage",
+    "deployment_locks",
+    "source_sha256",
+    "failures",
+    "content_sha256"
+  ],
+  "properties": {
+    "schema": {
+      "const": "washbot.protocol44.step31-acceptance.v1"
+    },
+    "result": {
+      "enum": ["PASS", "FAIL"]
+    },
+    "stage": {
+      "const": "3.1"
+    },
+    "software_git_sha": {
+      "type": "string",
+      "pattern": "^[0-9a-fA-F]{40}$"
+    },
+    "software_worktree_dirty": {
+      "type": "boolean"
+    },
+    "real_hardware": {
+      "const": false
+    },
+    "real_motion": {
+      "const": false
+    },
+    "network_configuration_modified": {
+      "const": false
+    },
+    "inputs": {
+      "type": "object",
+      "minProperties": 3
+    },
+    "scenario_summary": {
+      "type": "object",
+      "required": ["total", "passed", "failed", "diagnostic_reasons_unique"]
+    },
+    "requirement_coverage": {
+      "type": "object",
+      "minProperties": 20
+    },
+    "automated_test_targets": {
+      "type": "array",
+      "minItems": 4,
+      "items": {
+        "type": "string"
+      }
+    },
+    "pcap": {
+      "type": "object"
+    },
+    "deployment_locks": {
+      "type": "object",
+      "required": [
+        "protocol44_real_motion_allowed",
+        "final_motion_chain_ready",
+        "motion_gate_output_enabled",
+        "base_driver_cmd_vel_final_connected"
+      ]
+    },
+    "source_sha256": {
+      "type": "object",
+      "minProperties": 6
+    },
+    "failures": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "content_sha256": {
+      "type": "string",
+      "pattern": "^[0-9a-f]{64}$"
+    }
+  }
+}

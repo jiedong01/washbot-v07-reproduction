@@ -1,0 +1,132 @@
+[BPU_PLAT]BPU Platform Version(1.3.6)! soc info(x5)
+[HBRT] set log level as 0. version = 3.15.55.0
+[DNN] Runtime version = 1.24.5_(3.15.55 HBRT)
+[A][DNN][packed_model.cpp:247][Model](2026-10-31,14:51:41.198.210) [HorizonRT] The model builder version = 1.24.3
+{
+  "runtime": "hobot_dnn.pyeasy_dnn / X5 BPU",
+  "result": {
+    "present": true,
+    "detections": [
+      {
+        "bbox": [
+          24.915803909301758,
+          0.0,
+          640.0,
+          400.0
+        ],
+        "score": 0.6036081314086914,
+        "class_name": "vehicle"
+      }
+    ]
+  },
+  "timings_ms": {
+    "preprocess": 7.963098003529012,
+    "bpu_runtime_call": 18.835436989320442,
+    "postprocess": 5.931688006967306,
+    "end_to_end": 32.73022299981676
+  }
+}
+[BPU_PLAT]BPU Platform Version(1.3.6)! soc info(x5)
+[HBRT] set log level as 0. version = 3.15.55.0
+[DNN] Runtime version = 1.24.5_(3.15.55 HBRT)
+[A][DNN][packed_model.cpp:247][Model](2026-10-31,14:51:43.566.356) [HorizonRT] The model builder version = 1.24.3
+{
+  "runtime": "hobot_dnn.pyeasy_dnn / X5 BPU",
+  "result": {
+    "present": false,
+    "detections": []
+  },
+  "timings_ms": {
+    "preprocess": 22.816548007540405,
+    "bpu_runtime_call": 18.66314599465113,
+    "postprocess": 2.7976989949820563,
+    "end_to_end": 44.27739299717359
+  }
+}
+[BPU_PLAT]BPU Platform Version(1.3.6)! soc info(x5)
+[HBRT] set log level as 0. version = 3.15.55.0
+[DNN] Runtime version = 1.24.5_(3.15.55 HBRT)
+[A][DNN][packed_model.cpp:247][Model](2026-10-31,14:51:45.948.70) [HorizonRT] The model builder version = 1.24.3
+{
+  "platform": {
+    "system": "Linux",
+    "node": "washbot",
+    "release": "6.1.83",
+    "version": "#4 SMP PREEMPT Fri Dec 19 10:54:38 CST 2025",
+    "machine": "aarch64",
+    "processor": "aarch64"
+  },
+  "runtime": "hobot_dnn.pyeasy_dnn / X5 BPU",
+  "threshold": 0.4,
+  "load_ms": 457.52821199130267,
+  "metrics": {
+    "images": 100,
+    "positive_images": 50,
+    "negative_images": 50,
+    "image_tp": 39,
+    "image_fp": 6,
+    "image_tn": 44,
+    "image_fn": 11,
+    "image_precision": 0.8666666666666667,
+    "image_recall": 0.78,
+    "negative_false_positive_rate": 0.12,
+    "box_tp_iou50": 64,
+    "box_fp_iou50": 45,
+    "box_fn_iou50": 143,
+    "box_precision_iou50": 0.5871559633027523,
+    "box_recall_iou50": 0.30917874396135264,
+    "box_f1_iou50": 0.4050632911392405,
+    "metric_note": "Fixed confidence threshold; IoU=.50; not COCO mAP; public subset only"
+  },
+  "repeat_count": 1000,
+  "repeat_wall_seconds": 33.56866367900511,
+  "process_cpu_seconds": 18.077853526,
+  "cpu_percent_one_core": 53.85336067847839,
+  "cpu_percent_entire_8_core_board": 6.731670084809799,
+  "timing_ms": {
+    "preprocess": {
+      "mean": 8.835044334075064,
+      "p50": 8.642199994937982,
+      "p95": 10.413411162153352,
+      "min": 6.8001019972143695,
+      "max": 15.722406009444967
+    },
+    "bpu_runtime_call": {
+      "mean": 18.70195712138957,
+      "p50": 18.73499950306723,
+      "p95": 18.793814106902573,
+      "min": 17.525232993648387,
+      "max": 19.170518993632868
+    },
+    "postprocess": {
+      "mean": 5.927146195739624,
+      "p50": 6.272770995565224,
+      "p95": 6.646075595199363,
+      "min": 2.7586990036070347,
+      "max": 6.9972269993741065
+    },
+    "end_to_end": {
+      "mean": 33.46414765120426,
+      "p50": 33.31151299789781,
+      "p95": 35.47905599407386,
+      "min": 28.06902999873273,
+      "max": 40.82344700873364
+    }
+  },
+  "rss_kib": {
+    "before_loading": 56100,
+    "after_loading": 97152,
+    "after_warmup": 99768,
+    "after_repeat": 100544,
+    "repeat_growth": 776,
+    "peak": 100544
+  },
+  "bpu_ratio_summary": {
+    "mean": 49.338368580060425,
+    "p50": 48.0,
+    "p95": 55.0,
+    "min": 47.0,
+    "max": 66.0
+  },
+  "measurement_note": "CPU occupancy during back-to-back stress calls; default ROS operation is on-demand. RSS includes Python/OpenCV/runtime, not only weights. bpu_runtime_call includes binding/DDR transfers, distinct from pure hardware task time."
+}

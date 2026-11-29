@@ -1,0 +1,380 @@
+{
+  "exact_groups": [
+    {
+      "field": "inputs",
+      "modes": [
+        "31.1",
+        "31.2",
+        "31.3",
+        "31.4",
+        "31.5",
+        "31.6",
+        "32.1",
+        "32.2",
+        "32.3",
+        "32.4",
+        "32.5",
+        "32.6",
+        "32.7",
+        "32.8",
+        "33.1",
+        "33.2",
+        "33.3",
+        "33.4",
+        "33.5",
+        "33.6",
+        "33.7",
+        "33.8"
+      ],
+      "resolution": "Shared compiler templates; no implicit YAML inheritance"
+    },
+    {
+      "field": "inputs",
+      "modes": [
+        "34.1",
+        "34.2"
+      ],
+      "resolution": "Shared compiler templates; no implicit YAML inheritance"
+    },
+    {
+      "field": "inputs",
+      "modes": [
+        "37",
+        "38",
+        "39"
+      ],
+      "resolution": "Shared compiler templates; no implicit YAML inheritance"
+    },
+    {
+      "field": "inputs",
+      "modes": [
+        "46",
+        "46.1",
+        "42.5"
+      ],
+      "resolution": "Shared compiler templates; no implicit YAML inheritance"
+    },
+    {
+      "field": "inputs",
+      "modes": [
+        "42.1",
+        "42.2"
+      ],
+      "resolution": "Shared compiler templates; no implicit YAML inheritance"
+    },
+    {
+      "field": "inputs",
+      "modes": [
+        "14.1",
+        "14.4"
+      ],
+      "resolution": "Shared compiler templates; no implicit YAML inheritance"
+    },
+    {
+      "field": "inputs",
+      "modes": [
+        "48.1",
+        "48.1-legacy",
+        "48.2"
+      ],
+      "resolution": "Shared compiler templates; no implicit YAML inheritance"
+    },
+    {
+      "field": "inputs",
+      "modes": [
+        "43",
+        "12",
+        "40",
+        "25"
+      ],
+      "resolution": "Shared compiler templates; no implicit YAML inheritance"
+    },
+    {
+      "field": "stages",
+      "modes": [
+        "46",
+        "42.5"
+      ],
+      "resolution": "Shared compiler templates; no implicit YAML inheritance"
+    },
+    {
+      "field": "cleanup",
+      "modes": [
+        "31",
+        "31.1",
+        "31.2",
+        "31.3",
+        "31.4",
+        "31.5",
+        "31.6",
+        "32",
+        "32.1",
+        "32.2",
+        "32.3",
+        "32.4",
+        "32.5",
+        "32.6",
+        "32.7",
+        "32.8",
+        "33",
+        "33.1",
+        "33.2",
+        "33.3",
+        "33.4",
+        "33.5",
+        "33.6",
+        "33.7",
+        "33.8",
+        "34",
+        "34.1",
+        "34.2",
+        "37",
+        "38",
+        "39",
+        "42.3",
+        "46",
+        "46.1",
+        "42.5",
+        "41.2",
+        "41.3",
+        "41.5",
+        "42.4",
+        "14",
+        "41",
+        "42",
+        "48",
+        "50",
+        "1",
+        "8",
+        "20",
+        "90",
+        "23",
+        "27",
+        "19",
+        "45",
+        "41.4",
+        "7",
+        "36"
+      ],
+      "resolution": "Shared compiler templates; no implicit YAML inheritance"
+    },
+    {
+      "field": "cleanup",
+      "modes": [
+        "41.1",
+        "42.1",
+        "42.2",
+        "14.1",
+        "14.4",
+        "14.2",
+        "15",
+        "49",
+        "21",
+        "12",
+        "13",
+        "18",
+        "29",
+        "30",
+        "25"
+      ],
+      "resolution": "Shared compiler templates; no implicit YAML inheritance"
+    },
+    {
+      "field": "cleanup",
+      "modes": [
+        "48.1",
+        "48.1-legacy",
+        "48.2"
+      ],
+      "resolution": "Shared compiler templates; no implicit YAML inheritance"
+    },
+    {
+      "field": "cleanup",
+      "modes": [
+        "43",
+        "44"
+      ],
+      "resolution": "Shared compiler templates; no implicit YAML inheritance"
+    },
+    {
+      "field": "safety",
+      "modes": [
+        "31",
+        "31.1",
+        "31.2",
+        "31.3",
+        "31.4",
+        "31.5",
+        "31.6",
+        "32",
+        "32.1",
+        "32.2",
+        "32.3",
+        "32.4",
+        "32.5",
+        "32.6",
+        "32.7",
+        "32.8",
+        "33",
+        "33.1",
+        "33.2",
+        "33.3",
+        "33.4",
+        "33.5",
+        "33.6",
+        "33.7",
+        "33.8",
+        "42.3",
+        "41.1",
+        "41.2",
+        "41.3",
+        "41.5",
+        "42.4",
+        "1",
+        "8",
+        "20",
+        "90",
+        "23",
+        "27",
+        "19",
+        "40",
+        "7"
+      ],
+      "resolution": "Shared compiler templates; no implicit YAML inheritance"
+    },
+    {
+      "field": "safety",
+      "modes": [
+        "34",
+        "34.1",
+        "34.2"
+      ],
+      "resolution": "Shared compiler templates; no implicit YAML inheritance"
+    },
+    {
+      "field": "safety",
+      "modes": [
+        "37",
+        "38",
+        "39"
+      ],
+      "resolution": "Shared compiler templates; no implicit YAML inheritance"
+    },
+    {
+      "field": "safety",
+      "modes": [
+        "46",
+        "46.1",
+        "42.5"
+      ],
+      "resolution": "Shared compiler templates; no implicit YAML inheritance"
+    },
+    {
+      "field": "safety",
+      "modes": [
+        "42.1",
+        "42.2"
+      ],
+      "resolution": "Shared compiler templates; no implicit YAML inheritance"
+    },
+    {
+      "field": "safety",
+      "modes": [
+        "14",
+        "41",
+        "42",
+        "48",
+        "50"
+      ],
+      "resolution": "Shared compiler templates; no implicit YAML inheritance"
+    },
+    {
+      "field": "safety",
+      "modes": [
+        "14.1",
+        "14.4"
+      ],
+      "resolution": "Shared compiler templates; no implicit YAML inheritance"
+    },
+    {
+      "field": "safety",
+      "modes": [
+        "15",
+        "49"
+      ],
+      "resolution": "Shared compiler templates; no implicit YAML inheritance"
+    },
+    {
+      "field": "safety",
+      "modes": [
+        "48.1",
+        "48.1-legacy",
+        "48.2"
+      ],
+      "resolution": "Shared compiler templates; no implicit YAML inheritance"
+    },
+    {
+      "field": "safety",
+      "modes": [
+        "43",
+        "44"
+      ],
+      "resolution": "Shared compiler templates; no implicit YAML inheritance"
+    },
+    {
+      "field": "safety",
+      "modes": [
+        "12",
+        "13"
+      ],
+      "resolution": "Shared compiler templates; no implicit YAML inheritance"
+    }
+  ],
+  "near_identical_operation_sets": [
+    [
+      "34",
+      "34.1"
+    ],
+    [
+      "34",
+      "34.2"
+    ],
+    [
+      "34.1",
+      "34.2"
+    ],
+    [
+      "46",
+      "46.1"
+    ],
+    [
+      "46",
+      "42.5"
+    ],
+    [
+      "46.1",
+      "42.5"
+    ],
+    [
+      "41.1",
+      "21"
+    ],
+    [
+      "42.1",
+      "42.2"
+    ],
+    [
+      "48.1",
+      "48.1-legacy"
+    ],
+    [
+      "48.1",
+      "48.2"
+    ],
+    [
+      "48.1-legacy",
+      "48.2"
+    ]
+  ],
+  "caution": "Similarity is only a review hint, never proof of behavioral equivalence or permission to alias"
+}

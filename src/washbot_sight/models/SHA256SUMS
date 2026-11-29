@@ -1,0 +1,6 @@
+# Historical SegFormer (optional)
+d267e8130e1a304e91d29286c2924eb9cf678eb3e265683743065a760b7a1b3e  best2.onnx
+a16f1533f806da1d1532812c2c55679f50365a5b77e125defabc18aa44a5db9e  onnx/best2_opset11.onnx
+55619ba0fa63c1d8e06b789b229c5c7ea1b2587a127c7ac1e6ac19309c4a7835  bpu/segformer_b2_640x640_bayese.bin
+# Current PIDNet-XL placeholder
+12d8d1f8b5346e773a4466bf071977c74debc23872735493d61e87167d9fb651  bpu/pidnet_xl_640x320_bayese.bin

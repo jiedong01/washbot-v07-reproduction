@@ -1,0 +1,63 @@
+# Exclusive to debug.sh 48.1. Other callers retain vehicle_lidar_follow.yaml.
+vehicle_lidar_follow_node:
+  ros__parameters:
+    development_mode: true
+    link_backwards_recoverable_max_ms: 20.0  # same-identity, fresh link only
+    geometry.edge_revalidate_tolerance_m: 0.05
+    geometry.edge_entry_tolerance_m: 0.05
+    geometry.development_corner_distance_margin_m: 0.005
+    geometry.development_finish_position_tolerance: 0.50
+    geometry.development_finish_corner_yaw_tolerance: 0.5235987755982988
+    scan_topic: /scan
+    odom_topic: /odom
+    enable_semantic_capture: false
+    control_rate_hz: 50.0
+    armed_geometry_timeout_s: 5.0  # development: warning threshold only; strict: startup deadline
+    geometry.heading_pending_max_travel_m: 0.20
+    geometry.heading_pending_max_time_s: 8.0
+    geometry.closing_max_travel_m: 1.5
+    geometry.closing_max_time_s: 60.0
+    geometry.rearm_failure_timeout_s: 5.0
+    geometry.startup_sync_failure_timeout_s: 10.0
+    geometry.new_face_min_span_m: 0.05
+    geometry.new_face_confirm_scans: 2
+    geometry_process_every_n_scans: 1  # lightweight distance/edge on each distinct scan
+    sync_required_scans: 5  # distinct valid LaserScan headers matched to odom
+    geometry.distance_trigger_scans: 2
+    geometry.heading_distance_guard_m: 0.005
+    geometry.edge_adjust_clearance: 0.05  # reserve beyond ordinary adjustment's forward travel
+    geometry.finish_position_tolerance: 0.30
+    geometry.finish_corner_yaw_tolerance: 0.13962634015954636  # 8 degrees around signed 360
+    geometry.follow_speed: 0.025
+    geometry.move_speed: 0.020
+    geometry.arc_speed: 0.020
+    geometry.max_adjust_attempts: 2
+    geometry.heading_limit: 0.08726646259971647  # ceiling for one observation's small correction
+    geometry.heading_deadband: 0.08726646259971647
+    geometry.heading_step: 0.03490658503988659  # at most 2 degrees relative to current yaw
+    geometry.heading_observation_period_s: 2.0
+    geometry.heading_freshness_s: 4.0
+    geometry.heading_window_center: 0.05
+    geometry.heading_window_half_width: 0.02
+    geometry.heading_window_min_points: 3
+    geometry.base_radius: 0.20
+    geometry.lidar_x: 0.0
+    geometry.lidar_y: 0.1515  # existing navigation URDF; requires physical calibration
+    geometry.lidar_yaw: 1.5707963267948966
+    geometry.edge_clear_length: 0.10
+    geometry.edge_frames: 3
+    geometry.edge_world_tolerance: 0.025
+    geometry.edge_min_advance: 0.015
+    geometry.arc_tracking_tolerance: 0.025
+    geometry.scan_timeout: 0.30
+    geometry.odom_timeout: 0.20
+    geometry.allow_timeout: 0.35
+    geometry.link_timeout: 0.25
+    geometry.pose_sync_tolerance: 0.30
+    geometry.action_timeout: 40.0
+    geometry.arc_timeout: 45.0
+
+    # TURN diagnostics; original action timeout and control gains remain unchanged.
+    geometry.turn_stall_detect_s: 2.0
+    geometry.turn_stall_min_error_deg: 5.0
+    geometry.turn_stall_min_yaw_progress_deg: 1.0

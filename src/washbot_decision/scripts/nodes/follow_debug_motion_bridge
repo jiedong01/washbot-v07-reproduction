@@ -1,0 +1,6 @@
+#!/usr/bin/env python3
+from washbot_decision.follow_debug_motion_bridge import main
+import sys
+
+if __name__ == '__main__':
+    sys.exit(main() or 0)

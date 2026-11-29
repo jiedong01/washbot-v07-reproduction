@@ -1,0 +1,61 @@
+observed:
+  Grid/CellSize: '0.05'
+  Grid/ClusterRadius: '0.10'
+  Grid/MaxGroundAngle: '0.52'
+  Grid/MaxGroundHeight: '0.10'
+  Grid/MaxObstacleHeight: '2.0'
+  Grid/MinClusterSize: '20'
+  Grid/NormalK: '20'
+  Grid/NormalsSegmentation: 'true'
+  Grid/RangeMax: '6.0'
+  Grid/Sensor: '0'
+  Icp/Iterations: '30'
+  Icp/MaxCorrespondenceDistance: '0.2'
+  Icp/VoxelSize: '0.05'
+  RGBD/AngularUpdate: '0.05'
+  RGBD/LinearUpdate: '0.05'
+  Reg/Force3DoF: 'true'
+  Reg/Strategy: '1'
+  Rtabmap/DetectionRate: '2.0'
+  approx_sync: true
+  frame_id: base_footprint
+  map_always_update: true
+  map_frame_id: map
+  odom_frame_id: odom
+  qos_scan: 2
+  subscribe_depth: true
+  subscribe_odom_info: false
+  subscribe_rgb: true
+  subscribe_rgbd: false
+  subscribe_scan: true
+  subscribe_scan_cloud: false
+  subscribe_stereo: false
+  sync_queue_size: 50
+  tf_tolerance: 0.3
+  topic_queue_size: 30
+  use_sim_time: false
+  wait_for_transform: 0.5
+not_declared:
+- Optimizer/Slam2D
+- odom_topic
+input_observations:
+  /washbot/camera/color/image_raw:
+    rate_hz: 5.246655231056774
+    age_sec: 0.15519094499995845
+    frame_id: oak_rgb_camera_optical_frame
+  /washbot/camera/aligned_depth_to_color/image_raw:
+    rate_hz: 5.178117346515542
+    age_sec: 0.15697485499981667
+    frame_id: oak_rgb_camera_optical_frame
+  /washbot/camera/color/camera_info:
+    rate_hz: 5.114513470730647
+    age_sec: 0.14613826900017557
+    frame_id: oak_rgb_camera_optical_frame
+  /scan:
+    rate_hz: 12.586802817799915
+    age_sec: 0.09101079899983233
+    frame_id: rplidar_link
+  /odom:
+    rate_hz: 54.791776455626724
+    age_sec: 0.07586052000010568
+    frame_id: odom

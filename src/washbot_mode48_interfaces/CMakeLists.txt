@@ -1,0 +1,21 @@
+cmake_minimum_required(VERSION 3.8)
+project(washbot_mode48_interfaces)
+find_package(ament_cmake REQUIRED)
+find_package(rosidl_default_generators REQUIRED)
+find_package(std_msgs REQUIRED)
+find_package(geometry_msgs REQUIRED)
+find_package(builtin_interfaces REQUIRED)
+rosidl_generate_interfaces(${PROJECT_NAME}
+  "msg/CornerSnapshot.msg" "msg/VehicleObservation.msg" "action/FollowVehicleSide.action"
+  DEPENDENCIES std_msgs geometry_msgs builtin_interfaces)
+ament_export_dependencies(rosidl_default_runtime)
+find_package(Python3 REQUIRED COMPONENTS Interpreter)
+set(POLICY_HEADER "${CMAKE_CURRENT_BINARY_DIR}/policy_include/washbot_mode48_interfaces/vehicle_side_config.hpp")
+set_property(DIRECTORY APPEND PROPERTY CMAKE_CONFIGURE_DEPENDS config/vehicle_side_policy.json generate_policy.py)
+execute_process(COMMAND ${Python3_EXECUTABLE} ${CMAKE_CURRENT_SOURCE_DIR}/generate_policy.py
+  ${CMAKE_CURRENT_SOURCE_DIR}/config/vehicle_side_policy.json ${POLICY_HEADER} COMMAND_ERROR_IS_FATAL ANY)
+install(DIRECTORY include/ DESTINATION include/${PROJECT_NAME})
+install(FILES ${POLICY_HEADER} DESTINATION include/${PROJECT_NAME}/washbot_mode48_interfaces)
+install(DIRECTORY config DESTINATION share/${PROJECT_NAME})
+ament_export_include_directories(include/${PROJECT_NAME})
+ament_package()

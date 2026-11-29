@@ -1,0 +1,4 @@
+# Generic offline size prior for a passenger car when a complete extent is invisible.
+# This file is independent of all Gazebo model dimensions and test cases.
+length_m: 4.60
+width_m: 1.82

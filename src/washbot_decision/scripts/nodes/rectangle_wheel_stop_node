@@ -1,0 +1,6 @@
+#!/usr/bin/env python3
+from washbot_decision.rectangle_wheel_stop_node import main
+import sys
+
+if __name__ == '__main__':
+    sys.exit(main() or 0)

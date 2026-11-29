@@ -1,0 +1,892 @@
+{
+  "schema": "washbot.workbay.execution_evidence.v1",
+  "platform": "ARM aarch64 / ROS Humble",
+  "source_directory": "/home/sunrise/washbot_audit/workbay_follow_20261012/resume_clients/ros-tests/test_workbay_real_chain_proces0/sessions/20261012T095828_mode48_1_c45270be6c58",
+  "tested_code_commit": "1bedccbf096e2c23c19138e0bf0cb79508dc4e2a",
+  "raw_file_sha256": {
+    "execution.json": "04ab7c4ccf0db730059fe30284e9d0bfd8175ee89148bcd8be7fe1cad4b7739a",
+    "execution_trace.json": "1d9e8dc8975ebe38eff7bb7dc12d707ba9be55e92204aee24ddbb151ab9e9180",
+    "result.json": "b1dbedf0d574a4d5de4c09c4507a320c27ec5338b3384f458969ac0a47ff6cdd",
+    "session.json": "269ac8e3b44aa460a2c02f0cd7d815da39cef7432a7ebb9db0543ec466ddfabd",
+    "processes.json": "8f4227b04e251bb2bc554f2df137eb362822b12e6fdb92748668db545c746ca4"
+  },
+  "execution": {
+    "schema": "washbot.workbay.execution.v1",
+    "mode": "48.1",
+    "backend": "isolated_ros_fake",
+    "namespace": "/washbot_debug_test/workbay",
+    "domain_id": 187,
+    "scenario": "process_exit",
+    "retention": "scoped_cleanup",
+    "profile_sha256": "e83f5c5e070e43091dc0935a3061eaf2ede1fb0886da952d57fc2aaab7f6633d",
+    "contract_sha256": "38d3cf385c26e8078b94100ba507d9660ab8150323d565c61c6daf0145dab46a",
+    "inputs": {
+      "nfc": false,
+      "serial": "/dev/washbot_debug_fake",
+      "start": "START"
+    },
+    "source_argv": {
+      "workbay_mapping": [
+        "ros2",
+        "launch",
+        "washbot_bringup",
+        "washbot_workbay_mapping.launch.py",
+        "protocol_profile:=5.0",
+        "require_protocol5_inertial:=true",
+        "use_sim_time:=false",
+        "start_lidar:=true",
+        "start_robot_state_publisher:=true",
+        "start_ekf:=true",
+        "start_slam:=true",
+        "start_nav2:=true",
+        "autostart_nav2:=true",
+        "plan_only:=false",
+        "allow_autonomous_motion:=false",
+        "start_semantic:=false",
+        "start_nfc_sim:=false",
+        "follow_cmd_vel_topic:=/cmd_vel_real_test",
+        "follow_motion_allow_topic:=/washbot/follow/allow_motion",
+        "rviz:=false",
+        "serial_port:=/dev/washbot_debug_fake",
+        "follow_controller_profile:=mode48_1_nav2",
+        "max_mapping_linear_speed:=0.025",
+        "max_mapping_angular_speed:=0.12"
+      ],
+      "follow_bridge": [
+        "ros2",
+        "run",
+        "washbot_decision",
+        "follow_debug_motion_bridge",
+        "--ros-args",
+        "-p",
+        "allow_topic:=/washbot/follow/allow_motion",
+        "-p",
+        "mode:=1",
+        "-p",
+        "rate_hz:=10.0"
+      ]
+    },
+    "stages": [
+      {
+        "operation": "environment",
+        "ros_setup": true,
+        "locality": "domain0 localhost0",
+        "semantic_real": false
+      },
+      {
+        "operation": "ensure_base",
+        "profile": "motion_only on cold start; existing base on reuse",
+        "command_topic": "/cmd_vel_real_test",
+        "capability_source": "ensure_protocol5_base_for_follow48 local capability mask; restore caller afterward",
+        "lifecycle": "start if no record/count0; reuse valid record/count1/mode real_base|real_joint|rtabmap_test; else reject",
+        "checks": [
+          "FINAL_MOTION_CHAIN_READY == 0",
+          "preflight_start_real_base",
+          "start_and_verify_protocol42_base_driver start base8/reuse base5"
+        ],
+        "persistent_mutation": "existing apply_protocol5_hard_stop_distance skip policy; V2 execution forbidden without independent maintenance confirmation"
+      },
+      {
+        "operation": "replace_owned",
+        "component": "workbay_mapping",
+        "settle_seconds": 1
+      },
+      {
+        "operation": "resolve_device",
+        "input": "serial",
+        "policy": "resolve_c1_serial_port: C1_SERIAL_PORT -> recorded component -> unique detected device -> explicit selection; ambiguous selection must prompt"
+      },
+      {
+        "operation": "readiness",
+        "requirements": [
+          "preflight_vehicle_lidar_follow",
+          "controller import validation",
+          "reject all external Nav2 servers for mode48_1_nav2"
+        ],
+        "failure": "abort_and_cleanup_owned"
+      },
+      {
+        "operation": "start_component",
+        "component": "workbay_mapping",
+        "argv_source": {
+          "resolver": "follow_arguments",
+          "mode": "48.1"
+        },
+        "bindings": {
+          "start_nfc_sim": false,
+          "serial_port": "/dev/washbot_debug_fake"
+        },
+        "controller": "mode48_1_nav2",
+        "argv": [
+          "ros2",
+          "launch",
+          "washbot_bringup",
+          "washbot_workbay_mapping.launch.py",
+          "protocol_profile:=5.0",
+          "require_protocol5_inertial:=true",
+          "use_sim_time:=false",
+          "start_lidar:=true",
+          "start_robot_state_publisher:=true",
+          "start_ekf:=true",
+          "start_slam:=true",
+          "start_nav2:=true",
+          "autostart_nav2:=true",
+          "plan_only:=false",
+          "allow_autonomous_motion:=false",
+          "start_semantic:=false",
+          "start_nfc_sim:=false",
+          "follow_cmd_vel_topic:=/cmd_vel_real_test",
+          "follow_motion_allow_topic:=/washbot/follow/allow_motion",
+          "rviz:=false",
+          "serial_port:=/dev/washbot_debug_fake",
+          "follow_controller_profile:=mode48_1_nav2",
+          "max_mapping_linear_speed:=0.025",
+          "max_mapping_angular_speed:=0.12"
+        ]
+      },
+      {
+        "operation": "program",
+        "argv": [
+          "python3",
+          "-m",
+          "washbot_decision.mode48_1_readiness"
+        ],
+        "result_parser": "exit_code"
+      },
+      {
+        "operation": "start_component",
+        "component": "follow_bridge",
+        "argv_source": {
+          "handler": "start_follow48_motion_bridge",
+          "array": "command",
+          "bindings": {
+            "allow_topic": "/washbot/follow/allow_motion"
+          }
+        },
+        "unresolved_source_parameters": [],
+        "argv": [
+          "ros2",
+          "run",
+          "washbot_decision",
+          "follow_debug_motion_bridge",
+          "--ros-args",
+          "-p",
+          "allow_topic:=/washbot/follow/allow_motion",
+          "-p",
+          "mode:=1",
+          "-p",
+          "rate_hz:=10.0"
+        ]
+      },
+      {
+        "operation": "user_gate",
+        "gate_type": "START",
+        "required_for_execution": true,
+        "bypassable_in_dry_run": true,
+        "bypassable_in_real_execution": false,
+        "on_cancel": "stop follow_bridge; preserve mapping/base"
+      },
+      {
+        "operation": "service",
+        "name": "/workbay_mapping/start",
+        "type": "std_srvs/srv/Trigger",
+        "require_success": true,
+        "on_failure": "stop follow_bridge; preserve mapping/base"
+      },
+      {
+        "operation": "monitor",
+        "argv": [
+          "python3",
+          "-m",
+          "washbot_decision.mode48_1_monitor"
+        ],
+        "on_nonzero": [
+          "python3",
+          "-m",
+          "washbot_decision.mode48_1_monitor",
+          "--abort-confirm"
+        ],
+        "result": "original monitor zero=>PASS; all other outcomes FAIL; always stop bridge"
+      },
+      {
+        "operation": "stop_component",
+        "component": "follow_bridge"
+      }
+    ],
+    "isolation_adaptations": {
+      "environment": "domain187 localhost1; never source production",
+      "ensure_base": "fake typed Protocol5 peer; no driver/device/persistent write",
+      "replace_owned": "fresh session; external replacement refused",
+      "resolve_device": "explicit fake sentinel only; no serial access",
+      "readiness": "typed protocol plus profile-specific ROS readiness after stack start",
+      "workbay_mapping": "fake controller endpoints carrying original launch argv",
+      "follow_bridge": "unchanged real bridge, all five endpoints remapped",
+      "program": "same lifecycle/action/owner checks via scoped ROS adapter",
+      "user_gate": "exact START; cancellation or missing confirmation rejects",
+      "service": "same Trigger request and success field, reserved namespace",
+      "monitor": "original status schema and AbortConfirmation; bounded no TTY",
+      "cleanup": "stop all newly owned test children; external identities untouched",
+      "retention": "explicit finite test scope; durable handoff NOT_IMPLEMENTED"
+    },
+    "hardware_acceptance": "NOT_TESTED"
+  },
+  "trace": [
+    {
+      "step": "inputs_config",
+      "at": "2026-10-12T09:58:28.669168+00:00",
+      "inputs": {
+        "nfc": false,
+        "serial": "/dev/washbot_debug_fake",
+        "start": "START"
+      },
+      "contract_sha256": "38d3cf385c26e8078b94100ba507d9660ab8150323d565c61c6daf0145dab46a"
+    },
+    {
+      "step": "operation",
+      "at": "2026-10-12T09:58:28.759253+00:00",
+      "operation": "environment",
+      "component": null
+    },
+    {
+      "step": "operation",
+      "at": "2026-10-12T09:58:28.791596+00:00",
+      "operation": "ensure_base",
+      "component": null
+    },
+    {
+      "step": "start",
+      "at": "2026-10-12T09:58:28.843047+00:00",
+      "component": "base_driver",
+      "argv": [
+        "/usr/bin/python3",
+        "-m",
+        "washbot_debug_control.workbay_fake",
+        "--component",
+        "base_driver",
+        "--contract",
+        "/home/sunrise/washbot_audit/workbay_follow_20261012/resume_clients/ros-tests/test_workbay_real_chain_proces0/sessions/20261012T095828_mode48_1_c45270be6c58/execution.json"
+      ]
+    },
+    {
+      "step": "peer_config",
+      "at": "2026-10-12T09:58:30.683712+00:00",
+      "evidence": {
+        "node": "/washbot_debug_test/workbay/fake_protocol5",
+        "execution_sha256": "78e711a51c0a268794e2876d1766a6de09a17c82afd53b12c5fcc9fd1df05ff3",
+        "source_argv": {
+          "workbay_mapping": [
+            "ros2",
+            "launch",
+            "washbot_bringup",
+            "washbot_workbay_mapping.launch.py",
+            "protocol_profile:=5.0",
+            "require_protocol5_inertial:=true",
+            "use_sim_time:=false",
+            "start_lidar:=true",
+            "start_robot_state_publisher:=true",
+            "start_ekf:=true",
+            "start_slam:=true",
+            "start_nav2:=true",
+            "autostart_nav2:=true",
+            "plan_only:=false",
+            "allow_autonomous_motion:=false",
+            "start_semantic:=false",
+            "start_nfc_sim:=false",
+            "follow_cmd_vel_topic:=/cmd_vel_real_test",
+            "follow_motion_allow_topic:=/washbot/follow/allow_motion",
+            "rviz:=false",
+            "serial_port:=/dev/washbot_debug_fake",
+            "follow_controller_profile:=mode48_1_nav2",
+            "max_mapping_linear_speed:=0.025",
+            "max_mapping_angular_speed:=0.12"
+          ],
+          "follow_bridge": [
+            "ros2",
+            "run",
+            "washbot_decision",
+            "follow_debug_motion_bridge",
+            "--ros-args",
+            "-p",
+            "allow_topic:=/washbot/follow/allow_motion",
+            "-p",
+            "mode:=1",
+            "-p",
+            "rate_hz:=10.0"
+          ]
+        }
+      }
+    },
+    {
+      "step": "protocol5",
+      "at": "2026-10-12T09:58:30.736303+00:00",
+      "evidence": {
+        "identity": [
+          11,
+          23,
+          7
+        ],
+        "messages": {
+          "/base/link_state": {
+            "header": {
+              "stamp": {
+                "sec": 1791799110,
+                "nanosec": 701900641
+              },
+              "frame_id": ""
+            },
+            "state": 3,
+            "transport_connected": true,
+            "base_state_fresh": true,
+            "ultrasonic_state_fresh": true,
+            "session_ready": true,
+            "motion_allowed": false,
+            "upper_layer_inhibit": false,
+            "session_id": 23,
+            "boot_id": 11,
+            "last_tx_seq": 2,
+            "cmd_seq_echo": 2,
+            "requested_control_mode": 1,
+            "observed_control_mode": 1,
+            "mode_override_active": false,
+            "mode_request_pending": false,
+            "mode_request_completed": true,
+            "mode_command_echoed": true,
+            "mode_request_generation": 0,
+            "safety_state": 0,
+            "status_flags": 0,
+            "communication_ready": true,
+            "motion_inhibited": true,
+            "motion_inhibit_reasons": 2,
+            "fresh_twist_required": false,
+            "communication_rearm_required": true,
+            "odom_availability": 1,
+            "ultrasonic_availability": 1,
+            "imu_availability": 1,
+            "command_generation": 7,
+            "reason": ""
+          },
+          "/base/system_state": {
+            "frame_seq": 2,
+            "boot_id": 11,
+            "session_id_echo": 23,
+            "stamp_ms": 0,
+            "mode": 0,
+            "state": 0,
+            "camera_target": 0,
+            "camera_state": 0,
+            "fault_code": 0
+          }
+        },
+        "receive_ages": {
+          "/base/link_state": 0.03236577799998486,
+          "/base/system_state": 0.029646626000157994
+        },
+        "hardware_acceptance": "NOT_TESTED"
+      }
+    },
+    {
+      "step": "operation",
+      "at": "2026-10-12T09:58:30.800787+00:00",
+      "operation": "replace_owned",
+      "component": "workbay_mapping"
+    },
+    {
+      "step": "operation",
+      "at": "2026-10-12T09:58:30.843368+00:00",
+      "operation": "resolve_device",
+      "component": null
+    },
+    {
+      "step": "operation",
+      "at": "2026-10-12T09:58:30.895302+00:00",
+      "operation": "readiness",
+      "component": null
+    },
+    {
+      "step": "operation",
+      "at": "2026-10-12T09:58:30.937230+00:00",
+      "operation": "start_component",
+      "component": "workbay_mapping"
+    },
+    {
+      "step": "start",
+      "at": "2026-10-12T09:58:31.006761+00:00",
+      "component": "workbay_mapping",
+      "argv": [
+        "/usr/bin/python3",
+        "-m",
+        "washbot_debug_control.workbay_fake",
+        "--component",
+        "workbay_mapping",
+        "--contract",
+        "/home/sunrise/washbot_audit/workbay_follow_20261012/resume_clients/ros-tests/test_workbay_real_chain_proces0/sessions/20261012T095828_mode48_1_c45270be6c58/execution.json"
+      ]
+    },
+    {
+      "step": "peer_config",
+      "at": "2026-10-12T09:58:33.831829+00:00",
+      "evidence": {
+        "node": "/washbot_debug_test/workbay/mode48_safety_gate",
+        "execution_sha256": "78e711a51c0a268794e2876d1766a6de09a17c82afd53b12c5fcc9fd1df05ff3",
+        "source_argv": {
+          "workbay_mapping": [
+            "ros2",
+            "launch",
+            "washbot_bringup",
+            "washbot_workbay_mapping.launch.py",
+            "protocol_profile:=5.0",
+            "require_protocol5_inertial:=true",
+            "use_sim_time:=false",
+            "start_lidar:=true",
+            "start_robot_state_publisher:=true",
+            "start_ekf:=true",
+            "start_slam:=true",
+            "start_nav2:=true",
+            "autostart_nav2:=true",
+            "plan_only:=false",
+            "allow_autonomous_motion:=false",
+            "start_semantic:=false",
+            "start_nfc_sim:=false",
+            "follow_cmd_vel_topic:=/cmd_vel_real_test",
+            "follow_motion_allow_topic:=/washbot/follow/allow_motion",
+            "rviz:=false",
+            "serial_port:=/dev/washbot_debug_fake",
+            "follow_controller_profile:=mode48_1_nav2",
+            "max_mapping_linear_speed:=0.025",
+            "max_mapping_angular_speed:=0.12"
+          ],
+          "follow_bridge": [
+            "ros2",
+            "run",
+            "washbot_decision",
+            "follow_debug_motion_bridge",
+            "--ros-args",
+            "-p",
+            "allow_topic:=/washbot/follow/allow_motion",
+            "-p",
+            "mode:=1",
+            "-p",
+            "rate_hz:=10.0"
+          ]
+        }
+      }
+    },
+    {
+      "step": "operation",
+      "at": "2026-10-12T09:58:33.885870+00:00",
+      "operation": "program",
+      "component": null
+    },
+    {
+      "step": "nav2_readiness",
+      "at": "2026-10-12T09:58:34.294884+00:00",
+      "evidence": {
+        "lifecycle": {
+          "controller_server": {
+            "id": 3,
+            "label": "active"
+          },
+          "behavior_server": {
+            "id": 3,
+            "label": "active"
+          },
+          "bt_navigator": {
+            "id": 3,
+            "label": "active"
+          },
+          "mode48_1_perception": {
+            "id": 3,
+            "label": "active"
+          },
+          "mode48_1_bt_runner": {
+            "id": 3,
+            "label": "active"
+          }
+        },
+        "actions": {
+          "spin": true,
+          "drive_on_heading": true,
+          "follow_path": true,
+          "follow_vehicle_side": true
+        },
+        "node_counts": {
+          "controller_server": 1,
+          "behavior_server": 1,
+          "bt_navigator": 1,
+          "mode48_1_perception": 1,
+          "mode48_1_bt_runner": 1,
+          "planner_server": 1,
+          "waypoint_follower": 1,
+          "lifecycle_manager_navigation": 1
+        },
+        "owners": [
+          [
+            "/washbot_debug_test/workbay",
+            "mode48_safety_gate"
+          ]
+        ]
+      }
+    },
+    {
+      "step": "operation",
+      "at": "2026-10-12T09:58:34.373725+00:00",
+      "operation": "start_component",
+      "component": "follow_bridge"
+    },
+    {
+      "step": "start",
+      "at": "2026-10-12T09:58:34.469070+00:00",
+      "component": "follow_bridge",
+      "argv": [
+        "/usr/bin/python3",
+        "-m",
+        "washbot_decision.follow_debug_motion_bridge",
+        "--ros-args",
+        "-p",
+        "allow_topic:=/washbot/follow/allow_motion",
+        "-p",
+        "mode:=1",
+        "-p",
+        "rate_hz:=10.0",
+        "-r",
+        "/base/link_state:=/washbot_debug_test/workbay/base/link_state",
+        "-r",
+        "/base/system_state:=/washbot_debug_test/workbay/base/system_state",
+        "-r",
+        "/base/mode_command:=/washbot_debug_test/workbay/base/mode_command",
+        "-r",
+        "/base/communication_rearm_ack:=/washbot_debug_test/workbay/base/communication_rearm_ack",
+        "-r",
+        "/washbot/follow/allow_motion:=/washbot_debug_test/workbay/washbot/follow/allow_motion",
+        "-r",
+        "__ns:=/washbot_debug_test/workbay"
+      ]
+    },
+    {
+      "step": "readiness",
+      "at": "2026-10-12T09:58:36.112933+00:00",
+      "evidence": {
+        "identity": [
+          11,
+          23,
+          7
+        ],
+        "messages": {
+          "/base/link_state": {
+            "header": {
+              "stamp": {
+                "sec": 1791799116,
+                "nanosec": 101554994
+              },
+              "frame_id": ""
+            },
+            "state": 3,
+            "transport_connected": true,
+            "base_state_fresh": true,
+            "ultrasonic_state_fresh": true,
+            "session_ready": true,
+            "motion_allowed": true,
+            "upper_layer_inhibit": false,
+            "session_id": 23,
+            "boot_id": 11,
+            "last_tx_seq": 137,
+            "cmd_seq_echo": 137,
+            "requested_control_mode": 1,
+            "observed_control_mode": 1,
+            "mode_override_active": false,
+            "mode_request_pending": false,
+            "mode_request_completed": true,
+            "mode_command_echoed": true,
+            "mode_request_generation": 0,
+            "safety_state": 0,
+            "status_flags": 0,
+            "communication_ready": true,
+            "motion_inhibited": false,
+            "motion_inhibit_reasons": 0,
+            "fresh_twist_required": false,
+            "communication_rearm_required": false,
+            "odom_availability": 1,
+            "ultrasonic_availability": 1,
+            "imu_availability": 1,
+            "command_generation": 7,
+            "reason": ""
+          },
+          "/base/system_state": {
+            "frame_seq": 137,
+            "boot_id": 11,
+            "session_id_echo": 23,
+            "stamp_ms": 0,
+            "mode": 1,
+            "state": 0,
+            "camera_target": 0,
+            "camera_state": 0,
+            "fault_code": 0
+          },
+          "/washbot/follow/allow_motion": {
+            "data": true
+          }
+        },
+        "receive_ages": {
+          "/base/link_state": 0.007777788000112196,
+          "/base/system_state": 0.007344056999954773,
+          "/workbay_mapping/state": 0.034749099000009664,
+          "/workbay_mapping/geometry": 0.03430324200007817,
+          "/cmd_vel_real_test": 0.03361662099996465,
+          "/washbot/follow/allow_motion": 0.005148357999814834
+        },
+        "hardware_acceptance": "NOT_TESTED"
+      }
+    },
+    {
+      "step": "operation",
+      "at": "2026-10-12T09:58:36.194670+00:00",
+      "operation": "user_gate",
+      "component": null
+    },
+    {
+      "step": "user_gate",
+      "at": "2026-10-12T09:58:36.493655+00:00",
+      "accepted": true
+    },
+    {
+      "step": "operation",
+      "at": "2026-10-12T09:58:36.595352+00:00",
+      "operation": "service",
+      "component": null
+    },
+    {
+      "step": "task_request",
+      "at": "2026-10-12T09:58:36.729614+00:00",
+      "response": {
+        "success": true,
+        "message": "fake task accepted: mode48_1_nav2"
+      }
+    },
+    {
+      "step": "operation",
+      "at": "2026-10-12T09:58:36.815028+00:00",
+      "operation": "monitor",
+      "component": null
+    },
+    {
+      "step": "failure",
+      "at": "2026-10-12T09:58:37.298700+00:00",
+      "failure": {
+        "code": "RUNTIME_PROCESS_DIED",
+        "reason": "RUNTIME_PROCESS_DIED: Required process exited: workbay_mapping"
+      },
+      "observed": {
+        "identity": [
+          11,
+          23,
+          7
+        ],
+        "messages": {
+          "/base/link_state": {
+            "header": {
+              "stamp": {
+                "sec": 1791799117,
+                "nanosec": 263431603
+              },
+              "frame_id": ""
+            },
+            "state": 3,
+            "transport_connected": true,
+            "base_state_fresh": true,
+            "ultrasonic_state_fresh": true,
+            "session_ready": true,
+            "motion_allowed": true,
+            "upper_layer_inhibit": false,
+            "session_id": 23,
+            "boot_id": 11,
+            "last_tx_seq": 166,
+            "cmd_seq_echo": 166,
+            "requested_control_mode": 1,
+            "observed_control_mode": 1,
+            "mode_override_active": false,
+            "mode_request_pending": false,
+            "mode_request_completed": true,
+            "mode_command_echoed": true,
+            "mode_request_generation": 0,
+            "safety_state": 0,
+            "status_flags": 0,
+            "communication_ready": true,
+            "motion_inhibited": false,
+            "motion_inhibit_reasons": 0,
+            "fresh_twist_required": false,
+            "communication_rearm_required": false,
+            "odom_availability": 1,
+            "ultrasonic_availability": 1,
+            "imu_availability": 1,
+            "command_generation": 7,
+            "reason": ""
+          },
+          "/base/system_state": {
+            "frame_seq": 166,
+            "boot_id": 11,
+            "session_id_echo": 23,
+            "stamp_ms": 0,
+            "mode": 1,
+            "state": 0,
+            "camera_target": 0,
+            "camera_state": 0,
+            "fault_code": 0
+          },
+          "/washbot/follow/allow_motion": {
+            "data": true
+          }
+        },
+        "receive_ages": {
+          "/base/link_state": 0.026841539999850283,
+          "/base/system_state": 0.01983108700005687,
+          "/workbay_mapping/state": 0.1412452789998042,
+          "/workbay_mapping/geometry": 0.13814319899984184,
+          "/cmd_vel_real_test": 0.13741549400015174,
+          "/washbot/follow/allow_motion": 0.01917417699996804
+        },
+        "hardware_acceptance": "NOT_TESTED"
+      },
+      "service_response": {
+        "success": true,
+        "message": "fake task accepted: mode48_1_nav2"
+      }
+    },
+    {
+      "step": "abort_unconfirmed",
+      "at": "2026-10-12T09:58:38.114203+00:00",
+      "reason": "TIMEOUT: Service timeout: /washbot_debug_test/workbay/workbay_mapping/abort"
+    },
+    {
+      "step": "cleanup",
+      "at": "2026-10-12T09:58:39.511974+00:00",
+      "errors": [
+        {
+          "component": "abort_confirmation",
+          "reason": "TIMEOUT: Service timeout: /washbot_debug_test/workbay/workbay_mapping/abort"
+        }
+      ],
+      "retention": "scoped_cleanup",
+      "hardware_acceptance": "NOT_TESTED"
+    }
+  ],
+  "result": {
+    "result": "CLEANUP_FAILED",
+    "state": "CLEANUP_FAILED",
+    "contract_sha256": "38d3cf385c26e8078b94100ba507d9660ab8150323d565c61c6daf0145dab46a",
+    "failure": {
+      "code": "CLEANUP_FAILED",
+      "reason": [
+        {
+          "component": "abort_confirmation",
+          "reason": "TIMEOUT: Service timeout: /washbot_debug_test/workbay/workbay_mapping/abort"
+        }
+      ],
+      "primary_failure": {
+        "code": "RUNTIME_PROCESS_DIED",
+        "reason": "RUNTIME_PROCESS_DIED: Required process exited: workbay_mapping"
+      }
+    },
+    "hardware_acceptance": "NOT_TESTED"
+  },
+  "processes": [
+    {
+      "component": "base_driver",
+      "pid": 10194,
+      "pgid": 10194,
+      "session_id": "20261012T095828_mode48_1_c45270be6c58",
+      "ownership_token": "[REDACTED]",
+      "birth_identity": "102258",
+      "command": [
+        "/usr/bin/python3",
+        "-m",
+        "washbot_debug_control.workbay_fake",
+        "--component",
+        "base_driver",
+        "--contract",
+        "/home/sunrise/washbot_audit/workbay_follow_20261012/resume_clients/ros-tests/test_workbay_real_chain_proces0/sessions/20261012T095828_mode48_1_c45270be6c58/execution.json"
+      ],
+      "started_at": "2026-10-12T09:58:28.835146+00:00",
+      "started_by_session": true,
+      "state": "exited",
+      "signal_scope": "process_group",
+      "exit_code": 0,
+      "ownership": "OWNED_BY_SESSION",
+      "created_by_session": "20261012T095828_mode48_1_c45270be6c58",
+      "transfer_history": []
+    },
+    {
+      "component": "workbay_mapping",
+      "pid": 10229,
+      "pgid": 10229,
+      "session_id": "20261012T095828_mode48_1_c45270be6c58",
+      "ownership_token": "[REDACTED]",
+      "birth_identity": "102474",
+      "command": [
+        "/usr/bin/python3",
+        "-m",
+        "washbot_debug_control.workbay_fake",
+        "--component",
+        "workbay_mapping",
+        "--contract",
+        "/home/sunrise/washbot_audit/workbay_follow_20261012/resume_clients/ros-tests/test_workbay_real_chain_proces0/sessions/20261012T095828_mode48_1_c45270be6c58/execution.json"
+      ],
+      "started_at": "2026-10-12T09:58:30.998133+00:00",
+      "started_by_session": true,
+      "state": "exited",
+      "signal_scope": "process_group",
+      "exit_code": 7,
+      "ownership": "OWNED_BY_SESSION",
+      "created_by_session": "20261012T095828_mode48_1_c45270be6c58",
+      "transfer_history": []
+    },
+    {
+      "component": "follow_bridge",
+      "pid": 10256,
+      "pgid": 10256,
+      "session_id": "20261012T095828_mode48_1_c45270be6c58",
+      "ownership_token": "[REDACTED]",
+      "birth_identity": "102819",
+      "command": [
+        "/usr/bin/python3",
+        "-m",
+        "washbot_decision.follow_debug_motion_bridge",
+        "--ros-args",
+        "-p",
+        "allow_topic:=/washbot/follow/allow_motion",
+        "-p",
+        "mode:=1",
+        "-p",
+        "rate_hz:=10.0",
+        "-r",
+        "/base/link_state:=/washbot_debug_test/workbay/base/link_state",
+        "-r",
+        "/base/system_state:=/washbot_debug_test/workbay/base/system_state",
+        "-r",
+        "/base/mode_command:=/washbot_debug_test/workbay/base/mode_command",
+        "-r",
+        "/base/communication_rearm_ack:=/washbot_debug_test/workbay/base/communication_rearm_ack",
+        "-r",
+        "/washbot/follow/allow_motion:=/washbot_debug_test/workbay/washbot/follow/allow_motion",
+        "-r",
+        "__ns:=/washbot_debug_test/workbay"
+      ],
+      "started_at": "2026-10-12T09:58:34.449736+00:00",
+      "started_by_session": true,
+      "state": "exited",
+      "signal_scope": "process_group",
+      "exit_code": 0,
+      "ownership": "OWNED_BY_SESSION",
+      "created_by_session": "20261012T095828_mode48_1_c45270be6c58",
+      "transfer_history": []
+    }
+  ],
+  "session_metadata": {
+    "session_id": "20261012T095828_mode48_1_c45270be6c58",
+    "start_time": "2026-10-12T09:58:28.465188+00:00",
+    "end_time": "2026-10-12T09:58:39.511914+00:00",
+    "source_commit": "1bedccbf096e2c23c19138e0bf0cb79508dc4e2a",
+    "branch": "refactor/debug-control-plane-v2-runtime",
+    "working_tree_state": ""
+  },
+  "hardware_acceptance": "NOT_TESTED"
+}

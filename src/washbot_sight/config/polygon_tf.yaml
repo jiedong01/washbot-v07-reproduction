@@ -1,0 +1,13 @@
+polygon_tf_node:
+  ros__parameters:
+    input_topic: /washbot/perception/vehicle_polygon
+    output_topic: /washbot/perception/vehicle_polygon_transformed
+    status_topic: /washbot/perception/polygon_tf/status
+    marker_topic: /washbot/perception/polygon_tf/markers
+    target_frame: odom
+    input_semantics: metric_3d
+    tf_timeout_sec: 0.2
+    allow_latest_tf_fallback: false
+    qos_depth: 5
+    project_to_ground: false
+    ground_z: 0.0

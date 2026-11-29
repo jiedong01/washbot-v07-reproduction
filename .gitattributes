@@ -1,0 +1,2 @@
+src/washbot_sight/models/best0.onnx filter=lfs diff=lfs merge=lfs -text
+src/washbot_sight/models/bpu/merged8_b2_6_640_bayese_v2.bin filter=lfs diff=lfs merge=lfs -text

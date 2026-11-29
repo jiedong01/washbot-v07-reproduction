@@ -1,0 +1,75 @@
+{
+  "schema": "washbot.protocol44.golden-frames.v1",
+  "wire_version": "0x01",
+  "byte_order": "little",
+  "crc": {
+    "algorithm": "CRC16-MODBUS",
+    "initial": "0xFFFF",
+    "polynomial": "0xA001",
+    "check_ascii": "123456789",
+    "check_value": "0x4B37",
+    "transmit_order": "37 4B"
+  },
+  "vectors": [
+    {
+      "name": "set_param_hard_stop_distance_150mm_persist",
+      "direction": "upper_to_lower",
+      "type": "0x10",
+      "seq": "0x1234",
+      "payload_len": 10,
+      "payload_hex": "34 12 11 00 01 01 96 00 00 00",
+      "frame_hex": "AA 55 01 10 34 12 0A 00 34 12 11 00 01 01 96 00 00 00 DE 2D",
+      "crc16": "0x2DDE"
+    },
+    {
+      "name": "get_param_hard_stop_distance",
+      "direction": "upper_to_lower",
+      "type": "0x13",
+      "seq": "0x1235",
+      "payload_len": 4,
+      "payload_hex": "35 12 11 00",
+      "frame_hex": "AA 55 01 13 35 12 04 00 35 12 11 00 34 D4",
+      "crc16": "0xD434"
+    },
+    {
+      "name": "param_report_hard_stop_distance_runtime_version_42",
+      "direction": "lower_to_upper",
+      "type": "0x11",
+      "seq": "0x0100",
+      "payload_len": 16,
+      "payload_hex": "35 12 11 00 01 02 01 00 96 00 00 00 2A 00 00 00",
+      "frame_hex": "AA 55 01 11 00 01 10 00 35 12 11 00 01 02 01 00 96 00 00 00 2A 00 00 00 45 AC",
+      "crc16": "0xAC45"
+    },
+    {
+      "name": "ack_set_param_version_42",
+      "direction": "lower_to_upper",
+      "type": "0x7E",
+      "seq": "0x0200",
+      "payload_len": 10,
+      "payload_hex": "34 12 10 00 00 00 2A 00 00 00",
+      "frame_hex": "AA 55 01 7E 00 02 0A 00 34 12 10 00 00 00 2A 00 00 00 E3 28",
+      "crc16": "0x28E3"
+    },
+    {
+      "name": "clear_fault_mask_2_confirmed",
+      "direction": "upper_to_lower",
+      "type": "0x12",
+      "seq": "0x1236",
+      "payload_len": 6,
+      "payload_hex": "04 00 00 00 5A A5",
+      "frame_hex": "AA 55 01 12 36 12 06 00 04 00 00 00 5A A5 20 70",
+      "crc16": "0x7020"
+    },
+    {
+      "name": "nack_clear_fault_condition_active_version_42",
+      "direction": "lower_to_upper",
+      "type": "0x7F",
+      "seq": "0x0201",
+      "payload_len": 10,
+      "payload_hex": "36 12 12 01 08 00 2A 00 00 00",
+      "frame_hex": "AA 55 01 7F 01 02 0A 00 36 12 12 01 08 00 2A 00 00 00 13 72",
+      "crc16": "0x7213"
+    }
+  ]
+}

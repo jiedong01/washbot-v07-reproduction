@@ -1,0 +1,198 @@
+{
+  "schema": "washbot.protocol44.step42-review.v1",
+  "result": "NOT_TESTED",
+  "real_hardware": false,
+  "supervised_motion": false,
+  "reviewed_at": "",
+  "software_baseline": "",
+  "hardware_id": "",
+  "lower_firmware_id": "",
+  "prerequisites": {
+    "step41_real": "NOT_TESTED",
+    "low_speed_direction": "NOT_TESTED",
+    "physical_estop": "NOT_TESTED"
+  },
+  "parameters": {
+    "a_brake_m_s2": "NOT_MEASURED",
+    "t_delay_s": "NOT_MEASURED",
+    "d_margin_m": "NOT_MEASURED",
+    "d_buffer_m": "NOT_MEASURED",
+    "hard_stop_distance_m": "NOT_MEASURED",
+    "release_hysteresis_m": "NOT_MEASURED",
+    "rotation_factor": "NOT_MEASURED"
+  },
+  "test_cases": {
+    "stop_curve": "NOT_TESTED",
+    "quick_stop_curve_distinct": "NOT_TESTED",
+    "disable_zero_before_output_off": "NOT_TESTED",
+    "warning_continuous_limit": "NOT_TESTED",
+    "directional_stop": "NOT_TESTED",
+    "hard_stop_all_directions": "NOT_TESTED",
+    "recovery_hysteresis": "NOT_TESTED",
+    "recovery_requires_new_command": "NOT_TESTED",
+    "invalid_sensor_fail_closed": "NOT_TESTED",
+    "move_away_escape": "NOT_TESTED",
+    "toward_obstacle_blocked": "NOT_TESTED",
+    "wet_material_variation": "NOT_TESTED"
+  },
+  "brake_matrix": {
+    "dry_unloaded_forward_STOP": "NOT_TESTED",
+    "dry_unloaded_forward_QUICK_STOP": "NOT_TESTED",
+    "dry_unloaded_reverse_STOP": "NOT_TESTED",
+    "dry_unloaded_reverse_QUICK_STOP": "NOT_TESTED",
+    "dry_unloaded_rotate_left_STOP": "NOT_TESTED",
+    "dry_unloaded_rotate_left_QUICK_STOP": "NOT_TESTED",
+    "dry_unloaded_rotate_right_STOP": "NOT_TESTED",
+    "dry_unloaded_rotate_right_QUICK_STOP": "NOT_TESTED",
+    "dry_loaded_forward_STOP": "NOT_TESTED",
+    "dry_loaded_forward_QUICK_STOP": "NOT_TESTED",
+    "dry_loaded_reverse_STOP": "NOT_TESTED",
+    "dry_loaded_reverse_QUICK_STOP": "NOT_TESTED",
+    "dry_loaded_rotate_left_STOP": "NOT_TESTED",
+    "dry_loaded_rotate_left_QUICK_STOP": "NOT_TESTED",
+    "dry_loaded_rotate_right_STOP": "NOT_TESTED",
+    "dry_loaded_rotate_right_QUICK_STOP": "NOT_TESTED",
+    "wet_unloaded_forward_STOP": "NOT_TESTED",
+    "wet_unloaded_forward_QUICK_STOP": "NOT_TESTED",
+    "wet_unloaded_reverse_STOP": "NOT_TESTED",
+    "wet_unloaded_reverse_QUICK_STOP": "NOT_TESTED",
+    "wet_unloaded_rotate_left_STOP": "NOT_TESTED",
+    "wet_unloaded_rotate_left_QUICK_STOP": "NOT_TESTED",
+    "wet_unloaded_rotate_right_STOP": "NOT_TESTED",
+    "wet_unloaded_rotate_right_QUICK_STOP": "NOT_TESTED",
+    "wet_loaded_forward_STOP": "NOT_TESTED",
+    "wet_loaded_forward_QUICK_STOP": "NOT_TESTED",
+    "wet_loaded_reverse_STOP": "NOT_TESTED",
+    "wet_loaded_reverse_QUICK_STOP": "NOT_TESTED",
+    "wet_loaded_rotate_left_STOP": "NOT_TESTED",
+    "wet_loaded_rotate_left_QUICK_STOP": "NOT_TESTED",
+    "wet_loaded_rotate_right_STOP": "NOT_TESTED",
+    "wet_loaded_rotate_right_QUICK_STOP": "NOT_TESTED"
+  },
+  "stopping_distance_trials": [
+    {
+      "surface": "dry",
+      "load_state": "unloaded",
+      "direction": "forward",
+      "speed_m_s": "NOT_MEASURED",
+      "calculated_stop_distance_m": "NOT_MEASURED",
+      "calculated_warning_distance_m": "NOT_MEASURED",
+      "observed_stop_distance_m": "NOT_MEASURED",
+      "approved_limit_m": "NOT_RECORDED",
+      "result": "NOT_TESTED"
+    },
+    {
+      "surface": "dry",
+      "load_state": "loaded",
+      "direction": "reverse",
+      "speed_m_s": "NOT_MEASURED",
+      "calculated_stop_distance_m": "NOT_MEASURED",
+      "calculated_warning_distance_m": "NOT_MEASURED",
+      "observed_stop_distance_m": "NOT_MEASURED",
+      "approved_limit_m": "NOT_RECORDED",
+      "result": "NOT_TESTED"
+    },
+    {
+      "surface": "wet",
+      "load_state": "unloaded",
+      "direction": "rotate_left",
+      "speed_m_s": "NOT_MEASURED",
+      "calculated_stop_distance_m": "NOT_MEASURED",
+      "calculated_warning_distance_m": "NOT_MEASURED",
+      "observed_stop_distance_m": "NOT_MEASURED",
+      "approved_limit_m": "NOT_RECORDED",
+      "result": "NOT_TESTED"
+    },
+    {
+      "surface": "wet",
+      "load_state": "loaded",
+      "direction": "rotate_right",
+      "speed_m_s": "NOT_MEASURED",
+      "calculated_stop_distance_m": "NOT_MEASURED",
+      "calculated_warning_distance_m": "NOT_MEASURED",
+      "observed_stop_distance_m": "NOT_MEASURED",
+      "approved_limit_m": "NOT_RECORDED",
+      "result": "NOT_TESTED"
+    },
+    {
+      "surface": "wet",
+      "load_state": "loaded",
+      "direction": "forward",
+      "speed_m_s": "NOT_MEASURED",
+      "calculated_stop_distance_m": "NOT_MEASURED",
+      "calculated_warning_distance_m": "NOT_MEASURED",
+      "observed_stop_distance_m": "NOT_MEASURED",
+      "approved_limit_m": "NOT_RECORDED",
+      "result": "NOT_TESTED"
+    },
+    {
+      "surface": "wet",
+      "load_state": "unloaded",
+      "direction": "reverse",
+      "speed_m_s": "NOT_MEASURED",
+      "calculated_stop_distance_m": "NOT_MEASURED",
+      "calculated_warning_distance_m": "NOT_MEASURED",
+      "observed_stop_distance_m": "NOT_MEASURED",
+      "approved_limit_m": "NOT_RECORDED",
+      "result": "NOT_TESTED"
+    },
+    {
+      "surface": "dry",
+      "load_state": "loaded",
+      "direction": "rotate_left",
+      "speed_m_s": "NOT_MEASURED",
+      "calculated_stop_distance_m": "NOT_MEASURED",
+      "calculated_warning_distance_m": "NOT_MEASURED",
+      "observed_stop_distance_m": "NOT_MEASURED",
+      "approved_limit_m": "NOT_RECORDED",
+      "result": "NOT_TESTED"
+    },
+    {
+      "surface": "dry",
+      "load_state": "unloaded",
+      "direction": "rotate_right",
+      "speed_m_s": "NOT_MEASURED",
+      "calculated_stop_distance_m": "NOT_MEASURED",
+      "calculated_warning_distance_m": "NOT_MEASURED",
+      "observed_stop_distance_m": "NOT_MEASURED",
+      "approved_limit_m": "NOT_RECORDED",
+      "result": "NOT_TESTED"
+    }
+  ],
+  "blind_zone_measurements": [
+    {"sensor_id": "US0", "blind_zone_m": "NOT_MEASURED", "enclosure_clearance_m": "NOT_MEASURED", "minimum_safe_hard_stop_distance_m": "NOT_MEASURED", "result": "NOT_TESTED"},
+    {"sensor_id": "US1", "blind_zone_m": "NOT_MEASURED", "enclosure_clearance_m": "NOT_MEASURED", "minimum_safe_hard_stop_distance_m": "NOT_MEASURED", "result": "NOT_TESTED"},
+    {"sensor_id": "US2", "blind_zone_m": "NOT_MEASURED", "enclosure_clearance_m": "NOT_MEASURED", "minimum_safe_hard_stop_distance_m": "NOT_MEASURED", "result": "NOT_TESTED"},
+    {"sensor_id": "US3", "blind_zone_m": "NOT_MEASURED", "enclosure_clearance_m": "NOT_MEASURED", "minimum_safe_hard_stop_distance_m": "NOT_MEASURED", "result": "NOT_TESTED"},
+    {"sensor_id": "US4", "blind_zone_m": "NOT_MEASURED", "enclosure_clearance_m": "NOT_MEASURED", "minimum_safe_hard_stop_distance_m": "NOT_MEASURED", "result": "NOT_TESTED"},
+    {"sensor_id": "US5", "blind_zone_m": "NOT_MEASURED", "enclosure_clearance_m": "NOT_MEASURED", "minimum_safe_hard_stop_distance_m": "NOT_MEASURED", "result": "NOT_TESTED"}
+  ],
+  "environment_measurements": [
+    {"condition": "dry_reference", "sample_count": 0, "median_error_m": "NOT_MEASURED", "max_abs_error_m": "NOT_MEASURED", "invalid_rate": "NOT_MEASURED", "result": "NOT_TESTED"},
+    {"condition": "water_mist", "sample_count": 0, "median_error_m": "NOT_MEASURED", "max_abs_error_m": "NOT_MEASURED", "invalid_rate": "NOT_MEASURED", "result": "NOT_TESTED"},
+    {"condition": "foam", "sample_count": 0, "median_error_m": "NOT_MEASURED", "max_abs_error_m": "NOT_MEASURED", "invalid_rate": "NOT_MEASURED", "result": "NOT_TESTED"},
+    {"condition": "wet_surface", "sample_count": 0, "median_error_m": "NOT_MEASURED", "max_abs_error_m": "NOT_MEASURED", "invalid_rate": "NOT_MEASURED", "result": "NOT_TESTED"}
+  ],
+  "ultrasonic_cases": {
+    "warning_continuous": "NOT_TESTED",
+    "stop_directional": "NOT_TESTED",
+    "hard_all_direction": "NOT_TESTED",
+    "recovery_five_frames": "NOT_TESTED",
+    "recovery_jitter": "NOT_TESTED",
+    "invalid_sensor": "NOT_TESTED",
+    "move_away_escape": "NOT_TESTED",
+    "toward_obstacle_blocked": "NOT_TESTED",
+    "wet_material_variation": "NOT_TESTED"
+  },
+  "evidence": {
+    "brake": [],
+    "ultrasonic": []
+  },
+  "signoff": {
+    "upper_computer": {"status": "NOT_SIGNED", "reviewed_by": ""},
+    "lower_controller": {"status": "NOT_SIGNED", "reviewed_by": ""},
+    "hardware_safety": {"status": "NOT_SIGNED", "reviewed_by": ""},
+    "test": {"status": "NOT_SIGNED", "reviewed_by": ""}
+  },
+  "notes": "Copy this template for one signed supervised campaign. Do not edit it in place. All parameters and statistics must come from real measurements; local or synthetic evidence cannot satisfy this review."
+}

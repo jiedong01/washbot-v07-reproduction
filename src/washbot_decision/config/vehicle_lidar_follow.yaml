@@ -1,0 +1,76 @@
+# 侧向激光贴车绕圈（第一圈 MAPPING）
+#
+# C1 雷达经 scan_fov_stitch 已裁为约 180° 的 /scan（勿订 /scan_raw）：
+#   - angle_min ≈ -90°, angle_max ≈ +90°（θ' 经 θ-π 平移后）
+#   - θ'=0 对准箭头 = rplidar_link +X ≈ base_link +Y（车左侧，对着车身）
+#   - 详见 washbot_bringup/docs/C1_LIDAR_ARROW_FOV.md
+#
+# 扇区 scan_angle_min/max 在 LaserScan 角（度）内、相对 θ'=0：
+#   默认 ±25° 即取「对着车」的中心窄扇区；实机可在 RViz 微调。
+#   必须落在 [-90°, +90°] 内（裁剪后无更外数据）。
+
+vehicle_lidar_follow_node:
+  ros__parameters:
+    scan_topic: /scan                    # 已拼接 180°，不是 /scan_raw
+    odom_topic: /odom
+    nfc_topic: /washbot/station/nfc_tag
+    motion_gate_allow_topic: /motion_gate/allow_motion
+    cmd_vel_topic: /cmd_vel_task
+    state_topic: /workbay_mapping/state
+    progress_topic: /workbay_mapping/progress
+    start_service: /workbay_mapping/start
+    abort_service: /workbay_mapping/abort
+    capture_service: /washbot/semantic/capture
+    enable_semantic_capture: false       # launch 在 start_semantic:=true 时注入 true
+    vehicle_envelope_topic: /washbot/map/vehicle_envelope
+    wash_task_config: ''                 # 空则用包内 config/wash_task.yaml 回退
+    path_sample_min_spacing_m: 0.15
+    path_min_points: 8
+
+    target_lateral_m: 0.15               # 侧向目标距（实机可微调）
+    scan_angle_min_deg: -25.0            # 对着车的扇区下界（θ'≈0 为中心）
+    scan_angle_max_deg: 25.0             # 对着车的扇区上界
+    # 左贴车固定：orbit_side=left / orbit_direction=ccw（+X 前进、车在 +Y）
+    # APPROACH → STRAIGHTEN → FOLLOW；90° 弯：CORNER_TURN（边缘/侧距跳变触发）
+
+    forward_speed: 0.0375                 # 绕圈线速度（关键位短停后再 capture）
+    approach_speed: 0.0375                # 靠近阶段线速度（默认同 forward_speed）
+    approach_radius_m: 2.0               # 靠近左前弯半径（越大越直；ω=v/R≈0.019）
+    acquire_lateral_m: 0.27              # 侧距≤此值进入摆正/绕圈
+    approach_slow_lateral_m: 0.45           # 靠近减速起始侧距
+    min_lateral_m: 0.10                    # 硬停靠：更近则刹停并外摆
+    straighten_exit_deg: 12.0            # 摆正完成：|bearing| 小于此值
+    max_angular_z: 0.25
+    kp_lateral: 1.2                      # 侧距 P 增益（实机可微调）
+    kp_bearing: 0.9                      # STRAIGHTEN：把近距簇旋到 θ'=0
+    kp_bearing_follow: 0.25              # FOLLOW：弱锁视线
+    align_omega_max: 0.12                # STRAIGHTEN 角速度上限
+    bearing_angle_min_deg: -55.0         # 不用 ±90°，防边缘杂波振荡
+    bearing_angle_max_deg: 55.0
+
+    corner_turn_enabled: true
+    edge_range_jump_m: 0.25              # 相邻束距离正向跳变≥此值视为墙断边
+    edge_near_min_points: 3
+    edge_angle_min_deg: -10.0
+    edge_angle_max_deg: 60.0
+    edge_center_deg: 35.0                  # |edge_angle|≤此值才触发 CORNER_TURN
+    corner_trigger_jump_m: 0.12            # 侧距突增触发（上一拍贴近时）
+    corner_trigger_frames: 2
+    corner_turn_speed_scale: 0.35
+    corner_turn_omega: 0.06
+    kp_edge: 0.4
+    corner_turn_max_sec: 1.0
+    corner_reacquire_frames: 3
+    corner_lost_timeout_sec: 1.2
+
+    expected_start_tag_id: bay_start     # NFC 起点标签（实机按硬件改）
+    finish_yaw_deg: 330.0
+    finish_position_tolerance_m: 0.5
+    lost_target_timeout_sec: 0.5
+    capture_interval_m: 0.8
+    capture_hold_dwell_sec: 0.5          # 短停后等速度落到静止门控再调 capture
+    capture_retry_sec: 0.5               # capture 失败后重试间隔
+    control_rate_hz: 50.0
+    measure_log_hz: 2.0                    # 侧距/朝向实时日志 Hz（0=关）
+    lateral_measure_topic: /workbay_mapping/lateral_m
+    bearing_measure_topic: /workbay_mapping/bearing_deg

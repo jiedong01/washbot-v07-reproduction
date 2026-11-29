@@ -1,0 +1,21 @@
+Starting >>> washbot_vehicle_detector
+Finished <<< washbot_vehicle_detector [6.62s]
+
+Summary: 1 package finished [7.64s]
+/home/sunrise/ros2_ws/install/washbot_vehicle_detector
+Starting >>> washbot_vehicle_detector
+============================= test session starts ==============================
+platform linux -- Python 3.10.12, pytest-6.2.5, py-1.10.0, pluggy-0.13.0
+cachedir: /home/sunrise/ros2_ws/build/washbot_vehicle_detector/.pytest_cache
+rootdir: /home/sunrise/ros2_ws/src/washbot_vehicle_detector, configfile: setup.cfg, testpaths: test
+plugins: launch-testing-1.0.10, ament-xmllint-0.12.14, ament-lint-0.12.14, ament-flake8-0.12.14, ament-pep257-0.12.14, ament-copyright-0.12.14, launch-testing-ros-0.19.10, colcon-core-0.21.3, cov-3.0.0
+collected 6 items
+
+test/test_geometry_decode.py ......                                      [100%]
+
+- generated xml file: /home/sunrise/ros2_ws/build/washbot_vehicle_detector/pytest.xml -
+============================== 6 passed in 0.73s ===============================
+Finished <<< washbot_vehicle_detector [4.00s]
+
+Summary: 1 package finished [5.38s]
+Summary: 6 tests, 0 errors, 0 failures, 0 skipped

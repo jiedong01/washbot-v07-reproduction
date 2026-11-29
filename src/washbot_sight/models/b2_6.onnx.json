@@ -1,0 +1,44 @@
+{
+  "generated_at": "2026-08-05T02:32:59.756327+00:00",
+  "model": "/ai/aaa/washbot_vehicle_seg/runs/segformer/segformer_b2_merged8_washbot_aug/weights/best.pt",
+  "config": "/ai/aaa/washbot_vehicle_seg/runs/segformer/segformer_b2_merged8_washbot_aug/train_config.yaml",
+  "output": "/ai/aaa/washbot_vehicle_seg/runs/segformer/segformer_b2_merged8_washbot_aug/weights/best.onnx",
+  "imgsz": 640,
+  "batch": 1,
+  "num_labels": 8,
+  "backbone": "nvidia/mit-b2",
+  "upsample_to_imgsz": true,
+  "opset": 17,
+  "input_name": "pixel_values",
+  "output_name": "logits",
+  "onnx_bytes": 109705581,
+  "parameter_count": 27352776,
+  "verify": {
+    "skipped": false,
+    "max_abs_diff": 5.245208740234375e-06,
+    "match": true,
+    "torch_shape": [
+      1,
+      8,
+      640,
+      640
+    ],
+    "ort_shape": [
+      1,
+      8,
+      640,
+      640
+    ]
+  },
+  "labels": [
+    "background",
+    "foreground",
+    "plate",
+    "wheel",
+    "front_window",
+    "back_window",
+    "side_window",
+    "door"
+  ],
+  "alias": "b2_6"
+}

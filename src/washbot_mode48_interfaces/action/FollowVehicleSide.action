@@ -1,0 +1,17 @@
+float32 speed
+uint64 generation
+bool closing
+geometry_msgs/Point closing_start
+---
+builtin_interfaces/Duration total_elapsed_time
+uint8 NONE=0
+uint8 ADJUST=1
+uint8 CORNER=2
+uint8 CLOSING=3
+uint8 PRE_CORNER=4
+uint8 exit_reason
+washbot_mode48_interfaces/CornerSnapshot corner_snapshot
+washbot_mode48_interfaces/VehicleObservation adjust_trigger
+---
+float32 lateral
+float32 heading

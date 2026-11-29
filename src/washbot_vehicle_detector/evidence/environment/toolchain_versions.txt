@@ -1,0 +1,77 @@
+Python 3.10.15
+Traceback (most recent call last):
+  File "/usr/local/bin/hb_mapper", line 5, in <module>
+    from horizon_tc_ui.hb_mapper import main
+  File "/usr/local/lib/python3.10/dist-packages/horizon_tc_ui/__init__.py", line 15, in <module>
+    from .hb_onnxruntime import HB_ONNXRuntime
+  File "/usr/local/lib/python3.10/dist-packages/horizon_tc_ui/hb_onnxruntime.py", line 15, in <module>
+    from horizon_nn.api import ORTExecutor
+  File "/usr/local/lib/python3.10/dist-packages/hmct/api.py", line 12, in <module>
+    from horizon_nn.builder import build_caffe, build_onnx
+  File "/usr/local/lib/python3.10/dist-packages/hmct/builder/__init__.py", line 1, in <module>
+    from .build import (
+  File "/usr/local/lib/python3.10/dist-packages/hmct/builder/build.py", line 6, in <module>
+    from horizon_nn.converter import parse
+  File "/usr/local/lib/python3.10/dist-packages/hmct/converter/__init__.py", line 1, in <module>
+    from .optimizer import optimize
+  File "/usr/local/lib/python3.10/dist-packages/hmct/converter/optimizer/__init__.py", line 1, in <module>
+    from .optimize import optimize
+  File "/usr/local/lib/python3.10/dist-packages/hmct/converter/optimizer/optimize.py", line 1, in <module>
+    from horizon_nn.common import constant_folding, modify_model_by_cpp_func
+  File "/usr/local/lib/python3.10/dist-packages/hmct/common/__init__.py", line 2, in <module>
+    from .data.calibration_data_set import Dataset
+  File "/usr/local/lib/python3.10/dist-packages/hmct/common/data/calibration_data_set.py", line 16, in <module>
+    from horizon_nn.ir import DataType, onnx_dtype_to_numpy_dtype
+  File "/usr/local/lib/python3.10/dist-packages/hmct/ir/__init__.py", line 1, in <module>
+    from .extract_submodel import extract_submodel
+  File "/usr/local/lib/python3.10/dist-packages/hmct/ir/extract_submodel.py", line 3, in <module>
+    from .onnx_graph import OnnxGraph
+  File "/usr/local/lib/python3.10/dist-packages/hmct/ir/onnx_graph.py", line 21, in <module>
+    import torch
+ModuleNotFoundError: No module named 'torch'
+version: 3.49.15
+runtime version: 3.15.55.0
+cmake_build_type: relo3withdebinfowithassert
+supported_march: bernoulli, bernoulli2, bayes, bayes-e, bayes-a825-03
+git_version: e40e16b
+git_full_commit_hash: e40e16b75b0f5b005c9249191d0b79a88e0abdb8
+release_type: public
+
+WARNING: The directory '/.cache/pip' or its parent directory is not owned or is not writable by the current user. The cache has been disabled. Check the permissions and owner of that directory. If executing pip with sudo, you should use sudo's -H flag.
+WARNING: Package(s) not found: horizon-nn-gpu
+Name: horizon-nn
+Version: 1.1.0
+Summary: Horizon Model Convert
+Home-page: 
+Author: Horizon Robotics
+Author-email: 
+License: 
+Location: /usr/local/lib/python3.10/dist-packages
+Requires: Click, hbdk, matplotlib, msgpack-numpy, multiprocess, numpy, onnx, opencv-python, Pillow, protobuf, pydot, scipy, six, tabulate, torch, tqdm
+Required-by: horizon_tc_ui
+---
+Name: horizon_tc_ui
+Version: 1.24.3
+Summary: Horizon Algorithm Toolchain User Interface
+Home-page: https://horizon.cc/
+Author: Horizon Robotics
+Author-email: 
+License: 
+Location: /usr/local/lib/python3.10/dist-packages
+Requires: absl-py, click, easydict, graphviz, hbdk, horizon-nn, jinja2, numpy, onnx, onnxruntime, opencv-python, paramiko, pathos, Pillow, protobuf, psutil, pycocotools, pyyaml, schema, scikit-image, tqdm
+Required-by: 
+---
+Name: hbdk
+Version: 3.49.15
+Summary: Horizon Robotics Compiler Toolkit
+Home-page: https://horizon.ai
+Author: Horizon Robotics, Inc
+Author-email: hbdk@horizon.ai
+License: Copyright (C) Horizon Robotics Inc. - All Rights Reserved
+Location: /usr/local/lib/python3.10/dist-packages
+Requires: 
+Required-by: horizon-nn, horizon_tc_ui
+NAME="Ubuntu"
+VERSION="20.04.5 LTS (Focal Fossa)"
+ID=ubuntu
+ID_LIKE=debian

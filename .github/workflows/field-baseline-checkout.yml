@@ -1,0 +1,82 @@
+name: Independent field checkout
+on:
+  workflow_dispatch:
+  push:
+    branches: [refactor/debug-control-plane-v2-delivery]
+    tags: ['washbot-offline-sim-*']
+  pull_request:
+    paths:
+      - .github/workflows/field-baseline-checkout.yml
+      - maps/real_world/*/metadata.yaml
+      - washbot_external.repos
+      - config/field/manual_p6.yaml
+permissions:
+  contents: read
+jobs:
+  checkout:
+    runs-on: ubuntu-22.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.pull_request.head.sha || github.sha }}
+          fetch-depth: 0
+          lfs: true
+          persist-credentials: false
+      - name: Verify source, full LFS models, field transforms and map assets
+        shell: bash
+        run: |
+          set -euo pipefail
+          git fsck --full --no-dangling
+          git lfs fsck
+          site=maps/real_world/20261124_site_v1
+          source_commit=$(awk '$1=="field_source_commit:" {print $2}' "$site/metadata.yaml")
+          git merge-base --is-ancestor "$source_commit" HEAD
+          # The field snapshot stays immutable. Test fixtures and two retired patch backups
+          # may evolve independently of the deployed runtime and its configuration.
+          git diff --exit-code "$source_commit" HEAD -- src tools debug.sh \
+            ':(exclude,glob)src/*/test/**' \
+            ':(exclude)src/washbot_base_driver/src/base_driver_node.cpp.orig' \
+            ':(exclude)src/washbot_base_driver/include/washbot_base_driver/protocol5.hpp.orig'
+          test -x src/washbot_debug_control/scripts/debug-v2
+          echo '6360a79f94e481040839706dffb9483574dae43658281568603729ca5cda6730  config/field/manual_p6.yaml' | sha256sum -c -
+          cmp src/washbot_description/urdf/washbot_navigation.urdf.xacro "$site/calibration/washbot_navigation.urdf.xacro"
+          for name in rtabmap_mapping ekf_localization_p6 p6_mapping_inputs; do
+            cmp "src/washbot_mapping/config/$name.yaml" "$site/parameters/$name.yaml"
+          done
+          (cd "$site" && sha256sum --strict -c SHA256SUMS)
+      - name: Retrieve the pinned external lidar dependency
+        shell: bash
+        run: |
+          set -euo pipefail
+          url=$(awk '$1=="url:" {print $2}' washbot_external.repos)
+          commit=$(awk '$1=="version:" {print $2}' washbot_external.repos)
+          git init -q src/sllidar_ros2
+          git -C src/sllidar_ros2 fetch -q --depth=1 "$url" "$commit"
+          git -C src/sllidar_ros2 checkout -q --detach FETCH_HEAD
+          test "$(git -C src/sllidar_ros2 rev-parse HEAD)" = "$commit"
+      - name: Read the private data revision from map metadata
+        id: data
+        run: |
+          revision=$(awk '$1=="private_data_commit:" {print $2}' maps/real_world/20261124_site_v1/metadata.yaml)
+          echo "revision=$revision" >> "$GITHUB_OUTPUT"
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ steps.data.outputs.revision }}
+          path: private-rtab
+          persist-credentials: false
+      - name: Verify both volumes and the original database
+        working-directory: private-rtab
+        run: |
+          set -euo pipefail
+          sha256sum --strict -c SHA256SUMS
+          cat rtab_test.db.gz.part-00 rtab_test.db.gz.part-01 | gzip -dc > "$RUNNER_TEMP/rtab_test.db"
+          cd "$RUNNER_TEMP"
+          test "$(stat -c %s rtab_test.db)" = 81350656
+          echo '2ffa239c66b27450e5e091e67dc9f308b3fa0749599541e3d8e677b971d19350  rtab_test.db' | sha256sum -c -
+          python3 - <<'PYTHON'
+          import sqlite3
+          db = sqlite3.connect('file:rtab_test.db?mode=ro&immutable=1', uri=True)
+          assert db.execute('PRAGMA integrity_check').fetchone() == ('ok',)
+          assert db.execute('SELECT count(*) FROM Data WHERE length(image)>0').fetchone() == (328,)
+          PYTHON

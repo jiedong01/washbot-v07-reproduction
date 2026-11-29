@@ -1,0 +1,5 @@
+<library path="washbot_follow_vehicle_side">
+  <class name="washbot_nav2_behaviors/FollowVehicleSide" type="washbot_nav2_behaviors::FollowVehicleSide" base_class_type="nav2_core::Behavior">
+    <description>Continuous low speed side following with fresh perception and costmap collision checking.</description>
+  </class>
+</library>

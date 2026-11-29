@@ -1,0 +1,433 @@
+schema_version: 1
+profiles:
+  '48.1':
+    archetype: workbay_follow
+    inputs:
+    - name: nfc
+      type: BOOLEAN
+      default: false
+    - name: serial
+      type: DEVICE
+      required: false
+      source: 'resolve_c1_serial_port: C1_SERIAL_PORT -> recorded component -> unique
+        detected device -> explicit selection; ambiguous selection must prompt'
+    - name: start
+      type: START_GATE
+      required: false
+      source: Explicit V2 execution gate; never grants rearm or motion authority
+    stages:
+    - operation: environment
+      ros_setup: true
+      locality: domain0 localhost0
+      semantic_real: false
+    - operation: ensure_base
+      profile: motion_only on cold start; existing base on reuse
+      command_topic: /cmd_vel_real_test
+      capability_source: ensure_protocol5_base_for_follow48 local capability mask;
+        restore caller afterward
+      lifecycle: start if no record/count0; reuse valid record/count1/mode real_base|real_joint|rtabmap_test;
+        else reject
+      checks:
+      - FINAL_MOTION_CHAIN_READY == 0
+      - preflight_start_real_base
+      - start_and_verify_protocol42_base_driver start base8/reuse base5
+      persistent_mutation: existing apply_protocol5_hard_stop_distance skip policy;
+        V2 execution forbidden without independent maintenance confirmation
+    - operation: replace_owned
+      component: workbay_mapping
+      settle_seconds: 1
+    - operation: resolve_device
+      input: serial
+      policy: 'resolve_c1_serial_port: C1_SERIAL_PORT -> recorded component -> unique
+        detected device -> explicit selection; ambiguous selection must prompt'
+    - operation: readiness
+      requirements:
+      - preflight_vehicle_lidar_follow
+      - controller import validation
+      - reject all external Nav2 servers for mode48_1_nav2
+      failure: abort_and_cleanup_owned
+    - operation: start_component
+      component: workbay_mapping
+      argv_source:
+        resolver: follow_arguments
+        mode: '48.1'
+      bindings:
+        start_nfc_sim: '{input:nfc}'
+        serial_port: '{input:serial}'
+      controller: mode48_1_nav2
+    - operation: program
+      argv:
+      - python3
+      - -m
+      - washbot_decision.mode48_1_readiness
+      result_parser: exit_code
+    - operation: start_component
+      component: follow_bridge
+      argv_source:
+        handler: start_follow48_motion_bridge
+        array: command
+        bindings:
+          allow_topic: /washbot/follow/allow_motion
+    - operation: user_gate
+      gate_type: START
+      required_for_execution: true
+      bypassable_in_dry_run: true
+      bypassable_in_real_execution: false
+      on_cancel: stop follow_bridge; preserve mapping/base
+    - operation: service
+      name: /workbay_mapping/start
+      type: std_srvs/srv/Trigger
+      require_success: true
+      on_failure: stop follow_bridge; preserve mapping/base
+    - operation: monitor
+      argv:
+      - python3
+      - -m
+      - washbot_decision.mode48_1_monitor
+      on_nonzero:
+      - python3
+      - -m
+      - washbot_decision.mode48_1_monitor
+      - --abort-confirm
+      result: original monitor zero=>PASS; all other outcomes FAIL; always stop bridge
+    - operation: stop_component
+      component: follow_bridge
+    cleanup:
+      owner: session_owned_only
+      on_failure: reverse_stop_new_children; never stop reused external children
+      on_success: stop bridge; retain base/workbay only with ownership handoff
+      external_processes: read_only
+      on_cancel: stop owned follow_bridge; retain base/workbay
+    safety:
+      START: exact text; independent of readiness and rearm
+      rearm: existing follow bridge
+      automatic_authorization: false
+      persistent_write: never in Phase2.5
+    artifacts:
+    - original vehicle envelope/SLAM/semantic wheel data; export remains48.3
+    evidence:
+      handler: debug_wheel_stop_modes_run
+      line: 11551
+      sha256: 1cb16e633592cea5ff74439a24640e69d87da2efad9e1c20a4851390254e0d54
+    runtime_status: 'RUNTIME_BLOCKED: Protocol5 readiness lease, monitor/abort response,
+      TTY and long-lived process handoff'
+    differences:
+    - Strict START spelling replaces legacy normalized input for geometry/Nav2 modes
+    - Typed Trigger success replaces grep; no algorithm or safety policy change
+    requires_ros: true
+    requires_hardware: true
+    completeness: REVIEWED_STATIC_CONTRACT
+  48.1-legacy:
+    archetype: workbay_follow
+    inputs:
+    - name: nfc
+      type: BOOLEAN
+      default: false
+    - name: serial
+      type: DEVICE
+      required: false
+      source: 'resolve_c1_serial_port: C1_SERIAL_PORT -> recorded component -> unique
+        detected device -> explicit selection; ambiguous selection must prompt'
+    - name: start
+      type: START_GATE
+      required: false
+      source: Explicit V2 execution gate; never grants rearm or motion authority
+    stages:
+    - operation: environment
+      ros_setup: true
+      locality: domain0 localhost0
+      semantic_real: false
+    - operation: ensure_base
+      profile: motion_only on cold start; existing base on reuse
+      command_topic: /cmd_vel_real_test
+      capability_source: ensure_protocol5_base_for_follow48 local capability mask;
+        restore caller afterward
+      lifecycle: start if no record/count0; reuse valid record/count1/mode real_base|real_joint|rtabmap_test;
+        else reject
+      checks:
+      - FINAL_MOTION_CHAIN_READY == 0
+      - preflight_start_real_base
+      - start_and_verify_protocol42_base_driver start base8/reuse base5
+      persistent_mutation: existing apply_protocol5_hard_stop_distance skip policy;
+        V2 execution forbidden without independent maintenance confirmation
+    - operation: replace_owned
+      component: workbay_mapping
+      settle_seconds: 1
+    - operation: resolve_device
+      input: serial
+      policy: 'resolve_c1_serial_port: C1_SERIAL_PORT -> recorded component -> unique
+        detected device -> explicit selection; ambiguous selection must prompt'
+    - operation: readiness
+      requirements:
+      - preflight_vehicle_lidar_follow
+      - controller import validation
+      - reject all external Nav2 servers for mode48_1_nav2
+      failure: abort_and_cleanup_owned
+    - operation: start_component
+      component: workbay_mapping
+      argv_source:
+        resolver: follow_arguments
+        mode: 48.1-legacy
+      bindings:
+        start_nfc_sim: '{input:nfc}'
+        serial_port: '{input:serial}'
+      controller: mode48_1_geometry
+    - operation: start_component
+      component: follow_bridge
+      argv_source:
+        handler: start_follow48_motion_bridge
+        array: command
+        bindings:
+          allow_topic: /washbot/follow/allow_motion
+    - operation: user_gate
+      gate_type: START
+      required_for_execution: true
+      bypassable_in_dry_run: true
+      bypassable_in_real_execution: false
+      on_cancel: stop follow_bridge; preserve mapping/base
+    - operation: service
+      name: /workbay_mapping/start
+      type: std_srvs/srv/Trigger
+      require_success: true
+      on_failure: stop follow_bridge; preserve mapping/base
+    - operation: monitor
+      argv:
+      - python3
+      - -m
+      - washbot_decision.mode48_1_monitor
+      on_nonzero:
+      - python3
+      - -m
+      - washbot_decision.mode48_1_monitor
+      - --abort-confirm
+      result: original monitor zero=>PASS; all other outcomes FAIL; always stop bridge
+    - operation: stop_component
+      component: follow_bridge
+    cleanup:
+      owner: session_owned_only
+      on_failure: reverse_stop_new_children; never stop reused external children
+      on_success: stop bridge; retain base/workbay only with ownership handoff
+      external_processes: read_only
+      on_cancel: stop owned follow_bridge; retain base/workbay
+    safety:
+      START: exact text; independent of readiness and rearm
+      rearm: existing follow bridge
+      automatic_authorization: false
+      persistent_write: never in Phase2.5
+    artifacts:
+    - original vehicle envelope/SLAM/semantic wheel data; export remains48.3
+    evidence:
+      handler: debug_wheel_stop_follow_session
+      line: 11440
+      sha256: 644c2b33a9a588bbb80da1b8b1b8499d48d8be4d04e76586a8399c9fca1b1fb5
+    runtime_status: 'RUNTIME_BLOCKED: Protocol5 readiness lease, monitor/abort response,
+      TTY and long-lived process handoff'
+    differences:
+    - Strict START spelling replaces legacy normalized input for geometry/Nav2 modes
+    - Typed Trigger success replaces grep; no algorithm or safety policy change
+    requires_ros: true
+    requires_hardware: true
+    completeness: REVIEWED_STATIC_CONTRACT
+  '48.2':
+    archetype: workbay_follow
+    inputs:
+    - name: nfc
+      type: BOOLEAN
+      default: false
+    - name: serial
+      type: DEVICE
+      required: false
+      source: 'resolve_c1_serial_port: C1_SERIAL_PORT -> recorded component -> unique
+        detected device -> explicit selection; ambiguous selection must prompt'
+    - name: start
+      type: START_GATE
+      required: false
+      source: Explicit V2 execution gate; never grants rearm or motion authority
+    stages:
+    - operation: environment
+      ros_setup: true
+      locality: domain0 localhost0
+      semantic_real: true
+    - operation: ensure_base
+      profile: motion_only on cold start; existing base on reuse
+      command_topic: /cmd_vel_real_test
+      capability_source: ensure_protocol5_base_for_follow48 local capability mask;
+        restore caller afterward
+      lifecycle: start if no record/count0; reuse valid record/count1/mode real_base|real_joint|rtabmap_test;
+        else reject
+      checks:
+      - FINAL_MOTION_CHAIN_READY == 0
+      - preflight_start_real_base
+      - start_and_verify_protocol42_base_driver start base8/reuse base5
+      persistent_mutation: existing apply_protocol5_hard_stop_distance skip policy;
+        V2 execution forbidden without independent maintenance confirmation
+    - operation: replace_owned
+      component: workbay_mapping
+      settle_seconds: 1
+    - operation: resolve_device
+      input: serial
+      policy: 'resolve_c1_serial_port: C1_SERIAL_PORT -> recorded component -> unique
+        detected device -> explicit selection; ambiguous selection must prompt'
+    - operation: readiness
+      requirements:
+      - preflight_vehicle_lidar_follow
+      - controller import validation
+      - reject all external Nav2 servers for mode48_1_nav2
+      failure: abort_and_cleanup_owned
+    - operation: start_component
+      component: workbay_mapping
+      argv_source:
+        resolver: follow_arguments
+        mode: '48.2'
+      bindings:
+        start_nfc_sim: '{input:nfc}'
+        serial_port: '{input:serial}'
+      controller: legacy
+    - operation: start_component
+      component: follow_bridge
+      argv_source:
+        handler: start_follow48_motion_bridge
+        array: command
+        bindings:
+          allow_topic: /washbot/follow/allow_motion
+    - operation: user_gate
+      gate_type: START
+      required_for_execution: true
+      bypassable_in_dry_run: true
+      bypassable_in_real_execution: false
+      on_cancel: stop follow_bridge; preserve mapping/base
+    - operation: service
+      name: /workbay_mapping/start
+      type: std_srvs/srv/Trigger
+      require_success: true
+      on_failure: stop follow_bridge; preserve mapping/base
+    - operation: monitor
+      topic: /workbay_mapping/state
+      display_topics:
+      - /workbay_mapping/lateral_m
+      - /workbay_mapping/bearing_deg
+      transitions:
+        COMPLETED: stop bridge; restore TTY;PASS
+        ABORTED: stop bridge;restore TTY;FAIL
+        q/Q: abort service;stop bridge;restore TTY;FAIL
+        other/missing: continue observing
+      terminal_restore: true
+    - operation: stop_component
+      component: follow_bridge
+    cleanup:
+      owner: session_owned_only
+      on_failure: reverse_stop_new_children; never stop reused external children
+      on_success: stop bridge; retain base/workbay only with ownership handoff
+      external_processes: read_only
+      on_cancel: stop owned follow_bridge; retain base/workbay
+    safety:
+      START: exact text; independent of readiness and rearm
+      rearm: existing follow bridge
+      automatic_authorization: false
+      persistent_write: never in Phase2.5
+    artifacts:
+    - original vehicle envelope/SLAM/semantic wheel data; export remains48.3
+    evidence:
+      handler: debug_wheel_stop_modes_run
+      line: 11551
+      sha256: 1cb16e633592cea5ff74439a24640e69d87da2efad9e1c20a4851390254e0d54
+    runtime_status: 'RUNTIME_BLOCKED: Protocol5 readiness lease, monitor/abort response,
+      TTY and long-lived process handoff'
+    differences:
+    - Strict START spelling replaces legacy normalized input for geometry/Nav2 modes
+    - Typed Trigger success replaces grep; no algorithm or safety policy change
+    requires_ros: true
+    requires_hardware: true
+    completeness: REVIEWED_STATIC_CONTRACT
+  '47':
+    archetype: multistage_mapping
+    inputs:
+    - name: serial
+      type: DEVICE
+      required: false
+      source: 'resolve_c1_serial_port: C1_SERIAL_PORT -> recorded component -> unique
+        detected device -> explicit selection; ambiguous selection must prompt'
+    - name: mcu_ip
+      type: STRING
+      required: false
+      source: prompt_base_udp_endpoint/BASE_MCU_IP
+    - name: mcu_port
+      type: INTEGER
+      minimum: 1
+      maximum: 65535
+      required: false
+      source: BASE_MCU_PORT
+    - name: local_port
+      type: INTEGER
+      minimum: 1
+      maximum: 65535
+      required: false
+      source: BASE_LOCAL_PORT
+    - name: startup_only
+      type: BOOLEAN
+      default: false
+    - name: start
+      type: START_GATE
+      required: false
+      source: Explicit V2 execution gate; never grants rearm or motion authority
+    stages:
+    - operation: ensure_component
+      component: mapping_sensors
+      argv_source:
+        handler: debug_rtabmap_washbot_topics_test
+        array: sensor_command
+        bindings:
+          c1_serial_port: '{input:serial}'
+          start_lidar: '{runtime:start_lidar}'
+          start_rsp: '{runtime:start_rsp}'
+      reuse: valid recorded identity only; external conflict rejects
+    - operation: ensure_component
+      component: ekf
+      argv_source:
+        handler: debug_rtabmap_washbot_topics_test
+        array: ekf_command
+        bindings:
+          c1_serial_port: '{input:serial}'
+          start_lidar: '{runtime:start_lidar}'
+          start_rsp: '{runtime:start_rsp}'
+      reuse: valid recorded identity only; external conflict rejects
+    - operation: ensure_component
+      component: oak_camera
+      argv_source:
+        handler: debug_rtabmap_washbot_topics_test
+        array: oak_command
+        bindings:
+          c1_serial_port: '{input:serial}'
+          start_lidar: '{runtime:start_lidar}'
+          start_rsp: '{runtime:start_rsp}'
+      reuse: valid recorded identity only; external conflict rejects
+    - operation: start_component
+      component: rtabmap
+      argv_source:
+        handler: debug_rtabmap_washbot_topics_test
+        array: rtab_command
+        bindings:
+          rtab_db: '{session}/rtab_test.db'
+    cleanup:
+      owner: session_owned_only
+      external_processes: never signal
+      retention: finite session; no detached handoff
+    safety:
+      motion: shared manual adapter only
+      rearm: never automatic
+      persistent_write: false
+    artifacts:
+    - RTAB database
+    - export PLY/PCD
+    evidence:
+      handler: debug_rtabmap_washbot_topics_test
+      line: 5880
+      sha256: dc5f29129349ac80092539c549cf69010a1d6b163a89bd13435ad2bb77c668d9
+    runtime_status: 'RUNTIME_BLOCKED: Linux process identity/TTY, coherent ultrasonic
+      safety recovery, sensor graph and retained process handoff'
+    differences:
+    - Session-scoped output paths
+    - Additional START inherited from46; legacy tool cleanup remains blocked
+    requires_ros: true
+    requires_hardware: true
+    completeness: REVIEWED_STATIC_CONTRACT

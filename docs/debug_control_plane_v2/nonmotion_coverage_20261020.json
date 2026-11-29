@@ -1,0 +1,1654 @@
+{
+  "base_commit": "7b1b85dcf9dba5f68cfab78feeaff3a0addfadd0",
+  "implementation_commit": "2c6e86610f9c70a862d9d448e2fa7130c0a5125e",
+  "native_definition": "Entry with at least one real native execution branch; NOT complete branch/hardware equivalence",
+  "bash_dependency_metric": "Number of entry configuration views actually reading debug.sh; source dependency, not shell execution",
+  "counts_before": {
+    "NATIVE_BOUNDED": 22,
+    "LEGACY_ONLY": 8,
+    "STATIC_ONLY": 65,
+    "LOCKED": 3
+  },
+  "counts_after": {
+    "NATIVE_BOUNDED": 25,
+    "LEGACY_ONLY": 8,
+    "STATIC_ONLY": 62,
+    "LOCKED": 3
+  },
+  "LEGACY_BASH_DEPENDENCIES_BEFORE": 82,
+  "LEGACY_BASH_DEPENDENCIES_AFTER": 79,
+  "legacy_execution_fallbacks_before": 0,
+  "legacy_execution_fallbacks_after": 0,
+  "rows": [
+    {
+      "mode": "1",
+      "label": "环境与组件检查",
+      "before": "NATIVE_BOUNDED",
+      "after": "NATIVE_BOUNDED",
+      "config_reads_debug_sh_before": false,
+      "config_reads_debug_sh_after": false,
+      "runtime_scope": "FINITE_REVIEWED_OPERATIONS; unresolved branches rejected",
+      "hardware_acceptance": "NOT_GRANTED_BY_REGISTRY"
+    },
+    {
+      "mode": "2",
+      "label": "无车RTAB-Map建图",
+      "before": "LEGACY_ONLY",
+      "after": "LEGACY_ONLY",
+      "config_reads_debug_sh_before": true,
+      "config_reads_debug_sh_after": true,
+      "runtime_scope": "MODE_RUN_NOT_IMPLEMENTED",
+      "hardware_acceptance": "NOT_GRANTED_BY_REGISTRY"
+    },
+    {
+      "mode": "3",
+      "label": "保存旧2D地图",
+      "before": "LEGACY_ONLY",
+      "after": "LEGACY_ONLY",
+      "config_reads_debug_sh_before": true,
+      "config_reads_debug_sh_after": true,
+      "runtime_scope": "MODE_RUN_NOT_IMPLEMENTED",
+      "hardware_acceptance": "NOT_GRANTED_BY_REGISTRY"
+    },
+    {
+      "mode": "4",
+      "label": "仿真Nav2",
+      "before": "LEGACY_ONLY",
+      "after": "LEGACY_ONLY",
+      "config_reads_debug_sh_before": true,
+      "config_reads_debug_sh_after": true,
+      "runtime_scope": "MODE_RUN_NOT_IMPLEMENTED",
+      "hardware_acceptance": "NOT_GRANTED_BY_REGISTRY"
+    },
+    {
+      "mode": "5",
+      "label": "/cmd_vel键盘控制（请确认控制目标）",
+      "before": "LEGACY_ONLY",
+      "after": "LEGACY_ONLY",
+      "config_reads_debug_sh_before": true,
+      "config_reads_debug_sh_after": true,
+      "runtime_scope": "MODE_RUN_NOT_IMPLEMENTED",
+      "hardware_acceptance": "NOT_GRANTED_BY_REGISTRY"
+    },
+    {
+      "mode": "6",
+      "label": "RViz入口",
+      "before": "LEGACY_ONLY",
+      "after": "LEGACY_ONLY",
+      "config_reads_debug_sh_before": true,
+      "config_reads_debug_sh_after": true,
+      "runtime_scope": "MODE_RUN_NOT_IMPLEMENTED",
+      "hardware_acceptance": "NOT_GRANTED_BY_REGISTRY"
+    },
+    {
+      "mode": "7",
+      "label": "系统状态和导航健康检查",
+      "before": "STATIC_ONLY",
+      "after": "STATIC_ONLY",
+      "config_reads_debug_sh_before": true,
+      "config_reads_debug_sh_after": true,
+      "runtime_scope": "MODE_RUN_NOT_IMPLEMENTED",
+      "hardware_acceptance": "NOT_GRANTED_BY_REGISTRY"
+    },
+    {
+      "mode": "8",
+      "label": "安全清理debug.sh记录的进程",
+      "before": "STATIC_ONLY",
+      "after": "STATIC_ONLY",
+      "config_reads_debug_sh_before": true,
+      "config_reads_debug_sh_after": true,
+      "runtime_scope": "MODE_RUN_NOT_IMPLEMENTED",
+      "hardware_acceptance": "NOT_GRANTED_BY_REGISTRY"
+    },
+    {
+      "mode": "9",
+      "label": "快速驾驶（请确认控制目标）",
+      "before": "LEGACY_ONLY",
+      "after": "LEGACY_ONLY",
+      "config_reads_debug_sh_before": true,
+      "config_reads_debug_sh_after": true,
+      "runtime_scope": "MODE_RUN_NOT_IMPLEMENTED",
+      "hardware_acceptance": "NOT_GRANTED_BY_REGISTRY"
+    },
+    {
+      "mode": "10",
+      "label": "RTAB-Map数据库查看",
+      "before": "LEGACY_ONLY",
+      "after": "LEGACY_ONLY",
+      "config_reads_debug_sh_before": true,
+      "config_reads_debug_sh_after": true,
+      "runtime_scope": "MODE_RUN_NOT_IMPLEMENTED",
+      "hardware_acceptance": "NOT_GRANTED_BY_REGISTRY"
+    },
+    {
+      "mode": "11",
+      "label": "有车融合建图",
+      "before": "LEGACY_ONLY",
+      "after": "LEGACY_ONLY",
+      "config_reads_debug_sh_before": true,
+      "config_reads_debug_sh_after": true,
+      "runtime_scope": "MODE_RUN_NOT_IMPLEMENTED",
+      "hardware_acceptance": "NOT_GRANTED_BY_REGISTRY"
+    },
+    {
+      "mode": "12",
+      "label": "Protocol 5真实下位机+四路超声+IMU无运动通信",
+      "before": "STATIC_ONLY",
+      "after": "STATIC_ONLY",
+      "config_reads_debug_sh_before": true,
+      "config_reads_debug_sh_after": true,
+      "runtime_scope": "MODE_RUN_NOT_IMPLEMENTED",
+      "hardware_acceptance": "NOT_GRANTED_BY_REGISTRY"
+    },
+    {
+      "mode": "13",
+      "label": "Protocol 5真实下位机+四路超声+C1+IMU无运动联合检查",
+      "before": "STATIC_ONLY",
+      "after": "STATIC_ONLY",
+      "config_reads_debug_sh_before": true,
+      "config_reads_debug_sh_after": true,
+      "runtime_scope": "MODE_RUN_NOT_IMPLEMENTED",
+      "hardware_acceptance": "NOT_GRANTED_BY_REGISTRY"
+    },
+    {
+      "mode": "14",
+      "label": "工位建图子菜单（14.1/14.2/14.3/14.4）",
+      "before": "STATIC_ONLY",
+      "after": "STATIC_ONLY",
+      "config_reads_debug_sh_before": true,
+      "config_reads_debug_sh_after": true,
+      "runtime_scope": "MODE_RUN_NOT_IMPLEMENTED",
+      "hardware_acceptance": "NOT_GRANTED_BY_REGISTRY"
+    },
+    {
+      "mode": "14.1",
+      "label": "debug_mapping_new ",
+      "before": "STATIC_ONLY",
+      "after": "STATIC_ONLY",
+      "config_reads_debug_sh_before": true,
+      "config_reads_debug_sh_after": true,
+      "runtime_scope": "MODE_RUN_NOT_IMPLEMENTED",
+      "hardware_acceptance": "NOT_GRANTED_BY_REGISTRY"
+    },
+    {
+      "mode": "14.2",
+      "label": "debug_workbay_mapping_preview ",
+      "before": "STATIC_ONLY",
+      "after": "STATIC_ONLY",
+      "config_reads_debug_sh_before": true,
+      "config_reads_debug_sh_after": true,
+      "runtime_scope": "MODE_RUN_NOT_IMPLEMENTED",
+      "hardware_acceptance": "NOT_GRANTED_BY_REGISTRY"
+    },
+    {
+      "mode": "14.3",
+      "label": "debug_workbay_mapping_execute_locked ",
+      "before": "LOCKED",
+      "after": "LOCKED",
+      "config_reads_debug_sh_before": true,
+      "config_reads_debug_sh_after": true,
+      "runtime_scope": "LOCKED",
+      "hardware_acceptance": "NOT_GRANTED_BY_REGISTRY"
+    },
+    {
+      "mode": "14.4",
+      "label": "debug_protocol43_mapping_new ",
+      "before": "STATIC_ONLY",
+      "after": "STATIC_ONLY",
+      "config_reads_debug_sh_before": true,
+      "config_reads_debug_sh_after": true,
+      "runtime_scope": "MODE_RUN_NOT_IMPLEMENTED",
+      "hardware_acceptance": "NOT_GRANTED_BY_REGISTRY"
+    },
+    {
+      "mode": "15",
+      "label": "新版定位和Nav2未激活框架",
+      "before": "STATIC_ONLY",
+      "after": "STATIC_ONLY",
+      "config_reads_debug_sh_before": true,
+      "config_reads_debug_sh_after": true,
+      "runtime_scope": "MODE_RUN_NOT_IMPLEMENTED",
+      "hardware_acceptance": "NOT_GRANTED_BY_REGISTRY"
+    },
+    {
+      "mode": "16",
+      "label": "旧矩形巡航（安全锁定）",
+      "before": "LOCKED",
+      "after": "LOCKED",
+      "config_reads_debug_sh_before": true,
+      "config_reads_debug_sh_after": true,
+      "runtime_scope": "LOCKED",
+      "hardware_acceptance": "NOT_GRANTED_BY_REGISTRY"
+    },
+    {
+      "mode": "17",
+      "label": "旧行为树/洗车总任务（安全锁定）",
+      "before": "LOCKED",
+      "after": "LOCKED",
+      "config_reads_debug_sh_before": true,
+      "config_reads_debug_sh_after": true,
+      "runtime_scope": "LOCKED",
+      "hardware_acceptance": "NOT_GRANTED_BY_REGISTRY"
+    },
+    {
+      "mode": "18",
+      "label": "Protocol 4/5软件回归测试",
+      "before": "STATIC_ONLY",
+      "after": "STATIC_ONLY",
+      "config_reads_debug_sh_before": true,
+      "config_reads_debug_sh_after": true,
+      "runtime_scope": "MODE_RUN_NOT_IMPLEMENTED",
+      "hardware_acceptance": "NOT_GRANTED_BY_REGISTRY"
+    },
+    {
+      "mode": "19",
+      "label": "导航框架静态检查",
+      "before": "STATIC_ONLY",
+      "after": "STATIC_ONLY",
+      "config_reads_debug_sh_before": true,
+      "config_reads_debug_sh_after": true,
+      "runtime_scope": "MODE_RUN_NOT_IMPLEMENTED",
+      "hardware_acceptance": "NOT_GRANTED_BY_REGISTRY"
+    },
+    {
+      "mode": "20",
+      "label": "日志和PID查看",
+      "before": "NATIVE_BOUNDED",
+      "after": "NATIVE_BOUNDED",
+      "config_reads_debug_sh_before": false,
+      "config_reads_debug_sh_after": false,
+      "runtime_scope": "FINITE_REVIEWED_OPERATIONS; unresolved branches rejected",
+      "hardware_acceptance": "NOT_GRANTED_BY_REGISTRY"
+    },
+    {
+      "mode": "21",
+      "label": "cmd_vel_arbiter独立启动（不接底盘）",
+      "before": "STATIC_ONLY",
+      "after": "STATIC_ONLY",
+      "config_reads_debug_sh_before": true,
+      "config_reads_debug_sh_after": true,
+      "runtime_scope": "MODE_RUN_NOT_IMPLEMENTED",
+      "hardware_acceptance": "NOT_GRANTED_BY_REGISTRY"
+    },
+    {
+      "mode": "22",
+      "label": "Protocol 4.1键盘底盘控制",
+      "before": "STATIC_ONLY",
+      "after": "STATIC_ONLY",
+      "config_reads_debug_sh_before": true,
+      "config_reads_debug_sh_after": true,
+      "runtime_scope": "MODE_RUN_NOT_IMPLEMENTED",
+      "hardware_acceptance": "NOT_GRANTED_BY_REGISTRY"
+    },
+    {
+      "mode": "23",
+      "label": "Protocol 4.2轮式里程计验收与标定记录（不驱动）",
+      "before": "STATIC_ONLY",
+      "after": "STATIC_ONLY",
+      "config_reads_debug_sh_before": true,
+      "config_reads_debug_sh_after": true,
+      "runtime_scope": "MODE_RUN_NOT_IMPLEMENTED",
+      "hardware_acceptance": "NOT_GRANTED_BY_REGISTRY"
+    },
+    {
+      "mode": "24",
+      "label": "Protocol 5建图固定低速键盘控制（需已有建图模式）",
+      "before": "STATIC_ONLY",
+      "after": "STATIC_ONLY",
+      "config_reads_debug_sh_before": true,
+      "config_reads_debug_sh_after": true,
+      "runtime_scope": "MODE_RUN_NOT_IMPLEMENTED",
+      "hardware_acceptance": "NOT_GRANTED_BY_REGISTRY"
+    },
+    {
+      "mode": "25",
+      "label": "四路超声波无运动兼容验收（Protocol 4.3 profile）",
+      "before": "STATIC_ONLY",
+      "after": "STATIC_ONLY",
+      "config_reads_debug_sh_before": true,
+      "config_reads_debug_sh_after": true,
+      "runtime_scope": "MODE_RUN_NOT_IMPLEMENTED",
+      "hardware_acceptance": "NOT_GRANTED_BY_REGISTRY"
+    },
+    {
+      "mode": "26",
+      "label": "Protocol 5四路超声受监督低速障碍停车兼容验收",
+      "before": "STATIC_ONLY",
+      "after": "STATIC_ONLY",
+      "config_reads_debug_sh_before": true,
+      "config_reads_debug_sh_after": true,
+      "runtime_scope": "MODE_RUN_NOT_IMPLEMENTED",
+      "hardware_acceptance": "NOT_GRANTED_BY_REGISTRY"
+    },
+    {
+      "mode": "27",
+      "label": "Protocol 4.3地图与pose graph成套保存",
+      "before": "STATIC_ONLY",
+      "after": "STATIC_ONLY",
+      "config_reads_debug_sh_before": true,
+      "config_reads_debug_sh_after": true,
+      "runtime_scope": "MODE_RUN_NOT_IMPLEMENTED",
+      "hardware_acceptance": "NOT_GRANTED_BY_REGISTRY"
+    },
+    {
+      "mode": "28",
+      "label": "Protocol 4.3保存地图定位验收（Nav2不启动）",
+      "before": "STATIC_ONLY",
+      "after": "STATIC_ONLY",
+      "config_reads_debug_sh_before": true,
+      "config_reads_debug_sh_after": true,
+      "runtime_scope": "MODE_RUN_NOT_IMPLEMENTED",
+      "hardware_acceptance": "NOT_GRANTED_BY_REGISTRY"
+    },
+    {
+      "mode": "29",
+      "label": "阶段D软件运动链隔离检查（不接底盘）",
+      "before": "STATIC_ONLY",
+      "after": "STATIC_ONLY",
+      "config_reads_debug_sh_before": true,
+      "config_reads_debug_sh_after": true,
+      "runtime_scope": "MODE_RUN_NOT_IMPLEMENTED",
+      "hardware_acceptance": "NOT_GRANTED_BY_REGISTRY"
+    },
+    {
+      "mode": "30",
+      "label": "阶段F真实上位机无运动门控回审（输出锁定）",
+      "before": "STATIC_ONLY",
+      "after": "STATIC_ONLY",
+      "config_reads_debug_sh_before": true,
+      "config_reads_debug_sh_after": true,
+      "runtime_scope": "MODE_RUN_NOT_IMPLEMENTED",
+      "hardware_acceptance": "NOT_GRANTED_BY_REGISTRY"
+    },
+    {
+      "mode": "31",
+      "label": "bringup离线建图定位验证（真机建图用14.4）",
+      "before": "STATIC_ONLY",
+      "after": "STATIC_ONLY",
+      "config_reads_debug_sh_before": true,
+      "config_reads_debug_sh_after": true,
+      "runtime_scope": "MODE_RUN_NOT_IMPLEMENTED",
+      "hardware_acceptance": "NOT_GRANTED_BY_REGISTRY"
+    },
+    {
+      "mode": "31.1",
+      "label": "debug_mapping_validation_run static \"$@\"",
+      "before": "NATIVE_BOUNDED",
+      "after": "NATIVE_BOUNDED",
+      "config_reads_debug_sh_before": false,
+      "config_reads_debug_sh_after": false,
+      "runtime_scope": "FINITE_REVIEWED_OPERATIONS; unresolved branches rejected",
+      "hardware_acceptance": "NOT_GRANTED_BY_REGISTRY"
+    },
+    {
+      "mode": "31.2",
+      "label": "debug_mapping_validation_run synthetic \"$@\"",
+      "before": "STATIC_ONLY",
+      "after": "STATIC_ONLY",
+      "config_reads_debug_sh_before": true,
+      "config_reads_debug_sh_after": true,
+      "runtime_scope": "MODE_RUN_NOT_IMPLEMENTED",
+      "hardware_acceptance": "NOT_GRANTED_BY_REGISTRY"
+    },
+    {
+      "mode": "31.3",
+      "label": "debug_mapping_validation_run diagnostics \"$@\"",
+      "before": "NATIVE_BOUNDED",
+      "after": "NATIVE_BOUNDED",
+      "config_reads_debug_sh_before": false,
+      "config_reads_debug_sh_after": false,
+      "runtime_scope": "FINITE_REVIEWED_OPERATIONS; unresolved branches rejected",
+      "hardware_acceptance": "NOT_GRANTED_BY_REGISTRY"
+    },
+    {
+      "mode": "31.4",
+      "label": "debug_mapping_validation_run rviz \"$@\"",
+      "before": "STATIC_ONLY",
+      "after": "STATIC_ONLY",
+      "config_reads_debug_sh_before": true,
+      "config_reads_debug_sh_after": true,
+      "runtime_scope": "MODE_RUN_NOT_IMPLEMENTED",
+      "hardware_acceptance": "NOT_GRANTED_BY_REGISTRY"
+    },
+    {
+      "mode": "31.5",
+      "label": "debug_mapping_validation_run cleanup \"$@\"",
+      "before": "STATIC_ONLY",
+      "after": "STATIC_ONLY",
+      "config_reads_debug_sh_before": true,
+      "config_reads_debug_sh_after": true,
+      "runtime_scope": "MODE_RUN_NOT_IMPLEMENTED",
+      "hardware_acceptance": "NOT_GRANTED_BY_REGISTRY"
+    },
+    {
+      "mode": "31.6",
+      "label": "debug_mapping_validation_run real",
+      "before": "STATIC_ONLY",
+      "after": "STATIC_ONLY",
+      "config_reads_debug_sh_before": true,
+      "config_reads_debug_sh_after": true,
+      "runtime_scope": "MODE_RUN_NOT_IMPLEMENTED",
+      "hardware_acceptance": "NOT_GRANTED_BY_REGISTRY"
+    },
+    {
+      "mode": "32",
+      "label": "视觉几何验证（washbot_sight geometry / PIDNet；TF/规划见33/34）",
+      "before": "STATIC_ONLY",
+      "after": "STATIC_ONLY",
+      "config_reads_debug_sh_before": true,
+      "config_reads_debug_sh_after": true,
+      "runtime_scope": "MODE_RUN_NOT_IMPLEMENTED",
+      "hardware_acceptance": "NOT_GRANTED_BY_REGISTRY"
+    },
+    {
+      "mode": "32.1",
+      "label": "debug_vision_geometry_run synthetic \"$@\"",
+      "before": "STATIC_ONLY",
+      "after": "STATIC_ONLY",
+      "config_reads_debug_sh_before": true,
+      "config_reads_debug_sh_after": true,
+      "runtime_scope": "MODE_RUN_NOT_IMPLEMENTED",
+      "hardware_acceptance": "NOT_GRANTED_BY_REGISTRY"
+    },
+    {
+      "mode": "32.2",
+      "label": "debug_vision_geometry_run tf \"$@\"",
+      "before": "NATIVE_BOUNDED",
+      "after": "NATIVE_BOUNDED",
+      "config_reads_debug_sh_before": false,
+      "config_reads_debug_sh_after": false,
+      "runtime_scope": "FINITE_REVIEWED_OPERATIONS; unresolved branches rejected",
+      "hardware_acceptance": "NOT_GRANTED_BY_REGISTRY"
+    },
+    {
+      "mode": "32.3",
+      "label": "debug_vision_geometry_run planner \"$@\"",
+      "before": "NATIVE_BOUNDED",
+      "after": "NATIVE_BOUNDED",
+      "config_reads_debug_sh_before": false,
+      "config_reads_debug_sh_after": false,
+      "runtime_scope": "FINITE_REVIEWED_OPERATIONS; unresolved branches rejected",
+      "hardware_acceptance": "NOT_GRANTED_BY_REGISTRY"
+    },
+    {
+      "mode": "32.4",
+      "label": "debug_vision_geometry_run rviz \"$@\"",
+      "before": "STATIC_ONLY",
+      "after": "STATIC_ONLY",
+      "config_reads_debug_sh_before": true,
+      "config_reads_debug_sh_after": true,
+      "runtime_scope": "MODE_RUN_NOT_IMPLEMENTED",
+      "hardware_acceptance": "NOT_GRANTED_BY_REGISTRY"
+    },
+    {
+      "mode": "32.5",
+      "label": "debug_vision_geometry_run benchmark \"$@\"",
+      "before": "STATIC_ONLY",
+      "after": "NATIVE_BOUNDED",
+      "config_reads_debug_sh_before": true,
+      "config_reads_debug_sh_after": false,
+      "runtime_scope": "FINITE_REVIEWED_OPERATIONS; unresolved branches rejected",
+      "hardware_acceptance": "NOT_GRANTED_BY_REGISTRY"
+    },
+    {
+      "mode": "32.6",
+      "label": "debug_vision_geometry_run diagnostics \"$@\"",
+      "before": "NATIVE_BOUNDED",
+      "after": "NATIVE_BOUNDED",
+      "config_reads_debug_sh_before": false,
+      "config_reads_debug_sh_after": false,
+      "runtime_scope": "FINITE_REVIEWED_OPERATIONS; unresolved branches rejected",
+      "hardware_acceptance": "NOT_GRANTED_BY_REGISTRY"
+    },
+    {
+      "mode": "32.7",
+      "label": "debug_vision_geometry_run real-camera \"$@\"",
+      "before": "STATIC_ONLY",
+      "after": "STATIC_ONLY",
+      "config_reads_debug_sh_before": true,
+      "config_reads_debug_sh_after": true,
+      "runtime_scope": "MODE_RUN_NOT_IMPLEMENTED",
+      "hardware_acceptance": "NOT_GRANTED_BY_REGISTRY"
+    },
+    {
+      "mode": "32.8",
+      "label": "debug_vision_geometry_run ground-mount \"$@\"",
+      "before": "STATIC_ONLY",
+      "after": "NATIVE_BOUNDED",
+      "config_reads_debug_sh_before": true,
+      "config_reads_debug_sh_after": false,
+      "runtime_scope": "SUBSCRIBE_AND_ESTIMATE_ONLY; camera launch/custom parameters NOT_IMPLEMENTED",
+      "hardware_acceptance": "NOT_GRANTED_BY_REGISTRY"
+    },
+    {
+      "mode": "33",
+      "label": "感知TF验证（washbot_sight perception）",
+      "before": "STATIC_ONLY",
+      "after": "STATIC_ONLY",
+      "config_reads_debug_sh_before": true,
+      "config_reads_debug_sh_after": true,
+      "runtime_scope": "MODE_RUN_NOT_IMPLEMENTED",
+      "hardware_acceptance": "NOT_GRANTED_BY_REGISTRY"
+    },
+    {
+      "mode": "33.1",
+      "label": "debug_perception_integration_run static \"$@\"",
+      "before": "STATIC_ONLY",
+      "after": "STATIC_ONLY",
+      "config_reads_debug_sh_before": true,
+      "config_reads_debug_sh_after": true,
+      "runtime_scope": "MODE_RUN_NOT_IMPLEMENTED",
+      "hardware_acceptance": "NOT_GRANTED_BY_REGISTRY"
+    },
+    {
+      "mode": "33.2",
+      "label": "debug_perception_integration_run dynamic \"$@\"",
+      "before": "STATIC_ONLY",
+      "after": "STATIC_ONLY",
+      "config_reads_debug_sh_before": true,
+      "config_reads_debug_sh_after": true,
+      "runtime_scope": "MODE_RUN_NOT_IMPLEMENTED",
+      "hardware_acceptance": "NOT_GRANTED_BY_REGISTRY"
+    },
+    {
+      "mode": "33.3",
+      "label": "debug_perception_integration_run mapping \"$@\"",
+      "before": "STATIC_ONLY",
+      "after": "STATIC_ONLY",
+      "config_reads_debug_sh_before": true,
+      "config_reads_debug_sh_after": true,
+      "runtime_scope": "MODE_RUN_NOT_IMPLEMENTED",
+      "hardware_acceptance": "NOT_GRANTED_BY_REGISTRY"
+    },
+    {
+      "mode": "33.4",
+      "label": "debug_perception_integration_run planner \"$@\"",
+      "before": "STATIC_ONLY",
+      "after": "STATIC_ONLY",
+      "config_reads_debug_sh_before": true,
+      "config_reads_debug_sh_after": true,
+      "runtime_scope": "MODE_RUN_NOT_IMPLEMENTED",
+      "hardware_acceptance": "NOT_GRANTED_BY_REGISTRY"
+    },
+    {
+      "mode": "33.5",
+      "label": "debug_perception_integration_run rviz \"$@\"",
+      "before": "STATIC_ONLY",
+      "after": "STATIC_ONLY",
+      "config_reads_debug_sh_before": true,
+      "config_reads_debug_sh_after": true,
+      "runtime_scope": "MODE_RUN_NOT_IMPLEMENTED",
+      "hardware_acceptance": "NOT_GRANTED_BY_REGISTRY"
+    },
+    {
+      "mode": "33.6",
+      "label": "debug_perception_integration_run diagnostics \"$@\"",
+      "before": "NATIVE_BOUNDED",
+      "after": "NATIVE_BOUNDED",
+      "config_reads_debug_sh_before": false,
+      "config_reads_debug_sh_after": false,
+      "runtime_scope": "FINITE_REVIEWED_OPERATIONS; unresolved branches rejected",
+      "hardware_acceptance": "NOT_GRANTED_BY_REGISTRY"
+    },
+    {
+      "mode": "33.7",
+      "label": "debug_perception_integration_run rosbag \"$@\"",
+      "before": "STATIC_ONLY",
+      "after": "STATIC_ONLY",
+      "config_reads_debug_sh_before": true,
+      "config_reads_debug_sh_after": true,
+      "runtime_scope": "MODE_RUN_NOT_IMPLEMENTED",
+      "hardware_acceptance": "NOT_GRANTED_BY_REGISTRY"
+    },
+    {
+      "mode": "33.8",
+      "label": "debug_perception_integration_run real",
+      "before": "STATIC_ONLY",
+      "after": "STATIC_ONLY",
+      "config_reads_debug_sh_before": true,
+      "config_reads_debug_sh_after": true,
+      "runtime_scope": "MODE_RUN_NOT_IMPLEMENTED",
+      "hardware_acceptance": "NOT_GRANTED_BY_REGISTRY"
+    },
+    {
+      "mode": "34",
+      "label": "路径规划验证（washbot_decision planner，execution锁定）",
+      "before": "STATIC_ONLY",
+      "after": "STATIC_ONLY",
+      "config_reads_debug_sh_before": true,
+      "config_reads_debug_sh_after": true,
+      "runtime_scope": "MODE_RUN_NOT_IMPLEMENTED",
+      "hardware_acceptance": "NOT_GRANTED_BY_REGISTRY"
+    },
+    {
+      "mode": "34.1",
+      "label": "debug_path_planner_run rectangle \"$@\"",
+      "before": "STATIC_ONLY",
+      "after": "STATIC_ONLY",
+      "config_reads_debug_sh_before": true,
+      "config_reads_debug_sh_after": true,
+      "runtime_scope": "MODE_RUN_NOT_IMPLEMENTED",
+      "hardware_acceptance": "NOT_GRANTED_BY_REGISTRY"
+    },
+    {
+      "mode": "34.2",
+      "label": "debug_path_planner_run trapezoid \"$@\"",
+      "before": "STATIC_ONLY",
+      "after": "STATIC_ONLY",
+      "config_reads_debug_sh_before": true,
+      "config_reads_debug_sh_after": true,
+      "runtime_scope": "MODE_RUN_NOT_IMPLEMENTED",
+      "hardware_acceptance": "NOT_GRANTED_BY_REGISTRY"
+    },
+    {
+      "mode": "35",
+      "label": "Protocol 4.4阶段0完整签署验收（只读、零运动）",
+      "before": "NATIVE_BOUNDED",
+      "after": "NATIVE_BOUNDED",
+      "config_reads_debug_sh_before": true,
+      "config_reads_debug_sh_after": true,
+      "runtime_scope": "EXISTING_BOUNDED_ADAPTER; prerequisites still required",
+      "hardware_acceptance": "NOT_GRANTED_BY_REGISTRY"
+    },
+    {
+      "mode": "36",
+      "label": "Protocol 4.4步骤4.1台架（默认local；real需机械隔离授权）",
+      "before": "NATIVE_BOUNDED",
+      "after": "NATIVE_BOUNDED",
+      "config_reads_debug_sh_before": false,
+      "config_reads_debug_sh_after": false,
+      "runtime_scope": "LOCAL_SELF_TEST_ONLY; real joint bench NOT_IMPLEMENTED",
+      "hardware_acceptance": "NOT_GRANTED_BY_REGISTRY"
+    },
+    {
+      "mode": "37",
+      "label": "Protocol 4.4步骤4.2标定工具（默认local；review只读复核）",
+      "before": "NATIVE_BOUNDED",
+      "after": "NATIVE_BOUNDED",
+      "config_reads_debug_sh_before": false,
+      "config_reads_debug_sh_after": false,
+      "runtime_scope": "FINITE_REVIEWED_OPERATIONS; unresolved branches rejected",
+      "hardware_acceptance": "NOT_GRANTED_BY_REGISTRY"
+    },
+    {
+      "mode": "38",
+      "label": "Protocol 4.4步骤4.3维护/Flash工具（默认local；review只读复核）",
+      "before": "NATIVE_BOUNDED",
+      "after": "NATIVE_BOUNDED",
+      "config_reads_debug_sh_before": false,
+      "config_reads_debug_sh_after": false,
+      "runtime_scope": "FINITE_REVIEWED_OPERATIONS; unresolved branches rejected",
+      "hardware_acceptance": "NOT_GRANTED_BY_REGISTRY"
+    },
+    {
+      "mode": "39",
+      "label": "Protocol 4.4步骤4.4 base-only闭环工具（默认local；review只读复核）",
+      "before": "NATIVE_BOUNDED",
+      "after": "NATIVE_BOUNDED",
+      "config_reads_debug_sh_before": false,
+      "config_reads_debug_sh_after": false,
+      "runtime_scope": "LOCAL_SELF_TEST_ONLY; review promotion NOT_IMPLEMENTED",
+      "hardware_acceptance": "NOT_GRANTED_BY_REGISTRY"
+    },
+    {
+      "mode": "40",
+      "label": "Protocol 5 IMU水平静态验收（只读/无运动）",
+      "before": "STATIC_ONLY",
+      "after": "STATIC_ONLY",
+      "config_reads_debug_sh_before": true,
+      "config_reads_debug_sh_after": true,
+      "runtime_scope": "MODE_RUN_NOT_IMPLEMENTED",
+      "hardware_acceptance": "NOT_GRANTED_BY_REGISTRY"
+    },
+    {
+      "mode": "43",
+      "label": "Protocol 5 IMU轴向标定（静置+前冲+逆时针；映射改MCU）",
+      "before": "STATIC_ONLY",
+      "after": "STATIC_ONLY",
+      "config_reads_debug_sh_before": true,
+      "config_reads_debug_sh_after": true,
+      "runtime_scope": "MODE_RUN_NOT_IMPLEMENTED",
+      "hardware_acceptance": "NOT_GRANTED_BY_REGISTRY"
+    },
+    {
+      "mode": "44",
+      "label": "Protocol 5 IMU协方差标定（PHASE=static|slow|merge；APPLY=1写入）",
+      "before": "NATIVE_BOUNDED",
+      "after": "NATIVE_BOUNDED",
+      "config_reads_debug_sh_before": false,
+      "config_reads_debug_sh_after": false,
+      "runtime_scope": "OFFLINE_MERGE_ONLY; static/slow sampling and YAML apply NOT_IMPLEMENTED",
+      "hardware_acceptance": "NOT_GRANTED_BY_REGISTRY"
+    },
+    {
+      "mode": "45",
+      "label": "Protocol 5 odom衔接自适应信任（straight/turn on/off对比）",
+      "before": "STATIC_ONLY",
+      "after": "STATIC_ONLY",
+      "config_reads_debug_sh_before": true,
+      "config_reads_debug_sh_after": true,
+      "runtime_scope": "MODE_RUN_NOT_IMPLEMENTED",
+      "hardware_acceptance": "NOT_GRANTED_BY_REGISTRY"
+    },
+    {
+      "mode": "46",
+      "label": "Protocol 5简易底盘键盘（WASD点按累加，无超声门控；41.4①/42.5同此）",
+      "before": "STATIC_ONLY",
+      "after": "STATIC_ONLY",
+      "config_reads_debug_sh_before": true,
+      "config_reads_debug_sh_after": true,
+      "runtime_scope": "MODE_RUN_NOT_IMPLEMENTED",
+      "hardware_acceptance": "NOT_GRANTED_BY_REGISTRY"
+    },
+    {
+      "mode": "46.1",
+      "label": "debug_simple_chassis_straight_traj ",
+      "before": "STATIC_ONLY",
+      "after": "STATIC_ONLY",
+      "config_reads_debug_sh_before": true,
+      "config_reads_debug_sh_after": true,
+      "runtime_scope": "MODE_RUN_NOT_IMPLEMENTED",
+      "hardware_acceptance": "NOT_GRANTED_BY_REGISTRY"
+    },
+    {
+      "mode": "47",
+      "label": "一键：…+RTAB+语义0.5m捕获+键盘；退出导出PLY",
+      "before": "STATIC_ONLY",
+      "after": "STATIC_ONLY",
+      "config_reads_debug_sh_before": true,
+      "config_reads_debug_sh_after": true,
+      "runtime_scope": "MODE_RUN_NOT_IMPLEMENTED",
+      "hardware_acceptance": "NOT_GRANTED_BY_REGISTRY"
+    },
+    {
+      "mode": "41",
+      "label": "建图+分割（41.4 自动实机起栈；41.1 隔离域可用 WASHBOT_SEMANTIC_REAL=1）",
+      "before": "STATIC_ONLY",
+      "after": "STATIC_ONLY",
+      "config_reads_debug_sh_before": true,
+      "config_reads_debug_sh_after": true,
+      "runtime_scope": "MODE_RUN_NOT_IMPLEMENTED",
+      "hardware_acceptance": "NOT_GRANTED_BY_REGISTRY"
+    },
+    {
+      "mode": "41.1",
+      "label": "debug_mapping_semantic_run 41.1",
+      "before": "STATIC_ONLY",
+      "after": "STATIC_ONLY",
+      "config_reads_debug_sh_before": true,
+      "config_reads_debug_sh_after": true,
+      "runtime_scope": "MODE_RUN_NOT_IMPLEMENTED",
+      "hardware_acceptance": "NOT_GRANTED_BY_REGISTRY"
+    },
+    {
+      "mode": "41.2",
+      "label": "debug_mapping_semantic_run 41.2",
+      "before": "STATIC_ONLY",
+      "after": "NATIVE_BOUNDED",
+      "config_reads_debug_sh_before": true,
+      "config_reads_debug_sh_after": false,
+      "runtime_scope": "FINITE_REVIEWED_OPERATIONS; unresolved branches rejected",
+      "hardware_acceptance": "NOT_GRANTED_BY_REGISTRY"
+    },
+    {
+      "mode": "41.3",
+      "label": "debug_mapping_semantic_run 41.3",
+      "before": "STATIC_ONLY",
+      "after": "STATIC_ONLY",
+      "config_reads_debug_sh_before": true,
+      "config_reads_debug_sh_after": true,
+      "runtime_scope": "MODE_RUN_NOT_IMPLEMENTED",
+      "hardware_acceptance": "NOT_GRANTED_BY_REGISTRY"
+    },
+    {
+      "mode": "41.4",
+      "label": "debug_mapping_semantic_motion_choice ",
+      "before": "STATIC_ONLY",
+      "after": "STATIC_ONLY",
+      "config_reads_debug_sh_before": true,
+      "config_reads_debug_sh_after": true,
+      "runtime_scope": "MODE_RUN_NOT_IMPLEMENTED",
+      "hardware_acceptance": "NOT_GRANTED_BY_REGISTRY"
+    },
+    {
+      "mode": "41.5",
+      "label": "debug_mapping_semantic_export_cloud ",
+      "before": "STATIC_ONLY",
+      "after": "STATIC_ONLY",
+      "config_reads_debug_sh_before": true,
+      "config_reads_debug_sh_after": true,
+      "runtime_scope": "MODE_RUN_NOT_IMPLEMENTED",
+      "hardware_acceptance": "NOT_GRANTED_BY_REGISTRY"
+    },
+    {
+      "mode": "42",
+      "label": "贴车绕圈子菜单（42.1–42.5；默认矩形停点）",
+      "before": "STATIC_ONLY",
+      "after": "STATIC_ONLY",
+      "config_reads_debug_sh_before": true,
+      "config_reads_debug_sh_after": true,
+      "runtime_scope": "MODE_RUN_NOT_IMPLEMENTED",
+      "hardware_acceptance": "NOT_GRANTED_BY_REGISTRY"
+    },
+    {
+      "mode": "42.1",
+      "label": "debug_lap1_follow_stack_start false false",
+      "before": "STATIC_ONLY",
+      "after": "STATIC_ONLY",
+      "config_reads_debug_sh_before": true,
+      "config_reads_debug_sh_after": true,
+      "runtime_scope": "MODE_RUN_NOT_IMPLEMENTED",
+      "hardware_acceptance": "NOT_GRANTED_BY_REGISTRY"
+    },
+    {
+      "mode": "42.2",
+      "label": "debug_lap1_follow_stack_start true false",
+      "before": "STATIC_ONLY",
+      "after": "STATIC_ONLY",
+      "config_reads_debug_sh_before": true,
+      "config_reads_debug_sh_after": true,
+      "runtime_scope": "MODE_RUN_NOT_IMPLEMENTED",
+      "hardware_acceptance": "NOT_GRANTED_BY_REGISTRY"
+    },
+    {
+      "mode": "42.3",
+      "label": "debug_vehicle_lidar_follow_run 42.3",
+      "before": "NATIVE_BOUNDED",
+      "after": "NATIVE_BOUNDED",
+      "config_reads_debug_sh_before": false,
+      "config_reads_debug_sh_after": false,
+      "runtime_scope": "FINITE_REVIEWED_OPERATIONS; unresolved branches rejected",
+      "hardware_acceptance": "NOT_GRANTED_BY_REGISTRY"
+    },
+    {
+      "mode": "42.4",
+      "label": "debug_vehicle_lidar_follow_execute_locked ",
+      "before": "NATIVE_BOUNDED",
+      "after": "NATIVE_BOUNDED",
+      "config_reads_debug_sh_before": false,
+      "config_reads_debug_sh_after": false,
+      "runtime_scope": "FINITE_REVIEWED_OPERATIONS; unresolved branches rejected",
+      "hardware_acceptance": "NOT_GRANTED_BY_REGISTRY"
+    },
+    {
+      "mode": "42.5",
+      "label": "debug_simple_chassis_teleop ",
+      "before": "STATIC_ONLY",
+      "after": "STATIC_ONLY",
+      "config_reads_debug_sh_before": true,
+      "config_reads_debug_sh_after": true,
+      "runtime_scope": "MODE_RUN_NOT_IMPLEMENTED",
+      "hardware_acceptance": "NOT_GRANTED_BY_REGISTRY"
+    },
+    {
+      "mode": "48",
+      "label": "轮停点流程：自动底盘→确认绕圈→导出（见 docs/WHEEL_STOP_MODES.md）",
+      "before": "STATIC_ONLY",
+      "after": "STATIC_ONLY",
+      "config_reads_debug_sh_before": true,
+      "config_reads_debug_sh_after": true,
+      "runtime_scope": "MODE_RUN_NOT_IMPLEMENTED",
+      "hardware_acceptance": "NOT_GRANTED_BY_REGISTRY"
+    },
+    {
+      "mode": "48.1",
+      "label": "debug_wheel_stop_modes_run 48.1",
+      "before": "STATIC_ONLY",
+      "after": "STATIC_ONLY",
+      "config_reads_debug_sh_before": true,
+      "config_reads_debug_sh_after": true,
+      "runtime_scope": "MODE_RUN_NOT_IMPLEMENTED",
+      "hardware_acceptance": "NOT_GRANTED_BY_REGISTRY"
+    },
+    {
+      "mode": "48.1-legacy",
+      "label": "debug_wheel_stop_follow_session false mode48_1_geometry",
+      "before": "STATIC_ONLY",
+      "after": "STATIC_ONLY",
+      "config_reads_debug_sh_before": true,
+      "config_reads_debug_sh_after": true,
+      "runtime_scope": "MODE_RUN_NOT_IMPLEMENTED",
+      "hardware_acceptance": "NOT_GRANTED_BY_REGISTRY"
+    },
+    {
+      "mode": "48.2",
+      "label": "debug_wheel_stop_modes_run 48.2",
+      "before": "STATIC_ONLY",
+      "after": "STATIC_ONLY",
+      "config_reads_debug_sh_before": true,
+      "config_reads_debug_sh_after": true,
+      "runtime_scope": "MODE_RUN_NOT_IMPLEMENTED",
+      "hardware_acceptance": "NOT_GRANTED_BY_REGISTRY"
+    },
+    {
+      "mode": "48.3",
+      "label": "debug_wheel_stop_export ",
+      "before": "NATIVE_BOUNDED",
+      "after": "NATIVE_BOUNDED",
+      "config_reads_debug_sh_before": true,
+      "config_reads_debug_sh_after": true,
+      "runtime_scope": "EXISTING_BOUNDED_ADAPTER; prerequisites still required",
+      "hardware_acceptance": "NOT_GRANTED_BY_REGISTRY"
+    },
+    {
+      "mode": "50",
+      "label": "Protocol 5喷头只读验收（50.1自动环境匹配 /50.2 UDP纯接收 /50.3人工动作清单）",
+      "before": "STATIC_ONLY",
+      "after": "STATIC_ONLY",
+      "config_reads_debug_sh_before": true,
+      "config_reads_debug_sh_after": true,
+      "runtime_scope": "MODE_RUN_NOT_IMPLEMENTED",
+      "hardware_acceptance": "NOT_GRANTED_BY_REGISTRY"
+    },
+    {
+      "mode": "50.1",
+      "label": "debug_protocol5_spray_run 50.1",
+      "before": "NATIVE_BOUNDED",
+      "after": "NATIVE_BOUNDED",
+      "config_reads_debug_sh_before": true,
+      "config_reads_debug_sh_after": true,
+      "runtime_scope": "EXISTING_BOUNDED_ADAPTER; prerequisites still required",
+      "hardware_acceptance": "NOT_GRANTED_BY_REGISTRY"
+    },
+    {
+      "mode": "50.2",
+      "label": "debug_protocol5_spray_run 50.2",
+      "before": "NATIVE_BOUNDED",
+      "after": "NATIVE_BOUNDED",
+      "config_reads_debug_sh_before": true,
+      "config_reads_debug_sh_after": true,
+      "runtime_scope": "EXISTING_BOUNDED_ADAPTER; prerequisites still required",
+      "hardware_acceptance": "NOT_GRANTED_BY_REGISTRY"
+    },
+    {
+      "mode": "50.3",
+      "label": "debug_protocol5_spray_run 50.3",
+      "before": "NATIVE_BOUNDED",
+      "after": "NATIVE_BOUNDED",
+      "config_reads_debug_sh_before": true,
+      "config_reads_debug_sh_after": true,
+      "runtime_scope": "EXISTING_BOUNDED_ADAPTER; prerequisites still required",
+      "hardware_acceptance": "NOT_GRANTED_BY_REGISTRY"
+    },
+    {
+      "mode": "49",
+      "label": "Nav2跟随48导出绕车路径（posegraph+wheel_stops→FollowPath；默认不接底盘）",
+      "before": "STATIC_ONLY",
+      "after": "STATIC_ONLY",
+      "config_reads_debug_sh_before": true,
+      "config_reads_debug_sh_after": true,
+      "runtime_scope": "MODE_RUN_NOT_IMPLEMENTED",
+      "hardware_acceptance": "NOT_GRANTED_BY_REGISTRY"
+    },
+    {
+      "mode": "90",
+      "label": "Legacy旧命令只读查看",
+      "before": "NATIVE_BOUNDED",
+      "after": "NATIVE_BOUNDED",
+      "config_reads_debug_sh_before": false,
+      "config_reads_debug_sh_after": false,
+      "runtime_scope": "FINITE_REVIEWED_OPERATIONS; unresolved branches rejected",
+      "hardware_acceptance": "NOT_GRANTED_BY_REGISTRY"
+    },
+    {
+      "mode": "51",
+      "label": "现场 RGB-D 拍照（V2 相机会话；运动需要独立验收）",
+      "before": "NATIVE_BOUNDED",
+      "after": "NATIVE_BOUNDED",
+      "config_reads_debug_sh_before": true,
+      "config_reads_debug_sh_after": true,
+      "runtime_scope": "CAMERA_ONLY; motion adapter unavailable",
+      "hardware_acceptance": "NOT_GRANTED_BY_REGISTRY"
+    }
+  ],
+  "configuration_read_audit": [
+    {
+      "mode": "1",
+      "read_methods": [],
+      "configuration_error": null
+    },
+    {
+      "mode": "2",
+      "read_methods": [
+        "read_text"
+      ],
+      "configuration_error": null
+    },
+    {
+      "mode": "3",
+      "read_methods": [
+        "read_text"
+      ],
+      "configuration_error": null
+    },
+    {
+      "mode": "4",
+      "read_methods": [
+        "read_text"
+      ],
+      "configuration_error": null
+    },
+    {
+      "mode": "5",
+      "read_methods": [
+        "read_text"
+      ],
+      "configuration_error": null
+    },
+    {
+      "mode": "6",
+      "read_methods": [
+        "read_text"
+      ],
+      "configuration_error": null
+    },
+    {
+      "mode": "7",
+      "read_methods": [
+        "read_text"
+      ],
+      "configuration_error": null
+    },
+    {
+      "mode": "8",
+      "read_methods": [
+        "read_text"
+      ],
+      "configuration_error": null
+    },
+    {
+      "mode": "9",
+      "read_methods": [
+        "read_text"
+      ],
+      "configuration_error": null
+    },
+    {
+      "mode": "10",
+      "read_methods": [
+        "read_text"
+      ],
+      "configuration_error": null
+    },
+    {
+      "mode": "11",
+      "read_methods": [
+        "read_text"
+      ],
+      "configuration_error": null
+    },
+    {
+      "mode": "12",
+      "read_methods": [
+        "read_text"
+      ],
+      "configuration_error": null
+    },
+    {
+      "mode": "13",
+      "read_methods": [
+        "read_text"
+      ],
+      "configuration_error": null
+    },
+    {
+      "mode": "14",
+      "read_methods": [
+        "read_text"
+      ],
+      "configuration_error": null
+    },
+    {
+      "mode": "14.1",
+      "read_methods": [
+        "read_text"
+      ],
+      "configuration_error": null
+    },
+    {
+      "mode": "14.2",
+      "read_methods": [
+        "read_text"
+      ],
+      "configuration_error": null
+    },
+    {
+      "mode": "14.3",
+      "read_methods": [
+        "read_text"
+      ],
+      "configuration_error": null
+    },
+    {
+      "mode": "14.4",
+      "read_methods": [
+        "read_text"
+      ],
+      "configuration_error": null
+    },
+    {
+      "mode": "15",
+      "read_methods": [
+        "read_text"
+      ],
+      "configuration_error": null
+    },
+    {
+      "mode": "16",
+      "read_methods": [
+        "read_text"
+      ],
+      "configuration_error": null
+    },
+    {
+      "mode": "17",
+      "read_methods": [
+        "read_text"
+      ],
+      "configuration_error": null
+    },
+    {
+      "mode": "18",
+      "read_methods": [
+        "read_text"
+      ],
+      "configuration_error": null
+    },
+    {
+      "mode": "19",
+      "read_methods": [
+        "read_text"
+      ],
+      "configuration_error": null
+    },
+    {
+      "mode": "20",
+      "read_methods": [],
+      "configuration_error": null
+    },
+    {
+      "mode": "21",
+      "read_methods": [
+        "read_text"
+      ],
+      "configuration_error": null
+    },
+    {
+      "mode": "22",
+      "read_methods": [
+        "read_text"
+      ],
+      "configuration_error": null
+    },
+    {
+      "mode": "23",
+      "read_methods": [
+        "read_text"
+      ],
+      "configuration_error": null
+    },
+    {
+      "mode": "24",
+      "read_methods": [
+        "read_text"
+      ],
+      "configuration_error": null
+    },
+    {
+      "mode": "25",
+      "read_methods": [
+        "read_text"
+      ],
+      "configuration_error": null
+    },
+    {
+      "mode": "26",
+      "read_methods": [
+        "read_text"
+      ],
+      "configuration_error": null
+    },
+    {
+      "mode": "27",
+      "read_methods": [
+        "read_text"
+      ],
+      "configuration_error": null
+    },
+    {
+      "mode": "28",
+      "read_methods": [
+        "read_text"
+      ],
+      "configuration_error": null
+    },
+    {
+      "mode": "29",
+      "read_methods": [
+        "read_text"
+      ],
+      "configuration_error": null
+    },
+    {
+      "mode": "30",
+      "read_methods": [
+        "read_text"
+      ],
+      "configuration_error": null
+    },
+    {
+      "mode": "31",
+      "read_methods": [
+        "read_text"
+      ],
+      "configuration_error": null
+    },
+    {
+      "mode": "31.1",
+      "read_methods": [],
+      "configuration_error": null
+    },
+    {
+      "mode": "31.2",
+      "read_methods": [
+        "read_text"
+      ],
+      "configuration_error": null
+    },
+    {
+      "mode": "31.3",
+      "read_methods": [],
+      "configuration_error": null
+    },
+    {
+      "mode": "31.4",
+      "read_methods": [
+        "read_text"
+      ],
+      "configuration_error": null
+    },
+    {
+      "mode": "31.5",
+      "read_methods": [
+        "read_text"
+      ],
+      "configuration_error": null
+    },
+    {
+      "mode": "31.6",
+      "read_methods": [
+        "read_text"
+      ],
+      "configuration_error": null
+    },
+    {
+      "mode": "32",
+      "read_methods": [
+        "read_text"
+      ],
+      "configuration_error": null
+    },
+    {
+      "mode": "32.1",
+      "read_methods": [
+        "read_text"
+      ],
+      "configuration_error": null
+    },
+    {
+      "mode": "32.2",
+      "read_methods": [],
+      "configuration_error": null
+    },
+    {
+      "mode": "32.3",
+      "read_methods": [],
+      "configuration_error": null
+    },
+    {
+      "mode": "32.4",
+      "read_methods": [
+        "read_text"
+      ],
+      "configuration_error": null
+    },
+    {
+      "mode": "32.5",
+      "read_methods": [],
+      "configuration_error": null
+    },
+    {
+      "mode": "32.6",
+      "read_methods": [],
+      "configuration_error": null
+    },
+    {
+      "mode": "32.7",
+      "read_methods": [
+        "read_text"
+      ],
+      "configuration_error": null
+    },
+    {
+      "mode": "32.8",
+      "read_methods": [],
+      "configuration_error": null
+    },
+    {
+      "mode": "33",
+      "read_methods": [
+        "read_text"
+      ],
+      "configuration_error": null
+    },
+    {
+      "mode": "33.1",
+      "read_methods": [
+        "read_text"
+      ],
+      "configuration_error": null
+    },
+    {
+      "mode": "33.2",
+      "read_methods": [
+        "read_text"
+      ],
+      "configuration_error": null
+    },
+    {
+      "mode": "33.3",
+      "read_methods": [
+        "read_text"
+      ],
+      "configuration_error": null
+    },
+    {
+      "mode": "33.4",
+      "read_methods": [
+        "read_text"
+      ],
+      "configuration_error": null
+    },
+    {
+      "mode": "33.5",
+      "read_methods": [
+        "read_text"
+      ],
+      "configuration_error": null
+    },
+    {
+      "mode": "33.6",
+      "read_methods": [],
+      "configuration_error": null
+    },
+    {
+      "mode": "33.7",
+      "read_methods": [
+        "read_text"
+      ],
+      "configuration_error": null
+    },
+    {
+      "mode": "33.8",
+      "read_methods": [
+        "read_text"
+      ],
+      "configuration_error": null
+    },
+    {
+      "mode": "34",
+      "read_methods": [
+        "read_text"
+      ],
+      "configuration_error": null
+    },
+    {
+      "mode": "34.1",
+      "read_methods": [
+        "read_text"
+      ],
+      "configuration_error": null
+    },
+    {
+      "mode": "34.2",
+      "read_methods": [
+        "read_text"
+      ],
+      "configuration_error": null
+    },
+    {
+      "mode": "35",
+      "read_methods": [
+        "read_text"
+      ],
+      "configuration_error": null
+    },
+    {
+      "mode": "36",
+      "read_methods": [],
+      "configuration_error": null
+    },
+    {
+      "mode": "37",
+      "read_methods": [],
+      "configuration_error": null
+    },
+    {
+      "mode": "38",
+      "read_methods": [],
+      "configuration_error": null
+    },
+    {
+      "mode": "39",
+      "read_methods": [],
+      "configuration_error": null
+    },
+    {
+      "mode": "40",
+      "read_methods": [
+        "read_text"
+      ],
+      "configuration_error": null
+    },
+    {
+      "mode": "43",
+      "read_methods": [
+        "read_text"
+      ],
+      "configuration_error": null
+    },
+    {
+      "mode": "44",
+      "read_methods": [],
+      "configuration_error": null
+    },
+    {
+      "mode": "45",
+      "read_methods": [
+        "read_text"
+      ],
+      "configuration_error": null
+    },
+    {
+      "mode": "46",
+      "read_methods": [
+        "read_text"
+      ],
+      "configuration_error": null
+    },
+    {
+      "mode": "46.1",
+      "read_methods": [
+        "read_text"
+      ],
+      "configuration_error": null
+    },
+    {
+      "mode": "47",
+      "read_methods": [
+        "read_text"
+      ],
+      "configuration_error": null
+    },
+    {
+      "mode": "41",
+      "read_methods": [
+        "read_text"
+      ],
+      "configuration_error": null
+    },
+    {
+      "mode": "41.1",
+      "read_methods": [
+        "read_text"
+      ],
+      "configuration_error": null
+    },
+    {
+      "mode": "41.2",
+      "read_methods": [],
+      "configuration_error": null
+    },
+    {
+      "mode": "41.3",
+      "read_methods": [
+        "read_text"
+      ],
+      "configuration_error": null
+    },
+    {
+      "mode": "41.4",
+      "read_methods": [
+        "read_text"
+      ],
+      "configuration_error": null
+    },
+    {
+      "mode": "41.5",
+      "read_methods": [
+        "read_text"
+      ],
+      "configuration_error": null
+    },
+    {
+      "mode": "42",
+      "read_methods": [
+        "read_text"
+      ],
+      "configuration_error": null
+    },
+    {
+      "mode": "42.1",
+      "read_methods": [
+        "read_text"
+      ],
+      "configuration_error": null
+    },
+    {
+      "mode": "42.2",
+      "read_methods": [
+        "read_text"
+      ],
+      "configuration_error": null
+    },
+    {
+      "mode": "42.3",
+      "read_methods": [],
+      "configuration_error": null
+    },
+    {
+      "mode": "42.4",
+      "read_methods": [],
+      "configuration_error": null
+    },
+    {
+      "mode": "42.5",
+      "read_methods": [
+        "read_text"
+      ],
+      "configuration_error": null
+    },
+    {
+      "mode": "48",
+      "read_methods": [
+        "read_text"
+      ],
+      "configuration_error": null
+    },
+    {
+      "mode": "48.1",
+      "read_methods": [
+        "read_text"
+      ],
+      "configuration_error": null
+    },
+    {
+      "mode": "48.1-legacy",
+      "read_methods": [
+        "read_text"
+      ],
+      "configuration_error": null
+    },
+    {
+      "mode": "48.2",
+      "read_methods": [
+        "read_text"
+      ],
+      "configuration_error": null
+    },
+    {
+      "mode": "48.3",
+      "read_methods": [
+        "read_text"
+      ],
+      "configuration_error": null
+    },
+    {
+      "mode": "50",
+      "read_methods": [
+        "read_text"
+      ],
+      "configuration_error": null
+    },
+    {
+      "mode": "50.1",
+      "read_methods": [
+        "read_text"
+      ],
+      "configuration_error": null
+    },
+    {
+      "mode": "50.2",
+      "read_methods": [
+        "read_text"
+      ],
+      "configuration_error": null
+    },
+    {
+      "mode": "50.3",
+      "read_methods": [
+        "read_text"
+      ],
+      "configuration_error": null
+    },
+    {
+      "mode": "49",
+      "read_methods": [
+        "read_text"
+      ],
+      "configuration_error": null
+    },
+    {
+      "mode": "90",
+      "read_methods": [],
+      "configuration_error": null
+    },
+    {
+      "mode": "51",
+      "read_methods": [
+        "read_text"
+      ],
+      "configuration_error": null
+    }
+  ]
+}

@@ -1,0 +1,55 @@
+ekf_filter_node:
+  ros__parameters:
+    frequency: 50.0
+
+    # The real Protocol 4.2 BASE_STATE measured during no-motion acceptance is
+    # about 20 Hz. Four missed 50 ms periods switch the EKF to prediction-only
+    # updates. This filter timeout is not the independent motion watchdog.
+    sensor_timeout: 0.2
+    two_d_mode: true
+    publish_tf: true
+    publish_acceleration: false
+    print_diagnostics: true
+    debug: false
+
+    transform_time_offset: 0.0
+    transform_timeout: 0.0
+
+    map_frame: map
+    odom_frame: odom
+    base_link_frame: base_footprint
+    world_frame: odom
+
+    odom0: /wheel/odom
+
+    # State order:
+    # x, y, z, roll, pitch, yaw,
+    # vx, vy, vz, vroll, vpitch, vyaw,
+    # ax, ay, az
+    #
+    # Protocol 4 pose and twist originate from the same wheel encoders and
+    # MCU integration. Fuse only directly reported vx_actual and wz_actual
+    # here to avoid double-counting correlated integrated pose information.
+    odom0_config: [false, false, false,
+                   false, false, false,
+                   true,  false, false,
+                   false, false, true,
+                   false, false, false]
+    odom0_queue_size: 10
+    odom0_nodelay: true
+
+    # These options affect pose fields. They remain false because this input
+    # contributes only twist variables.
+    odom0_differential: false
+    odom0_relative: false
+
+    use_control: false
+
+    # Future IMU integration point (intentionally disabled until a real,
+    # calibrated /imu/data source and covariance are available):
+    # imu0: /imu/data
+    # imu0_config: [false, false, false,
+    #               false, false, true,
+    #               false, false, false,
+    #               false, false, true,
+    #               false, false, false]

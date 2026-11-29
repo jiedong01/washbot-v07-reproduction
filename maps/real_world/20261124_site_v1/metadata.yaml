@@ -1,0 +1,209 @@
+id: 20261124_site_v1
+session_id: 20261124T100833_modertab_8844f3abf011
+site: WashBot 实机场地，现场名称未记录
+mode: debug-v2 menu 4 / RTAB manual mapping
+source_overlay: install_v2
+collection:
+  start_utc: '2026-11-24T10:08:33.607005+00:00'
+  first_observation_utc: '2026-11-24T10:08:56.874702+00:00'
+  last_observation_utc: '2026-11-24T10:12:25.428615+00:00'
+  database_last_write_utc: '2026-11-24T10:12:29.422317+00:00'
+  artifact_created_utc: '2026-11-24T10:12:33.808884+00:00'
+  result: COMPLETED
+  save_requested: true
+  fake_data_used: false
+  database_writer_exit: 0
+  two_matching_ply_exports:
+  - 20261124T101237_modertab_725a752f28f6
+  - 20261124T101256_modertab_cd75741bfcb2
+  inventory_cutoff_utc: '2026-11-24T13:32:40.798711+00:00'
+source_git:
+  commit: 189c2b0c9ffb15fbbe422c0356bcbdaf3f2bbb5a
+  branch: refactor/debug-control-plane-v2-delivery
+  dirty: true
+  recorded_status_scope:
+  - src/washbot_debug_control
+  - tools/debug_control_plane_baseline
+  - docs/debug_control_plane_v2
+  - .github
+  tracked_changes_in_scope: 15
+  untracked_in_scope: 62
+  field_tree_fully_reproduced: false
+field_recheck:
+  audited_utc: '2026-11-25T08:34:19.959862+00:00'
+  field_source_commit: 8da22117b82af4f93202a0e9b4f8a9c116b3cacc
+  map_archive_commit: 82e1be7ba64f88253cb3deb716bd74180308a972
+  field_source_and_tool_paths_compared: 1066
+  field_source_and_tool_mismatches: 0
+  same_fixed_joints_as_capture: 5
+  equal_capture_config_files: [navigation_xacro, rtabmap_mapping, ekf_localization_p6, p6_mapping_inputs]
+  sessions_total: 90
+  sessions_after_previous_cutoff: 6
+  later_successful_map_saves: 0
+sensors:
+- OAK RGB-D, registered color and depth
+- RPLIDAR C1 planar scan
+- P6 wheel odometry and IMU yaw rate in the recorded EKF configuration
+frames:
+  map: local metric SLAM frame, no geodetic alignment
+  odom: continuous local odometry
+  base_footprint: planar base used by RTAB and EKF
+  base_link: fixed child of base_footprint at z=0.085 m
+  robot_axes: x forward, y left, z up
+  optical_axes: x right, y down, z forward
+  tf_snapshot: calibration/washbot_navigation.urdf
+  home_pose: null
+  surveyed_site_boundary: null
+occupancy:
+  yaml: occupancy/map.yaml
+  image: occupancy/map.pgm
+  derivation: Per-frame majority of RTAB free/ground versus obstacle cells using stored optimized poses. Ties and unobserved cells are unknown. No global grid in database.
+  source_frames: 122
+  width: 203
+  height: 167
+  resolution_m: 0.05000000074505806
+  origin_xy_yaw:
+  - -5.375000080093741
+  - -4.5750000681728125
+  - 0.0
+  extent_m:
+  - 10.150000151246786
+  - 8.350000124424696
+  image_rows: top row is highest map Y; lower-left origin is corner of first ROS cell
+  pixel_values:
+    free: 254
+    occupied: 0
+    unknown: 128
+  ros_cell_counts:
+    free: 11279
+    occupied: 577
+    unknown: 22045
+  ros_data_sha256: 63754169d14a780d8b9a5b663a8200bbf05b9f0e13e2145119927c24f3fe8cc7
+rtab_database:
+  session: 20261124T100833_modertab_8844f3abf011
+  bytes: 81350656
+  sha256: 2ffa239c66b27450e5e091e67dc9f308b3fa0749599541e3d8e677b971d19350
+  sqlite_integrity: ok
+  rtab_version: 0.24.2
+  nodes: 328
+  rgb_frames: 328
+  laser_points: 94773
+  optimized_poses: 122
+  availability: private Git data archive
+  source_filename: rtab_test.db
+  archive_member: scans/20261124T100833_modertab_8844f3abf011/raw/20261124T100833_modertab_8844f3abf011/home/sunrise/ros2_ws/debug_sessions/20261124T100833_modertab_8844f3abf011/rtab_test.db
+  download_url: https://github.com/Aatrox114/washbot_ros2/archive/f57efb07b7d6c3de201c13701296951f187215fd.zip
+  private_data_commit: f57efb07b7d6c3de201c13701296951f187215fd
+  private_data_branch: archive/rtab-database-20261124
+  archive_format: GitHub ZIP of a data-only tree containing a two-volume gzip stream
+  compressed_bytes: 60302317
+  compressed_sha256: e68677ee4e636ce043a15995ac2afb645a002967d80e65d79dc30bcd24de331e
+  parts_in_order:
+    - path: rtab_test.db.gz.part-00
+      bytes: 33554432
+      sha256: dc673f53ee53bcba50a9e40a7f18b63369230a9e48ef91688291a745936a1247
+    - path: rtab_test.db.gz.part-01
+      bytes: 26747885
+      sha256: 2b1c91735e3dae3396b77653d0c8409eb50ba89495c7ca32c9b5422b638224d2
+  raw_rgb_present: true
+  review: All 328 RGB thumbnails inspected; floor markings and drains visible; no identifiable person or license plate observed at inspection resolution.
+pointclouds:
+  rtab_cloud.ply.gz:
+    vertices: 187319
+    xyz_min_m:
+    - -1.1641812324523926
+    - -2.0333189964294434
+    - 0.20945262908935547
+    xyz_max_m:
+    - 4.555920600891113
+    - 3.0730440616607666
+    - 1.7536300420761108
+    frame: map
+    unit: m
+    uncompressed_bytes: 5807755
+    uncompressed_sha256: 49fe9040b8241049cf2b79d09be32d47be2cfac10589c592352df60752e5cf91
+  laser_registered.ply.gz:
+    vertices: 36112
+    xyz_min_m:
+    - -12.400130271911621
+    - -12.919026374816895
+    - 0.41100001335144043
+    xyz_max_m:
+    - 4.697911262512207
+    - 4.60769510269165
+    - 0.41100001335144043
+    frame: map
+    unit: m
+    uncompressed_bytes: 577936
+    uncompressed_sha256: 0d8f7b662fd4c4b7503494feededd3a6911491eb9ad62982275ffef60884591c
+pose_graph:
+  nodes: 328
+  optimized_poses: 122
+  directed_constraints: 494
+  unique_pairs: 247
+  global_loop_closures: 0
+field_conditions: 可见地坪、线标、排水沟。车辆在位情况、物理周界、工位占用状态未记录。
+limitations:
+- 已知面积约 29.64 m²，局部覆盖
+- 点云局部有条带和空洞
+- 没有独立真值、实测 HOME、可确认的语义标注或 OctoMap
+later_incomplete_session:
+  session: 20261124T132057_modertab_c6dda01a5692
+  bytes: 165244928
+  sha256: c0d5a1456f90acabc5fee8508255e86d51b1597a421140d1ce420b10d9d26c8c
+  sqlite_integrity: ok
+  rtab_version: 0.24.2
+  nodes: 662
+  rgb_frames: 662
+  laser_points: 196325
+  optimized_poses: 365
+  end_utc: '2026-11-24T13:28:41.381380+00:00'
+  result: SAFETY_NOT_READY
+  save_requested_present: false
+  export_manifest_present: false
+asset_files:
+  README.md:
+    bytes: 6723
+    sha256: 6a8cf735275d73fe8c844b0530fa4e5fc89bad1fa03f40830a2dffb7cb5bdd5e
+  calibration/rgbd_camera_models.csv.gz:
+    bytes: 15334
+    sha256: 46692e9244378deb1b92d8996f204c53c5d8c51a1ffdef75fc255d4deeafc020
+  calibration/washbot_navigation.urdf:
+    bytes: 1694
+    sha256: 85b7e4b9e33bff7e456e8d39e7077fa63297dbcff879c4f43c8f0c3c303e97c3
+  calibration/washbot_navigation.urdf.xacro:
+    bytes: 2557
+    sha256: 4a69518e8fe1cabce1046d08891930383625eb5c6627df3ebae72a9cae3d4b7b
+  graph/pose_graph.json:
+    bytes: 300904
+    sha256: 4a8e56f2f6c71dd5e6f28b2fb0869bc3d65b684cd4af3a865676fd4b59251874
+  graph/trajectory.csv:
+    bytes: 55274
+    sha256: 6db010ffb54ef0686a9ce88a029a79b76018b3f8693fbb63981cfc0a6911ec9a
+  occupancy/map.pgm:
+    bytes: 33916
+    sha256: dc2b7ad8197d9ffd5836614de183957dfab1b15ae8cba05f2ec510c41458e34c
+  occupancy/map.yaml:
+    bytes: 169
+    sha256: 215144bfbeae6461868aa53660d253b1306556a21ece93488de9c89890b89df9
+  parameters/ekf_localization_p6.yaml:
+    bytes: 1044
+    sha256: bb4963bf17a823cec0ee31f4f054f5999f610b22641fa8cbbdda07f5cf1705c9
+  parameters/observed.yaml:
+    bytes: 1625
+    sha256: a127ad2a74b08df53225e88f4853b15228b52a75067a6d823f7e93e7475128b2
+  parameters/p6_mapping_inputs.yaml:
+    bytes: 209
+    sha256: 0c8d9313a0eb7cfa1128fa3c060fa334b203c5f513583205832c9d3d445969f9
+  parameters/rtabmap_mapping.yaml:
+    bytes: 1130
+    sha256: d4380be7ebd81377fa5749f0bbac75dfd475a66c5f0702215a0e63050bf4cb14
+  pointcloud/laser_registered.ply.gz:
+    bytes: 287758
+    sha256: a5e3114b99f3d4e7b78e2e85ab668afb2c0202d068022195cdc2ea5ccb9924f5
+  pointcloud/rtab_cloud.ply.gz:
+    bytes: 4932794
+    sha256: 855c4e0889ced7bd57c5c714437a62cbb3ba7ba0f2b665209e092b2ae1a48a65
+  preview/occupancy.png:
+    bytes: 40864
+    sha256: e2df1430c5fef4e9bd8c0fe9a368ea934545c98f18d0bc9dd7971d081e4cb80b

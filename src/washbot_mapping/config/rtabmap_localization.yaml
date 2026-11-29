@@ -1,0 +1,54 @@
+rtabmap:
+  ros__parameters:
+    use_sim_time: false
+    frame_id: base_footprint
+    map_frame_id: map
+    odom_frame_id: odom
+    odom_topic: /odom
+    publish_tf: true
+
+    wait_for_transform: 0.5
+    tf_tolerance: 0.3
+    tf_delay: 0.05
+
+    subscribe_rgb: true
+    subscribe_depth: true
+    subscribe_rgbd: false
+    subscribe_stereo: false
+    subscribe_scan: true
+    subscribe_scan_cloud: false
+    subscribe_odom_info: false
+
+    approx_sync: true
+    sync_queue_size: 100
+    topic_queue_size: 50
+
+    # Localization loads an existing RTAB-Map database. Do not grow the graph.
+    database_path: ""
+    map_always_update: false
+    Mem/IncrementalMemory: "false"
+    Mem/InitWMWithAllNodes: "true"
+
+    Rtabmap/DetectionRate: "5.0"
+    RGBD/LinearUpdate: "0.02"
+    RGBD/AngularUpdate: "0.02"
+
+    # Visual + ICP: RGB-D for appearance, C1 /scan for 2D geometry.
+    Reg/Strategy: "2"
+    Reg/Force3DoF: "true"
+    Optimizer/Slam2D: "true"
+
+    Grid/Sensor: "0"
+    Grid/RangeMax: "16.0"
+    Grid/CellSize: "0.05"
+    Grid/NormalsSegmentation: "true"
+    Grid/NormalK: "20"
+    Grid/MaxGroundAngle: "0.45"
+    Grid/MaxGroundHeight: "0.03"
+    Grid/MaxObstacleHeight: "2.0"
+    Grid/ClusterRadius: "0.15"
+    Grid/MinClusterSize: "150"
+
+    Icp/MaxCorrespondenceDistance: "0.10"
+    Icp/VoxelSize: "0.10"
+    Icp/Iterations: "30"

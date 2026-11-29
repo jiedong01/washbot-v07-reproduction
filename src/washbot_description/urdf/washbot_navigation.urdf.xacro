@@ -1,0 +1,71 @@
+<?xml version="1.0"?>
+<robot name="washbot_navigation" xmlns:xacro="http://www.ros.org/wiki/xacro">
+  <!--
+    Navigation-only TF description. This file intentionally contains no
+    Gazebo plugins, control plugins, moving joints, or joint-state dependency.
+  -->
+
+  <!--
+    TEMPORARY: copied from washbot.urdf.xacro's existing
+    base_footprint -> base_link offset. The physical base_link height above
+    the floor MUST be confirmed by measurement on the real robot.
+  -->
+  <xacro:arg name="base_link_height_above_ground" default="0.085"/>
+
+  <link name="base_footprint"/>
+  <link name="base_link"/>
+
+  <joint name="base_footprint_to_base_link" type="fixed">
+    <parent link="base_footprint"/>
+    <child link="base_link"/>
+    <origin
+      xyz="0 0 $(arg base_link_height_above_ground)"
+      rpy="0 0 0"/>
+  </joint>
+
+  <link name="rplidar_link"/>
+
+  <!--
+    C1 on the left (+Y). Stitched /scan has θ'=0 on the arrow / look center.
+    yaw = π/2 so rplidar_link +X = base_link +Y (正左). Translation updated from
+    2026-11-20 base_link measurements; do not use the old +π yaw (4.712) — that pointed +X
+    to -Y and disagreed with left-side mounting.
+  -->
+  <joint name="base_link_to_rplidar_link" type="fixed">
+    <parent link="base_link"/>
+    <child link="rplidar_link"/>
+    <origin xyz="0.0 0.1605 0.326" rpy="0.0 0.0 1.570796"/>
+  </joint>
+
+  <link name="imu_link"/>
+  <joint name="base_link_to_imu_link" type="fixed">
+    <parent link="base_link"/>
+    <child link="imu_link"/>
+    <origin xyz="0 0 0" rpy="0 0 0"/>
+  </joint>
+
+  <!-- LEVEL mount measured relative to base_link, 2026-11-20.
+       Camera link uses body axes; optical rotation remains separate. -->
+  <xacro:arg name="oak_camera_x" default="0.0"/>
+  <xacro:arg name="oak_camera_y" default="0.130"/>
+  <xacro:arg name="oak_camera_z" default="1.945"/>
+  <xacro:arg name="oak_camera_pitch" default="0.610865238"/>
+  <xacro:arg name="oak_camera_yaw" default="1.570796"/>
+
+  <link name="oak_rgb_camera_link"/>
+  <joint name="base_link_to_oak_rgb_camera_link" type="fixed">
+    <parent link="base_link"/>
+    <child link="oak_rgb_camera_link"/>
+    <origin
+      xyz="$(arg oak_camera_x) $(arg oak_camera_y) $(arg oak_camera_z)"
+      rpy="0 $(arg oak_camera_pitch) $(arg oak_camera_yaw)"/>
+  </joint>
+
+  <link name="oak_rgb_camera_optical_frame"/>
+  <joint name="oak_rgb_camera_optical_joint" type="fixed">
+    <parent link="oak_rgb_camera_link"/>
+    <child link="oak_rgb_camera_optical_frame"/>
+    <origin xyz="0 0 0" rpy="-1.5708 0 -1.5708"/>
+  </joint>
+
+</robot>

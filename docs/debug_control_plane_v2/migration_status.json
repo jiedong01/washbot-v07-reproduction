@@ -1,0 +1,33 @@
+{
+  "classifications": {
+    "UTILITY": 18,
+    "LEGACY": 9,
+    "ACTIVE": 66,
+    "LOCKED": 3,
+    "ALIAS": 1
+  },
+  "implementations": {
+    "static_profile": 81,
+    "legacy_passthrough": 8,
+    "locked": 3,
+    "native_v2": 5
+  },
+  "execution_parity": {
+    "STATICALLY_MIGRATED_RUNTIME_PENDING": 28,
+    "LEGACY_ONLY": 8,
+    "STATIC_KNOWN_DIFFERENCE": 56,
+    "LOCKED": 3,
+    "STATIC_PASS": 2
+  },
+  "registry_coverage": 97,
+  "migration_stages": {
+    "NATIVE_V2": 5,
+    "STATICALLY_MIGRATED": 81,
+    "RUNTIME_BLOCKED": 0,
+    "LEGACY_ONLY": 8,
+    "LOCKED": 3,
+    "UNKNOWN": 0
+  },
+  "final_status": "V2_STATIC_CONVERGENCE_READY",
+  "runtime_tested": false
+}

@@ -1,0 +1,47 @@
+schema_version: 1
+map_id: 20261124_site_v1
+frame_id: map
+map_checksums:
+  occupancy/map.yaml: 215144bfbeae6461868aa53660d253b1306556a21ece93488de9c89890b89df9
+  occupancy/map.pgm: dc2b7ad8197d9ffd5836614de183957dfab1b15ae8cba05f2ec510c41458e34c
+  SHA256SUMS: 19cb1c709c50dca3d9733acf6c697f899851783e31e391c81b99842f06bf86fd
+sources:
+  geometry:
+    path: review-sources/geometry-257e58f8b5bd6d7b92156a5a7af2466ae3b13e6d45bc94c9e19f6706eae462a7.json
+    generated_path: geometry/candidates.json
+    sha256: 257e58f8b5bd6d7b92156a5a7af2466ae3b13e6d45bc94c9e19f6706eae462a7
+revision: 14
+confirmation_status: confirmed
+confirmed_at: '2026-11-28T08:53:38.471186+00:00'
+updated_at: '2026-11-28T08:53:38.471186+00:00'
+bays:
+- id: bay_01
+  status: confirmed
+  corners_m:
+  - - -0.5508407228524883
+    - -0.6285928522781274
+  - - 3.7963065593184293
+    - 0.15766825646633276
+  - - 3.505288009140361
+    - 1.7666763650933541
+  - - -0.8418592730305563
+    - 0.9804152563488941
+  center_m:
+  - 1.4772236431439365
+  - 0.5690417564076133
+  length_m: 4.417679936800544
+  width_m: 1.635114335505395
+  yaw_rad: 0.1789338540176968
+  area_m2: 7.223411794337138
+  coverage:
+    free_ratio: 1.0
+    occupied_ratio: 0.0
+    unknown_ratio: 0.0
+    outside_map_ratio: 0.0
+  source: human
+  provenance:
+    geometry_candidate: bay_01
+    ai_candidate: null
+    editing_source: human
+    human_edited: true
+    confirmed_at: '2026-11-28T08:53:38.471186+00:00'

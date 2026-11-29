@@ -1,0 +1,97 @@
+{
+  "status": "PARTIAL",
+  "engineering_checks": {
+    "structured_pruning": "PASS",
+    "onnx_export_and_cpu_inference": "PASS",
+    "bpu_compilation_and_actual_x5_inference": "PASS",
+    "ros2_build": "PASS",
+    "numerical_unit_tests": "6 passed",
+    "python_api": "PASS",
+    "ros2_service_and_photo_replay": "PASS",
+    "error_semantics_and_shutdown": "PASS",
+    "bpu_continuous_calls_5000": "PASS",
+    "other_packages_unchanged": "715 files unchanged",
+    "live_camera": "NOT RUN - user approved photo replay"
+  },
+  "limitations": [
+    "Public test: 39/50 positive detected, 6/50 negatives false positive; insufficient evidence of high reliability in a wash bay",
+    "W8A16 chosen for site sensitivity; pure INT8 activation accuracy was insufficient",
+    "Pure pruning FLOPs reduction 17.34%, below reference 20% target",
+    "Site checks cover only one white car; no empty wash-bay dataset; synthetic partial crop missed"
+  ],
+  "final_model": {
+    "model_file": "vehicle_pruned_int8w_int16a.bin",
+    "sha256": "ad0d72dccc5bea80611afc4aa727f1767c4ba0b5f20a1ac47cdf820c136d1a55",
+    "bin_bytes": 6818039,
+    "parameters": 1481702,
+    "flops": 3453332800,
+    "quantization": {
+      "weights": "INT8",
+      "activations": "INT16",
+      "accumulation": "INT32",
+      "output_interface": "FLOAT32 dequantized raw logits",
+      "convolution_weight_elements_by_dtype": {
+        "INT8": 1472841
+      }
+    },
+    "pruning": {
+      "strategy": "bottleneck",
+      "importance": "taylor",
+      "requested_channel_ratio": 0.5,
+      "round_to": 8,
+      "parameter_reduction": 0.16063718298050722,
+      "flops_reduction": 0.1733505276450138
+    }
+  },
+  "public_test_metrics": {
+    "images": 100,
+    "positive_images": 50,
+    "negative_images": 50,
+    "image_tp": 39,
+    "image_fp": 6,
+    "image_tn": 44,
+    "image_fn": 11,
+    "image_precision": 0.8666666666666667,
+    "image_recall": 0.78,
+    "negative_false_positive_rate": 0.12,
+    "box_tp_iou50": 64,
+    "box_fp_iou50": 45,
+    "box_fn_iou50": 143,
+    "box_precision_iou50": 0.5871559633027523,
+    "box_recall_iou50": 0.30917874396135264,
+    "box_f1_iou50": 0.4050632911392405,
+    "metric_note": "Fixed confidence threshold; IoU=.50; not COCO mAP; public subset only"
+  },
+  "timing_ms": {
+    "preprocess": {
+      "mean": 8.835044334075064,
+      "p50": 8.642199994937982,
+      "p95": 10.413411162153352,
+      "min": 6.8001019972143695,
+      "max": 15.722406009444967
+    },
+    "bpu_runtime_call": {
+      "mean": 18.70195712138957,
+      "p50": 18.73499950306723,
+      "p95": 18.793814106902573,
+      "min": 17.525232993648387,
+      "max": 19.170518993632868
+    },
+    "postprocess": {
+      "mean": 5.927146195739624,
+      "p50": 6.272770995565224,
+      "p95": 6.646075595199363,
+      "min": 2.7586990036070347,
+      "max": 6.9972269993741065
+    },
+    "end_to_end": {
+      "mean": 33.46414765120426,
+      "p50": 33.31151299789781,
+      "p95": 35.47905599407386,
+      "min": 28.06902999873273,
+      "max": 40.82344700873364
+    }
+  },
+  "ros2_status": "PASS",
+  "cli_status": "PASS"
+}

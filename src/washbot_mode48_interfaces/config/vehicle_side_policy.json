@@ -1,0 +1,19 @@
+{
+  "target": 0.200,
+  "allowed_min": 0.150,
+  "allowed_max": 0.250,
+  "trigger_low": 0.145,
+  "trigger_high": 0.255,
+  "trigger_scans": 2,
+  "adjust_forward": 0.200,
+  "max_step": 0.035,
+  "settle_margin": 0.050,
+  "uncertainty_margin": 0.025,
+  "precorner_region": 0.300,
+  "candidate_advance": 0.020,
+  "corner_min": 0.140,
+  "corner_max": 0.250,
+  "lidar_y": 0.1515,
+  "parallel_tolerance": 0.08726646259971647,
+  "reacquire_timeout": 5.0
+}

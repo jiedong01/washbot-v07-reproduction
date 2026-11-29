@@ -1,0 +1,623 @@
+{
+  "scope": "Original91 pending entries; five native implementations tracked separately",
+  "groups": [
+    {
+      "runner": "acceptance",
+      "count": 7,
+      "modes": [
+        {
+          "mode": "35",
+          "handler": "debug_protocol44_prerequisite_gate",
+          "source": "debug.sh:11778",
+          "implementation": "native_v2"
+        },
+        {
+          "mode": "36",
+          "handler": "debug_protocol44_step41",
+          "source": "debug.sh:11779",
+          "implementation": "static_profile"
+        },
+        {
+          "mode": "37",
+          "handler": "debug_protocol44_step42",
+          "source": "debug.sh:11780",
+          "implementation": "static_profile"
+        },
+        {
+          "mode": "38",
+          "handler": "debug_protocol44_step43",
+          "source": "debug.sh:11781",
+          "implementation": "static_profile"
+        },
+        {
+          "mode": "39",
+          "handler": "debug_protocol44_step44",
+          "source": "debug.sh:11782",
+          "implementation": "static_profile"
+        },
+        {
+          "mode": "40",
+          "handler": "debug_protocol5_imu_static_acceptance",
+          "source": "debug.sh:11783",
+          "implementation": "static_profile"
+        },
+        {
+          "mode": "50",
+          "handler": "debug_protocol5_spray_run",
+          "source": "debug.sh:11807",
+          "implementation": "static_profile"
+        }
+      ]
+    },
+    {
+      "runner": "artifact_export",
+      "count": 2,
+      "modes": [
+        {
+          "mode": "41.5",
+          "handler": "debug_mapping_semantic_export_cloud",
+          "source": "debug.sh:11795",
+          "implementation": "static_profile"
+        },
+        {
+          "mode": "48.3",
+          "handler": "debug_wheel_stop_export",
+          "source": "debug.sh:11806",
+          "implementation": "native_v2"
+        }
+      ]
+    },
+    {
+      "runner": "base_session",
+      "count": 3,
+      "modes": [
+        {
+          "mode": "12",
+          "handler": "debug_real_base_new",
+          "source": "debug.sh:11727",
+          "implementation": "static_profile"
+        },
+        {
+          "mode": "13",
+          "handler": "debug_real_joint_new",
+          "source": "debug.sh:11728",
+          "implementation": "static_profile"
+        },
+        {
+          "mode": "21",
+          "handler": "debug_arbiter_independent",
+          "source": "debug.sh:11740",
+          "implementation": "static_profile"
+        }
+      ]
+    },
+    {
+      "runner": "calibration",
+      "count": 2,
+      "modes": [
+        {
+          "mode": "43",
+          "handler": "debug_protocol5_imu_axis_calibration",
+          "source": "debug.sh:11784",
+          "implementation": "static_profile"
+        },
+        {
+          "mode": "44",
+          "handler": "debug_protocol5_imu_covariance_calibration",
+          "source": "debug.sh:11785",
+          "implementation": "static_profile"
+        }
+      ]
+    },
+    {
+      "runner": "legacy_terminal",
+      "count": 8,
+      "modes": [
+        {
+          "mode": "2",
+          "handler": "debug_mapping_3d",
+          "source": "debug.sh:11717",
+          "implementation": "legacy_passthrough"
+        },
+        {
+          "mode": "3",
+          "handler": "debug_save_2d_map",
+          "source": "debug.sh:11718",
+          "implementation": "legacy_passthrough"
+        },
+        {
+          "mode": "4",
+          "handler": "debug_navigation",
+          "source": "debug.sh:11719",
+          "implementation": "legacy_passthrough"
+        },
+        {
+          "mode": "5",
+          "handler": "debug_teleop",
+          "source": "debug.sh:11720",
+          "implementation": "legacy_passthrough"
+        },
+        {
+          "mode": "6",
+          "handler": "debug_rviz",
+          "source": "debug.sh:11721",
+          "implementation": "legacy_passthrough"
+        },
+        {
+          "mode": "9",
+          "handler": "debug_quick_drive",
+          "source": "debug.sh:11724",
+          "implementation": "legacy_passthrough"
+        },
+        {
+          "mode": "10",
+          "handler": "debug_view_db",
+          "source": "debug.sh:11725",
+          "implementation": "legacy_passthrough"
+        },
+        {
+          "mode": "11",
+          "handler": "debug_mapping_rgbd",
+          "source": "debug.sh:11726",
+          "implementation": "legacy_passthrough"
+        }
+      ]
+    },
+    {
+      "runner": "manual_control",
+      "count": 7,
+      "modes": [
+        {
+          "mode": "22",
+          "handler": "debug_protocol41_bench_new",
+          "source": "debug.sh:11741",
+          "implementation": "static_profile"
+        },
+        {
+          "mode": "24",
+          "handler": "debug_mapping_keyboard_new",
+          "source": "debug.sh:11743",
+          "implementation": "static_profile"
+        },
+        {
+          "mode": "26",
+          "handler": "debug_protocol43b_supervised_new",
+          "source": "debug.sh:11745",
+          "implementation": "static_profile"
+        },
+        {
+          "mode": "45",
+          "handler": "debug_protocol5_odom_trust_live",
+          "source": "debug.sh:11786",
+          "implementation": "static_profile"
+        },
+        {
+          "mode": "46",
+          "handler": "debug_simple_chassis_teleop",
+          "source": "debug.sh:11787",
+          "implementation": "static_profile"
+        },
+        {
+          "mode": "46.1",
+          "handler": "debug_simple_chassis_straight_traj",
+          "source": "debug.sh:11788",
+          "implementation": "static_profile"
+        },
+        {
+          "mode": "42.5",
+          "handler": "debug_simple_chassis_teleop",
+          "source": "debug.sh:11801",
+          "implementation": "static_profile"
+        }
+      ]
+    },
+    {
+      "runner": "mapping",
+      "count": 9,
+      "modes": [
+        {
+          "mode": "14",
+          "handler": "debug_workbay_mapping_submenu",
+          "source": "debug.sh:11729",
+          "implementation": "static_profile"
+        },
+        {
+          "mode": "14.1",
+          "handler": "debug_mapping_new",
+          "source": "debug.sh:11730",
+          "implementation": "static_profile"
+        },
+        {
+          "mode": "14.2",
+          "handler": "debug_workbay_mapping_preview",
+          "source": "debug.sh:11731",
+          "implementation": "static_profile"
+        },
+        {
+          "mode": "14.4",
+          "handler": "debug_protocol43_mapping_new",
+          "source": "debug.sh:11733",
+          "implementation": "static_profile"
+        },
+        {
+          "mode": "41",
+          "handler": "debug_mapping_semantic_run",
+          "source": "debug.sh:11790",
+          "implementation": "static_profile"
+        },
+        {
+          "mode": "41.1",
+          "handler": "debug_mapping_semantic_run",
+          "source": "debug.sh:11791",
+          "implementation": "static_profile"
+        },
+        {
+          "mode": "41.2",
+          "handler": "debug_mapping_semantic_run",
+          "source": "debug.sh:11792",
+          "implementation": "static_profile"
+        },
+        {
+          "mode": "41.3",
+          "handler": "debug_mapping_semantic_run",
+          "source": "debug.sh:11793",
+          "implementation": "static_profile"
+        },
+        {
+          "mode": "41.4",
+          "handler": "debug_mapping_semantic_motion_choice",
+          "source": "debug.sh:11794",
+          "implementation": "static_profile"
+        }
+      ]
+    },
+    {
+      "runner": "multistage_mapping",
+      "count": 1,
+      "modes": [
+        {
+          "mode": "47",
+          "handler": "debug_rtabmap_washbot_topics_test",
+          "source": "debug.sh:11789",
+          "implementation": "static_profile"
+        }
+      ]
+    },
+    {
+      "runner": "navigation",
+      "count": 3,
+      "modes": [
+        {
+          "mode": "15",
+          "handler": "debug_navigation_new",
+          "source": "debug.sh:11734",
+          "implementation": "static_profile"
+        },
+        {
+          "mode": "28",
+          "handler": "debug_protocol43_localization_new",
+          "source": "debug.sh:11747",
+          "implementation": "static_profile"
+        },
+        {
+          "mode": "49",
+          "handler": "debug_nav2_follow_48_export",
+          "source": "debug.sh:11811",
+          "implementation": "static_profile"
+        }
+      ]
+    },
+    {
+      "runner": "utility",
+      "count": 13,
+      "modes": [
+        {
+          "mode": "1",
+          "handler": "debug_env_check_new",
+          "source": "debug.sh:11716",
+          "implementation": "static_profile"
+        },
+        {
+          "mode": "7",
+          "handler": "debug_health_new",
+          "source": "debug.sh:11722",
+          "implementation": "static_profile"
+        },
+        {
+          "mode": "8",
+          "handler": "debug_clean_new",
+          "source": "debug.sh:11723",
+          "implementation": "static_profile"
+        },
+        {
+          "mode": "18",
+          "handler": "debug_protocol4_regression",
+          "source": "debug.sh:11737",
+          "implementation": "static_profile"
+        },
+        {
+          "mode": "19",
+          "handler": "debug_navigation_static_check",
+          "source": "debug.sh:11738",
+          "implementation": "static_profile"
+        },
+        {
+          "mode": "20",
+          "handler": "debug_logs_new",
+          "source": "debug.sh:11739",
+          "implementation": "static_profile"
+        },
+        {
+          "mode": "23",
+          "handler": "debug_protocol42_calibration_new",
+          "source": "debug.sh:11742",
+          "implementation": "static_profile"
+        },
+        {
+          "mode": "25",
+          "handler": "debug_protocol43_ultrasonic_new",
+          "source": "debug.sh:11744",
+          "implementation": "static_profile"
+        },
+        {
+          "mode": "27",
+          "handler": "debug_protocol43_map_save_new",
+          "source": "debug.sh:11746",
+          "implementation": "static_profile"
+        },
+        {
+          "mode": "29",
+          "handler": "debug_motion_chain_isolated",
+          "source": "debug.sh:11748",
+          "implementation": "static_profile"
+        },
+        {
+          "mode": "30",
+          "handler": "debug_protocol43_gate_review_new",
+          "source": "debug.sh:11749",
+          "implementation": "static_profile"
+        },
+        {
+          "mode": "42.4",
+          "handler": "debug_vehicle_lidar_follow_execute_locked",
+          "source": "debug.sh:11800",
+          "implementation": "static_profile"
+        },
+        {
+          "mode": "90",
+          "handler": "legacy_show_commands",
+          "source": "debug.sh:11812",
+          "implementation": "static_profile"
+        }
+      ]
+    },
+    {
+      "runner": "validation",
+      "count": 29,
+      "modes": [
+        {
+          "mode": "31",
+          "handler": "debug_mapping_validation_run",
+          "source": "debug.sh:11750",
+          "implementation": "static_profile"
+        },
+        {
+          "mode": "31.1",
+          "handler": "debug_mapping_validation_run",
+          "source": "debug.sh:11751",
+          "implementation": "static_profile"
+        },
+        {
+          "mode": "31.2",
+          "handler": "debug_mapping_validation_run",
+          "source": "debug.sh:11752",
+          "implementation": "static_profile"
+        },
+        {
+          "mode": "31.3",
+          "handler": "debug_mapping_validation_run",
+          "source": "debug.sh:11753",
+          "implementation": "static_profile"
+        },
+        {
+          "mode": "31.4",
+          "handler": "debug_mapping_validation_run",
+          "source": "debug.sh:11754",
+          "implementation": "static_profile"
+        },
+        {
+          "mode": "31.5",
+          "handler": "debug_mapping_validation_run",
+          "source": "debug.sh:11755",
+          "implementation": "static_profile"
+        },
+        {
+          "mode": "31.6",
+          "handler": "debug_mapping_validation_run",
+          "source": "debug.sh:11756",
+          "implementation": "static_profile"
+        },
+        {
+          "mode": "32",
+          "handler": "debug_vision_geometry_run",
+          "source": "debug.sh:11757",
+          "implementation": "static_profile"
+        },
+        {
+          "mode": "32.1",
+          "handler": "debug_vision_geometry_run",
+          "source": "debug.sh:11758",
+          "implementation": "static_profile"
+        },
+        {
+          "mode": "32.2",
+          "handler": "debug_vision_geometry_run",
+          "source": "debug.sh:11759",
+          "implementation": "static_profile"
+        },
+        {
+          "mode": "32.3",
+          "handler": "debug_vision_geometry_run",
+          "source": "debug.sh:11760",
+          "implementation": "static_profile"
+        },
+        {
+          "mode": "32.4",
+          "handler": "debug_vision_geometry_run",
+          "source": "debug.sh:11761",
+          "implementation": "static_profile"
+        },
+        {
+          "mode": "32.5",
+          "handler": "debug_vision_geometry_run",
+          "source": "debug.sh:11762",
+          "implementation": "static_profile"
+        },
+        {
+          "mode": "32.6",
+          "handler": "debug_vision_geometry_run",
+          "source": "debug.sh:11763",
+          "implementation": "static_profile"
+        },
+        {
+          "mode": "32.7",
+          "handler": "debug_vision_geometry_run",
+          "source": "debug.sh:11764",
+          "implementation": "static_profile"
+        },
+        {
+          "mode": "32.8",
+          "handler": "debug_vision_geometry_run",
+          "source": "debug.sh:11765",
+          "implementation": "static_profile"
+        },
+        {
+          "mode": "33",
+          "handler": "debug_perception_integration_run",
+          "source": "debug.sh:11766",
+          "implementation": "static_profile"
+        },
+        {
+          "mode": "33.1",
+          "handler": "debug_perception_integration_run",
+          "source": "debug.sh:11767",
+          "implementation": "static_profile"
+        },
+        {
+          "mode": "33.2",
+          "handler": "debug_perception_integration_run",
+          "source": "debug.sh:11768",
+          "implementation": "static_profile"
+        },
+        {
+          "mode": "33.3",
+          "handler": "debug_perception_integration_run",
+          "source": "debug.sh:11769",
+          "implementation": "static_profile"
+        },
+        {
+          "mode": "33.4",
+          "handler": "debug_perception_integration_run",
+          "source": "debug.sh:11770",
+          "implementation": "static_profile"
+        },
+        {
+          "mode": "33.5",
+          "handler": "debug_perception_integration_run",
+          "source": "debug.sh:11771",
+          "implementation": "static_profile"
+        },
+        {
+          "mode": "33.6",
+          "handler": "debug_perception_integration_run",
+          "source": "debug.sh:11772",
+          "implementation": "static_profile"
+        },
+        {
+          "mode": "33.7",
+          "handler": "debug_perception_integration_run",
+          "source": "debug.sh:11773",
+          "implementation": "static_profile"
+        },
+        {
+          "mode": "33.8",
+          "handler": "debug_perception_integration_run",
+          "source": "debug.sh:11774",
+          "implementation": "static_profile"
+        },
+        {
+          "mode": "34",
+          "handler": "debug_path_planner_run",
+          "source": "debug.sh:11775",
+          "implementation": "static_profile"
+        },
+        {
+          "mode": "34.1",
+          "handler": "debug_path_planner_run",
+          "source": "debug.sh:11776",
+          "implementation": "static_profile"
+        },
+        {
+          "mode": "34.2",
+          "handler": "debug_path_planner_run",
+          "source": "debug.sh:11777",
+          "implementation": "static_profile"
+        },
+        {
+          "mode": "42.3",
+          "handler": "debug_vehicle_lidar_follow_run",
+          "source": "debug.sh:11799",
+          "implementation": "static_profile"
+        }
+      ]
+    },
+    {
+      "runner": "workbay_follow",
+      "count": 7,
+      "modes": [
+        {
+          "mode": "42",
+          "handler": "debug_vehicle_lidar_follow_run",
+          "source": "debug.sh:11796",
+          "implementation": "static_profile"
+        },
+        {
+          "mode": "42.1",
+          "handler": "debug_lap1_follow_stack_start",
+          "source": "debug.sh:11797",
+          "implementation": "static_profile"
+        },
+        {
+          "mode": "42.2",
+          "handler": "debug_lap1_follow_stack_start",
+          "source": "debug.sh:11798",
+          "implementation": "static_profile"
+        },
+        {
+          "mode": "48",
+          "handler": "debug_wheel_stop_modes_run",
+          "source": "debug.sh:11802",
+          "implementation": "static_profile"
+        },
+        {
+          "mode": "48.1",
+          "handler": "debug_wheel_stop_modes_run",
+          "source": "debug.sh:11803",
+          "implementation": "static_profile"
+        },
+        {
+          "mode": "48.1-legacy",
+          "handler": "debug_wheel_stop_follow_session",
+          "source": "debug.sh:11804",
+          "implementation": "static_profile"
+        },
+        {
+          "mode": "48.2",
+          "handler": "debug_wheel_stop_modes_run",
+          "source": "debug.sh:11805",
+          "implementation": "static_profile"
+        }
+      ]
+    }
+  ]
+}

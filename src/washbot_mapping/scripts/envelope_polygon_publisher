@@ -1,0 +1,134 @@
+#!/usr/bin/env python3
+"""Publish /washbot_planner/vehicle_polygon from wheel-stop envelope snapshot."""
+
+from __future__ import annotations
+
+import json
+from pathlib import Path
+
+import rclpy
+import yaml
+from geometry_msgs.msg import PolygonStamped
+from rclpy.executors import ExternalShutdownException
+from rclpy.node import Node
+from rclpy.qos import DurabilityPolicy, QoSProfile, ReliabilityPolicy
+from std_msgs.msg import String
+
+from washbot_mapping.envelope_polygon import (
+    load_snapshot_file,
+    parse_snapshot_json,
+    snapshot_to_polygon,
+)
+
+
+class EnvelopePolygonPublisher(Node):
+    def __init__(self) -> None:
+        super().__init__('envelope_polygon_publisher')
+        self.declare_parameter(
+            'snapshot_topic', '/washbot/map/wheel_stop_snapshot'
+        )
+        self.declare_parameter(
+            'polygon_topic', '/washbot_planner/vehicle_polygon'
+        )
+        self.declare_parameter('frame_id', 'map')
+        self.declare_parameter('status_topic', '/washbot_planner/envelope_status')
+        self.declare_parameter('snapshot_file', '')
+
+        latched = QoSProfile(
+            depth=1,
+            reliability=ReliabilityPolicy.RELIABLE,
+            durability=DurabilityPolicy.TRANSIENT_LOCAL,
+        )
+        self.polygon_pub = self.create_publisher(
+            PolygonStamped,
+            str(self.get_parameter('polygon_topic').value),
+            latched,
+        )
+        self.status_pub = self.create_publisher(
+            String,
+            str(self.get_parameter('status_topic').value),
+            latched,
+        )
+        self.create_subscription(
+            String,
+            str(self.get_parameter('snapshot_topic').value),
+            self._on_snapshot,
+            latched,
+        )
+        loaded = self._maybe_load_snapshot_file()
+        if not loaded:
+            self._publish_status('WAITING_FOR_SNAPSHOT')
+        self.get_logger().info('envelope_polygon_publisher ready')
+
+    def _publish_status(self, value: str) -> None:
+        message = String()
+        message.data = value
+        self.status_pub.publish(message)
+
+    def _publish_polygon_from_snapshot(self, snapshot: dict) -> None:
+        polygon = snapshot_to_polygon(
+            snapshot,
+            frame_id=str(self.get_parameter('frame_id').value),
+        )
+        polygon.header.stamp = self.get_clock().now().to_msg()
+        self.polygon_pub.publish(polygon)
+        self._publish_status(
+            'OK vertices=%d frame=%s'
+            % (len(polygon.polygon.points), polygon.header.frame_id)
+        )
+
+    def _maybe_load_snapshot_file(self) -> bool:
+        raw = str(self.get_parameter('snapshot_file').value or '').strip()
+        if not raw:
+            return False
+        path = Path(raw).expanduser()
+        try:
+            snapshot = load_snapshot_file(path)
+            self._publish_polygon_from_snapshot(snapshot)
+        except (
+            FileNotFoundError,
+            OSError,
+            ValueError,
+            TypeError,
+            json.JSONDecodeError,
+            yaml.YAMLError,
+        ) as error:
+            self.get_logger().error(
+                'snapshot_file load failed: %s (%s)' % (path, error)
+            )
+            self._publish_status('ERROR snapshot_file %s' % error)
+            return False
+        self.get_logger().info('loaded snapshot_file: %s' % path)
+        return True
+
+    def _on_snapshot(self, message: String) -> None:
+        try:
+            snapshot = parse_snapshot_json(message.data)
+            if snapshot is None:
+                self._publish_status('ERROR empty_snapshot')
+                return
+            self._publish_polygon_from_snapshot(snapshot)
+        except (ValueError, TypeError, json.JSONDecodeError) as error:
+            self.get_logger().warning('envelope polygon failed: %s' % error)
+            self._publish_status('ERROR %s' % error)
+            return
+
+
+def main(args=None) -> int:
+    rclpy.init(args=args)
+    node = None
+    try:
+        node = EnvelopePolygonPublisher()
+        rclpy.spin(node)
+    except (KeyboardInterrupt, ExternalShutdownException):
+        pass
+    finally:
+        if node is not None:
+            node.destroy_node()
+        if rclpy.ok():
+            rclpy.shutdown()
+    return 0
+
+
+if __name__ == '__main__':
+    raise SystemExit(main())

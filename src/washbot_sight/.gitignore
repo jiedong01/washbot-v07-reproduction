@@ -1,0 +1,26 @@
+__pycache__/
+*.pyc
+.DS_Store
+snapshot_*.jpg
+overlay_*.jpg
+.venv/
+
+# Model binaries are external artifacts. Keep README/SHA256SUMS in Git.
+models/**/*.onnx
+models/**/*.bin
+!models/best0.onnx
+!models/bpu/
+!models/bpu/merged8_b2_6_640_bayese_v2.bin
+
+# Captured calibration data and conversion/runtime outputs are reproducible
+# or machine-local artifacts and must not be committed to the source repo.
+tools/bpu_convert/calibration/
+tools/bpu_convert/logs/
+tools/bpu_convert/output/
+
+# External / bulky local artifacts (keep outside package)
+test_images/
+results/
+*.tar.gz
+board_evidence/
+DATA_PATHS.md

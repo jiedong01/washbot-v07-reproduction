@@ -1,0 +1,6 @@
+{
+  "feature": "Intersection of the dark rectangular floor seam and lower edge of the curved white paint",
+  "observations": [{"id": 224, "pixel": [209, 54]}, {"id": 238, "pixel": [289, 30]}],
+  "pick_uncertainty_px": 3,
+  "method": "Visually inspected the same small mark in each archived JPEG. Both samples are inside their floor support mask. This feature measures internal mosaic agreement."
+}

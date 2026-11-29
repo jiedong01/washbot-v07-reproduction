@@ -1,0 +1,10 @@
+uint32 fault_mask
+---
+bool success
+bool acknowledged
+bool state_verified
+uint16 transaction_id
+uint8 result_code
+uint16 error_code
+uint32 remaining_fault_mask
+string message

@@ -1,0 +1,190 @@
+schema_version: 1
+source_commit: 4b88a768d4c1714c5b07d55e5388e8d8b9837f32
+source_debug_sha256: dc07a6ed234f3e41d46710cfb504b67cbafd8811fc20029b82a92eb3cf53b854
+environment_defaults:
+  BASE_TRANSPORT: udp
+  BASE_LOCAL_IP: 192.168.10.2
+  BASE_MCU_IP: 192.168.10.5
+  BASE_MCU_PORT: '20001'
+  BASE_LOCAL_PORT: '20001'
+  BASE_PROTOCOL_VERSION: '5.0'
+  C1_SERIAL_PORT: /dev/ttyUSB0
+workbay_arguments:
+  '48.1':
+    protocol_profile: '5.0'
+    require_protocol5_inertial: 'true'
+    use_sim_time: 'false'
+    start_lidar: 'true'
+    start_robot_state_publisher: 'true'
+    start_ekf: 'true'
+    start_slam: 'true'
+    start_nav2: 'true'
+    autostart_nav2: 'true'
+    plan_only: 'false'
+    allow_autonomous_motion: 'false'
+    start_semantic: 'false'
+    start_nfc_sim: USER_INPUT
+    follow_cmd_vel_topic: /cmd_vel_real_test
+    follow_motion_allow_topic: /washbot/follow/allow_motion
+    rviz: 'false'
+    serial_port: ${c1_serial_port}
+    follow_controller_profile: mode48_1_nav2
+    max_mapping_linear_speed: '0.025'
+    max_mapping_angular_speed: '0.12'
+  48.1-legacy:
+    protocol_profile: '5.0'
+    require_protocol5_inertial: 'true'
+    use_sim_time: 'false'
+    start_lidar: 'true'
+    start_robot_state_publisher: 'true'
+    start_ekf: 'true'
+    start_slam: 'true'
+    start_nav2: 'false'
+    autostart_nav2: 'false'
+    plan_only: 'false'
+    allow_autonomous_motion: 'false'
+    start_semantic: 'false'
+    start_nfc_sim: USER_INPUT
+    follow_cmd_vel_topic: /cmd_vel_real_test
+    follow_motion_allow_topic: /washbot/follow/allow_motion
+    rviz: 'false'
+    serial_port: ${c1_serial_port}
+    follow_controller_profile: mode48_1_geometry
+  '48.2':
+    protocol_profile: '5.0'
+    require_protocol5_inertial: 'true'
+    use_sim_time: 'false'
+    start_lidar: 'true'
+    start_robot_state_publisher: 'true'
+    start_ekf: 'true'
+    start_slam: 'true'
+    start_nav2: 'false'
+    autostart_nav2: 'false'
+    plan_only: 'false'
+    allow_autonomous_motion: 'false'
+    start_semantic: 'true'
+    start_nfc_sim: USER_INPUT
+    follow_cmd_vel_topic: /cmd_vel_real_test
+    follow_motion_allow_topic: /washbot/follow/allow_motion
+    rviz: 'false'
+    serial_port: ${c1_serial_port}
+base_static_branches:
+- max_vx: ${SIMPLE_CHASSIS_MAX_VX:-0.20}
+  max_wz: ${SIMPLE_CHASSIS_MAX_WZ:-0.40}
+  autonomous_mode: 'false'
+  cmd_timeout_ms: '250'
+- hardware_profile: motion_only
+  device_info_required_capability_mask: '9'
+  max_vx: ${SIMPLE_CHASSIS_MAX_VX:-0.20}
+  max_wz: ${SIMPLE_CHASSIS_MAX_WZ:-0.40}
+  autonomous_mode: 'false'
+  cmd_timeout_ms: '250'
+commands:
+  start_follow48_motion_bridge.command:
+    argv:
+    - ros2
+    - run
+    - washbot_decision
+    - follow_debug_motion_bridge
+    - --ros-args
+    - -p
+    - concat:
+      - allow_topic:=
+      - parameter: allow_topic
+    - -p
+    - mode:=1
+    - -p
+    - rate_hz:=10.0
+    parameters:
+      allow_topic:
+        scalar: 1fbac1c54cda.allow_topic
+  debug_rtabmap_washbot_topics_test.sensor_command:
+    argv:
+    - ros2
+    - launch
+    - washbot_bringup
+    - washbot_mapping.launch.py
+    - protocol_profile:=5.0
+    - require_protocol5_inertial:=true
+    - start_protocol5_task_coordinator:=false
+    - use_sim_time:=false
+    - concat:
+      - start_lidar:=
+      - parameter: start_lidar
+    - concat:
+      - start_robot_state_publisher:=
+      - parameter: start_rsp
+    - start_ekf:=false
+    - start_slam:=false
+    - rviz:=false
+    - concat:
+      - serial_port:=
+      - parameter: c1_serial_port
+    parameters:
+      c1_serial_port:
+        scalar: dc5f29129349.c1_serial_port
+      start_lidar:
+        dynamic: runtime/ambiguous scalar start_lidar
+        name: start_lidar
+      start_rsp:
+        dynamic: runtime/ambiguous scalar start_rsp
+        name: start_rsp
+  debug_rtabmap_washbot_topics_test.ekf_command:
+    argv:
+    - ros2
+    - launch
+    - washbot_bringup
+    - washbot_mapping.launch.py
+    - protocol_profile:=5.0
+    - require_protocol5_inertial:=true
+    - start_protocol5_task_coordinator:=false
+    - use_sim_time:=false
+    - start_lidar:=false
+    - start_robot_state_publisher:=false
+    - start_ekf:=true
+    - start_slam:=false
+    - rviz:=false
+    - concat:
+      - serial_port:=
+      - parameter: c1_serial_port
+    parameters:
+      c1_serial_port:
+        scalar: dc5f29129349.c1_serial_port
+  debug_rtabmap_washbot_topics_test.oak_command:
+    argv:
+    - ros2
+    - launch
+    - washbot_sight
+    - oak_usb2_rgbd.launch.py
+    parameters: {}
+  debug_rtabmap_washbot_topics_test.rtab_command:
+    argv:
+    - ros2
+    - launch
+    - washbot_mapping
+    - rtabmap_mapping.launch.py
+    - use_sim_time:=false
+    - concat:
+      - database_path:=
+      - parameter: rtab_db
+    - odom_topic:=/odom
+    - frame_id:=base_footprint
+    - approx_sync:=true
+    parameters:
+      rtab_db:
+        dynamic: runtime/ambiguous scalar rtab_db
+        name: rtab_db
+source_scalars:
+  1fbac1c54cda.allow_topic:
+    dynamic: unsupported variable expression
+  dc5f29129349.c1_serial_port:
+    environment: C1_SERIAL_PORT
+    default: /dev/ttyUSB0
+runtime_compatibility:
+  urdfdom_model:
+    observed_path: /opt/ros/humble/lib/aarch64-linux-gnu/liburdfdom_model.so.3.0
+    observed_bad_sha256: 961bf9f2fdf985df61e689f22b2014dfdd24f46c86ddf4e39e426c3eddc6ea50
+    original_package_manifest: /var/lib/dpkg/info/ros-humble-urdfdom.md5sums
+    verified_substitute: /usr/lib/aarch64-linux-gnu/liburdfdom_model.so.3.0
+    verified_sha256: 71d1b140279a5910797ab0cbf15c7917a78fc341ddd14dcefb15711296f95254
+    substitute_package_manifest: /var/lib/dpkg/info/liburdfdom-model3.0:arm64.md5sums

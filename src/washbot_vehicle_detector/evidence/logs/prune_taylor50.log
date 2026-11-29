@@ -1,0 +1,9 @@
+{
+  "strategy": "bottleneck",
+  "importance": "taylor",
+  "requested_channel_ratio": 0.5,
+  "round_to": 8,
+  "parameter_reduction": 0.16063718298050722,
+  "flops_reduction": 0.1733505276450138,
+  "checkpoint_bytes": 6456326
+}

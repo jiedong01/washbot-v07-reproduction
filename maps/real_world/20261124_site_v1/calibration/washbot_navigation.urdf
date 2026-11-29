@@ -1,0 +1,44 @@
+<?xml version="1.0"?>
+<robot name="washbot_navigation">
+  <!--
+    Navigation-only TF description. This file intentionally contains no
+    Gazebo plugins, control plugins, moving joints, or joint-state dependency.
+  -->
+  <link name="base_footprint"/>
+  <link name="base_link"/>
+  <joint name="base_footprint_to_base_link" type="fixed">
+    <parent link="base_footprint"/>
+    <child link="base_link"/>
+    <origin rpy="0 0 0" xyz="0 0 0.085"/>
+  </joint>
+  <link name="rplidar_link"/>
+  <!--
+    C1 on the left (+Y). Stitched /scan has θ'=0 on the arrow / look center.
+    yaw = π/2 so rplidar_link +X = base_link +Y (正左). Translation updated from
+    2026-11-20 base_link measurements; do not use the old +π yaw (4.712) — that pointed +X
+    to -Y and disagreed with left-side mounting.
+  -->
+  <joint name="base_link_to_rplidar_link" type="fixed">
+    <parent link="base_link"/>
+    <child link="rplidar_link"/>
+    <origin rpy="0.0 0.0 1.570796" xyz="0.0 0.1605 0.326"/>
+  </joint>
+  <link name="imu_link"/>
+  <joint name="base_link_to_imu_link" type="fixed">
+    <parent link="base_link"/>
+    <child link="imu_link"/>
+    <origin rpy="0 0 0" xyz="0 0 0"/>
+  </joint>
+  <link name="oak_rgb_camera_link"/>
+  <joint name="base_link_to_oak_rgb_camera_link" type="fixed">
+    <parent link="base_link"/>
+    <child link="oak_rgb_camera_link"/>
+    <origin rpy="0 0.610865238 1.570796" xyz="0.0 0.130 1.945"/>
+  </joint>
+  <link name="oak_rgb_camera_optical_frame"/>
+  <joint name="oak_rgb_camera_optical_joint" type="fixed">
+    <parent link="oak_rgb_camera_link"/>
+    <child link="oak_rgb_camera_optical_frame"/>
+    <origin rpy="-1.5708 0 -1.5708" xyz="0 0 0"/>
+  </joint>
+</robot>

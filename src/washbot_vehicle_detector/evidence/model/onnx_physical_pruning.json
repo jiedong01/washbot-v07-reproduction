@@ -1,0 +1,341 @@
+{
+  "status": "PASS",
+  "convolutions": 60,
+  "changed_convolutions": [
+    {
+      "node": "/model.2/m/m.0/cv1/conv/Conv",
+      "before": [
+        16,
+        16,
+        1,
+        1
+      ],
+      "after": [
+        8,
+        16,
+        1,
+        1
+      ]
+    },
+    {
+      "node": "/model.2/m/m.0/cv2/conv/Conv",
+      "before": [
+        16,
+        16,
+        3,
+        3
+      ],
+      "after": [
+        16,
+        8,
+        3,
+        3
+      ]
+    },
+    {
+      "node": "/model.4/m/m.0/cv1/conv/Conv",
+      "before": [
+        32,
+        32,
+        1,
+        1
+      ],
+      "after": [
+        16,
+        32,
+        1,
+        1
+      ]
+    },
+    {
+      "node": "/model.4/m/m.0/cv2/conv/Conv",
+      "before": [
+        32,
+        32,
+        3,
+        3
+      ],
+      "after": [
+        32,
+        16,
+        3,
+        3
+      ]
+    },
+    {
+      "node": "/model.4/m/m.1/cv1/conv/Conv",
+      "before": [
+        32,
+        32,
+        1,
+        1
+      ],
+      "after": [
+        16,
+        32,
+        1,
+        1
+      ]
+    },
+    {
+      "node": "/model.4/m/m.1/cv2/conv/Conv",
+      "before": [
+        32,
+        32,
+        3,
+        3
+      ],
+      "after": [
+        32,
+        16,
+        3,
+        3
+      ]
+    },
+    {
+      "node": "/model.6/m/m.0/cv1/conv/Conv",
+      "before": [
+        64,
+        64,
+        1,
+        1
+      ],
+      "after": [
+        32,
+        64,
+        1,
+        1
+      ]
+    },
+    {
+      "node": "/model.6/m/m.0/cv2/conv/Conv",
+      "before": [
+        64,
+        64,
+        3,
+        3
+      ],
+      "after": [
+        64,
+        32,
+        3,
+        3
+      ]
+    },
+    {
+      "node": "/model.6/m/m.1/cv1/conv/Conv",
+      "before": [
+        64,
+        64,
+        1,
+        1
+      ],
+      "after": [
+        32,
+        64,
+        1,
+        1
+      ]
+    },
+    {
+      "node": "/model.6/m/m.1/cv2/conv/Conv",
+      "before": [
+        64,
+        64,
+        3,
+        3
+      ],
+      "after": [
+        64,
+        32,
+        3,
+        3
+      ]
+    },
+    {
+      "node": "/model.6/m/m.2/cv1/conv/Conv",
+      "before": [
+        64,
+        64,
+        1,
+        1
+      ],
+      "after": [
+        32,
+        64,
+        1,
+        1
+      ]
+    },
+    {
+      "node": "/model.6/m/m.2/cv2/conv/Conv",
+      "before": [
+        64,
+        64,
+        3,
+        3
+      ],
+      "after": [
+        64,
+        32,
+        3,
+        3
+      ]
+    },
+    {
+      "node": "/model.8/m/m.0/cv1/conv/Conv",
+      "before": [
+        128,
+        128,
+        1,
+        1
+      ],
+      "after": [
+        64,
+        128,
+        1,
+        1
+      ]
+    },
+    {
+      "node": "/model.8/m/m.0/cv2/conv/Conv",
+      "before": [
+        128,
+        128,
+        3,
+        3
+      ],
+      "after": [
+        128,
+        64,
+        3,
+        3
+      ]
+    },
+    {
+      "node": "/model.13/m/m.0/cv1/conv/Conv",
+      "before": [
+        64,
+        64,
+        1,
+        1
+      ],
+      "after": [
+        32,
+        64,
+        1,
+        1
+      ]
+    },
+    {
+      "node": "/model.13/m/m.0/cv2/conv/Conv",
+      "before": [
+        64,
+        64,
+        3,
+        3
+      ],
+      "after": [
+        64,
+        32,
+        3,
+        3
+      ]
+    },
+    {
+      "node": "/model.17/m/m.0/cv1/conv/Conv",
+      "before": [
+        32,
+        32,
+        1,
+        1
+      ],
+      "after": [
+        16,
+        32,
+        1,
+        1
+      ]
+    },
+    {
+      "node": "/model.17/m/m.0/cv2/conv/Conv",
+      "before": [
+        32,
+        32,
+        3,
+        3
+      ],
+      "after": [
+        32,
+        16,
+        3,
+        3
+      ]
+    },
+    {
+      "node": "/model.20/m/m.0/cv1/conv/Conv",
+      "before": [
+        64,
+        64,
+        1,
+        1
+      ],
+      "after": [
+        32,
+        64,
+        1,
+        1
+      ]
+    },
+    {
+      "node": "/model.20/m/m.0/cv2/conv/Conv",
+      "before": [
+        64,
+        64,
+        3,
+        3
+      ],
+      "after": [
+        64,
+        32,
+        3,
+        3
+      ]
+    },
+    {
+      "node": "/model.23/m/m.0/cv1/conv/Conv",
+      "before": [
+        128,
+        128,
+        1,
+        1
+      ],
+      "after": [
+        64,
+        128,
+        1,
+        1
+      ]
+    },
+    {
+      "node": "/model.23/m/m.0/cv2/conv/Conv",
+      "before": [
+        128,
+        128,
+        3,
+        3
+      ],
+      "after": [
+        128,
+        64,
+        3,
+        3
+      ]
+    }
+  ],
+  "conv_weight_elements_before": 1755712,
+  "conv_weight_elements_after": 1472832,
+  "baseline_onnx_sha256": "f5e5149ea912e105cca1853b7872cc0e39c6be20422300a2cc53f97266104711",
+  "pruned_onnx_sha256": "d13a98177a7efaba17641afa7bb27d559057556a5cca6952ca92e6c190f6343a",
+  "note": "Physical Conv weights only; excludes BN/bias, so these are not full network parameter counts"
+}

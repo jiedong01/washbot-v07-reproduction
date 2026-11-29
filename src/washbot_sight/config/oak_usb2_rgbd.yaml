@@ -1,0 +1,36 @@
+oak_usb2_rgbd:
+  ros__parameters:
+    # Isolated compatibility SDK; global DepthAI 3.8 remains installed.
+    depthai_python_path: /home/sunrise/.local/share/washbot/depthai-2.32.0.0
+    reliable_output: true
+    rgb_topic: /washbot/camera/color/image_raw
+    aligned_depth_topic: /washbot/camera/aligned_depth_to_color/image_raw
+    camera_info_topic: /washbot/camera/color/camera_info
+    diagnostics_topic: /washbot/camera/rgbd_diagnostics
+    frame_id: oak_rgb_camera_optical_frame
+
+    rgb_width: 640
+    rgb_height: 400
+    depth_width: 640
+    depth_height: 480
+    fps: 5.0
+    max_pair_delta_ms: 20.0
+    pair_queue_size: 8
+
+    # v3 host-alignment tuning below. The v2 compatibility backend uses
+    # HIGH_DENSITY + left/right check, subpixel off (measured stable profile).
+    confidence_threshold: 110
+    lr_check_threshold: 1
+    bilateral_sigma: 0
+    subpixel_fractional_bits: 5
+    census_threshold: 5
+    census_noise_scale: 84
+    speckle_range: 28
+    speckle_difference_threshold: 2
+    min_depth_mm: 200
+    max_depth_mm: 8000
+    # Drop mixed stereo pixels at depth jumps and FOV rims (white cloud streaks).
+    edge_bleeding_mm: 80
+    depth_border_px: 12
+    edge_bleed_dilate_px: 1
+    stream_stall_timeout_sec: 3.0

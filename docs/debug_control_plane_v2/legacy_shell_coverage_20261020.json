@@ -1,0 +1,3579 @@
+{
+  "source_commit": "29b0508ed2f6b13c45792fa9bfd3d14cd0d8c2cd",
+  "baseline_commit": "798111bb285a8a32830db1064df81118e6f98d60",
+  "counts": {
+    "NATIVE_BOUNDED": 25,
+    "LEGACY_ONLY": 8,
+    "STATIC_ONLY": 62,
+    "LOCKED": 3
+  },
+  "BASH_CONFIG_READERS_BEFORE": 79,
+  "BASH_CONFIG_READERS_AFTER": 0,
+  "legacy_execution_fallbacks": 0,
+  "rows": [
+    {
+      "mode": "1",
+      "label": "环境与组件检查",
+      "runtime_class": "NATIVE_BOUNDED",
+      "config_reads_debug_sh_before": false,
+      "config_reads_debug_sh_after": false,
+      "plan_before_sha256": "38a078191a9a0308d73edcc533daab2ad5113d6768db3d68f83dccd428840916",
+      "plan_after_sha256": "38a078191a9a0308d73edcc533daab2ad5113d6768db3d68f83dccd428840916",
+      "static_plan_parity": "STATIC_EQUIVALENT",
+      "changed_fields": [],
+      "dynamic_configuration": [],
+      "runtime_scope": "FINITE_REVIEWED_OPERATIONS; unresolved branches rejected",
+      "hardware_acceptance": "NOT_TESTED",
+      "runtime_equivalence": "UNCHANGED_EXISTING_SCOPE; no new live mode acceptance",
+      "configuration_sources": [
+        "/home/sunrise/ros2_ws/src/washbot_debug_control/config/native_relations.json",
+        "config/static_profiles.yaml"
+      ],
+      "runner": "utility",
+      "runtime_supported_for_default_plan": true,
+      "required_inputs_unresolved": [],
+      "native_unimplemented_operations": [],
+      "planned_operations": [],
+      "no_legacy_installed_cli": {
+        "describe": "PASS",
+        "config": "PASS",
+        "explain": "PASS",
+        "plan": "PASS",
+        "run --dry-run": "PASS"
+      }
+    },
+    {
+      "mode": "2",
+      "label": "无车RTAB-Map建图",
+      "runtime_class": "LEGACY_ONLY",
+      "config_reads_debug_sh_before": true,
+      "config_reads_debug_sh_after": false,
+      "plan_before_sha256": "a80eb8374b4ce9c5422fab649787f685dd6474296c0eb3ef698ef750b7230dba",
+      "plan_after_sha256": "bdcab1181c9ac42df998e9e47e2475a3c7205539afb0079ae6cd15bfee497674",
+      "static_plan_parity": "EXPLICIT_NOT_IMPLEMENTED_REPLACES_LEGACY_ARGV",
+      "changed_fields": [
+        "/steps/1/details/argv",
+        "/steps/1/details/reason",
+        "/steps/1/details/workflow_lock",
+        "/steps/1/details/legacy_fallback",
+        "/steps/1/details/execution_owner",
+        "/steps/1/details/invocation",
+        "/steps/1/action"
+      ],
+      "dynamic_configuration": [],
+      "runtime_scope": "MODE_RUN_NOT_IMPLEMENTED",
+      "hardware_acceptance": "NOT_TESTED",
+      "runtime_equivalence": "UNCHANGED_EXISTING_SCOPE; no new live mode acceptance",
+      "configuration_sources": [
+        "config/runtime_bindings.yaml:environment_defaults"
+      ],
+      "runner": "legacy_terminal",
+      "runtime_supported_for_default_plan": false,
+      "required_inputs_unresolved": [],
+      "native_unimplemented_operations": [],
+      "planned_operations": [],
+      "no_legacy_installed_cli": {
+        "describe": "PASS",
+        "config": "PASS",
+        "explain": "PASS",
+        "plan": "PASS",
+        "run --dry-run": "PASS"
+      }
+    },
+    {
+      "mode": "3",
+      "label": "保存旧2D地图",
+      "runtime_class": "LEGACY_ONLY",
+      "config_reads_debug_sh_before": true,
+      "config_reads_debug_sh_after": false,
+      "plan_before_sha256": "75c1d2c4cbd28907a76e051901fa15d339ebc390139132d9d53bb426019308d4",
+      "plan_after_sha256": "4ddc3ab08b293ae112a114354e40504e46a39b35ddec460e61c773f115ea9dc2",
+      "static_plan_parity": "EXPLICIT_NOT_IMPLEMENTED_REPLACES_LEGACY_ARGV",
+      "changed_fields": [
+        "/steps/1/details/argv",
+        "/steps/1/details/reason",
+        "/steps/1/details/workflow_lock",
+        "/steps/1/details/legacy_fallback",
+        "/steps/1/details/execution_owner",
+        "/steps/1/details/invocation",
+        "/steps/1/action"
+      ],
+      "dynamic_configuration": [],
+      "runtime_scope": "MODE_RUN_NOT_IMPLEMENTED",
+      "hardware_acceptance": "NOT_TESTED",
+      "runtime_equivalence": "UNCHANGED_EXISTING_SCOPE; no new live mode acceptance",
+      "configuration_sources": [
+        "config/runtime_bindings.yaml:environment_defaults"
+      ],
+      "runner": "legacy_terminal",
+      "runtime_supported_for_default_plan": false,
+      "required_inputs_unresolved": [],
+      "native_unimplemented_operations": [],
+      "planned_operations": [],
+      "no_legacy_installed_cli": {
+        "describe": "PASS",
+        "config": "PASS",
+        "explain": "PASS",
+        "plan": "PASS",
+        "run --dry-run": "PASS"
+      }
+    },
+    {
+      "mode": "4",
+      "label": "仿真Nav2",
+      "runtime_class": "LEGACY_ONLY",
+      "config_reads_debug_sh_before": true,
+      "config_reads_debug_sh_after": false,
+      "plan_before_sha256": "df8b88979a699f93fccf6050110dd29df59fd28467cbdbe17f15d5a2f95b911c",
+      "plan_after_sha256": "0a65dc66e89bf56beed144f73cbd8c6a73fca48393a4238df079b09d2f9203c8",
+      "static_plan_parity": "EXPLICIT_NOT_IMPLEMENTED_REPLACES_LEGACY_ARGV",
+      "changed_fields": [
+        "/steps/1/details/argv",
+        "/steps/1/details/reason",
+        "/steps/1/details/workflow_lock",
+        "/steps/1/details/legacy_fallback",
+        "/steps/1/details/execution_owner",
+        "/steps/1/details/invocation",
+        "/steps/1/action"
+      ],
+      "dynamic_configuration": [],
+      "runtime_scope": "MODE_RUN_NOT_IMPLEMENTED",
+      "hardware_acceptance": "NOT_TESTED",
+      "runtime_equivalence": "UNCHANGED_EXISTING_SCOPE; no new live mode acceptance",
+      "configuration_sources": [
+        "config/runtime_bindings.yaml:environment_defaults"
+      ],
+      "runner": "legacy_terminal",
+      "runtime_supported_for_default_plan": false,
+      "required_inputs_unresolved": [],
+      "native_unimplemented_operations": [],
+      "planned_operations": [],
+      "no_legacy_installed_cli": {
+        "describe": "PASS",
+        "config": "PASS",
+        "explain": "PASS",
+        "plan": "PASS",
+        "run --dry-run": "PASS"
+      }
+    },
+    {
+      "mode": "5",
+      "label": "/cmd_vel键盘控制（请确认控制目标）",
+      "runtime_class": "LEGACY_ONLY",
+      "config_reads_debug_sh_before": true,
+      "config_reads_debug_sh_after": false,
+      "plan_before_sha256": "19ee3bc0589e66b6fe59ee6ed94200c88f45f2aade6b88a4d1a07f3a388fbc32",
+      "plan_after_sha256": "102dad85a1db4fa3b8a10e1fd82d2c0f5da36874e90f49cba75561d888013d0d",
+      "static_plan_parity": "EXPLICIT_NOT_IMPLEMENTED_REPLACES_LEGACY_ARGV",
+      "changed_fields": [
+        "/steps/1/details/argv",
+        "/steps/1/details/reason",
+        "/steps/1/details/workflow_lock",
+        "/steps/1/details/legacy_fallback",
+        "/steps/1/details/execution_owner",
+        "/steps/1/details/invocation",
+        "/steps/1/action"
+      ],
+      "dynamic_configuration": [],
+      "runtime_scope": "MODE_RUN_NOT_IMPLEMENTED",
+      "hardware_acceptance": "NOT_TESTED",
+      "runtime_equivalence": "UNCHANGED_EXISTING_SCOPE; no new live mode acceptance",
+      "configuration_sources": [
+        "config/runtime_bindings.yaml:environment_defaults"
+      ],
+      "runner": "legacy_terminal",
+      "runtime_supported_for_default_plan": false,
+      "required_inputs_unresolved": [],
+      "native_unimplemented_operations": [],
+      "planned_operations": [],
+      "no_legacy_installed_cli": {
+        "describe": "PASS",
+        "config": "PASS",
+        "explain": "PASS",
+        "plan": "PASS",
+        "run --dry-run": "PASS"
+      }
+    },
+    {
+      "mode": "6",
+      "label": "RViz入口",
+      "runtime_class": "LEGACY_ONLY",
+      "config_reads_debug_sh_before": true,
+      "config_reads_debug_sh_after": false,
+      "plan_before_sha256": "36479d8109507d8ec45589e3036fcc6237659a9cc9428692331d5609b875c275",
+      "plan_after_sha256": "ac35db68f4cacbea1b6bafdcb0172b596f3d06ff9344c7e54569075f2b4fa8d8",
+      "static_plan_parity": "EXPLICIT_NOT_IMPLEMENTED_REPLACES_LEGACY_ARGV",
+      "changed_fields": [
+        "/steps/1/details/argv",
+        "/steps/1/details/reason",
+        "/steps/1/details/workflow_lock",
+        "/steps/1/details/legacy_fallback",
+        "/steps/1/details/execution_owner",
+        "/steps/1/details/invocation",
+        "/steps/1/action"
+      ],
+      "dynamic_configuration": [],
+      "runtime_scope": "MODE_RUN_NOT_IMPLEMENTED",
+      "hardware_acceptance": "NOT_TESTED",
+      "runtime_equivalence": "UNCHANGED_EXISTING_SCOPE; no new live mode acceptance",
+      "configuration_sources": [
+        "config/runtime_bindings.yaml:environment_defaults"
+      ],
+      "runner": "legacy_terminal",
+      "runtime_supported_for_default_plan": false,
+      "required_inputs_unresolved": [],
+      "native_unimplemented_operations": [],
+      "planned_operations": [],
+      "no_legacy_installed_cli": {
+        "describe": "PASS",
+        "config": "PASS",
+        "explain": "PASS",
+        "plan": "PASS",
+        "run --dry-run": "PASS"
+      }
+    },
+    {
+      "mode": "7",
+      "label": "系统状态和导航健康检查",
+      "runtime_class": "STATIC_ONLY",
+      "config_reads_debug_sh_before": true,
+      "config_reads_debug_sh_after": false,
+      "plan_before_sha256": "c9e7d1f837d2858068423f45d2cce59f156267b26a20e26ca9c399169f4ea758",
+      "plan_after_sha256": "c9e7d1f837d2858068423f45d2cce59f156267b26a20e26ca9c399169f4ea758",
+      "static_plan_parity": "STATIC_EQUIVALENT",
+      "changed_fields": [],
+      "dynamic_configuration": [],
+      "runtime_scope": "MODE_RUN_NOT_IMPLEMENTED",
+      "hardware_acceptance": "NOT_TESTED",
+      "runtime_equivalence": "UNCHANGED_EXISTING_SCOPE; no new live mode acceptance",
+      "configuration_sources": [
+        "config/runtime_bindings.yaml:environment_defaults"
+      ],
+      "runner": "utility",
+      "runtime_supported_for_default_plan": false,
+      "required_inputs_unresolved": [],
+      "native_unimplemented_operations": [],
+      "planned_operations": [
+        "environment",
+        "inspect_legacy_directory",
+        "observe_graph",
+        "observe_lifecycle",
+        "observe_parameter",
+        "observe_tf",
+        "observe_topics"
+      ],
+      "no_legacy_installed_cli": {
+        "describe": "PASS",
+        "config": "PASS",
+        "explain": "PASS",
+        "plan": "PASS",
+        "run --dry-run": "PASS"
+      }
+    },
+    {
+      "mode": "8",
+      "label": "安全清理debug.sh记录的进程",
+      "runtime_class": "STATIC_ONLY",
+      "config_reads_debug_sh_before": true,
+      "config_reads_debug_sh_after": false,
+      "plan_before_sha256": "b31a67213fb00b5fe458eb6103d6bcd8554344ac10ec3ee966e1ee54c9a9228c",
+      "plan_after_sha256": "b31a67213fb00b5fe458eb6103d6bcd8554344ac10ec3ee966e1ee54c9a9228c",
+      "static_plan_parity": "STATIC_EQUIVALENT",
+      "changed_fields": [],
+      "dynamic_configuration": [],
+      "runtime_scope": "MODE_RUN_NOT_IMPLEMENTED",
+      "hardware_acceptance": "NOT_TESTED",
+      "runtime_equivalence": "UNCHANGED_EXISTING_SCOPE; no new live mode acceptance",
+      "configuration_sources": [
+        "config/runtime_bindings.yaml:environment_defaults"
+      ],
+      "runner": "utility",
+      "runtime_supported_for_default_plan": false,
+      "required_inputs_unresolved": [],
+      "native_unimplemented_operations": [],
+      "planned_operations": [
+        "cleanup_legacy_records"
+      ],
+      "no_legacy_installed_cli": {
+        "describe": "PASS",
+        "config": "PASS",
+        "explain": "PASS",
+        "plan": "PASS",
+        "run --dry-run": "PASS"
+      }
+    },
+    {
+      "mode": "9",
+      "label": "快速驾驶（请确认控制目标）",
+      "runtime_class": "LEGACY_ONLY",
+      "config_reads_debug_sh_before": true,
+      "config_reads_debug_sh_after": false,
+      "plan_before_sha256": "64f76974b91c81590060df71b6f9172d57b12a59dd5838aa2d9058559be20347",
+      "plan_after_sha256": "8a39e09d2a8696b24ecc253b24dc1d81597ffc2dbc957559d54cd19f4e13668a",
+      "static_plan_parity": "EXPLICIT_NOT_IMPLEMENTED_REPLACES_LEGACY_ARGV",
+      "changed_fields": [
+        "/steps/1/details/argv",
+        "/steps/1/details/reason",
+        "/steps/1/details/workflow_lock",
+        "/steps/1/details/legacy_fallback",
+        "/steps/1/details/execution_owner",
+        "/steps/1/details/invocation",
+        "/steps/1/action"
+      ],
+      "dynamic_configuration": [],
+      "runtime_scope": "MODE_RUN_NOT_IMPLEMENTED",
+      "hardware_acceptance": "NOT_TESTED",
+      "runtime_equivalence": "UNCHANGED_EXISTING_SCOPE; no new live mode acceptance",
+      "configuration_sources": [
+        "config/runtime_bindings.yaml:environment_defaults"
+      ],
+      "runner": "legacy_terminal",
+      "runtime_supported_for_default_plan": false,
+      "required_inputs_unresolved": [],
+      "native_unimplemented_operations": [],
+      "planned_operations": [],
+      "no_legacy_installed_cli": {
+        "describe": "PASS",
+        "config": "PASS",
+        "explain": "PASS",
+        "plan": "PASS",
+        "run --dry-run": "PASS"
+      }
+    },
+    {
+      "mode": "10",
+      "label": "RTAB-Map数据库查看",
+      "runtime_class": "LEGACY_ONLY",
+      "config_reads_debug_sh_before": true,
+      "config_reads_debug_sh_after": false,
+      "plan_before_sha256": "e1699662d48cf08aba5a64556e948a7dac4aa047f24227da5dde1a185912134c",
+      "plan_after_sha256": "22eeb637df6c78ef03f490cac26d39ebe2a62802281ef28423e3330df3149d3c",
+      "static_plan_parity": "EXPLICIT_NOT_IMPLEMENTED_REPLACES_LEGACY_ARGV",
+      "changed_fields": [
+        "/steps/1/details/argv",
+        "/steps/1/details/reason",
+        "/steps/1/details/workflow_lock",
+        "/steps/1/details/legacy_fallback",
+        "/steps/1/details/execution_owner",
+        "/steps/1/details/invocation",
+        "/steps/1/action"
+      ],
+      "dynamic_configuration": [],
+      "runtime_scope": "MODE_RUN_NOT_IMPLEMENTED",
+      "hardware_acceptance": "NOT_TESTED",
+      "runtime_equivalence": "UNCHANGED_EXISTING_SCOPE; no new live mode acceptance",
+      "configuration_sources": [
+        "config/runtime_bindings.yaml:environment_defaults"
+      ],
+      "runner": "legacy_terminal",
+      "runtime_supported_for_default_plan": false,
+      "required_inputs_unresolved": [],
+      "native_unimplemented_operations": [],
+      "planned_operations": [],
+      "no_legacy_installed_cli": {
+        "describe": "PASS",
+        "config": "PASS",
+        "explain": "PASS",
+        "plan": "PASS",
+        "run --dry-run": "PASS"
+      }
+    },
+    {
+      "mode": "11",
+      "label": "有车融合建图",
+      "runtime_class": "LEGACY_ONLY",
+      "config_reads_debug_sh_before": true,
+      "config_reads_debug_sh_after": false,
+      "plan_before_sha256": "ff16dd5f22749f40b492484ff37f357a8b16a8591bdd97423545a96500e36779",
+      "plan_after_sha256": "cba9e3649241e995edb51c279c1e35f1605a681479ae474b42a1ccdc22008acf",
+      "static_plan_parity": "EXPLICIT_NOT_IMPLEMENTED_REPLACES_LEGACY_ARGV",
+      "changed_fields": [
+        "/steps/1/details/argv",
+        "/steps/1/details/reason",
+        "/steps/1/details/workflow_lock",
+        "/steps/1/details/legacy_fallback",
+        "/steps/1/details/execution_owner",
+        "/steps/1/details/invocation",
+        "/steps/1/action"
+      ],
+      "dynamic_configuration": [],
+      "runtime_scope": "MODE_RUN_NOT_IMPLEMENTED",
+      "hardware_acceptance": "NOT_TESTED",
+      "runtime_equivalence": "UNCHANGED_EXISTING_SCOPE; no new live mode acceptance",
+      "configuration_sources": [
+        "config/runtime_bindings.yaml:environment_defaults"
+      ],
+      "runner": "legacy_terminal",
+      "runtime_supported_for_default_plan": false,
+      "required_inputs_unresolved": [],
+      "native_unimplemented_operations": [],
+      "planned_operations": [],
+      "no_legacy_installed_cli": {
+        "describe": "PASS",
+        "config": "PASS",
+        "explain": "PASS",
+        "plan": "PASS",
+        "run --dry-run": "PASS"
+      }
+    },
+    {
+      "mode": "12",
+      "label": "Protocol 5真实下位机+四路超声+IMU无运动通信",
+      "runtime_class": "STATIC_ONLY",
+      "config_reads_debug_sh_before": true,
+      "config_reads_debug_sh_after": false,
+      "plan_before_sha256": "fd1ccfcd364ba47a3c721e4ff1841c11ef8935f54e484b93232458ab8b333a07",
+      "plan_after_sha256": "fd1ccfcd364ba47a3c721e4ff1841c11ef8935f54e484b93232458ab8b333a07",
+      "static_plan_parity": "STATIC_EQUIVALENT",
+      "changed_fields": [],
+      "dynamic_configuration": [],
+      "runtime_scope": "MODE_RUN_NOT_IMPLEMENTED",
+      "hardware_acceptance": "NOT_TESTED",
+      "runtime_equivalence": "UNCHANGED_EXISTING_SCOPE; no new live mode acceptance",
+      "configuration_sources": [
+        "config/runtime_bindings.yaml:environment_defaults"
+      ],
+      "runner": "base_session",
+      "runtime_supported_for_default_plan": false,
+      "required_inputs_unresolved": [],
+      "native_unimplemented_operations": [],
+      "planned_operations": [
+        "ensure_base",
+        "environment",
+        "readiness",
+        "record_mode"
+      ],
+      "no_legacy_installed_cli": {
+        "describe": "PASS",
+        "config": "PASS",
+        "explain": "PASS",
+        "plan": "PASS",
+        "run --dry-run": "PASS"
+      }
+    },
+    {
+      "mode": "13",
+      "label": "Protocol 5真实下位机+四路超声+C1+IMU无运动联合检查",
+      "runtime_class": "STATIC_ONLY",
+      "config_reads_debug_sh_before": true,
+      "config_reads_debug_sh_after": false,
+      "plan_before_sha256": "0d6a3d4d90d8acbc7b9666e24119bd6de66cdf2c06114e19f6b6be01c8ffbdf2",
+      "plan_after_sha256": "0d6a3d4d90d8acbc7b9666e24119bd6de66cdf2c06114e19f6b6be01c8ffbdf2",
+      "static_plan_parity": "STATIC_EQUIVALENT",
+      "changed_fields": [],
+      "dynamic_configuration": [],
+      "runtime_scope": "MODE_RUN_NOT_IMPLEMENTED",
+      "hardware_acceptance": "NOT_TESTED",
+      "runtime_equivalence": "UNCHANGED_EXISTING_SCOPE; no new live mode acceptance",
+      "configuration_sources": [
+        "config/runtime_bindings.yaml:commands.debug_real_joint_new.lidar_cmd",
+        "config/runtime_bindings.yaml:commands.debug_real_joint_new.rsp_cmd",
+        "config/runtime_bindings.yaml:environment_defaults"
+      ],
+      "runner": "base_session",
+      "runtime_supported_for_default_plan": false,
+      "required_inputs_unresolved": [],
+      "native_unimplemented_operations": [],
+      "planned_operations": [
+        "ensure_base",
+        "environment",
+        "readiness",
+        "record_mode",
+        "resolve_device",
+        "start_component"
+      ],
+      "no_legacy_installed_cli": {
+        "describe": "PASS",
+        "config": "PASS",
+        "explain": "PASS",
+        "plan": "PASS",
+        "run --dry-run": "PASS"
+      }
+    },
+    {
+      "mode": "14",
+      "label": "工位建图子菜单（14.1/14.2/14.3/14.4）",
+      "runtime_class": "STATIC_ONLY",
+      "config_reads_debug_sh_before": true,
+      "config_reads_debug_sh_after": false,
+      "plan_before_sha256": "d9d93b683119f6275bdd9493feebb03bff0bb5faa75dad9fed4c82a4efe2abb6",
+      "plan_after_sha256": "d9d93b683119f6275bdd9493feebb03bff0bb5faa75dad9fed4c82a4efe2abb6",
+      "static_plan_parity": "STATIC_EQUIVALENT",
+      "changed_fields": [],
+      "dynamic_configuration": [],
+      "runtime_scope": "MODE_RUN_NOT_IMPLEMENTED",
+      "hardware_acceptance": "NOT_TESTED",
+      "runtime_equivalence": "UNCHANGED_EXISTING_SCOPE; no new live mode acceptance",
+      "configuration_sources": [
+        "config/runtime_bindings.yaml:environment_defaults"
+      ],
+      "runner": "mapping",
+      "runtime_supported_for_default_plan": false,
+      "required_inputs_unresolved": [
+        "mode"
+      ],
+      "native_unimplemented_operations": [],
+      "planned_operations": [
+        "delegate_v2",
+        "select"
+      ],
+      "no_legacy_installed_cli": {
+        "describe": "PASS",
+        "config": "PASS",
+        "explain": "PASS",
+        "plan": "PASS",
+        "run --dry-run": "PASS"
+      }
+    },
+    {
+      "mode": "14.1",
+      "label": "debug_mapping_new ",
+      "runtime_class": "STATIC_ONLY",
+      "config_reads_debug_sh_before": true,
+      "config_reads_debug_sh_after": false,
+      "plan_before_sha256": "e7a42101988fe6c068bf7919d5bb53af297b43607dbe9c58d919e946ac7f5bcf",
+      "plan_after_sha256": "e7a42101988fe6c068bf7919d5bb53af297b43607dbe9c58d919e946ac7f5bcf",
+      "static_plan_parity": "STATIC_EQUIVALENT",
+      "changed_fields": [],
+      "dynamic_configuration": [],
+      "runtime_scope": "MODE_RUN_NOT_IMPLEMENTED",
+      "hardware_acceptance": "NOT_TESTED",
+      "runtime_equivalence": "UNCHANGED_EXISTING_SCOPE; no new live mode acceptance",
+      "configuration_sources": [
+        "config/runtime_bindings.yaml:commands.debug_mapping_new.ekf_command",
+        "config/runtime_bindings.yaml:commands.debug_mapping_new.sensor_command",
+        "config/runtime_bindings.yaml:commands.debug_mapping_new.slam_command",
+        "config/runtime_bindings.yaml:environment_defaults"
+      ],
+      "runner": "mapping",
+      "runtime_supported_for_default_plan": false,
+      "required_inputs_unresolved": [],
+      "native_unimplemented_operations": [],
+      "planned_operations": [
+        "ensure_base",
+        "environment",
+        "optional_keyboard",
+        "readiness",
+        "record_mode",
+        "resolve_device",
+        "start_component"
+      ],
+      "no_legacy_installed_cli": {
+        "describe": "PASS",
+        "config": "PASS",
+        "explain": "PASS",
+        "plan": "PASS",
+        "run --dry-run": "PASS"
+      }
+    },
+    {
+      "mode": "14.2",
+      "label": "debug_workbay_mapping_preview ",
+      "runtime_class": "STATIC_ONLY",
+      "config_reads_debug_sh_before": true,
+      "config_reads_debug_sh_after": false,
+      "plan_before_sha256": "1b40e55f7d0c547ef8380ad3340996b33490741095494f9073008813b3cdf57e",
+      "plan_after_sha256": "c941e312115982cb3496c65e71b138a5e74eabfe119ca8f5eaf6201cd5668ea3",
+      "static_plan_parity": "DECLARED_DEFAULT_RESOLUTION_FIX",
+      "changed_fields": [
+        "/steps/3/details/argv/15",
+        "/steps/3/details/argv/16",
+        "/steps/3/details/unresolved_source_parameters/LENGTH",
+        "/static_contract/stages/3/argv/15",
+        "/static_contract/stages/3/argv/16",
+        "/static_contract/stages/3/unresolved_source_parameters/LENGTH"
+      ],
+      "dynamic_configuration": [],
+      "runtime_scope": "MODE_RUN_NOT_IMPLEMENTED",
+      "hardware_acceptance": "NOT_TESTED",
+      "runtime_equivalence": "UNCHANGED_EXISTING_SCOPE; no new live mode acceptance",
+      "configuration_sources": [
+        "config/runtime_bindings.yaml:commands.debug_workbay_mapping_preview.command",
+        "config/runtime_bindings.yaml:environment_defaults"
+      ],
+      "runner": "mapping",
+      "runtime_supported_for_default_plan": false,
+      "required_inputs_unresolved": [],
+      "native_unimplemented_operations": [],
+      "planned_operations": [
+        "environment",
+        "readiness",
+        "record_mode",
+        "require_packages",
+        "start_component"
+      ],
+      "no_legacy_installed_cli": {
+        "describe": "PASS",
+        "config": "PASS",
+        "explain": "PASS",
+        "plan": "PASS",
+        "run --dry-run": "PASS"
+      }
+    },
+    {
+      "mode": "14.3",
+      "label": "debug_workbay_mapping_execute_locked ",
+      "runtime_class": "LOCKED",
+      "config_reads_debug_sh_before": true,
+      "config_reads_debug_sh_after": false,
+      "plan_before_sha256": "ac9df882b196406ea09a16c886a5d543b6e45fa9811974cff528d8a6e345a7e2",
+      "plan_after_sha256": "ac9df882b196406ea09a16c886a5d543b6e45fa9811974cff528d8a6e345a7e2",
+      "static_plan_parity": "STATIC_EQUIVALENT",
+      "changed_fields": [],
+      "dynamic_configuration": [],
+      "runtime_scope": "LOCKED",
+      "hardware_acceptance": "NOT_TESTED",
+      "runtime_equivalence": "UNCHANGED_EXISTING_SCOPE; no new live mode acceptance",
+      "configuration_sources": [
+        "config/runtime_bindings.yaml:environment_defaults"
+      ],
+      "runner": "locked",
+      "runtime_supported_for_default_plan": true,
+      "required_inputs_unresolved": [],
+      "native_unimplemented_operations": [],
+      "planned_operations": [],
+      "no_legacy_installed_cli": {
+        "describe": "PASS",
+        "config": "PASS",
+        "explain": "PASS",
+        "plan": "PASS",
+        "run --dry-run": "PASS"
+      }
+    },
+    {
+      "mode": "14.4",
+      "label": "debug_protocol43_mapping_new ",
+      "runtime_class": "STATIC_ONLY",
+      "config_reads_debug_sh_before": true,
+      "config_reads_debug_sh_after": false,
+      "plan_before_sha256": "49c866c9cfbd63e96c6b75ad291b2d0efc8bdd1e372deda8544130d1583e2238",
+      "plan_after_sha256": "49c866c9cfbd63e96c6b75ad291b2d0efc8bdd1e372deda8544130d1583e2238",
+      "static_plan_parity": "STATIC_EQUIVALENT",
+      "changed_fields": [],
+      "dynamic_configuration": [],
+      "runtime_scope": "MODE_RUN_NOT_IMPLEMENTED",
+      "hardware_acceptance": "NOT_TESTED",
+      "runtime_equivalence": "UNCHANGED_EXISTING_SCOPE; no new live mode acceptance",
+      "configuration_sources": [
+        "config/runtime_bindings.yaml:commands.debug_protocol43_mapping_new.bag_command",
+        "config/runtime_bindings.yaml:commands.debug_protocol43_mapping_new.ekf_command",
+        "config/runtime_bindings.yaml:commands.debug_protocol43_mapping_new.sensor_command",
+        "config/runtime_bindings.yaml:commands.debug_protocol43_mapping_new.slam_command",
+        "config/runtime_bindings.yaml:environment_defaults"
+      ],
+      "runner": "mapping",
+      "runtime_supported_for_default_plan": false,
+      "required_inputs_unresolved": [],
+      "native_unimplemented_operations": [],
+      "planned_operations": [
+        "ensure_base",
+        "environment",
+        "optional_keyboard",
+        "readiness",
+        "record_artifact_path",
+        "record_mode",
+        "resolve_device",
+        "start_component"
+      ],
+      "no_legacy_installed_cli": {
+        "describe": "PASS",
+        "config": "PASS",
+        "explain": "PASS",
+        "plan": "PASS",
+        "run --dry-run": "PASS"
+      }
+    },
+    {
+      "mode": "15",
+      "label": "新版定位和Nav2未激活框架",
+      "runtime_class": "STATIC_ONLY",
+      "config_reads_debug_sh_before": true,
+      "config_reads_debug_sh_after": false,
+      "plan_before_sha256": "9b889023740e182ab940cd7afe563c00d758196e72be427954b2f7c2850aa93f",
+      "plan_after_sha256": "9b889023740e182ab940cd7afe563c00d758196e72be427954b2f7c2850aa93f",
+      "static_plan_parity": "STATIC_EQUIVALENT",
+      "changed_fields": [],
+      "dynamic_configuration": [],
+      "runtime_scope": "MODE_RUN_NOT_IMPLEMENTED",
+      "hardware_acceptance": "NOT_TESTED",
+      "runtime_equivalence": "UNCHANGED_EXISTING_SCOPE; no new live mode acceptance",
+      "configuration_sources": [
+        "config/runtime_bindings.yaml:commands.debug_navigation_new.command",
+        "config/runtime_bindings.yaml:environment_defaults"
+      ],
+      "runner": "navigation",
+      "runtime_supported_for_default_plan": false,
+      "required_inputs_unresolved": [
+        "posegraph"
+      ],
+      "native_unimplemented_operations": [],
+      "planned_operations": [
+        "ensure_component",
+        "environment",
+        "readiness",
+        "record_mode",
+        "resolve_artifact",
+        "resolve_device"
+      ],
+      "no_legacy_installed_cli": {
+        "describe": "PASS",
+        "config": "PASS",
+        "explain": "PASS",
+        "plan": "PASS",
+        "run --dry-run": "PASS"
+      }
+    },
+    {
+      "mode": "16",
+      "label": "旧矩形巡航（安全锁定）",
+      "runtime_class": "LOCKED",
+      "config_reads_debug_sh_before": true,
+      "config_reads_debug_sh_after": false,
+      "plan_before_sha256": "eb052b88df6e5621d4e784dda026625def7b453f3b28138c778dbcc8a2bfedd8",
+      "plan_after_sha256": "eb052b88df6e5621d4e784dda026625def7b453f3b28138c778dbcc8a2bfedd8",
+      "static_plan_parity": "STATIC_EQUIVALENT",
+      "changed_fields": [],
+      "dynamic_configuration": [],
+      "runtime_scope": "LOCKED",
+      "hardware_acceptance": "NOT_TESTED",
+      "runtime_equivalence": "UNCHANGED_EXISTING_SCOPE; no new live mode acceptance",
+      "configuration_sources": [
+        "config/runtime_bindings.yaml:environment_defaults"
+      ],
+      "runner": "locked",
+      "runtime_supported_for_default_plan": true,
+      "required_inputs_unresolved": [],
+      "native_unimplemented_operations": [],
+      "planned_operations": [],
+      "no_legacy_installed_cli": {
+        "describe": "PASS",
+        "config": "PASS",
+        "explain": "PASS",
+        "plan": "PASS",
+        "run --dry-run": "PASS"
+      }
+    },
+    {
+      "mode": "17",
+      "label": "旧行为树/洗车总任务（安全锁定）",
+      "runtime_class": "LOCKED",
+      "config_reads_debug_sh_before": true,
+      "config_reads_debug_sh_after": false,
+      "plan_before_sha256": "213c97fc3824a4b28092a2061e2a9c32f2e9498405a18163836de0148f73cf4b",
+      "plan_after_sha256": "213c97fc3824a4b28092a2061e2a9c32f2e9498405a18163836de0148f73cf4b",
+      "static_plan_parity": "STATIC_EQUIVALENT",
+      "changed_fields": [],
+      "dynamic_configuration": [],
+      "runtime_scope": "LOCKED",
+      "hardware_acceptance": "NOT_TESTED",
+      "runtime_equivalence": "UNCHANGED_EXISTING_SCOPE; no new live mode acceptance",
+      "configuration_sources": [
+        "config/runtime_bindings.yaml:environment_defaults"
+      ],
+      "runner": "locked",
+      "runtime_supported_for_default_plan": true,
+      "required_inputs_unresolved": [],
+      "native_unimplemented_operations": [],
+      "planned_operations": [],
+      "no_legacy_installed_cli": {
+        "describe": "PASS",
+        "config": "PASS",
+        "explain": "PASS",
+        "plan": "PASS",
+        "run --dry-run": "PASS"
+      }
+    },
+    {
+      "mode": "18",
+      "label": "Protocol 4/5软件回归测试",
+      "runtime_class": "STATIC_ONLY",
+      "config_reads_debug_sh_before": true,
+      "config_reads_debug_sh_after": false,
+      "plan_before_sha256": "df556c4c183c95eef91713f405fcbf2dbbe6f77abd933829c849d677616f3632",
+      "plan_after_sha256": "df556c4c183c95eef91713f405fcbf2dbbe6f77abd933829c849d677616f3632",
+      "static_plan_parity": "STATIC_EQUIVALENT",
+      "changed_fields": [],
+      "dynamic_configuration": [],
+      "runtime_scope": "MODE_RUN_NOT_IMPLEMENTED",
+      "hardware_acceptance": "NOT_TESTED",
+      "runtime_equivalence": "UNCHANGED_EXISTING_SCOPE; no new live mode acceptance",
+      "configuration_sources": [
+        "config/runtime_bindings.yaml:environment_defaults"
+      ],
+      "runner": "utility",
+      "runtime_supported_for_default_plan": false,
+      "required_inputs_unresolved": [
+        "transport"
+      ],
+      "native_unimplemented_operations": [],
+      "planned_operations": [
+        "environment",
+        "program",
+        "readiness",
+        "record_mode",
+        "require_command",
+        "require_file",
+        "require_packages",
+        "select",
+        "start_base"
+      ],
+      "no_legacy_installed_cli": {
+        "describe": "PASS",
+        "config": "PASS",
+        "explain": "PASS",
+        "plan": "PASS",
+        "run --dry-run": "PASS"
+      }
+    },
+    {
+      "mode": "19",
+      "label": "导航框架静态检查",
+      "runtime_class": "STATIC_ONLY",
+      "config_reads_debug_sh_before": true,
+      "config_reads_debug_sh_after": false,
+      "plan_before_sha256": "05490708c46b2ff9c3afbcbe52022efca513b7c467a60620232206f6707a6002",
+      "plan_after_sha256": "05490708c46b2ff9c3afbcbe52022efca513b7c467a60620232206f6707a6002",
+      "static_plan_parity": "STATIC_EQUIVALENT",
+      "changed_fields": [],
+      "dynamic_configuration": [],
+      "runtime_scope": "MODE_RUN_NOT_IMPLEMENTED",
+      "hardware_acceptance": "NOT_TESTED",
+      "runtime_equivalence": "UNCHANGED_EXISTING_SCOPE; no new live mode acceptance",
+      "configuration_sources": [
+        "config/runtime_bindings.yaml:environment_defaults"
+      ],
+      "runner": "utility",
+      "runtime_supported_for_default_plan": false,
+      "required_inputs_unresolved": [],
+      "native_unimplemented_operations": [],
+      "planned_operations": [
+        "environment",
+        "parse_yaml",
+        "program",
+        "query_executables",
+        "readiness"
+      ],
+      "no_legacy_installed_cli": {
+        "describe": "PASS",
+        "config": "PASS",
+        "explain": "PASS",
+        "plan": "PASS",
+        "run --dry-run": "PASS"
+      }
+    },
+    {
+      "mode": "20",
+      "label": "日志和PID查看",
+      "runtime_class": "NATIVE_BOUNDED",
+      "config_reads_debug_sh_before": false,
+      "config_reads_debug_sh_after": false,
+      "plan_before_sha256": "688119341e2289d878329b612b98395014eb34cefc4ed20dde0daf4c5be87246",
+      "plan_after_sha256": "688119341e2289d878329b612b98395014eb34cefc4ed20dde0daf4c5be87246",
+      "static_plan_parity": "STATIC_EQUIVALENT",
+      "changed_fields": [],
+      "dynamic_configuration": [],
+      "runtime_scope": "FINITE_REVIEWED_OPERATIONS; unresolved branches rejected",
+      "hardware_acceptance": "NOT_TESTED",
+      "runtime_equivalence": "UNCHANGED_EXISTING_SCOPE; no new live mode acceptance",
+      "configuration_sources": [
+        "/home/sunrise/ros2_ws/src/washbot_debug_control/config/native_relations.json",
+        "config/static_profiles.yaml"
+      ],
+      "runner": "utility",
+      "runtime_supported_for_default_plan": true,
+      "required_inputs_unresolved": [],
+      "native_unimplemented_operations": [],
+      "planned_operations": [],
+      "no_legacy_installed_cli": {
+        "describe": "PASS",
+        "config": "PASS",
+        "explain": "PASS",
+        "plan": "PASS",
+        "run --dry-run": "PASS"
+      }
+    },
+    {
+      "mode": "21",
+      "label": "cmd_vel_arbiter独立启动（不接底盘）",
+      "runtime_class": "STATIC_ONLY",
+      "config_reads_debug_sh_before": true,
+      "config_reads_debug_sh_after": false,
+      "plan_before_sha256": "e550025c0d69ab40dd82fd12c173dee27cda8a1fc51996eb252c6102a4698dad",
+      "plan_after_sha256": "e550025c0d69ab40dd82fd12c173dee27cda8a1fc51996eb252c6102a4698dad",
+      "static_plan_parity": "STATIC_EQUIVALENT",
+      "changed_fields": [],
+      "dynamic_configuration": [],
+      "runtime_scope": "MODE_RUN_NOT_IMPLEMENTED",
+      "hardware_acceptance": "NOT_TESTED",
+      "runtime_equivalence": "UNCHANGED_EXISTING_SCOPE; no new live mode acceptance",
+      "configuration_sources": [
+        "config/runtime_bindings.yaml:environment_defaults"
+      ],
+      "runner": "base_session",
+      "runtime_supported_for_default_plan": false,
+      "required_inputs_unresolved": [],
+      "native_unimplemented_operations": [],
+      "planned_operations": [
+        "environment",
+        "program",
+        "readiness",
+        "record_mode",
+        "require_packages"
+      ],
+      "no_legacy_installed_cli": {
+        "describe": "PASS",
+        "config": "PASS",
+        "explain": "PASS",
+        "plan": "PASS",
+        "run --dry-run": "PASS"
+      }
+    },
+    {
+      "mode": "22",
+      "label": "Protocol 4.1键盘底盘控制",
+      "runtime_class": "STATIC_ONLY",
+      "config_reads_debug_sh_before": true,
+      "config_reads_debug_sh_after": false,
+      "plan_before_sha256": "b8fd5aebeb29a58fc7d8e92bcb900c74dd04332869f445edb32263eacc084c86",
+      "plan_after_sha256": "832f950410eaccae8562bb8b65b13816fde352f06629c25e25843e6c6b5a7efa",
+      "static_plan_parity": "DYNAMIC_STATUS_MADE_EXPLICIT",
+      "changed_fields": [
+        "/steps/6/details/source_resolution_status",
+        "/static_contract/stages/6/source_resolution_status"
+      ],
+      "dynamic_configuration": [
+        {
+          "stage": "/stages/6",
+          "parameters": [
+            "PROTOCOL41_BENCH_FAKE_HOST_PORT",
+            "PROTOCOL41_BENCH_FAKE_MCU_PORT",
+            "fake_script"
+          ],
+          "status": "DYNAMIC_RESOLUTION_REQUIRED"
+        }
+      ],
+      "runtime_scope": "MODE_RUN_NOT_IMPLEMENTED",
+      "hardware_acceptance": "NOT_TESTED",
+      "runtime_equivalence": "UNCHANGED_EXISTING_SCOPE; no new live mode acceptance",
+      "configuration_sources": [
+        "config/runtime_bindings.yaml:commands.debug_protocol41_bench_new.fake_cmd",
+        "config/runtime_bindings.yaml:environment_defaults"
+      ],
+      "runner": "manual_control",
+      "runtime_supported_for_default_plan": false,
+      "required_inputs_unresolved": [
+        "confirmation"
+      ],
+      "native_unimplemented_operations": [],
+      "planned_operations": [
+        "build_command",
+        "environment",
+        "readiness",
+        "record_mode",
+        "require_packages",
+        "start_base",
+        "start_fake",
+        "supervised_keyboard",
+        "user_gate"
+      ],
+      "no_legacy_installed_cli": {
+        "describe": "PASS",
+        "config": "PASS",
+        "explain": "PASS",
+        "plan": "PASS",
+        "run --dry-run": "PASS"
+      }
+    },
+    {
+      "mode": "23",
+      "label": "Protocol 4.2轮式里程计验收与标定记录（不驱动）",
+      "runtime_class": "STATIC_ONLY",
+      "config_reads_debug_sh_before": true,
+      "config_reads_debug_sh_after": false,
+      "plan_before_sha256": "fe632fece43b25331fe6f44d4c0233fd2456b5d7f8942ea6e185a4ff27ce7965",
+      "plan_after_sha256": "fe632fece43b25331fe6f44d4c0233fd2456b5d7f8942ea6e185a4ff27ce7965",
+      "static_plan_parity": "STATIC_EQUIVALENT",
+      "changed_fields": [],
+      "dynamic_configuration": [],
+      "runtime_scope": "MODE_RUN_NOT_IMPLEMENTED",
+      "hardware_acceptance": "NOT_TESTED",
+      "runtime_equivalence": "UNCHANGED_EXISTING_SCOPE; no new live mode acceptance",
+      "configuration_sources": [
+        "config/runtime_bindings.yaml:environment_defaults"
+      ],
+      "runner": "utility",
+      "runtime_supported_for_default_plan": false,
+      "required_inputs_unresolved": [],
+      "native_unimplemented_operations": [],
+      "planned_operations": [
+        "environment",
+        "program",
+        "readiness",
+        "require_packages"
+      ],
+      "no_legacy_installed_cli": {
+        "describe": "PASS",
+        "config": "PASS",
+        "explain": "PASS",
+        "plan": "PASS",
+        "run --dry-run": "PASS"
+      }
+    },
+    {
+      "mode": "24",
+      "label": "Protocol 5建图固定低速键盘控制（需已有建图模式）",
+      "runtime_class": "STATIC_ONLY",
+      "config_reads_debug_sh_before": true,
+      "config_reads_debug_sh_after": false,
+      "plan_before_sha256": "87081aad812b39b1004903d4d78f021ea3b78c49ac239f22bde6d8780e6bdbd9",
+      "plan_after_sha256": "87081aad812b39b1004903d4d78f021ea3b78c49ac239f22bde6d8780e6bdbd9",
+      "static_plan_parity": "STATIC_EQUIVALENT",
+      "changed_fields": [],
+      "dynamic_configuration": [],
+      "runtime_scope": "MODE_RUN_NOT_IMPLEMENTED",
+      "hardware_acceptance": "NOT_TESTED",
+      "runtime_equivalence": "UNCHANGED_EXISTING_SCOPE; no new live mode acceptance",
+      "configuration_sources": [
+        "config/runtime_bindings.yaml:commands.run_mapping_keyboard_control.command",
+        "config/runtime_bindings.yaml:environment_defaults"
+      ],
+      "runner": "manual_control",
+      "runtime_supported_for_default_plan": false,
+      "required_inputs_unresolved": [],
+      "native_unimplemented_operations": [],
+      "planned_operations": [
+        "environment",
+        "readiness",
+        "require_packages",
+        "supervised_keyboard",
+        "user_gate"
+      ],
+      "no_legacy_installed_cli": {
+        "describe": "PASS",
+        "config": "PASS",
+        "explain": "PASS",
+        "plan": "PASS",
+        "run --dry-run": "PASS"
+      }
+    },
+    {
+      "mode": "25",
+      "label": "四路超声波无运动兼容验收（Protocol 4.3 profile）",
+      "runtime_class": "STATIC_ONLY",
+      "config_reads_debug_sh_before": true,
+      "config_reads_debug_sh_after": false,
+      "plan_before_sha256": "e4b7fd10d7d35acf5d12d406d1b3f4c76732fa437cda384c97dee804f930f917",
+      "plan_after_sha256": "e4b7fd10d7d35acf5d12d406d1b3f4c76732fa437cda384c97dee804f930f917",
+      "static_plan_parity": "STATIC_EQUIVALENT",
+      "changed_fields": [],
+      "dynamic_configuration": [],
+      "runtime_scope": "MODE_RUN_NOT_IMPLEMENTED",
+      "hardware_acceptance": "NOT_TESTED",
+      "runtime_equivalence": "UNCHANGED_EXISTING_SCOPE; no new live mode acceptance",
+      "configuration_sources": [
+        "config/runtime_bindings.yaml:environment_defaults"
+      ],
+      "runner": "utility",
+      "runtime_supported_for_default_plan": false,
+      "required_inputs_unresolved": [],
+      "native_unimplemented_operations": [],
+      "planned_operations": [
+        "artifact_checksum",
+        "capture_provenance",
+        "environment",
+        "program",
+        "readiness",
+        "record_mode",
+        "secure_evidence_directory",
+        "start_base"
+      ],
+      "no_legacy_installed_cli": {
+        "describe": "PASS",
+        "config": "PASS",
+        "explain": "PASS",
+        "plan": "PASS",
+        "run --dry-run": "PASS"
+      }
+    },
+    {
+      "mode": "26",
+      "label": "Protocol 5四路超声受监督低速障碍停车兼容验收",
+      "runtime_class": "STATIC_ONLY",
+      "config_reads_debug_sh_before": true,
+      "config_reads_debug_sh_after": false,
+      "plan_before_sha256": "ee6fd65854d0465c48461af78e9d0140f01bc364bd3fd5c6689a19b240efda06",
+      "plan_after_sha256": "ee6fd65854d0465c48461af78e9d0140f01bc364bd3fd5c6689a19b240efda06",
+      "static_plan_parity": "STATIC_EQUIVALENT",
+      "changed_fields": [],
+      "dynamic_configuration": [],
+      "runtime_scope": "MODE_RUN_NOT_IMPLEMENTED",
+      "hardware_acceptance": "NOT_TESTED",
+      "runtime_equivalence": "UNCHANGED_EXISTING_SCOPE; no new live mode acceptance",
+      "configuration_sources": [
+        "config/runtime_bindings.yaml:environment_defaults"
+      ],
+      "runner": "manual_control",
+      "runtime_supported_for_default_plan": false,
+      "required_inputs_unresolved": [],
+      "native_unimplemented_operations": [],
+      "planned_operations": [
+        "branch",
+        "build_dependency",
+        "diagnostic",
+        "ensure_base",
+        "environment",
+        "finalize_evidence",
+        "program",
+        "readiness",
+        "record_mode",
+        "request_existing_mode",
+        "require_executable",
+        "result",
+        "user_gate"
+      ],
+      "no_legacy_installed_cli": {
+        "describe": "PASS",
+        "config": "PASS",
+        "explain": "PASS",
+        "plan": "PASS",
+        "run --dry-run": "PASS"
+      }
+    },
+    {
+      "mode": "27",
+      "label": "Protocol 4.3地图与pose graph成套保存",
+      "runtime_class": "STATIC_ONLY",
+      "config_reads_debug_sh_before": true,
+      "config_reads_debug_sh_after": false,
+      "plan_before_sha256": "7ab0ae96311456aca1b58603a5088861bbdfbd86be6e87a3fa4589d59c615096",
+      "plan_after_sha256": "7ab0ae96311456aca1b58603a5088861bbdfbd86be6e87a3fa4589d59c615096",
+      "static_plan_parity": "STATIC_EQUIVALENT",
+      "changed_fields": [],
+      "dynamic_configuration": [],
+      "runtime_scope": "MODE_RUN_NOT_IMPLEMENTED",
+      "hardware_acceptance": "NOT_TESTED",
+      "runtime_equivalence": "UNCHANGED_EXISTING_SCOPE; no new live mode acceptance",
+      "configuration_sources": [
+        "config/runtime_bindings.yaml:environment_defaults"
+      ],
+      "runner": "utility",
+      "runtime_supported_for_default_plan": false,
+      "required_inputs_unresolved": [],
+      "native_unimplemented_operations": [],
+      "planned_operations": [
+        "environment",
+        "program",
+        "readiness",
+        "record_artifact_path",
+        "resolve_program",
+        "service",
+        "validate_map_name"
+      ],
+      "no_legacy_installed_cli": {
+        "describe": "PASS",
+        "config": "PASS",
+        "explain": "PASS",
+        "plan": "PASS",
+        "run --dry-run": "PASS"
+      }
+    },
+    {
+      "mode": "28",
+      "label": "Protocol 4.3保存地图定位验收（Nav2不启动）",
+      "runtime_class": "STATIC_ONLY",
+      "config_reads_debug_sh_before": true,
+      "config_reads_debug_sh_after": false,
+      "plan_before_sha256": "d82622729bc50ce7b796db70e529f2710f5dadec0b85591cf1145d7cbb881683",
+      "plan_after_sha256": "d82622729bc50ce7b796db70e529f2710f5dadec0b85591cf1145d7cbb881683",
+      "static_plan_parity": "STATIC_EQUIVALENT",
+      "changed_fields": [],
+      "dynamic_configuration": [],
+      "runtime_scope": "MODE_RUN_NOT_IMPLEMENTED",
+      "hardware_acceptance": "NOT_TESTED",
+      "runtime_equivalence": "UNCHANGED_EXISTING_SCOPE; no new live mode acceptance",
+      "configuration_sources": [
+        "config/runtime_bindings.yaml:commands.debug_protocol43_localization_new.bag_command",
+        "config/runtime_bindings.yaml:commands.debug_protocol43_localization_new.ekf_command",
+        "config/runtime_bindings.yaml:commands.debug_protocol43_localization_new.localization_command",
+        "config/runtime_bindings.yaml:commands.debug_protocol43_localization_new.sensor_command",
+        "config/runtime_bindings.yaml:environment_defaults"
+      ],
+      "runner": "navigation",
+      "runtime_supported_for_default_plan": false,
+      "required_inputs_unresolved": [],
+      "native_unimplemented_operations": [],
+      "planned_operations": [
+        "environment",
+        "optional_keyboard",
+        "readiness",
+        "record_mode",
+        "resolve_artifact",
+        "resolve_device",
+        "start_base",
+        "start_component"
+      ],
+      "no_legacy_installed_cli": {
+        "describe": "PASS",
+        "config": "PASS",
+        "explain": "PASS",
+        "plan": "PASS",
+        "run --dry-run": "PASS"
+      }
+    },
+    {
+      "mode": "29",
+      "label": "阶段D软件运动链隔离检查（不接底盘）",
+      "runtime_class": "STATIC_ONLY",
+      "config_reads_debug_sh_before": true,
+      "config_reads_debug_sh_after": false,
+      "plan_before_sha256": "2afda62174f70eeb3cd995b6df259b2ce63e62e3fe5889c664f0e53b1128c337",
+      "plan_after_sha256": "2afda62174f70eeb3cd995b6df259b2ce63e62e3fe5889c664f0e53b1128c337",
+      "static_plan_parity": "STATIC_EQUIVALENT",
+      "changed_fields": [],
+      "dynamic_configuration": [],
+      "runtime_scope": "MODE_RUN_NOT_IMPLEMENTED",
+      "hardware_acceptance": "NOT_TESTED",
+      "runtime_equivalence": "UNCHANGED_EXISTING_SCOPE; no new live mode acceptance",
+      "configuration_sources": [
+        "config/runtime_bindings.yaml:commands.debug_motion_chain_isolated.command",
+        "config/runtime_bindings.yaml:environment_defaults"
+      ],
+      "runner": "utility",
+      "runtime_supported_for_default_plan": false,
+      "required_inputs_unresolved": [],
+      "native_unimplemented_operations": [],
+      "planned_operations": [
+        "endpoint_contract",
+        "environment",
+        "readiness",
+        "record_mode",
+        "start_component"
+      ],
+      "no_legacy_installed_cli": {
+        "describe": "PASS",
+        "config": "PASS",
+        "explain": "PASS",
+        "plan": "PASS",
+        "run --dry-run": "PASS"
+      }
+    },
+    {
+      "mode": "30",
+      "label": "阶段F真实上位机无运动门控回审（输出锁定）",
+      "runtime_class": "STATIC_ONLY",
+      "config_reads_debug_sh_before": true,
+      "config_reads_debug_sh_after": false,
+      "plan_before_sha256": "02ba32072f8e639496d886efd36d173440258a259581709e955f09fbe969dfb6",
+      "plan_after_sha256": "02ba32072f8e639496d886efd36d173440258a259581709e955f09fbe969dfb6",
+      "static_plan_parity": "STATIC_EQUIVALENT",
+      "changed_fields": [],
+      "dynamic_configuration": [],
+      "runtime_scope": "MODE_RUN_NOT_IMPLEMENTED",
+      "hardware_acceptance": "NOT_TESTED",
+      "runtime_equivalence": "UNCHANGED_EXISTING_SCOPE; no new live mode acceptance",
+      "configuration_sources": [
+        "config/runtime_bindings.yaml:environment_defaults"
+      ],
+      "runner": "utility",
+      "runtime_supported_for_default_plan": false,
+      "required_inputs_unresolved": [
+        "review"
+      ],
+      "native_unimplemented_operations": [],
+      "planned_operations": [
+        "augment_evidence",
+        "endpoint_contract",
+        "environment",
+        "program",
+        "readiness",
+        "record_mode",
+        "start_base",
+        "user_gate"
+      ],
+      "no_legacy_installed_cli": {
+        "describe": "PASS",
+        "config": "PASS",
+        "explain": "PASS",
+        "plan": "PASS",
+        "run --dry-run": "PASS"
+      }
+    },
+    {
+      "mode": "31",
+      "label": "bringup离线建图定位验证（真机建图用14.4）",
+      "runtime_class": "STATIC_ONLY",
+      "config_reads_debug_sh_before": true,
+      "config_reads_debug_sh_after": false,
+      "plan_before_sha256": "9001144c240067be0c6382e620d5f0fd5b5f8e73648ff75aed121d406abddf45",
+      "plan_after_sha256": "9001144c240067be0c6382e620d5f0fd5b5f8e73648ff75aed121d406abddf45",
+      "static_plan_parity": "STATIC_EQUIVALENT",
+      "changed_fields": [],
+      "dynamic_configuration": [],
+      "runtime_scope": "MODE_RUN_NOT_IMPLEMENTED",
+      "hardware_acceptance": "NOT_TESTED",
+      "runtime_equivalence": "UNCHANGED_EXISTING_SCOPE; no new live mode acceptance",
+      "configuration_sources": [
+        "config/runtime_bindings.yaml:environment_defaults"
+      ],
+      "runner": "validation",
+      "runtime_supported_for_default_plan": false,
+      "required_inputs_unresolved": [
+        "subcommand"
+      ],
+      "native_unimplemented_operations": [],
+      "planned_operations": [
+        "environment",
+        "program",
+        "reject",
+        "require_input",
+        "require_packages",
+        "select"
+      ],
+      "no_legacy_installed_cli": {
+        "describe": "PASS",
+        "config": "PASS",
+        "explain": "PASS",
+        "plan": "PASS",
+        "run --dry-run": "PASS"
+      }
+    },
+    {
+      "mode": "31.1",
+      "label": "debug_mapping_validation_run static \"$@\"",
+      "runtime_class": "NATIVE_BOUNDED",
+      "config_reads_debug_sh_before": false,
+      "config_reads_debug_sh_after": false,
+      "plan_before_sha256": "af29522bc2b71becd11a7d7619e802422872eb72cb6ed3464b20f3c146df5123",
+      "plan_after_sha256": "af29522bc2b71becd11a7d7619e802422872eb72cb6ed3464b20f3c146df5123",
+      "static_plan_parity": "STATIC_EQUIVALENT",
+      "changed_fields": [],
+      "dynamic_configuration": [],
+      "runtime_scope": "FINITE_REVIEWED_OPERATIONS; unresolved branches rejected",
+      "hardware_acceptance": "NOT_TESTED",
+      "runtime_equivalence": "UNCHANGED_EXISTING_SCOPE; no new live mode acceptance",
+      "configuration_sources": [
+        "/home/sunrise/ros2_ws/src/washbot_debug_control/config/native_relations.json",
+        "config/static_profiles.yaml"
+      ],
+      "runner": "validation",
+      "runtime_supported_for_default_plan": true,
+      "required_inputs_unresolved": [],
+      "native_unimplemented_operations": [],
+      "planned_operations": [],
+      "no_legacy_installed_cli": {
+        "describe": "PASS",
+        "config": "PASS",
+        "explain": "PASS",
+        "plan": "PASS",
+        "run --dry-run": "PASS"
+      }
+    },
+    {
+      "mode": "31.2",
+      "label": "debug_mapping_validation_run synthetic \"$@\"",
+      "runtime_class": "STATIC_ONLY",
+      "config_reads_debug_sh_before": true,
+      "config_reads_debug_sh_after": false,
+      "plan_before_sha256": "2dd2844a4cec8a8ca546a60d2a30ae134fca87c40a02e49d569734096382a41a",
+      "plan_after_sha256": "2dd2844a4cec8a8ca546a60d2a30ae134fca87c40a02e49d569734096382a41a",
+      "static_plan_parity": "STATIC_EQUIVALENT",
+      "changed_fields": [],
+      "dynamic_configuration": [],
+      "runtime_scope": "MODE_RUN_NOT_IMPLEMENTED",
+      "hardware_acceptance": "NOT_TESTED",
+      "runtime_equivalence": "UNCHANGED_EXISTING_SCOPE; no new live mode acceptance",
+      "configuration_sources": [
+        "config/runtime_bindings.yaml:environment_defaults"
+      ],
+      "runner": "validation",
+      "runtime_supported_for_default_plan": false,
+      "required_inputs_unresolved": [],
+      "native_unimplemented_operations": [],
+      "planned_operations": [
+        "environment",
+        "program",
+        "require_packages"
+      ],
+      "no_legacy_installed_cli": {
+        "describe": "PASS",
+        "config": "PASS",
+        "explain": "PASS",
+        "plan": "PASS",
+        "run --dry-run": "PASS"
+      }
+    },
+    {
+      "mode": "31.3",
+      "label": "debug_mapping_validation_run diagnostics \"$@\"",
+      "runtime_class": "NATIVE_BOUNDED",
+      "config_reads_debug_sh_before": false,
+      "config_reads_debug_sh_after": false,
+      "plan_before_sha256": "5b0783eab4cfc250a8ed604c68298e7da0efa3466b661db4f118eb5e85e95247",
+      "plan_after_sha256": "5b0783eab4cfc250a8ed604c68298e7da0efa3466b661db4f118eb5e85e95247",
+      "static_plan_parity": "STATIC_EQUIVALENT",
+      "changed_fields": [],
+      "dynamic_configuration": [],
+      "runtime_scope": "FINITE_REVIEWED_OPERATIONS; unresolved branches rejected",
+      "hardware_acceptance": "NOT_TESTED",
+      "runtime_equivalence": "UNCHANGED_EXISTING_SCOPE; no new live mode acceptance",
+      "configuration_sources": [
+        "/home/sunrise/ros2_ws/src/washbot_debug_control/config/native_relations.json",
+        "config/static_profiles.yaml"
+      ],
+      "runner": "validation",
+      "runtime_supported_for_default_plan": true,
+      "required_inputs_unresolved": [],
+      "native_unimplemented_operations": [],
+      "planned_operations": [],
+      "no_legacy_installed_cli": {
+        "describe": "PASS",
+        "config": "PASS",
+        "explain": "PASS",
+        "plan": "PASS",
+        "run --dry-run": "PASS"
+      }
+    },
+    {
+      "mode": "31.4",
+      "label": "debug_mapping_validation_run rviz \"$@\"",
+      "runtime_class": "STATIC_ONLY",
+      "config_reads_debug_sh_before": true,
+      "config_reads_debug_sh_after": false,
+      "plan_before_sha256": "46da954bd9ffa4486a7c1ba311ed9c24278b55a82b6d6eda5aad4222b5daeac8",
+      "plan_after_sha256": "46da954bd9ffa4486a7c1ba311ed9c24278b55a82b6d6eda5aad4222b5daeac8",
+      "static_plan_parity": "STATIC_EQUIVALENT",
+      "changed_fields": [],
+      "dynamic_configuration": [],
+      "runtime_scope": "MODE_RUN_NOT_IMPLEMENTED",
+      "hardware_acceptance": "NOT_TESTED",
+      "runtime_equivalence": "UNCHANGED_EXISTING_SCOPE; no new live mode acceptance",
+      "configuration_sources": [
+        "config/runtime_bindings.yaml:environment_defaults"
+      ],
+      "runner": "validation",
+      "runtime_supported_for_default_plan": false,
+      "required_inputs_unresolved": [],
+      "native_unimplemented_operations": [],
+      "planned_operations": [
+        "environment",
+        "program",
+        "require_packages"
+      ],
+      "no_legacy_installed_cli": {
+        "describe": "PASS",
+        "config": "PASS",
+        "explain": "PASS",
+        "plan": "PASS",
+        "run --dry-run": "PASS"
+      }
+    },
+    {
+      "mode": "31.5",
+      "label": "debug_mapping_validation_run cleanup \"$@\"",
+      "runtime_class": "STATIC_ONLY",
+      "config_reads_debug_sh_before": true,
+      "config_reads_debug_sh_after": false,
+      "plan_before_sha256": "e530118c35165e73ba7ad3323a8385e66eac2a995b920200ecfed52e48e0aace",
+      "plan_after_sha256": "e530118c35165e73ba7ad3323a8385e66eac2a995b920200ecfed52e48e0aace",
+      "static_plan_parity": "STATIC_EQUIVALENT",
+      "changed_fields": [],
+      "dynamic_configuration": [],
+      "runtime_scope": "MODE_RUN_NOT_IMPLEMENTED",
+      "hardware_acceptance": "NOT_TESTED",
+      "runtime_equivalence": "UNCHANGED_EXISTING_SCOPE; no new live mode acceptance",
+      "configuration_sources": [
+        "config/runtime_bindings.yaml:environment_defaults"
+      ],
+      "runner": "validation",
+      "runtime_supported_for_default_plan": false,
+      "required_inputs_unresolved": [],
+      "native_unimplemented_operations": [],
+      "planned_operations": [
+        "environment",
+        "program",
+        "require_packages"
+      ],
+      "no_legacy_installed_cli": {
+        "describe": "PASS",
+        "config": "PASS",
+        "explain": "PASS",
+        "plan": "PASS",
+        "run --dry-run": "PASS"
+      }
+    },
+    {
+      "mode": "31.6",
+      "label": "debug_mapping_validation_run real",
+      "runtime_class": "STATIC_ONLY",
+      "config_reads_debug_sh_before": true,
+      "config_reads_debug_sh_after": false,
+      "plan_before_sha256": "7b723c396cdec7a52c1c4bcfc06fd578cdfbd8e1252b75e728aae5e13a302245",
+      "plan_after_sha256": "7b723c396cdec7a52c1c4bcfc06fd578cdfbd8e1252b75e728aae5e13a302245",
+      "static_plan_parity": "STATIC_EQUIVALENT",
+      "changed_fields": [],
+      "dynamic_configuration": [],
+      "runtime_scope": "MODE_RUN_NOT_IMPLEMENTED",
+      "hardware_acceptance": "NOT_TESTED",
+      "runtime_equivalence": "UNCHANGED_EXISTING_SCOPE; no new live mode acceptance",
+      "configuration_sources": [
+        "config/runtime_bindings.yaml:environment_defaults"
+      ],
+      "runner": "validation",
+      "runtime_supported_for_default_plan": false,
+      "required_inputs_unresolved": [],
+      "native_unimplemented_operations": [],
+      "planned_operations": [
+        "environment",
+        "reject",
+        "require_packages"
+      ],
+      "no_legacy_installed_cli": {
+        "describe": "PASS",
+        "config": "PASS",
+        "explain": "PASS",
+        "plan": "PASS",
+        "run --dry-run": "PASS"
+      }
+    },
+    {
+      "mode": "32",
+      "label": "视觉几何验证（washbot_sight geometry / PIDNet；TF/规划见33/34）",
+      "runtime_class": "STATIC_ONLY",
+      "config_reads_debug_sh_before": true,
+      "config_reads_debug_sh_after": false,
+      "plan_before_sha256": "7f3451ff14f32e3156c3234ae36e5ac647511732a8be6c5e88f19385efd61c1a",
+      "plan_after_sha256": "7f3451ff14f32e3156c3234ae36e5ac647511732a8be6c5e88f19385efd61c1a",
+      "static_plan_parity": "STATIC_EQUIVALENT",
+      "changed_fields": [],
+      "dynamic_configuration": [],
+      "runtime_scope": "MODE_RUN_NOT_IMPLEMENTED",
+      "hardware_acceptance": "NOT_TESTED",
+      "runtime_equivalence": "UNCHANGED_EXISTING_SCOPE; no new live mode acceptance",
+      "configuration_sources": [
+        "config/runtime_bindings.yaml:environment_defaults"
+      ],
+      "runner": "validation",
+      "runtime_supported_for_default_plan": false,
+      "required_inputs_unresolved": [
+        "subcommand"
+      ],
+      "native_unimplemented_operations": [],
+      "planned_operations": [
+        "display",
+        "environment",
+        "program",
+        "require_packages",
+        "select"
+      ],
+      "no_legacy_installed_cli": {
+        "describe": "PASS",
+        "config": "PASS",
+        "explain": "PASS",
+        "plan": "PASS",
+        "run --dry-run": "PASS"
+      }
+    },
+    {
+      "mode": "32.1",
+      "label": "debug_vision_geometry_run synthetic \"$@\"",
+      "runtime_class": "STATIC_ONLY",
+      "config_reads_debug_sh_before": true,
+      "config_reads_debug_sh_after": false,
+      "plan_before_sha256": "8b435a491c2a48c9134153233fd9b5b53b4343cd6a6d3f64eb732884807851a4",
+      "plan_after_sha256": "8b435a491c2a48c9134153233fd9b5b53b4343cd6a6d3f64eb732884807851a4",
+      "static_plan_parity": "STATIC_EQUIVALENT",
+      "changed_fields": [],
+      "dynamic_configuration": [],
+      "runtime_scope": "MODE_RUN_NOT_IMPLEMENTED",
+      "hardware_acceptance": "NOT_TESTED",
+      "runtime_equivalence": "UNCHANGED_EXISTING_SCOPE; no new live mode acceptance",
+      "configuration_sources": [
+        "config/runtime_bindings.yaml:environment_defaults"
+      ],
+      "runner": "validation",
+      "runtime_supported_for_default_plan": false,
+      "required_inputs_unresolved": [],
+      "native_unimplemented_operations": [],
+      "planned_operations": [
+        "environment",
+        "program",
+        "require_packages"
+      ],
+      "no_legacy_installed_cli": {
+        "describe": "PASS",
+        "config": "PASS",
+        "explain": "PASS",
+        "plan": "PASS",
+        "run --dry-run": "PASS"
+      }
+    },
+    {
+      "mode": "32.2",
+      "label": "debug_vision_geometry_run tf \"$@\"",
+      "runtime_class": "NATIVE_BOUNDED",
+      "config_reads_debug_sh_before": false,
+      "config_reads_debug_sh_after": false,
+      "plan_before_sha256": "6eb1755c8d6e0e29ccf42656d6d2ad2f62c04291d8268498c606e07d45e204cb",
+      "plan_after_sha256": "6eb1755c8d6e0e29ccf42656d6d2ad2f62c04291d8268498c606e07d45e204cb",
+      "static_plan_parity": "STATIC_EQUIVALENT",
+      "changed_fields": [],
+      "dynamic_configuration": [],
+      "runtime_scope": "FINITE_REVIEWED_OPERATIONS; unresolved branches rejected",
+      "hardware_acceptance": "NOT_TESTED",
+      "runtime_equivalence": "UNCHANGED_EXISTING_SCOPE; no new live mode acceptance",
+      "configuration_sources": [
+        "/home/sunrise/ros2_ws/src/washbot_debug_control/config/native_relations.json",
+        "config/static_profiles.yaml"
+      ],
+      "runner": "validation",
+      "runtime_supported_for_default_plan": true,
+      "required_inputs_unresolved": [],
+      "native_unimplemented_operations": [],
+      "planned_operations": [],
+      "no_legacy_installed_cli": {
+        "describe": "PASS",
+        "config": "PASS",
+        "explain": "PASS",
+        "plan": "PASS",
+        "run --dry-run": "PASS"
+      }
+    },
+    {
+      "mode": "32.3",
+      "label": "debug_vision_geometry_run planner \"$@\"",
+      "runtime_class": "NATIVE_BOUNDED",
+      "config_reads_debug_sh_before": false,
+      "config_reads_debug_sh_after": false,
+      "plan_before_sha256": "b6daf6c35a6de62945980d5c852ac2740ed097f44d62deda93e061f1fb671ba8",
+      "plan_after_sha256": "b6daf6c35a6de62945980d5c852ac2740ed097f44d62deda93e061f1fb671ba8",
+      "static_plan_parity": "STATIC_EQUIVALENT",
+      "changed_fields": [],
+      "dynamic_configuration": [],
+      "runtime_scope": "FINITE_REVIEWED_OPERATIONS; unresolved branches rejected",
+      "hardware_acceptance": "NOT_TESTED",
+      "runtime_equivalence": "UNCHANGED_EXISTING_SCOPE; no new live mode acceptance",
+      "configuration_sources": [
+        "/home/sunrise/ros2_ws/src/washbot_debug_control/config/native_relations.json",
+        "config/static_profiles.yaml"
+      ],
+      "runner": "validation",
+      "runtime_supported_for_default_plan": true,
+      "required_inputs_unresolved": [],
+      "native_unimplemented_operations": [],
+      "planned_operations": [],
+      "no_legacy_installed_cli": {
+        "describe": "PASS",
+        "config": "PASS",
+        "explain": "PASS",
+        "plan": "PASS",
+        "run --dry-run": "PASS"
+      }
+    },
+    {
+      "mode": "32.4",
+      "label": "debug_vision_geometry_run rviz \"$@\"",
+      "runtime_class": "STATIC_ONLY",
+      "config_reads_debug_sh_before": true,
+      "config_reads_debug_sh_after": false,
+      "plan_before_sha256": "f4d78c1c841ef6663ff82205b878e765667fe63b2bedb4be135be15f5949533d",
+      "plan_after_sha256": "f4d78c1c841ef6663ff82205b878e765667fe63b2bedb4be135be15f5949533d",
+      "static_plan_parity": "STATIC_EQUIVALENT",
+      "changed_fields": [],
+      "dynamic_configuration": [],
+      "runtime_scope": "MODE_RUN_NOT_IMPLEMENTED",
+      "hardware_acceptance": "NOT_TESTED",
+      "runtime_equivalence": "UNCHANGED_EXISTING_SCOPE; no new live mode acceptance",
+      "configuration_sources": [
+        "config/runtime_bindings.yaml:environment_defaults"
+      ],
+      "runner": "validation",
+      "runtime_supported_for_default_plan": false,
+      "required_inputs_unresolved": [],
+      "native_unimplemented_operations": [],
+      "planned_operations": [
+        "environment",
+        "program",
+        "require_packages"
+      ],
+      "no_legacy_installed_cli": {
+        "describe": "PASS",
+        "config": "PASS",
+        "explain": "PASS",
+        "plan": "PASS",
+        "run --dry-run": "PASS"
+      }
+    },
+    {
+      "mode": "32.5",
+      "label": "debug_vision_geometry_run benchmark \"$@\"",
+      "runtime_class": "NATIVE_BOUNDED",
+      "config_reads_debug_sh_before": false,
+      "config_reads_debug_sh_after": false,
+      "plan_before_sha256": "05192fdb40777bd4a7671dc0c990a468876ff780f0d2e419e6ba056260676957",
+      "plan_after_sha256": "05192fdb40777bd4a7671dc0c990a468876ff780f0d2e419e6ba056260676957",
+      "static_plan_parity": "STATIC_EQUIVALENT",
+      "changed_fields": [],
+      "dynamic_configuration": [],
+      "runtime_scope": "FINITE_REVIEWED_OPERATIONS; unresolved branches rejected",
+      "hardware_acceptance": "NOT_TESTED",
+      "runtime_equivalence": "UNCHANGED_EXISTING_SCOPE; no new live mode acceptance",
+      "configuration_sources": [
+        "/home/sunrise/ros2_ws/src/washbot_debug_control/config/native_relations.json",
+        "config/static_profiles.yaml"
+      ],
+      "runner": "validation",
+      "runtime_supported_for_default_plan": true,
+      "required_inputs_unresolved": [],
+      "native_unimplemented_operations": [],
+      "planned_operations": [],
+      "no_legacy_installed_cli": {
+        "describe": "PASS",
+        "config": "PASS",
+        "explain": "PASS",
+        "plan": "PASS",
+        "run --dry-run": "PASS"
+      }
+    },
+    {
+      "mode": "32.6",
+      "label": "debug_vision_geometry_run diagnostics \"$@\"",
+      "runtime_class": "NATIVE_BOUNDED",
+      "config_reads_debug_sh_before": false,
+      "config_reads_debug_sh_after": false,
+      "plan_before_sha256": "c377b7255a24b860552b80ab7ad749a72bb02c3b7fbc3ae6b1d7a126b6bf5516",
+      "plan_after_sha256": "c377b7255a24b860552b80ab7ad749a72bb02c3b7fbc3ae6b1d7a126b6bf5516",
+      "static_plan_parity": "STATIC_EQUIVALENT",
+      "changed_fields": [],
+      "dynamic_configuration": [],
+      "runtime_scope": "FINITE_REVIEWED_OPERATIONS; unresolved branches rejected",
+      "hardware_acceptance": "NOT_TESTED",
+      "runtime_equivalence": "UNCHANGED_EXISTING_SCOPE; no new live mode acceptance",
+      "configuration_sources": [
+        "/home/sunrise/ros2_ws/src/washbot_debug_control/config/native_relations.json",
+        "config/static_profiles.yaml"
+      ],
+      "runner": "validation",
+      "runtime_supported_for_default_plan": true,
+      "required_inputs_unresolved": [],
+      "native_unimplemented_operations": [],
+      "planned_operations": [],
+      "no_legacy_installed_cli": {
+        "describe": "PASS",
+        "config": "PASS",
+        "explain": "PASS",
+        "plan": "PASS",
+        "run --dry-run": "PASS"
+      }
+    },
+    {
+      "mode": "32.7",
+      "label": "debug_vision_geometry_run real-camera \"$@\"",
+      "runtime_class": "STATIC_ONLY",
+      "config_reads_debug_sh_before": true,
+      "config_reads_debug_sh_after": false,
+      "plan_before_sha256": "c1289975bf20a253f18a5c890e9032a3562e707ca1564d0961341985d93ec69c",
+      "plan_after_sha256": "c1289975bf20a253f18a5c890e9032a3562e707ca1564d0961341985d93ec69c",
+      "static_plan_parity": "STATIC_EQUIVALENT",
+      "changed_fields": [],
+      "dynamic_configuration": [],
+      "runtime_scope": "MODE_RUN_NOT_IMPLEMENTED",
+      "hardware_acceptance": "NOT_TESTED",
+      "runtime_equivalence": "UNCHANGED_EXISTING_SCOPE; no new live mode acceptance",
+      "configuration_sources": [
+        "config/runtime_bindings.yaml:environment_defaults"
+      ],
+      "runner": "validation",
+      "runtime_supported_for_default_plan": false,
+      "required_inputs_unresolved": [],
+      "native_unimplemented_operations": [],
+      "planned_operations": [
+        "environment",
+        "program",
+        "require_packages"
+      ],
+      "no_legacy_installed_cli": {
+        "describe": "PASS",
+        "config": "PASS",
+        "explain": "PASS",
+        "plan": "PASS",
+        "run --dry-run": "PASS"
+      }
+    },
+    {
+      "mode": "32.8",
+      "label": "debug_vision_geometry_run ground-mount \"$@\"",
+      "runtime_class": "NATIVE_BOUNDED",
+      "config_reads_debug_sh_before": false,
+      "config_reads_debug_sh_after": false,
+      "plan_before_sha256": "064861dbf57ba9c7dea0e37a69e7eb0921696a82cd47b48d3cbdce64fc0bd0a7",
+      "plan_after_sha256": "064861dbf57ba9c7dea0e37a69e7eb0921696a82cd47b48d3cbdce64fc0bd0a7",
+      "static_plan_parity": "STATIC_EQUIVALENT",
+      "changed_fields": [],
+      "dynamic_configuration": [],
+      "runtime_scope": "SUBSCRIBE_AND_ESTIMATE_ONLY; camera launch/custom parameters NOT_IMPLEMENTED",
+      "hardware_acceptance": "NOT_TESTED",
+      "runtime_equivalence": "UNCHANGED_EXISTING_SCOPE; no new live mode acceptance",
+      "configuration_sources": [
+        "/home/sunrise/ros2_ws/src/washbot_debug_control/config/native_relations.json",
+        "config/static_profiles.yaml"
+      ],
+      "runner": "validation",
+      "runtime_supported_for_default_plan": true,
+      "required_inputs_unresolved": [],
+      "native_unimplemented_operations": [],
+      "planned_operations": [],
+      "no_legacy_installed_cli": {
+        "describe": "PASS",
+        "config": "PASS",
+        "explain": "PASS",
+        "plan": "PASS",
+        "run --dry-run": "PASS"
+      }
+    },
+    {
+      "mode": "33",
+      "label": "感知TF验证（washbot_sight perception）",
+      "runtime_class": "STATIC_ONLY",
+      "config_reads_debug_sh_before": true,
+      "config_reads_debug_sh_after": false,
+      "plan_before_sha256": "710d702c2a446edea38a870b8ddd98ecfa3f4abaf018f600fbb252b54dfe33d9",
+      "plan_after_sha256": "710d702c2a446edea38a870b8ddd98ecfa3f4abaf018f600fbb252b54dfe33d9",
+      "static_plan_parity": "STATIC_EQUIVALENT",
+      "changed_fields": [],
+      "dynamic_configuration": [],
+      "runtime_scope": "MODE_RUN_NOT_IMPLEMENTED",
+      "hardware_acceptance": "NOT_TESTED",
+      "runtime_equivalence": "UNCHANGED_EXISTING_SCOPE; no new live mode acceptance",
+      "configuration_sources": [
+        "config/runtime_bindings.yaml:environment_defaults"
+      ],
+      "runner": "validation",
+      "runtime_supported_for_default_plan": false,
+      "required_inputs_unresolved": [
+        "subcommand"
+      ],
+      "native_unimplemented_operations": [],
+      "planned_operations": [
+        "environment",
+        "program",
+        "reject",
+        "require_packages",
+        "select"
+      ],
+      "no_legacy_installed_cli": {
+        "describe": "PASS",
+        "config": "PASS",
+        "explain": "PASS",
+        "plan": "PASS",
+        "run --dry-run": "PASS"
+      }
+    },
+    {
+      "mode": "33.1",
+      "label": "debug_perception_integration_run static \"$@\"",
+      "runtime_class": "STATIC_ONLY",
+      "config_reads_debug_sh_before": true,
+      "config_reads_debug_sh_after": false,
+      "plan_before_sha256": "a8c3977cdead257c08a1ef59f3c88ccdee1919d78b8fc372f812fd657f0f5b91",
+      "plan_after_sha256": "a8c3977cdead257c08a1ef59f3c88ccdee1919d78b8fc372f812fd657f0f5b91",
+      "static_plan_parity": "STATIC_EQUIVALENT",
+      "changed_fields": [],
+      "dynamic_configuration": [],
+      "runtime_scope": "MODE_RUN_NOT_IMPLEMENTED",
+      "hardware_acceptance": "NOT_TESTED",
+      "runtime_equivalence": "UNCHANGED_EXISTING_SCOPE; no new live mode acceptance",
+      "configuration_sources": [
+        "config/runtime_bindings.yaml:environment_defaults"
+      ],
+      "runner": "validation",
+      "runtime_supported_for_default_plan": false,
+      "required_inputs_unresolved": [],
+      "native_unimplemented_operations": [],
+      "planned_operations": [
+        "environment",
+        "program",
+        "require_packages"
+      ],
+      "no_legacy_installed_cli": {
+        "describe": "PASS",
+        "config": "PASS",
+        "explain": "PASS",
+        "plan": "PASS",
+        "run --dry-run": "PASS"
+      }
+    },
+    {
+      "mode": "33.2",
+      "label": "debug_perception_integration_run dynamic \"$@\"",
+      "runtime_class": "STATIC_ONLY",
+      "config_reads_debug_sh_before": true,
+      "config_reads_debug_sh_after": false,
+      "plan_before_sha256": "4476038ea66f71e13bcd4b3efbaa2eb140817b2e1efad4762570dc46f517d327",
+      "plan_after_sha256": "4476038ea66f71e13bcd4b3efbaa2eb140817b2e1efad4762570dc46f517d327",
+      "static_plan_parity": "STATIC_EQUIVALENT",
+      "changed_fields": [],
+      "dynamic_configuration": [],
+      "runtime_scope": "MODE_RUN_NOT_IMPLEMENTED",
+      "hardware_acceptance": "NOT_TESTED",
+      "runtime_equivalence": "UNCHANGED_EXISTING_SCOPE; no new live mode acceptance",
+      "configuration_sources": [
+        "config/runtime_bindings.yaml:environment_defaults"
+      ],
+      "runner": "validation",
+      "runtime_supported_for_default_plan": false,
+      "required_inputs_unresolved": [],
+      "native_unimplemented_operations": [],
+      "planned_operations": [
+        "environment",
+        "program",
+        "require_packages"
+      ],
+      "no_legacy_installed_cli": {
+        "describe": "PASS",
+        "config": "PASS",
+        "explain": "PASS",
+        "plan": "PASS",
+        "run --dry-run": "PASS"
+      }
+    },
+    {
+      "mode": "33.3",
+      "label": "debug_perception_integration_run mapping \"$@\"",
+      "runtime_class": "STATIC_ONLY",
+      "config_reads_debug_sh_before": true,
+      "config_reads_debug_sh_after": false,
+      "plan_before_sha256": "e6e33457a95f23a3b4483eb23b491c7434b569d07ae5b055ea54766bcfd5f2ea",
+      "plan_after_sha256": "e6e33457a95f23a3b4483eb23b491c7434b569d07ae5b055ea54766bcfd5f2ea",
+      "static_plan_parity": "STATIC_EQUIVALENT",
+      "changed_fields": [],
+      "dynamic_configuration": [],
+      "runtime_scope": "MODE_RUN_NOT_IMPLEMENTED",
+      "hardware_acceptance": "NOT_TESTED",
+      "runtime_equivalence": "UNCHANGED_EXISTING_SCOPE; no new live mode acceptance",
+      "configuration_sources": [
+        "config/runtime_bindings.yaml:environment_defaults"
+      ],
+      "runner": "validation",
+      "runtime_supported_for_default_plan": false,
+      "required_inputs_unresolved": [],
+      "native_unimplemented_operations": [],
+      "planned_operations": [
+        "environment",
+        "program",
+        "require_packages"
+      ],
+      "no_legacy_installed_cli": {
+        "describe": "PASS",
+        "config": "PASS",
+        "explain": "PASS",
+        "plan": "PASS",
+        "run --dry-run": "PASS"
+      }
+    },
+    {
+      "mode": "33.4",
+      "label": "debug_perception_integration_run planner \"$@\"",
+      "runtime_class": "STATIC_ONLY",
+      "config_reads_debug_sh_before": true,
+      "config_reads_debug_sh_after": false,
+      "plan_before_sha256": "83292aedd5a5ab01ad3a7f00c14d46336a7c08a7c16a17a489f1d873d11a6527",
+      "plan_after_sha256": "83292aedd5a5ab01ad3a7f00c14d46336a7c08a7c16a17a489f1d873d11a6527",
+      "static_plan_parity": "STATIC_EQUIVALENT",
+      "changed_fields": [],
+      "dynamic_configuration": [],
+      "runtime_scope": "MODE_RUN_NOT_IMPLEMENTED",
+      "hardware_acceptance": "NOT_TESTED",
+      "runtime_equivalence": "UNCHANGED_EXISTING_SCOPE; no new live mode acceptance",
+      "configuration_sources": [
+        "config/runtime_bindings.yaml:environment_defaults"
+      ],
+      "runner": "validation",
+      "runtime_supported_for_default_plan": false,
+      "required_inputs_unresolved": [],
+      "native_unimplemented_operations": [],
+      "planned_operations": [
+        "environment",
+        "program",
+        "require_packages"
+      ],
+      "no_legacy_installed_cli": {
+        "describe": "PASS",
+        "config": "PASS",
+        "explain": "PASS",
+        "plan": "PASS",
+        "run --dry-run": "PASS"
+      }
+    },
+    {
+      "mode": "33.5",
+      "label": "debug_perception_integration_run rviz \"$@\"",
+      "runtime_class": "STATIC_ONLY",
+      "config_reads_debug_sh_before": true,
+      "config_reads_debug_sh_after": false,
+      "plan_before_sha256": "c81c41cbb54f13dac6462e85e3a0cd17ed7bb86be4ce5bac7fcf2a584aaf677f",
+      "plan_after_sha256": "c81c41cbb54f13dac6462e85e3a0cd17ed7bb86be4ce5bac7fcf2a584aaf677f",
+      "static_plan_parity": "STATIC_EQUIVALENT",
+      "changed_fields": [],
+      "dynamic_configuration": [],
+      "runtime_scope": "MODE_RUN_NOT_IMPLEMENTED",
+      "hardware_acceptance": "NOT_TESTED",
+      "runtime_equivalence": "UNCHANGED_EXISTING_SCOPE; no new live mode acceptance",
+      "configuration_sources": [
+        "config/runtime_bindings.yaml:environment_defaults"
+      ],
+      "runner": "validation",
+      "runtime_supported_for_default_plan": false,
+      "required_inputs_unresolved": [],
+      "native_unimplemented_operations": [],
+      "planned_operations": [
+        "environment",
+        "program",
+        "require_packages"
+      ],
+      "no_legacy_installed_cli": {
+        "describe": "PASS",
+        "config": "PASS",
+        "explain": "PASS",
+        "plan": "PASS",
+        "run --dry-run": "PASS"
+      }
+    },
+    {
+      "mode": "33.6",
+      "label": "debug_perception_integration_run diagnostics \"$@\"",
+      "runtime_class": "NATIVE_BOUNDED",
+      "config_reads_debug_sh_before": false,
+      "config_reads_debug_sh_after": false,
+      "plan_before_sha256": "7d8a4871236d94fa3fb79d6e01cf08dc4f214d180001d8cb7bc2cd32b14fd2ec",
+      "plan_after_sha256": "7d8a4871236d94fa3fb79d6e01cf08dc4f214d180001d8cb7bc2cd32b14fd2ec",
+      "static_plan_parity": "STATIC_EQUIVALENT",
+      "changed_fields": [],
+      "dynamic_configuration": [],
+      "runtime_scope": "FINITE_REVIEWED_OPERATIONS; unresolved branches rejected",
+      "hardware_acceptance": "NOT_TESTED",
+      "runtime_equivalence": "UNCHANGED_EXISTING_SCOPE; no new live mode acceptance",
+      "configuration_sources": [
+        "/home/sunrise/ros2_ws/src/washbot_debug_control/config/native_relations.json",
+        "config/static_profiles.yaml"
+      ],
+      "runner": "validation",
+      "runtime_supported_for_default_plan": true,
+      "required_inputs_unresolved": [],
+      "native_unimplemented_operations": [],
+      "planned_operations": [],
+      "no_legacy_installed_cli": {
+        "describe": "PASS",
+        "config": "PASS",
+        "explain": "PASS",
+        "plan": "PASS",
+        "run --dry-run": "PASS"
+      }
+    },
+    {
+      "mode": "33.7",
+      "label": "debug_perception_integration_run rosbag \"$@\"",
+      "runtime_class": "STATIC_ONLY",
+      "config_reads_debug_sh_before": true,
+      "config_reads_debug_sh_after": false,
+      "plan_before_sha256": "6ea1e429eb1b8b795030df7a9f3815ef378725dccc3aac4f501ffe5934fc5691",
+      "plan_after_sha256": "6ea1e429eb1b8b795030df7a9f3815ef378725dccc3aac4f501ffe5934fc5691",
+      "static_plan_parity": "STATIC_EQUIVALENT",
+      "changed_fields": [],
+      "dynamic_configuration": [],
+      "runtime_scope": "MODE_RUN_NOT_IMPLEMENTED",
+      "hardware_acceptance": "NOT_TESTED",
+      "runtime_equivalence": "UNCHANGED_EXISTING_SCOPE; no new live mode acceptance",
+      "configuration_sources": [
+        "config/runtime_bindings.yaml:environment_defaults"
+      ],
+      "runner": "validation",
+      "runtime_supported_for_default_plan": false,
+      "required_inputs_unresolved": [],
+      "native_unimplemented_operations": [],
+      "planned_operations": [
+        "environment",
+        "program",
+        "require_packages"
+      ],
+      "no_legacy_installed_cli": {
+        "describe": "PASS",
+        "config": "PASS",
+        "explain": "PASS",
+        "plan": "PASS",
+        "run --dry-run": "PASS"
+      }
+    },
+    {
+      "mode": "33.8",
+      "label": "debug_perception_integration_run real",
+      "runtime_class": "STATIC_ONLY",
+      "config_reads_debug_sh_before": true,
+      "config_reads_debug_sh_after": false,
+      "plan_before_sha256": "17f4bb447ced2a4ff26914f0328cbd5652155d08050ed432e0e99a86ae734afd",
+      "plan_after_sha256": "17f4bb447ced2a4ff26914f0328cbd5652155d08050ed432e0e99a86ae734afd",
+      "static_plan_parity": "STATIC_EQUIVALENT",
+      "changed_fields": [],
+      "dynamic_configuration": [],
+      "runtime_scope": "MODE_RUN_NOT_IMPLEMENTED",
+      "hardware_acceptance": "NOT_TESTED",
+      "runtime_equivalence": "UNCHANGED_EXISTING_SCOPE; no new live mode acceptance",
+      "configuration_sources": [
+        "config/runtime_bindings.yaml:environment_defaults"
+      ],
+      "runner": "validation",
+      "runtime_supported_for_default_plan": false,
+      "required_inputs_unresolved": [],
+      "native_unimplemented_operations": [],
+      "planned_operations": [
+        "environment",
+        "reject",
+        "require_packages"
+      ],
+      "no_legacy_installed_cli": {
+        "describe": "PASS",
+        "config": "PASS",
+        "explain": "PASS",
+        "plan": "PASS",
+        "run --dry-run": "PASS"
+      }
+    },
+    {
+      "mode": "34",
+      "label": "路径规划验证（washbot_decision planner，execution锁定）",
+      "runtime_class": "STATIC_ONLY",
+      "config_reads_debug_sh_before": true,
+      "config_reads_debug_sh_after": false,
+      "plan_before_sha256": "02d4602fdfe60ca8883e0bf5d8342265a46effc62f7d11c0449653020c0d6ad7",
+      "plan_after_sha256": "02d4602fdfe60ca8883e0bf5d8342265a46effc62f7d11c0449653020c0d6ad7",
+      "static_plan_parity": "STATIC_EQUIVALENT",
+      "changed_fields": [],
+      "dynamic_configuration": [],
+      "runtime_scope": "MODE_RUN_NOT_IMPLEMENTED",
+      "hardware_acceptance": "NOT_TESTED",
+      "runtime_equivalence": "UNCHANGED_EXISTING_SCOPE; no new live mode acceptance",
+      "configuration_sources": [
+        "config/runtime_bindings.yaml:environment_defaults"
+      ],
+      "runner": "validation",
+      "runtime_supported_for_default_plan": false,
+      "required_inputs_unresolved": [
+        "scenario"
+      ],
+      "native_unimplemented_operations": [],
+      "planned_operations": [
+        "environment",
+        "program",
+        "require_packages",
+        "validate_launch_arguments"
+      ],
+      "no_legacy_installed_cli": {
+        "describe": "PASS",
+        "config": "PASS",
+        "explain": "PASS",
+        "plan": "PASS",
+        "run --dry-run": "PASS"
+      }
+    },
+    {
+      "mode": "34.1",
+      "label": "debug_path_planner_run rectangle \"$@\"",
+      "runtime_class": "STATIC_ONLY",
+      "config_reads_debug_sh_before": true,
+      "config_reads_debug_sh_after": false,
+      "plan_before_sha256": "5fe3f2392f1116c99db30604cf67eec98b9e7b635fd95dc615cf0fa835234e8c",
+      "plan_after_sha256": "5fe3f2392f1116c99db30604cf67eec98b9e7b635fd95dc615cf0fa835234e8c",
+      "static_plan_parity": "STATIC_EQUIVALENT",
+      "changed_fields": [],
+      "dynamic_configuration": [],
+      "runtime_scope": "MODE_RUN_NOT_IMPLEMENTED",
+      "hardware_acceptance": "NOT_TESTED",
+      "runtime_equivalence": "UNCHANGED_EXISTING_SCOPE; no new live mode acceptance",
+      "configuration_sources": [
+        "config/runtime_bindings.yaml:environment_defaults"
+      ],
+      "runner": "validation",
+      "runtime_supported_for_default_plan": false,
+      "required_inputs_unresolved": [],
+      "native_unimplemented_operations": [],
+      "planned_operations": [
+        "environment",
+        "program",
+        "require_packages",
+        "validate_launch_arguments"
+      ],
+      "no_legacy_installed_cli": {
+        "describe": "PASS",
+        "config": "PASS",
+        "explain": "PASS",
+        "plan": "PASS",
+        "run --dry-run": "PASS"
+      }
+    },
+    {
+      "mode": "34.2",
+      "label": "debug_path_planner_run trapezoid \"$@\"",
+      "runtime_class": "STATIC_ONLY",
+      "config_reads_debug_sh_before": true,
+      "config_reads_debug_sh_after": false,
+      "plan_before_sha256": "3e2e72372abd91157ab5ac0596e03906a215609a9bd50c3d3427382e6f220c6d",
+      "plan_after_sha256": "3e2e72372abd91157ab5ac0596e03906a215609a9bd50c3d3427382e6f220c6d",
+      "static_plan_parity": "STATIC_EQUIVALENT",
+      "changed_fields": [],
+      "dynamic_configuration": [],
+      "runtime_scope": "MODE_RUN_NOT_IMPLEMENTED",
+      "hardware_acceptance": "NOT_TESTED",
+      "runtime_equivalence": "UNCHANGED_EXISTING_SCOPE; no new live mode acceptance",
+      "configuration_sources": [
+        "config/runtime_bindings.yaml:environment_defaults"
+      ],
+      "runner": "validation",
+      "runtime_supported_for_default_plan": false,
+      "required_inputs_unresolved": [],
+      "native_unimplemented_operations": [],
+      "planned_operations": [
+        "environment",
+        "program",
+        "require_packages",
+        "validate_launch_arguments"
+      ],
+      "no_legacy_installed_cli": {
+        "describe": "PASS",
+        "config": "PASS",
+        "explain": "PASS",
+        "plan": "PASS",
+        "run --dry-run": "PASS"
+      }
+    },
+    {
+      "mode": "35",
+      "label": "Protocol 4.4阶段0完整签署验收（只读、零运动）",
+      "runtime_class": "NATIVE_BOUNDED",
+      "config_reads_debug_sh_before": true,
+      "config_reads_debug_sh_after": false,
+      "plan_before_sha256": "2fcb7f09d408ddb22c4c3162e5cd11a912e858ae3d11327faf94d8a7c81efb91",
+      "plan_after_sha256": "2fcb7f09d408ddb22c4c3162e5cd11a912e858ae3d11327faf94d8a7c81efb91",
+      "static_plan_parity": "STATIC_EQUIVALENT",
+      "changed_fields": [],
+      "dynamic_configuration": [],
+      "runtime_scope": "EXISTING_BOUNDED_ADAPTER; prerequisites still required",
+      "hardware_acceptance": "NOT_TESTED",
+      "runtime_equivalence": "UNCHANGED_EXISTING_SCOPE; no new live mode acceptance",
+      "configuration_sources": [
+        "config/runtime_bindings.yaml:acceptance_arguments",
+        "config/runtime_bindings.yaml:environment_defaults"
+      ],
+      "runner": "acceptance",
+      "runtime_supported_for_default_plan": true,
+      "required_inputs_unresolved": [],
+      "native_unimplemented_operations": [],
+      "planned_operations": [],
+      "no_legacy_installed_cli": {
+        "describe": "PASS",
+        "config": "PASS",
+        "explain": "PASS",
+        "plan": "PASS",
+        "run --dry-run": "PASS"
+      }
+    },
+    {
+      "mode": "36",
+      "label": "Protocol 4.4步骤4.1台架（默认local；real需机械隔离授权）",
+      "runtime_class": "NATIVE_BOUNDED",
+      "config_reads_debug_sh_before": false,
+      "config_reads_debug_sh_after": false,
+      "plan_before_sha256": "7e406662265282a75d1223b6a9a790e3ba5a1d2f64a44539189e1ef10e351e84",
+      "plan_after_sha256": "7e406662265282a75d1223b6a9a790e3ba5a1d2f64a44539189e1ef10e351e84",
+      "static_plan_parity": "STATIC_EQUIVALENT",
+      "changed_fields": [],
+      "dynamic_configuration": [],
+      "runtime_scope": "LOCAL_SELF_TEST_ONLY; real joint bench NOT_IMPLEMENTED",
+      "hardware_acceptance": "NOT_TESTED",
+      "runtime_equivalence": "UNCHANGED_EXISTING_SCOPE; no new live mode acceptance",
+      "configuration_sources": [
+        "/home/sunrise/ros2_ws/src/washbot_debug_control/config/native_relations.json",
+        "config/static_profiles.yaml"
+      ],
+      "runner": "acceptance",
+      "runtime_supported_for_default_plan": true,
+      "required_inputs_unresolved": [],
+      "native_unimplemented_operations": [],
+      "planned_operations": [],
+      "no_legacy_installed_cli": {
+        "describe": "PASS",
+        "config": "PASS",
+        "explain": "PASS",
+        "plan": "PASS",
+        "run --dry-run": "PASS"
+      }
+    },
+    {
+      "mode": "37",
+      "label": "Protocol 4.4步骤4.2标定工具（默认local；review只读复核）",
+      "runtime_class": "NATIVE_BOUNDED",
+      "config_reads_debug_sh_before": false,
+      "config_reads_debug_sh_after": false,
+      "plan_before_sha256": "58c4d9183b98bb67326309288a4e4f7b0430b2cb10ee35c4310ff11fe2ec487a",
+      "plan_after_sha256": "58c4d9183b98bb67326309288a4e4f7b0430b2cb10ee35c4310ff11fe2ec487a",
+      "static_plan_parity": "STATIC_EQUIVALENT",
+      "changed_fields": [],
+      "dynamic_configuration": [],
+      "runtime_scope": "FINITE_REVIEWED_OPERATIONS; unresolved branches rejected",
+      "hardware_acceptance": "NOT_TESTED",
+      "runtime_equivalence": "UNCHANGED_EXISTING_SCOPE; no new live mode acceptance",
+      "configuration_sources": [
+        "/home/sunrise/ros2_ws/src/washbot_debug_control/config/native_relations.json",
+        "config/static_profiles.yaml"
+      ],
+      "runner": "acceptance",
+      "runtime_supported_for_default_plan": true,
+      "required_inputs_unresolved": [],
+      "native_unimplemented_operations": [],
+      "planned_operations": [],
+      "no_legacy_installed_cli": {
+        "describe": "PASS",
+        "config": "PASS",
+        "explain": "PASS",
+        "plan": "PASS",
+        "run --dry-run": "PASS"
+      }
+    },
+    {
+      "mode": "38",
+      "label": "Protocol 4.4步骤4.3维护/Flash工具（默认local；review只读复核）",
+      "runtime_class": "NATIVE_BOUNDED",
+      "config_reads_debug_sh_before": false,
+      "config_reads_debug_sh_after": false,
+      "plan_before_sha256": "93d60fc770a47582b164bb793e86382c94d0b07839dfc52103559437feed3d78",
+      "plan_after_sha256": "93d60fc770a47582b164bb793e86382c94d0b07839dfc52103559437feed3d78",
+      "static_plan_parity": "STATIC_EQUIVALENT",
+      "changed_fields": [],
+      "dynamic_configuration": [],
+      "runtime_scope": "FINITE_REVIEWED_OPERATIONS; unresolved branches rejected",
+      "hardware_acceptance": "NOT_TESTED",
+      "runtime_equivalence": "UNCHANGED_EXISTING_SCOPE; no new live mode acceptance",
+      "configuration_sources": [
+        "/home/sunrise/ros2_ws/src/washbot_debug_control/config/native_relations.json",
+        "config/static_profiles.yaml"
+      ],
+      "runner": "acceptance",
+      "runtime_supported_for_default_plan": true,
+      "required_inputs_unresolved": [],
+      "native_unimplemented_operations": [],
+      "planned_operations": [],
+      "no_legacy_installed_cli": {
+        "describe": "PASS",
+        "config": "PASS",
+        "explain": "PASS",
+        "plan": "PASS",
+        "run --dry-run": "PASS"
+      }
+    },
+    {
+      "mode": "39",
+      "label": "Protocol 4.4步骤4.4 base-only闭环工具（默认local；review只读复核）",
+      "runtime_class": "NATIVE_BOUNDED",
+      "config_reads_debug_sh_before": false,
+      "config_reads_debug_sh_after": false,
+      "plan_before_sha256": "317a2dba2f5ab326325ca203f367c2a01982649b385d69146366c362a21a6553",
+      "plan_after_sha256": "317a2dba2f5ab326325ca203f367c2a01982649b385d69146366c362a21a6553",
+      "static_plan_parity": "STATIC_EQUIVALENT",
+      "changed_fields": [],
+      "dynamic_configuration": [],
+      "runtime_scope": "LOCAL_SELF_TEST_ONLY; review promotion NOT_IMPLEMENTED",
+      "hardware_acceptance": "NOT_TESTED",
+      "runtime_equivalence": "UNCHANGED_EXISTING_SCOPE; no new live mode acceptance",
+      "configuration_sources": [
+        "/home/sunrise/ros2_ws/src/washbot_debug_control/config/native_relations.json",
+        "config/static_profiles.yaml"
+      ],
+      "runner": "acceptance",
+      "runtime_supported_for_default_plan": true,
+      "required_inputs_unresolved": [],
+      "native_unimplemented_operations": [],
+      "planned_operations": [],
+      "no_legacy_installed_cli": {
+        "describe": "PASS",
+        "config": "PASS",
+        "explain": "PASS",
+        "plan": "PASS",
+        "run --dry-run": "PASS"
+      }
+    },
+    {
+      "mode": "40",
+      "label": "Protocol 5 IMU水平静态验收（只读/无运动）",
+      "runtime_class": "STATIC_ONLY",
+      "config_reads_debug_sh_before": true,
+      "config_reads_debug_sh_after": false,
+      "plan_before_sha256": "ff73f2cc507eb63b5fb72d85d5c616640a74fdf7fb77a6052dfa3b891b8861f2",
+      "plan_after_sha256": "0277bf03e3d961f7f8b21771b5c90282d57a7eb3172d26a3494b871e0ce24462",
+      "static_plan_parity": "DYNAMIC_STATUS_MADE_EXPLICIT",
+      "changed_fields": [
+        "/steps/8/details/source_resolution_status",
+        "/static_contract/stages/8/source_resolution_status"
+      ],
+      "dynamic_configuration": [
+        {
+          "stage": "/stages/8",
+          "parameters": [
+            "checker",
+            "output"
+          ],
+          "status": "DYNAMIC_RESOLUTION_REQUIRED"
+        }
+      ],
+      "runtime_scope": "MODE_RUN_NOT_IMPLEMENTED",
+      "hardware_acceptance": "NOT_TESTED",
+      "runtime_equivalence": "UNCHANGED_EXISTING_SCOPE; no new live mode acceptance",
+      "configuration_sources": [
+        "config/runtime_bindings.yaml:commands.debug_protocol5_imu_static_acceptance.checker_args",
+        "config/runtime_bindings.yaml:environment_defaults"
+      ],
+      "runner": "acceptance",
+      "runtime_supported_for_default_plan": false,
+      "required_inputs_unresolved": [],
+      "native_unimplemented_operations": [],
+      "planned_operations": [
+        "artifact_checksum",
+        "environment",
+        "program",
+        "readiness",
+        "require_packages",
+        "resolve_program",
+        "result",
+        "secure_evidence_directory",
+        "start_base",
+        "validate_source_settings"
+      ],
+      "no_legacy_installed_cli": {
+        "describe": "PASS",
+        "config": "PASS",
+        "explain": "PASS",
+        "plan": "PASS",
+        "run --dry-run": "PASS"
+      }
+    },
+    {
+      "mode": "43",
+      "label": "Protocol 5 IMU轴向标定（静置+前冲+逆时针；映射改MCU）",
+      "runtime_class": "STATIC_ONLY",
+      "config_reads_debug_sh_before": true,
+      "config_reads_debug_sh_after": false,
+      "plan_before_sha256": "5175981918ffec499b26ee8b1385a6e6ab4eb7dd66d2c36efbba361cf99bf7e9",
+      "plan_after_sha256": "4e23282eb3d2fde0ca6a22390eaaccfef5dd0715bf9853859be389c7021203a2",
+      "static_plan_parity": "DYNAMIC_STATUS_MADE_EXPLICIT",
+      "changed_fields": [
+        "/steps/6/details/source_resolution_status",
+        "/static_contract/stages/6/source_resolution_status"
+      ],
+      "dynamic_configuration": [
+        {
+          "stage": "/stages/6",
+          "parameters": [
+            "checker"
+          ],
+          "status": "DYNAMIC_RESOLUTION_REQUIRED"
+        }
+      ],
+      "runtime_scope": "MODE_RUN_NOT_IMPLEMENTED",
+      "hardware_acceptance": "NOT_TESTED",
+      "runtime_equivalence": "UNCHANGED_EXISTING_SCOPE; no new live mode acceptance",
+      "configuration_sources": [
+        "config/runtime_bindings.yaml:commands.debug_protocol5_imu_axis_calibration.checker_args",
+        "config/runtime_bindings.yaml:environment_defaults"
+      ],
+      "runner": "calibration",
+      "runtime_supported_for_default_plan": false,
+      "required_inputs_unresolved": [],
+      "native_unimplemented_operations": [],
+      "planned_operations": [
+        "artifact_checksum",
+        "ensure_base",
+        "environment",
+        "program",
+        "readiness",
+        "resolve_program",
+        "result",
+        "secure_evidence_directory"
+      ],
+      "no_legacy_installed_cli": {
+        "describe": "PASS",
+        "config": "PASS",
+        "explain": "PASS",
+        "plan": "PASS",
+        "run --dry-run": "PASS"
+      }
+    },
+    {
+      "mode": "44",
+      "label": "Protocol 5 IMU协方差标定（PHASE=static|slow|merge；APPLY=1写入）",
+      "runtime_class": "NATIVE_BOUNDED",
+      "config_reads_debug_sh_before": false,
+      "config_reads_debug_sh_after": false,
+      "plan_before_sha256": "bf055ad95ee9f0ef6bbf555c0cb92847e06ad99b6bbd25c55ab822ef5ae38fc2",
+      "plan_after_sha256": "bf055ad95ee9f0ef6bbf555c0cb92847e06ad99b6bbd25c55ab822ef5ae38fc2",
+      "static_plan_parity": "STATIC_EQUIVALENT",
+      "changed_fields": [],
+      "dynamic_configuration": [],
+      "runtime_scope": "OFFLINE_MERGE_ONLY; static/slow sampling and YAML apply NOT_IMPLEMENTED",
+      "hardware_acceptance": "NOT_TESTED",
+      "runtime_equivalence": "UNCHANGED_EXISTING_SCOPE; no new live mode acceptance",
+      "configuration_sources": [
+        "/home/sunrise/ros2_ws/src/washbot_debug_control/config/native_relations.json",
+        "config/static_profiles.yaml"
+      ],
+      "runner": "calibration",
+      "runtime_supported_for_default_plan": false,
+      "required_inputs_unresolved": [],
+      "native_unimplemented_operations": [
+        "unimplemented_calibration_branch"
+      ],
+      "planned_operations": [],
+      "no_legacy_installed_cli": {
+        "describe": "PASS",
+        "config": "PASS",
+        "explain": "PASS",
+        "plan": "PASS",
+        "run --dry-run": "PASS"
+      }
+    },
+    {
+      "mode": "45",
+      "label": "Protocol 5 odom衔接自适应信任（straight/turn on/off对比）",
+      "runtime_class": "STATIC_ONLY",
+      "config_reads_debug_sh_before": true,
+      "config_reads_debug_sh_after": false,
+      "plan_before_sha256": "9c3d03201d8dec4f1f748e4e3fe29e47a02f9ba722d5a62b4ed23c29a254487a",
+      "plan_after_sha256": "9c3d03201d8dec4f1f748e4e3fe29e47a02f9ba722d5a62b4ed23c29a254487a",
+      "static_plan_parity": "STATIC_EQUIVALENT",
+      "changed_fields": [],
+      "dynamic_configuration": [],
+      "runtime_scope": "MODE_RUN_NOT_IMPLEMENTED",
+      "hardware_acceptance": "NOT_TESTED",
+      "runtime_equivalence": "UNCHANGED_EXISTING_SCOPE; no new live mode acceptance",
+      "configuration_sources": [
+        "config/runtime_bindings.yaml:environment_defaults"
+      ],
+      "runner": "manual_control",
+      "runtime_supported_for_default_plan": false,
+      "required_inputs_unresolved": [],
+      "native_unimplemented_operations": [],
+      "planned_operations": [
+        "program",
+        "require_executable"
+      ],
+      "no_legacy_installed_cli": {
+        "describe": "PASS",
+        "config": "PASS",
+        "explain": "PASS",
+        "plan": "PASS",
+        "run --dry-run": "PASS"
+      }
+    },
+    {
+      "mode": "46",
+      "label": "Protocol 5简易底盘键盘（WASD点按累加，无超声门控；41.4①/42.5同此）",
+      "runtime_class": "STATIC_ONLY",
+      "config_reads_debug_sh_before": true,
+      "config_reads_debug_sh_after": false,
+      "plan_before_sha256": "e71e74ce74ae6226d3f99dcdfb06584bdec5c842880236a3a7cb41e51a857472",
+      "plan_after_sha256": "e71e74ce74ae6226d3f99dcdfb06584bdec5c842880236a3a7cb41e51a857472",
+      "static_plan_parity": "STATIC_EQUIVALENT",
+      "changed_fields": [],
+      "dynamic_configuration": [],
+      "runtime_scope": "MODE_RUN_NOT_IMPLEMENTED",
+      "hardware_acceptance": "NOT_TESTED",
+      "runtime_equivalence": "UNCHANGED_EXISTING_SCOPE; no new live mode acceptance",
+      "configuration_sources": [
+        "config/runtime_bindings.yaml:environment_defaults",
+        "src/washbot_base_driver/tools/simple_chassis_teleop.py"
+      ],
+      "runner": "manual_control",
+      "runtime_supported_for_default_plan": false,
+      "required_inputs_unresolved": [],
+      "native_unimplemented_operations": [],
+      "planned_operations": [
+        "environment",
+        "program",
+        "readiness",
+        "require_packages",
+        "user_gate",
+        "wait"
+      ],
+      "no_legacy_installed_cli": {
+        "describe": "PASS",
+        "config": "PASS",
+        "explain": "PASS",
+        "plan": "PASS",
+        "run --dry-run": "PASS"
+      }
+    },
+    {
+      "mode": "46.1",
+      "label": "debug_simple_chassis_straight_traj ",
+      "runtime_class": "STATIC_ONLY",
+      "config_reads_debug_sh_before": true,
+      "config_reads_debug_sh_after": false,
+      "plan_before_sha256": "12be4517eb4c5c80ac776bf1e9bc15406c3d708ace49aa9cc8d6bcdb36c33a11",
+      "plan_after_sha256": "12be4517eb4c5c80ac776bf1e9bc15406c3d708ace49aa9cc8d6bcdb36c33a11",
+      "static_plan_parity": "STATIC_EQUIVALENT",
+      "changed_fields": [],
+      "dynamic_configuration": [],
+      "runtime_scope": "MODE_RUN_NOT_IMPLEMENTED",
+      "hardware_acceptance": "NOT_TESTED",
+      "runtime_equivalence": "UNCHANGED_EXISTING_SCOPE; no new live mode acceptance",
+      "configuration_sources": [
+        "config/runtime_bindings.yaml:environment_defaults",
+        "src/washbot_base_driver/tools/simple_chassis_straight_traj.py"
+      ],
+      "runner": "manual_control",
+      "runtime_supported_for_default_plan": false,
+      "required_inputs_unresolved": [],
+      "native_unimplemented_operations": [],
+      "planned_operations": [
+        "environment",
+        "program",
+        "readiness",
+        "require_packages",
+        "user_gate",
+        "wait"
+      ],
+      "no_legacy_installed_cli": {
+        "describe": "PASS",
+        "config": "PASS",
+        "explain": "PASS",
+        "plan": "PASS",
+        "run --dry-run": "PASS"
+      }
+    },
+    {
+      "mode": "47",
+      "label": "一键：…+RTAB+语义0.5m捕获+键盘；退出导出PLY",
+      "runtime_class": "STATIC_ONLY",
+      "config_reads_debug_sh_before": true,
+      "config_reads_debug_sh_after": false,
+      "plan_before_sha256": "0c3eb186a1e0a8a4477c7849710ca0bd3ebad45163ee8b8c69de0690246c1373",
+      "plan_after_sha256": "0c3eb186a1e0a8a4477c7849710ca0bd3ebad45163ee8b8c69de0690246c1373",
+      "static_plan_parity": "STATIC_EQUIVALENT",
+      "changed_fields": [],
+      "dynamic_configuration": [],
+      "runtime_scope": "MODE_RUN_NOT_IMPLEMENTED",
+      "hardware_acceptance": "NOT_TESTED",
+      "runtime_equivalence": "UNCHANGED_EXISTING_SCOPE; no new live mode acceptance",
+      "configuration_sources": [
+        "config/runtime_bindings.yaml:commands.debug_rtabmap_washbot_topics_test.ekf_command",
+        "config/runtime_bindings.yaml:commands.debug_rtabmap_washbot_topics_test.oak_command",
+        "config/runtime_bindings.yaml:commands.debug_rtabmap_washbot_topics_test.rtab_command",
+        "config/runtime_bindings.yaml:commands.debug_rtabmap_washbot_topics_test.sensor_command",
+        "config/runtime_bindings.yaml:environment_defaults"
+      ],
+      "runner": "multistage_mapping",
+      "runtime_supported_for_default_plan": false,
+      "required_inputs_unresolved": [],
+      "native_unimplemented_operations": [],
+      "planned_operations": [
+        "allocate_artifacts",
+        "branch",
+        "complete",
+        "delegate_v2",
+        "ensure_base",
+        "ensure_component",
+        "environment",
+        "program",
+        "readiness",
+        "record_mode",
+        "resolve_device",
+        "result",
+        "start_component",
+        "stop_component"
+      ],
+      "no_legacy_installed_cli": {
+        "describe": "PASS",
+        "config": "PASS",
+        "explain": "PASS",
+        "plan": "PASS",
+        "run --dry-run": "PASS"
+      }
+    },
+    {
+      "mode": "41",
+      "label": "建图+分割（41.4 自动实机起栈；41.1 隔离域可用 WASHBOT_SEMANTIC_REAL=1）",
+      "runtime_class": "STATIC_ONLY",
+      "config_reads_debug_sh_before": true,
+      "config_reads_debug_sh_after": false,
+      "plan_before_sha256": "43d3ea8c0ff17e0d010d20a13673c4cff6225585590826026bb9c429a2b50164",
+      "plan_after_sha256": "43d3ea8c0ff17e0d010d20a13673c4cff6225585590826026bb9c429a2b50164",
+      "static_plan_parity": "STATIC_EQUIVALENT",
+      "changed_fields": [],
+      "dynamic_configuration": [],
+      "runtime_scope": "MODE_RUN_NOT_IMPLEMENTED",
+      "hardware_acceptance": "NOT_TESTED",
+      "runtime_equivalence": "UNCHANGED_EXISTING_SCOPE; no new live mode acceptance",
+      "configuration_sources": [
+        "config/runtime_bindings.yaml:environment_defaults"
+      ],
+      "runner": "mapping",
+      "runtime_supported_for_default_plan": false,
+      "required_inputs_unresolved": [
+        "mode"
+      ],
+      "native_unimplemented_operations": [],
+      "planned_operations": [
+        "delegate_v2",
+        "select"
+      ],
+      "no_legacy_installed_cli": {
+        "describe": "PASS",
+        "config": "PASS",
+        "explain": "PASS",
+        "plan": "PASS",
+        "run --dry-run": "PASS"
+      }
+    },
+    {
+      "mode": "41.1",
+      "label": "debug_mapping_semantic_run 41.1",
+      "runtime_class": "STATIC_ONLY",
+      "config_reads_debug_sh_before": true,
+      "config_reads_debug_sh_after": false,
+      "plan_before_sha256": "8930727331b3c4fd7bf0b0f01e8bbe98cec1831c33a6a82837bcaca3e6e72feb",
+      "plan_after_sha256": "8930727331b3c4fd7bf0b0f01e8bbe98cec1831c33a6a82837bcaca3e6e72feb",
+      "static_plan_parity": "STATIC_EQUIVALENT",
+      "changed_fields": [],
+      "dynamic_configuration": [],
+      "runtime_scope": "MODE_RUN_NOT_IMPLEMENTED",
+      "hardware_acceptance": "NOT_TESTED",
+      "runtime_equivalence": "UNCHANGED_EXISTING_SCOPE; no new live mode acceptance",
+      "configuration_sources": [
+        "config/runtime_bindings.yaml:environment_defaults"
+      ],
+      "runner": "mapping",
+      "runtime_supported_for_default_plan": false,
+      "required_inputs_unresolved": [],
+      "native_unimplemented_operations": [],
+      "planned_operations": [
+        "environment",
+        "program",
+        "readiness",
+        "record_mode",
+        "require_packages"
+      ],
+      "no_legacy_installed_cli": {
+        "describe": "PASS",
+        "config": "PASS",
+        "explain": "PASS",
+        "plan": "PASS",
+        "run --dry-run": "PASS"
+      }
+    },
+    {
+      "mode": "41.2",
+      "label": "debug_mapping_semantic_run 41.2",
+      "runtime_class": "NATIVE_BOUNDED",
+      "config_reads_debug_sh_before": false,
+      "config_reads_debug_sh_after": false,
+      "plan_before_sha256": "9477ea3647cedf9597cf229d3d747912ca8b89e199b59a4fea81ff71fd870d1f",
+      "plan_after_sha256": "9477ea3647cedf9597cf229d3d747912ca8b89e199b59a4fea81ff71fd870d1f",
+      "static_plan_parity": "STATIC_EQUIVALENT",
+      "changed_fields": [],
+      "dynamic_configuration": [],
+      "runtime_scope": "FINITE_REVIEWED_OPERATIONS; unresolved branches rejected",
+      "hardware_acceptance": "NOT_TESTED",
+      "runtime_equivalence": "UNCHANGED_EXISTING_SCOPE; no new live mode acceptance",
+      "configuration_sources": [
+        "/home/sunrise/ros2_ws/src/washbot_debug_control/config/native_relations.json",
+        "config/static_profiles.yaml"
+      ],
+      "runner": "mapping",
+      "runtime_supported_for_default_plan": true,
+      "required_inputs_unresolved": [],
+      "native_unimplemented_operations": [],
+      "planned_operations": [],
+      "no_legacy_installed_cli": {
+        "describe": "PASS",
+        "config": "PASS",
+        "explain": "PASS",
+        "plan": "PASS",
+        "run --dry-run": "PASS"
+      }
+    },
+    {
+      "mode": "41.3",
+      "label": "debug_mapping_semantic_run 41.3",
+      "runtime_class": "STATIC_ONLY",
+      "config_reads_debug_sh_before": true,
+      "config_reads_debug_sh_after": false,
+      "plan_before_sha256": "3af29f78b1c2373d510e0cafb2e9bcd334e38736f3da4f49b19e49fc7a737384",
+      "plan_after_sha256": "3af29f78b1c2373d510e0cafb2e9bcd334e38736f3da4f49b19e49fc7a737384",
+      "static_plan_parity": "STATIC_EQUIVALENT",
+      "changed_fields": [],
+      "dynamic_configuration": [],
+      "runtime_scope": "MODE_RUN_NOT_IMPLEMENTED",
+      "hardware_acceptance": "NOT_TESTED",
+      "runtime_equivalence": "UNCHANGED_EXISTING_SCOPE; no new live mode acceptance",
+      "configuration_sources": [
+        "config/runtime_bindings.yaml:environment_defaults"
+      ],
+      "runner": "mapping",
+      "runtime_supported_for_default_plan": false,
+      "required_inputs_unresolved": [],
+      "native_unimplemented_operations": [],
+      "planned_operations": [
+        "environment",
+        "observe",
+        "readiness",
+        "service"
+      ],
+      "no_legacy_installed_cli": {
+        "describe": "PASS",
+        "config": "PASS",
+        "explain": "PASS",
+        "plan": "PASS",
+        "run --dry-run": "PASS"
+      }
+    },
+    {
+      "mode": "41.4",
+      "label": "debug_mapping_semantic_motion_choice ",
+      "runtime_class": "STATIC_ONLY",
+      "config_reads_debug_sh_before": true,
+      "config_reads_debug_sh_after": false,
+      "plan_before_sha256": "4395def0044099bdc21ed2958391ab55acd30e1db5f22cce81815593616541d3",
+      "plan_after_sha256": "4395def0044099bdc21ed2958391ab55acd30e1db5f22cce81815593616541d3",
+      "static_plan_parity": "STATIC_EQUIVALENT",
+      "changed_fields": [],
+      "dynamic_configuration": [],
+      "runtime_scope": "MODE_RUN_NOT_IMPLEMENTED",
+      "hardware_acceptance": "NOT_TESTED",
+      "runtime_equivalence": "UNCHANGED_EXISTING_SCOPE; no new live mode acceptance",
+      "configuration_sources": [
+        "config/runtime_bindings.yaml:environment_defaults"
+      ],
+      "runner": "mapping",
+      "runtime_supported_for_default_plan": false,
+      "required_inputs_unresolved": [
+        "motion"
+      ],
+      "native_unimplemented_operations": [],
+      "planned_operations": [
+        "branch",
+        "delegate_v2",
+        "display",
+        "environment",
+        "readiness",
+        "select",
+        "service"
+      ],
+      "no_legacy_installed_cli": {
+        "describe": "PASS",
+        "config": "PASS",
+        "explain": "PASS",
+        "plan": "PASS",
+        "run --dry-run": "PASS"
+      }
+    },
+    {
+      "mode": "41.5",
+      "label": "debug_mapping_semantic_export_cloud ",
+      "runtime_class": "STATIC_ONLY",
+      "config_reads_debug_sh_before": true,
+      "config_reads_debug_sh_after": false,
+      "plan_before_sha256": "445eb4bcfbf3671c93f5315104a2f459979c59222e8843e3c842a43aa1f99ca9",
+      "plan_after_sha256": "445eb4bcfbf3671c93f5315104a2f459979c59222e8843e3c842a43aa1f99ca9",
+      "static_plan_parity": "STATIC_EQUIVALENT",
+      "changed_fields": [],
+      "dynamic_configuration": [],
+      "runtime_scope": "MODE_RUN_NOT_IMPLEMENTED",
+      "hardware_acceptance": "NOT_TESTED",
+      "runtime_equivalence": "UNCHANGED_EXISTING_SCOPE; no new live mode acceptance",
+      "configuration_sources": [
+        "config/runtime_bindings.yaml:environment_defaults"
+      ],
+      "runner": "artifact_export",
+      "runtime_supported_for_default_plan": false,
+      "required_inputs_unresolved": [],
+      "native_unimplemented_operations": [],
+      "planned_operations": [
+        "environment",
+        "require_packages",
+        "service_with_fallback"
+      ],
+      "no_legacy_installed_cli": {
+        "describe": "PASS",
+        "config": "PASS",
+        "explain": "PASS",
+        "plan": "PASS",
+        "run --dry-run": "PASS"
+      }
+    },
+    {
+      "mode": "42",
+      "label": "贴车绕圈子菜单（42.1–42.5；默认矩形停点）",
+      "runtime_class": "STATIC_ONLY",
+      "config_reads_debug_sh_before": true,
+      "config_reads_debug_sh_after": false,
+      "plan_before_sha256": "e2d73d3c5b8bae62657adfbc59a6af9351b671d6a827b115dd73f48d89127bbd",
+      "plan_after_sha256": "e2d73d3c5b8bae62657adfbc59a6af9351b671d6a827b115dd73f48d89127bbd",
+      "static_plan_parity": "STATIC_EQUIVALENT",
+      "changed_fields": [],
+      "dynamic_configuration": [],
+      "runtime_scope": "MODE_RUN_NOT_IMPLEMENTED",
+      "hardware_acceptance": "NOT_TESTED",
+      "runtime_equivalence": "UNCHANGED_EXISTING_SCOPE; no new live mode acceptance",
+      "configuration_sources": [
+        "config/runtime_bindings.yaml:environment_defaults"
+      ],
+      "runner": "workbay_follow",
+      "runtime_supported_for_default_plan": false,
+      "required_inputs_unresolved": [
+        "mode"
+      ],
+      "native_unimplemented_operations": [],
+      "planned_operations": [
+        "delegate_v2",
+        "select"
+      ],
+      "no_legacy_installed_cli": {
+        "describe": "PASS",
+        "config": "PASS",
+        "explain": "PASS",
+        "plan": "PASS",
+        "run --dry-run": "PASS"
+      }
+    },
+    {
+      "mode": "42.1",
+      "label": "debug_lap1_follow_stack_start false false",
+      "runtime_class": "STATIC_ONLY",
+      "config_reads_debug_sh_before": true,
+      "config_reads_debug_sh_after": false,
+      "plan_before_sha256": "3d86c00deb4362d826121a7fc6eee78f1916966c5265d45918c9e976df7e179e",
+      "plan_after_sha256": "3d86c00deb4362d826121a7fc6eee78f1916966c5265d45918c9e976df7e179e",
+      "static_plan_parity": "STATIC_EQUIVALENT",
+      "changed_fields": [],
+      "dynamic_configuration": [],
+      "runtime_scope": "MODE_RUN_NOT_IMPLEMENTED",
+      "hardware_acceptance": "NOT_TESTED",
+      "runtime_equivalence": "UNCHANGED_EXISTING_SCOPE; no new live mode acceptance",
+      "configuration_sources": [
+        "config/runtime_bindings.yaml:commands.debug_lap1_follow_stack_start.command",
+        "config/runtime_bindings.yaml:environment_defaults",
+        "src/washbot_bringup/launch/washbot_workbay_mapping.launch.py",
+        "src/washbot_decision/config/vehicle_lidar_follow.yaml"
+      ],
+      "runner": "workbay_follow",
+      "runtime_supported_for_default_plan": false,
+      "required_inputs_unresolved": [],
+      "native_unimplemented_operations": [],
+      "planned_operations": [
+        "display",
+        "ensure_component",
+        "environment",
+        "readiness",
+        "record_mode",
+        "require_packages",
+        "resolve_device"
+      ],
+      "no_legacy_installed_cli": {
+        "describe": "PASS",
+        "config": "PASS",
+        "explain": "PASS",
+        "plan": "PASS",
+        "run --dry-run": "PASS"
+      }
+    },
+    {
+      "mode": "42.2",
+      "label": "debug_lap1_follow_stack_start true false",
+      "runtime_class": "STATIC_ONLY",
+      "config_reads_debug_sh_before": true,
+      "config_reads_debug_sh_after": false,
+      "plan_before_sha256": "4270a00d6bf9ce392f4a0adfea4d1281e0b1e220ab057c2d7dd5101d4a7f10f3",
+      "plan_after_sha256": "4270a00d6bf9ce392f4a0adfea4d1281e0b1e220ab057c2d7dd5101d4a7f10f3",
+      "static_plan_parity": "STATIC_EQUIVALENT",
+      "changed_fields": [],
+      "dynamic_configuration": [],
+      "runtime_scope": "MODE_RUN_NOT_IMPLEMENTED",
+      "hardware_acceptance": "NOT_TESTED",
+      "runtime_equivalence": "UNCHANGED_EXISTING_SCOPE; no new live mode acceptance",
+      "configuration_sources": [
+        "config/runtime_bindings.yaml:commands.debug_lap1_follow_stack_start.command",
+        "config/runtime_bindings.yaml:environment_defaults",
+        "src/washbot_bringup/launch/washbot_workbay_mapping.launch.py",
+        "src/washbot_decision/config/vehicle_lidar_follow.yaml"
+      ],
+      "runner": "workbay_follow",
+      "runtime_supported_for_default_plan": false,
+      "required_inputs_unresolved": [],
+      "native_unimplemented_operations": [],
+      "planned_operations": [
+        "display",
+        "ensure_component",
+        "environment",
+        "readiness",
+        "record_mode",
+        "require_packages",
+        "resolve_device"
+      ],
+      "no_legacy_installed_cli": {
+        "describe": "PASS",
+        "config": "PASS",
+        "explain": "PASS",
+        "plan": "PASS",
+        "run --dry-run": "PASS"
+      }
+    },
+    {
+      "mode": "42.3",
+      "label": "debug_vehicle_lidar_follow_run 42.3",
+      "runtime_class": "NATIVE_BOUNDED",
+      "config_reads_debug_sh_before": false,
+      "config_reads_debug_sh_after": false,
+      "plan_before_sha256": "7709c889206b0d87f8783140e77f340c309431b506d861134cc42b65989f65c4",
+      "plan_after_sha256": "7709c889206b0d87f8783140e77f340c309431b506d861134cc42b65989f65c4",
+      "static_plan_parity": "STATIC_EQUIVALENT",
+      "changed_fields": [],
+      "dynamic_configuration": [],
+      "runtime_scope": "FINITE_REVIEWED_OPERATIONS; unresolved branches rejected",
+      "hardware_acceptance": "NOT_TESTED",
+      "runtime_equivalence": "UNCHANGED_EXISTING_SCOPE; no new live mode acceptance",
+      "configuration_sources": [
+        "/home/sunrise/ros2_ws/src/washbot_debug_control/config/native_relations.json",
+        "config/static_profiles.yaml"
+      ],
+      "runner": "validation",
+      "runtime_supported_for_default_plan": true,
+      "required_inputs_unresolved": [],
+      "native_unimplemented_operations": [],
+      "planned_operations": [],
+      "no_legacy_installed_cli": {
+        "describe": "PASS",
+        "config": "PASS",
+        "explain": "PASS",
+        "plan": "PASS",
+        "run --dry-run": "PASS"
+      }
+    },
+    {
+      "mode": "42.4",
+      "label": "debug_vehicle_lidar_follow_execute_locked ",
+      "runtime_class": "NATIVE_BOUNDED",
+      "config_reads_debug_sh_before": false,
+      "config_reads_debug_sh_after": false,
+      "plan_before_sha256": "eef23014193110d7511fbe9cfb63a532083231b46938af64f122f9a0f10d26ba",
+      "plan_after_sha256": "eef23014193110d7511fbe9cfb63a532083231b46938af64f122f9a0f10d26ba",
+      "static_plan_parity": "STATIC_EQUIVALENT",
+      "changed_fields": [],
+      "dynamic_configuration": [],
+      "runtime_scope": "FINITE_REVIEWED_OPERATIONS; unresolved branches rejected",
+      "hardware_acceptance": "NOT_TESTED",
+      "runtime_equivalence": "UNCHANGED_EXISTING_SCOPE; no new live mode acceptance",
+      "configuration_sources": [
+        "/home/sunrise/ros2_ws/src/washbot_debug_control/config/native_relations.json",
+        "config/static_profiles.yaml"
+      ],
+      "runner": "utility",
+      "runtime_supported_for_default_plan": true,
+      "required_inputs_unresolved": [],
+      "native_unimplemented_operations": [],
+      "planned_operations": [],
+      "no_legacy_installed_cli": {
+        "describe": "PASS",
+        "config": "PASS",
+        "explain": "PASS",
+        "plan": "PASS",
+        "run --dry-run": "PASS"
+      }
+    },
+    {
+      "mode": "42.5",
+      "label": "debug_simple_chassis_teleop ",
+      "runtime_class": "STATIC_ONLY",
+      "config_reads_debug_sh_before": true,
+      "config_reads_debug_sh_after": false,
+      "plan_before_sha256": "cf1c903bac4236a70c33ebf1c7d37b18cf8016257ec2ad93cfbf5ae78e636e86",
+      "plan_after_sha256": "cf1c903bac4236a70c33ebf1c7d37b18cf8016257ec2ad93cfbf5ae78e636e86",
+      "static_plan_parity": "STATIC_EQUIVALENT",
+      "changed_fields": [],
+      "dynamic_configuration": [],
+      "runtime_scope": "MODE_RUN_NOT_IMPLEMENTED",
+      "hardware_acceptance": "NOT_TESTED",
+      "runtime_equivalence": "UNCHANGED_EXISTING_SCOPE; no new live mode acceptance",
+      "configuration_sources": [
+        "config/runtime_bindings.yaml:environment_defaults",
+        "src/washbot_base_driver/tools/simple_chassis_teleop.py"
+      ],
+      "runner": "manual_control",
+      "runtime_supported_for_default_plan": false,
+      "required_inputs_unresolved": [],
+      "native_unimplemented_operations": [],
+      "planned_operations": [
+        "environment",
+        "program",
+        "readiness",
+        "require_packages",
+        "user_gate",
+        "wait"
+      ],
+      "no_legacy_installed_cli": {
+        "describe": "PASS",
+        "config": "PASS",
+        "explain": "PASS",
+        "plan": "PASS",
+        "run --dry-run": "PASS"
+      }
+    },
+    {
+      "mode": "48",
+      "label": "轮停点流程：自动底盘→确认绕圈→导出（见 docs/WHEEL_STOP_MODES.md）",
+      "runtime_class": "STATIC_ONLY",
+      "config_reads_debug_sh_before": true,
+      "config_reads_debug_sh_after": false,
+      "plan_before_sha256": "fb32ecd7a75332c98b13f0cf0c8f1ca6fe37363aff12d4e21cacc7a01490c2dc",
+      "plan_after_sha256": "fb32ecd7a75332c98b13f0cf0c8f1ca6fe37363aff12d4e21cacc7a01490c2dc",
+      "static_plan_parity": "STATIC_EQUIVALENT",
+      "changed_fields": [],
+      "dynamic_configuration": [],
+      "runtime_scope": "MODE_RUN_NOT_IMPLEMENTED",
+      "hardware_acceptance": "NOT_TESTED",
+      "runtime_equivalence": "UNCHANGED_EXISTING_SCOPE; no new live mode acceptance",
+      "configuration_sources": [
+        "config/runtime_bindings.yaml:environment_defaults"
+      ],
+      "runner": "workbay_follow",
+      "runtime_supported_for_default_plan": false,
+      "required_inputs_unresolved": [
+        "mode"
+      ],
+      "native_unimplemented_operations": [],
+      "planned_operations": [
+        "delegate_v2",
+        "select"
+      ],
+      "no_legacy_installed_cli": {
+        "describe": "PASS",
+        "config": "PASS",
+        "explain": "PASS",
+        "plan": "PASS",
+        "run --dry-run": "PASS"
+      }
+    },
+    {
+      "mode": "48.1",
+      "label": "debug_wheel_stop_modes_run 48.1",
+      "runtime_class": "STATIC_ONLY",
+      "config_reads_debug_sh_before": true,
+      "config_reads_debug_sh_after": false,
+      "plan_before_sha256": "0377a52a158c70f62f65234f21af2138550a1ac4bef5eb129ae7df67d2643663",
+      "plan_after_sha256": "0377a52a158c70f62f65234f21af2138550a1ac4bef5eb129ae7df67d2643663",
+      "static_plan_parity": "STATIC_EQUIVALENT",
+      "changed_fields": [],
+      "dynamic_configuration": [],
+      "runtime_scope": "MODE_RUN_NOT_IMPLEMENTED",
+      "hardware_acceptance": "NOT_TESTED",
+      "runtime_equivalence": "UNCHANGED_EXISTING_SCOPE; no new live mode acceptance",
+      "configuration_sources": [
+        "config/runtime_bindings.yaml:base_static_branches",
+        "config/runtime_bindings.yaml:commands.start_follow48_motion_bridge.command",
+        "config/runtime_bindings.yaml:environment_defaults",
+        "src/washbot_base_driver/config/base_driver_protocol5.yaml",
+        "src/washbot_bringup/launch/washbot_workbay_mapping.launch.py",
+        "src/washbot_mode48_interfaces/config/vehicle_side_policy.json"
+      ],
+      "runner": "workbay_follow",
+      "runtime_supported_for_default_plan": false,
+      "required_inputs_unresolved": [],
+      "native_unimplemented_operations": [],
+      "planned_operations": [
+        "ensure_base",
+        "environment",
+        "monitor",
+        "program",
+        "readiness",
+        "replace_owned",
+        "resolve_device",
+        "service",
+        "start_component",
+        "stop_component",
+        "user_gate"
+      ],
+      "separate_entrypoints": "run-isolated-follow --backend isolated_ros_fake / prepare-real --backend real_readonly / prepare-stack --backend isolated_real_components; not generic production run",
+      "no_legacy_installed_cli": {
+        "describe": "PASS",
+        "config": "PASS",
+        "explain": "PASS",
+        "plan": "PASS",
+        "run --dry-run": "PASS"
+      }
+    },
+    {
+      "mode": "48.1-legacy",
+      "label": "debug_wheel_stop_follow_session false mode48_1_geometry",
+      "runtime_class": "STATIC_ONLY",
+      "config_reads_debug_sh_before": true,
+      "config_reads_debug_sh_after": false,
+      "plan_before_sha256": "45eef155a64506d125df6fe6d406344bcbb3f940b7b345e25711d2a09d82ff93",
+      "plan_after_sha256": "45eef155a64506d125df6fe6d406344bcbb3f940b7b345e25711d2a09d82ff93",
+      "static_plan_parity": "STATIC_EQUIVALENT",
+      "changed_fields": [],
+      "dynamic_configuration": [],
+      "runtime_scope": "MODE_RUN_NOT_IMPLEMENTED",
+      "hardware_acceptance": "NOT_TESTED",
+      "runtime_equivalence": "UNCHANGED_EXISTING_SCOPE; no new live mode acceptance",
+      "configuration_sources": [
+        "config/runtime_bindings.yaml:base_static_branches",
+        "config/runtime_bindings.yaml:commands.start_follow48_motion_bridge.command",
+        "config/runtime_bindings.yaml:environment_defaults",
+        "src/washbot_base_driver/config/base_driver_protocol5.yaml",
+        "src/washbot_bringup/launch/washbot_workbay_mapping.launch.py",
+        "src/washbot_mode48_interfaces/config/vehicle_side_policy.json"
+      ],
+      "runner": "workbay_follow",
+      "runtime_supported_for_default_plan": false,
+      "required_inputs_unresolved": [],
+      "native_unimplemented_operations": [],
+      "planned_operations": [
+        "ensure_base",
+        "environment",
+        "monitor",
+        "readiness",
+        "replace_owned",
+        "resolve_device",
+        "service",
+        "start_component",
+        "stop_component",
+        "user_gate"
+      ],
+      "separate_entrypoints": "run-isolated-follow --backend isolated_ros_fake / prepare-real --backend real_readonly / prepare-stack --backend isolated_real_components; not generic production run",
+      "no_legacy_installed_cli": {
+        "describe": "PASS",
+        "config": "PASS",
+        "explain": "PASS",
+        "plan": "PASS",
+        "run --dry-run": "PASS"
+      }
+    },
+    {
+      "mode": "48.2",
+      "label": "debug_wheel_stop_modes_run 48.2",
+      "runtime_class": "STATIC_ONLY",
+      "config_reads_debug_sh_before": true,
+      "config_reads_debug_sh_after": false,
+      "plan_before_sha256": "f6662e8462e81f9bf2e69b36916bc959699d29fd99864d6894678861f73d5fbf",
+      "plan_after_sha256": "f6662e8462e81f9bf2e69b36916bc959699d29fd99864d6894678861f73d5fbf",
+      "static_plan_parity": "STATIC_EQUIVALENT",
+      "changed_fields": [],
+      "dynamic_configuration": [],
+      "runtime_scope": "MODE_RUN_NOT_IMPLEMENTED",
+      "hardware_acceptance": "NOT_TESTED",
+      "runtime_equivalence": "UNCHANGED_EXISTING_SCOPE; no new live mode acceptance",
+      "configuration_sources": [
+        "config/runtime_bindings.yaml:base_static_branches",
+        "config/runtime_bindings.yaml:commands.start_follow48_motion_bridge.command",
+        "config/runtime_bindings.yaml:environment_defaults",
+        "src/washbot_base_driver/config/base_driver_protocol5.yaml",
+        "src/washbot_bringup/launch/washbot_workbay_mapping.launch.py",
+        "src/washbot_decision/config/vehicle_lidar_follow.yaml"
+      ],
+      "runner": "workbay_follow",
+      "runtime_supported_for_default_plan": false,
+      "required_inputs_unresolved": [],
+      "native_unimplemented_operations": [],
+      "planned_operations": [
+        "ensure_base",
+        "environment",
+        "monitor",
+        "readiness",
+        "replace_owned",
+        "resolve_device",
+        "service",
+        "start_component",
+        "stop_component",
+        "user_gate"
+      ],
+      "separate_entrypoints": "run-isolated-follow --backend isolated_ros_fake / prepare-real --backend real_readonly / prepare-stack --backend isolated_real_components; not generic production run",
+      "no_legacy_installed_cli": {
+        "describe": "PASS",
+        "config": "PASS",
+        "explain": "PASS",
+        "plan": "PASS",
+        "run --dry-run": "PASS"
+      }
+    },
+    {
+      "mode": "48.3",
+      "label": "debug_wheel_stop_export ",
+      "runtime_class": "NATIVE_BOUNDED",
+      "config_reads_debug_sh_before": true,
+      "config_reads_debug_sh_after": false,
+      "plan_before_sha256": "586bacab625bfc73aef357b0d69cb919db7e0a60ba56efeeff4cf5e4c3ef22f7",
+      "plan_after_sha256": "586bacab625bfc73aef357b0d69cb919db7e0a60ba56efeeff4cf5e4c3ef22f7",
+      "static_plan_parity": "STATIC_EQUIVALENT",
+      "changed_fields": [],
+      "dynamic_configuration": [],
+      "runtime_scope": "EXISTING_BOUNDED_ADAPTER; prerequisites still required",
+      "hardware_acceptance": "NOT_TESTED",
+      "runtime_equivalence": "UNCHANGED_EXISTING_SCOPE; no new live mode acceptance",
+      "configuration_sources": [
+        "config/runtime_bindings.yaml:environment_defaults"
+      ],
+      "runner": "artifact_export",
+      "runtime_supported_for_default_plan": true,
+      "required_inputs_unresolved": [],
+      "native_unimplemented_operations": [],
+      "planned_operations": [],
+      "no_legacy_installed_cli": {
+        "describe": "PASS",
+        "config": "PASS",
+        "explain": "PASS",
+        "plan": "PASS",
+        "run --dry-run": "PASS"
+      }
+    },
+    {
+      "mode": "50",
+      "label": "Protocol 5喷头只读验收（50.1自动环境匹配 /50.2 UDP纯接收 /50.3人工动作清单）",
+      "runtime_class": "STATIC_ONLY",
+      "config_reads_debug_sh_before": true,
+      "config_reads_debug_sh_after": false,
+      "plan_before_sha256": "71df4b1d1d4be095c4a686b900f6fb462f6e21c536abb94d578f411361157845",
+      "plan_after_sha256": "71df4b1d1d4be095c4a686b900f6fb462f6e21c536abb94d578f411361157845",
+      "static_plan_parity": "STATIC_EQUIVALENT",
+      "changed_fields": [],
+      "dynamic_configuration": [],
+      "runtime_scope": "MODE_RUN_NOT_IMPLEMENTED",
+      "hardware_acceptance": "NOT_TESTED",
+      "runtime_equivalence": "UNCHANGED_EXISTING_SCOPE; no new live mode acceptance",
+      "configuration_sources": [
+        "config/runtime_bindings.yaml:environment_defaults"
+      ],
+      "runner": "acceptance",
+      "runtime_supported_for_default_plan": false,
+      "required_inputs_unresolved": [
+        "mode"
+      ],
+      "native_unimplemented_operations": [],
+      "planned_operations": [
+        "delegate_v2",
+        "select"
+      ],
+      "no_legacy_installed_cli": {
+        "describe": "PASS",
+        "config": "PASS",
+        "explain": "PASS",
+        "plan": "PASS",
+        "run --dry-run": "PASS"
+      }
+    },
+    {
+      "mode": "50.1",
+      "label": "debug_protocol5_spray_run 50.1",
+      "runtime_class": "NATIVE_BOUNDED",
+      "config_reads_debug_sh_before": true,
+      "config_reads_debug_sh_after": false,
+      "plan_before_sha256": "dc241d3063f8b0862ae4524f37a085c156367c565a03ff1bb3a177369a3ad96b",
+      "plan_after_sha256": "dc241d3063f8b0862ae4524f37a085c156367c565a03ff1bb3a177369a3ad96b",
+      "static_plan_parity": "STATIC_EQUIVALENT",
+      "changed_fields": [],
+      "dynamic_configuration": [],
+      "runtime_scope": "EXISTING_BOUNDED_ADAPTER; prerequisites still required",
+      "hardware_acceptance": "NOT_TESTED",
+      "runtime_equivalence": "UNCHANGED_EXISTING_SCOPE; no new live mode acceptance",
+      "configuration_sources": [
+        "config/runtime_bindings.yaml:environment_defaults"
+      ],
+      "runner": "utility",
+      "runtime_supported_for_default_plan": true,
+      "required_inputs_unresolved": [],
+      "native_unimplemented_operations": [],
+      "planned_operations": [],
+      "no_legacy_installed_cli": {
+        "describe": "PASS",
+        "config": "PASS",
+        "explain": "PASS",
+        "plan": "PASS",
+        "run --dry-run": "PASS"
+      }
+    },
+    {
+      "mode": "50.2",
+      "label": "debug_protocol5_spray_run 50.2",
+      "runtime_class": "NATIVE_BOUNDED",
+      "config_reads_debug_sh_before": true,
+      "config_reads_debug_sh_after": false,
+      "plan_before_sha256": "8e148229ced0c651128746b7483b4d137710f8c9fd5f1071ffa7d095181dd072",
+      "plan_after_sha256": "8e148229ced0c651128746b7483b4d137710f8c9fd5f1071ffa7d095181dd072",
+      "static_plan_parity": "STATIC_EQUIVALENT",
+      "changed_fields": [],
+      "dynamic_configuration": [],
+      "runtime_scope": "EXISTING_BOUNDED_ADAPTER; prerequisites still required",
+      "hardware_acceptance": "NOT_TESTED",
+      "runtime_equivalence": "UNCHANGED_EXISTING_SCOPE; no new live mode acceptance",
+      "configuration_sources": [
+        "config/runtime_bindings.yaml:environment_defaults"
+      ],
+      "runner": "utility",
+      "runtime_supported_for_default_plan": true,
+      "required_inputs_unresolved": [],
+      "native_unimplemented_operations": [],
+      "planned_operations": [],
+      "no_legacy_installed_cli": {
+        "describe": "PASS",
+        "config": "PASS",
+        "explain": "PASS",
+        "plan": "PASS",
+        "run --dry-run": "PASS"
+      }
+    },
+    {
+      "mode": "50.3",
+      "label": "debug_protocol5_spray_run 50.3",
+      "runtime_class": "NATIVE_BOUNDED",
+      "config_reads_debug_sh_before": true,
+      "config_reads_debug_sh_after": false,
+      "plan_before_sha256": "c185048710431082d38465ddf9a69b35e1e8dfd3d45b330dd5068499e57d8aac",
+      "plan_after_sha256": "c185048710431082d38465ddf9a69b35e1e8dfd3d45b330dd5068499e57d8aac",
+      "static_plan_parity": "STATIC_EQUIVALENT",
+      "changed_fields": [],
+      "dynamic_configuration": [],
+      "runtime_scope": "EXISTING_BOUNDED_ADAPTER; prerequisites still required",
+      "hardware_acceptance": "NOT_TESTED",
+      "runtime_equivalence": "UNCHANGED_EXISTING_SCOPE; no new live mode acceptance",
+      "configuration_sources": [
+        "config/runtime_bindings.yaml:environment_defaults"
+      ],
+      "runner": "utility",
+      "runtime_supported_for_default_plan": true,
+      "required_inputs_unresolved": [],
+      "native_unimplemented_operations": [],
+      "planned_operations": [],
+      "no_legacy_installed_cli": {
+        "describe": "PASS",
+        "config": "PASS",
+        "explain": "PASS",
+        "plan": "PASS",
+        "run --dry-run": "PASS"
+      }
+    },
+    {
+      "mode": "49",
+      "label": "Nav2跟随48导出绕车路径（posegraph+wheel_stops→FollowPath；默认不接底盘）",
+      "runtime_class": "STATIC_ONLY",
+      "config_reads_debug_sh_before": true,
+      "config_reads_debug_sh_after": false,
+      "plan_before_sha256": "90b7865f6e2b1bd45131e9f064964472c1f97f3f83227661dae48b82ab0f87d7",
+      "plan_after_sha256": "90b7865f6e2b1bd45131e9f064964472c1f97f3f83227661dae48b82ab0f87d7",
+      "static_plan_parity": "STATIC_EQUIVALENT",
+      "changed_fields": [],
+      "dynamic_configuration": [],
+      "runtime_scope": "MODE_RUN_NOT_IMPLEMENTED",
+      "hardware_acceptance": "NOT_TESTED",
+      "runtime_equivalence": "UNCHANGED_EXISTING_SCOPE; no new live mode acceptance",
+      "configuration_sources": [
+        "config/runtime_bindings.yaml:commands.debug_nav2_follow_48_export.follow_command",
+        "config/runtime_bindings.yaml:commands.debug_nav2_follow_48_export.nav_command",
+        "config/runtime_bindings.yaml:environment_defaults",
+        "src/washbot_bringup/launch/washbot_navigation.launch.py",
+        "src/washbot_mapping/launch/washbot_planner_follow.launch.py",
+        "src/washbot_mapping/planner/config/planner.yaml"
+      ],
+      "runner": "navigation",
+      "runtime_supported_for_default_plan": false,
+      "required_inputs_unresolved": [
+        "posegraph",
+        "wheel_stops"
+      ],
+      "native_unimplemented_operations": [],
+      "planned_operations": [
+        "ensure_component",
+        "environment",
+        "readiness",
+        "record_mode",
+        "replace_owned",
+        "resolve_artifact",
+        "resolve_device",
+        "service",
+        "start_component"
+      ],
+      "no_legacy_installed_cli": {
+        "describe": "PASS",
+        "config": "PASS",
+        "explain": "PASS",
+        "plan": "PASS",
+        "run --dry-run": "PASS"
+      }
+    },
+    {
+      "mode": "90",
+      "label": "Legacy旧命令只读查看",
+      "runtime_class": "NATIVE_BOUNDED",
+      "config_reads_debug_sh_before": false,
+      "config_reads_debug_sh_after": false,
+      "plan_before_sha256": "16763277eaff7d3543a853032b7f9ddec2a31c75bd29e30e6e1f08e6c7dded1f",
+      "plan_after_sha256": "16763277eaff7d3543a853032b7f9ddec2a31c75bd29e30e6e1f08e6c7dded1f",
+      "static_plan_parity": "STATIC_EQUIVALENT",
+      "changed_fields": [],
+      "dynamic_configuration": [],
+      "runtime_scope": "FINITE_REVIEWED_OPERATIONS; unresolved branches rejected",
+      "hardware_acceptance": "NOT_TESTED",
+      "runtime_equivalence": "UNCHANGED_EXISTING_SCOPE; no new live mode acceptance",
+      "configuration_sources": [
+        "/home/sunrise/ros2_ws/src/washbot_debug_control/config/native_relations.json",
+        "config/static_profiles.yaml"
+      ],
+      "runner": "utility",
+      "runtime_supported_for_default_plan": true,
+      "required_inputs_unresolved": [],
+      "native_unimplemented_operations": [],
+      "planned_operations": [],
+      "no_legacy_installed_cli": {
+        "describe": "PASS",
+        "config": "PASS",
+        "explain": "PASS",
+        "plan": "PASS",
+        "run --dry-run": "PASS"
+      }
+    },
+    {
+      "mode": "51",
+      "label": "现场 RGB-D 拍照（V2 相机会话；运动需要独立验收）",
+      "runtime_class": "NATIVE_BOUNDED",
+      "config_reads_debug_sh_before": true,
+      "config_reads_debug_sh_after": false,
+      "plan_before_sha256": "d62a1103e7bbf3e0dbfa4f5e38de8ae7935a649585d87e75e44e058d1cd144ea",
+      "plan_after_sha256": "d62a1103e7bbf3e0dbfa4f5e38de8ae7935a649585d87e75e44e058d1cd144ea",
+      "static_plan_parity": "STATIC_EQUIVALENT",
+      "changed_fields": [],
+      "dynamic_configuration": [],
+      "runtime_scope": "CAMERA_ONLY; motion adapter unavailable",
+      "hardware_acceptance": "NOT_TESTED",
+      "runtime_equivalence": "UNCHANGED_EXISTING_SCOPE; no new live mode acceptance",
+      "configuration_sources": [
+        "config/runtime_bindings.yaml:environment_defaults",
+        "src/washbot_sight/config/oak_usb2_rgbd.yaml"
+      ],
+      "runner": "utility",
+      "runtime_supported_for_default_plan": true,
+      "required_inputs_unresolved": [],
+      "native_unimplemented_operations": [],
+      "planned_operations": [],
+      "no_legacy_installed_cli": {
+        "describe": "PASS",
+        "config": "PASS",
+        "explain": "PASS",
+        "plan": "PASS",
+        "run --dry-run": "PASS"
+      }
+    }
+  ],
+  "classification_scope": "Existing delivery counts: bounded Native generic-run branches; STATIC_ONLY does not erase separately implemented isolated workbay or real-readonly preparation entrypoints.",
+  "no_legacy_test": {
+    "result": "PASS",
+    "installed_module": "/home/sunrise/washbot_audit/20261020T172906_shell_dependency/without_legacy/install_v2/washbot_debug_control/lib/python3.10/site-packages/washbot_debug_control/cli.py",
+    "legacy_file_present": false,
+    "git_repository_present": false,
+    "source_commit_binding": "60 source/install SHA256 pairs; isolated Session Git fields remain UNKNOWN",
+    "fake_data_used": false,
+    "evidence": "/home/sunrise/washbot_audit/20261020T172906_shell_dependency/installed-no-shell-29b0508.json"
+  }
+}

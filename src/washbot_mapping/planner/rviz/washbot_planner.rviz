@@ -1,0 +1,126 @@
+Panels:
+  - Class: rviz_common/Displays
+    Name: Displays
+  - Class: rviz_common/Views
+    Name: Views
+Visualization Manager:
+  Class: ""
+  Displays:
+    - Alpha: 0.5
+      Cell Size: 1
+      Class: rviz_default_plugins/Grid
+      Color: 160; 160; 164
+      Enabled: true
+      Name: Grid
+      Plane: XY
+      Reference Frame: <Fixed Frame>
+    - Class: rviz_default_plugins/Path
+      Color: 25; 115; 255
+      Enabled: true
+      Head Diameter: 0.08
+      Head Length: 0.06
+      Length: 0.12
+      Line Style: Lines
+      Line Width: 0.03
+      Name: Planned Path
+      Pose Style: Arrows
+      Radius: 0.03
+      Shaft Diameter: 0.025
+      Shaft Length: 0.08
+      Topic:
+        Depth: 5
+        Durability Policy: Transient Local
+        History Policy: Keep Last
+        Reliability Policy: Reliable
+        Value: /washbot_planner/path
+    - Class: rviz_default_plugins/Marker
+      Enabled: true
+      Name: Vehicle Polygon
+      Topic:
+        Depth: 5
+        Durability Policy: Transient Local
+        History Policy: Keep Last
+        Reliability Policy: Reliable
+        Value: /washbot_planner/vehicle_marker
+    - Class: rviz_default_plugins/Marker
+      Enabled: true
+      Name: Offset Polygon
+      Topic:
+        Depth: 5
+        Durability Policy: Transient Local
+        History Policy: Keep Last
+        Reliability Policy: Reliable
+        Value: /washbot_planner/offset_marker
+    - Class: rviz_default_plugins/Marker
+      Enabled: true
+      Name: Path Marker
+      Topic:
+        Depth: 5
+        Durability Policy: Transient Local
+        History Policy: Keep Last
+        Reliability Policy: Reliable
+        Value: /washbot_planner/path_marker
+    - Class: rviz_default_plugins/Marker
+      Enabled: true
+      Name: Robot Pose
+      Topic:
+        Depth: 5
+        Durability Policy: Transient Local
+        History Policy: Keep Last
+        Reliability Policy: Reliable
+        Value: /washbot_planner/robot_marker
+    - Class: rviz_default_plugins/Odometry
+      Enabled: true
+      Keep: 1
+      Name: Odom Pose
+      Position Tolerance: 0.01
+      Shape:
+        Alpha: 0.7
+        Color: 255; 0; 255
+        Head Length: 0.1
+        Head Radius: 0.05
+        Shaft Length: 0.3
+        Shaft Radius: 0.02
+        Value: Arrow
+      Topic:
+        Depth: 5
+        Durability Policy: Volatile
+        History Policy: Keep Last
+        Reliability Policy: Best Effort
+        Value: /odom
+      Unreliable: false
+  Enabled: true
+  Global Options:
+    Background Color: 35; 35; 35
+    Fixed Frame: odom
+    Frame Rate: 30
+  Name: root
+  Tools:
+    - Class: rviz_default_plugins/Interact
+    - Class: rviz_default_plugins/Measure
+    - Class: rviz_default_plugins/SetInitialPose
+    - Class: rviz_default_plugins/SetGoal
+  Transformation:
+    Current:
+      Class: rviz_default_plugins/TF
+  Views:
+    Current:
+      Angle: 0
+      Class: rviz_default_plugins/TopDownOrtho
+      Name: Top Down
+      Scale: 80
+      Target Frame: odom
+      X: 2.2
+      Y: 0.8
+Window Geometry:
+  Displays:
+    collapsed: false
+  Height: 900
+  Hide Left Dock: false
+  Hide Right Dock: false
+  QMainWindow State: 000000ff00000000fd00000000
+  Views:
+    collapsed: false
+  Width: 1440
+  X: 60
+  Y: 40

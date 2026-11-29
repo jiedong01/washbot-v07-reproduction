@@ -1,0 +1,56 @@
+{
+  "phase": "PHASE_2",
+  "platform": "Windows",
+  "python": "3.12.10",
+  "unit_tests": {
+    "status": "PASS",
+    "tests": 110,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0,
+    "seconds": "43.120",
+    "junit_xml": "E:\\干活\\washbot_debug_v2_work\\phase2_verified.xml"
+  },
+  "static_checks": {
+    "python_syntax": "PASS",
+    "python_3_10_syntax": "PASS",
+    "json_yaml_xml": "PASS",
+    "profile_validation": "PASS",
+    "legacy_entries": 97,
+    "bash_syntax": "PASS",
+    "git_diff_check": "PASS",
+    "base_src_sha256_files": 597,
+    "base_src_changes": []
+  },
+  "smoke": {
+    "mode35": {
+      "session_id": "20261002T160429_mode35_63806b5e26b5",
+      "result": "READINESS_FAILED",
+      "reason": "Missing original signed acceptance input files; this is not an acceptance PASS"
+    },
+    "readiness48_1": {
+      "observation": "SKIP",
+      "reason": "NOT_AVAILABLE: ROS Python dependencies",
+      "required_checks": [
+        "SKIP",
+        "SKIP",
+        "SKIP",
+        "SKIP",
+        "SKIP",
+        "SKIP",
+        "SKIP"
+      ]
+    }
+  },
+  "ros_build": "NOT_TESTED",
+  "ros_runtime": "NOT_TESTED",
+  "linux_process_groups": "MOCK_TESTED_ONLY",
+  "hardware": "NOT_TESTED",
+  "final_status": "V2_PARTIAL_MIGRATION",
+  "cache_cleanup": "Automatic approval review rejected cache cleanup command: blocked by policy; ignored __pycache__ retained",
+  "targeted_after_inventory_refinement": {
+    "test": "test_runner_archetypes.py",
+    "passed": 1,
+    "reason": "Final dispatch aliases and utility/export/check subbranches classified by actual handler"
+  }
+}

@@ -1,0 +1,1103 @@
+{
+  "original": {
+    "parameters": 1872157,
+    "macs": 565156300,
+    "flops": 1130312600,
+    "flops_convention": "2 * Torch-Pruning counted MACs, batch=1; includes counted BN/activation ops",
+    "input_size": 320,
+    "conv_shapes": {
+      "model.0.conv": {
+        "in": 3,
+        "out": 16,
+        "kernel": [
+          6,
+          6
+        ],
+        "groups": 1
+      },
+      "model.1.conv": {
+        "in": 16,
+        "out": 32,
+        "kernel": [
+          3,
+          3
+        ],
+        "groups": 1
+      },
+      "model.2.cv1.conv": {
+        "in": 32,
+        "out": 16,
+        "kernel": [
+          1,
+          1
+        ],
+        "groups": 1
+      },
+      "model.2.cv2.conv": {
+        "in": 32,
+        "out": 16,
+        "kernel": [
+          1,
+          1
+        ],
+        "groups": 1
+      },
+      "model.2.cv3.conv": {
+        "in": 32,
+        "out": 32,
+        "kernel": [
+          1,
+          1
+        ],
+        "groups": 1
+      },
+      "model.2.m.0.cv1.conv": {
+        "in": 16,
+        "out": 16,
+        "kernel": [
+          1,
+          1
+        ],
+        "groups": 1
+      },
+      "model.2.m.0.cv2.conv": {
+        "in": 16,
+        "out": 16,
+        "kernel": [
+          3,
+          3
+        ],
+        "groups": 1
+      },
+      "model.3.conv": {
+        "in": 32,
+        "out": 64,
+        "kernel": [
+          3,
+          3
+        ],
+        "groups": 1
+      },
+      "model.4.cv1.conv": {
+        "in": 64,
+        "out": 32,
+        "kernel": [
+          1,
+          1
+        ],
+        "groups": 1
+      },
+      "model.4.cv2.conv": {
+        "in": 64,
+        "out": 32,
+        "kernel": [
+          1,
+          1
+        ],
+        "groups": 1
+      },
+      "model.4.cv3.conv": {
+        "in": 64,
+        "out": 64,
+        "kernel": [
+          1,
+          1
+        ],
+        "groups": 1
+      },
+      "model.4.m.0.cv1.conv": {
+        "in": 32,
+        "out": 32,
+        "kernel": [
+          1,
+          1
+        ],
+        "groups": 1
+      },
+      "model.4.m.0.cv2.conv": {
+        "in": 32,
+        "out": 32,
+        "kernel": [
+          3,
+          3
+        ],
+        "groups": 1
+      },
+      "model.4.m.1.cv1.conv": {
+        "in": 32,
+        "out": 32,
+        "kernel": [
+          1,
+          1
+        ],
+        "groups": 1
+      },
+      "model.4.m.1.cv2.conv": {
+        "in": 32,
+        "out": 32,
+        "kernel": [
+          3,
+          3
+        ],
+        "groups": 1
+      },
+      "model.5.conv": {
+        "in": 64,
+        "out": 128,
+        "kernel": [
+          3,
+          3
+        ],
+        "groups": 1
+      },
+      "model.6.cv1.conv": {
+        "in": 128,
+        "out": 64,
+        "kernel": [
+          1,
+          1
+        ],
+        "groups": 1
+      },
+      "model.6.cv2.conv": {
+        "in": 128,
+        "out": 64,
+        "kernel": [
+          1,
+          1
+        ],
+        "groups": 1
+      },
+      "model.6.cv3.conv": {
+        "in": 128,
+        "out": 128,
+        "kernel": [
+          1,
+          1
+        ],
+        "groups": 1
+      },
+      "model.6.m.0.cv1.conv": {
+        "in": 64,
+        "out": 64,
+        "kernel": [
+          1,
+          1
+        ],
+        "groups": 1
+      },
+      "model.6.m.0.cv2.conv": {
+        "in": 64,
+        "out": 64,
+        "kernel": [
+          3,
+          3
+        ],
+        "groups": 1
+      },
+      "model.6.m.1.cv1.conv": {
+        "in": 64,
+        "out": 64,
+        "kernel": [
+          1,
+          1
+        ],
+        "groups": 1
+      },
+      "model.6.m.1.cv2.conv": {
+        "in": 64,
+        "out": 64,
+        "kernel": [
+          3,
+          3
+        ],
+        "groups": 1
+      },
+      "model.6.m.2.cv1.conv": {
+        "in": 64,
+        "out": 64,
+        "kernel": [
+          1,
+          1
+        ],
+        "groups": 1
+      },
+      "model.6.m.2.cv2.conv": {
+        "in": 64,
+        "out": 64,
+        "kernel": [
+          3,
+          3
+        ],
+        "groups": 1
+      },
+      "model.7.conv": {
+        "in": 128,
+        "out": 256,
+        "kernel": [
+          3,
+          3
+        ],
+        "groups": 1
+      },
+      "model.8.cv1.conv": {
+        "in": 256,
+        "out": 128,
+        "kernel": [
+          1,
+          1
+        ],
+        "groups": 1
+      },
+      "model.8.cv2.conv": {
+        "in": 256,
+        "out": 128,
+        "kernel": [
+          1,
+          1
+        ],
+        "groups": 1
+      },
+      "model.8.cv3.conv": {
+        "in": 256,
+        "out": 256,
+        "kernel": [
+          1,
+          1
+        ],
+        "groups": 1
+      },
+      "model.8.m.0.cv1.conv": {
+        "in": 128,
+        "out": 128,
+        "kernel": [
+          1,
+          1
+        ],
+        "groups": 1
+      },
+      "model.8.m.0.cv2.conv": {
+        "in": 128,
+        "out": 128,
+        "kernel": [
+          3,
+          3
+        ],
+        "groups": 1
+      },
+      "model.9.cv1.conv": {
+        "in": 256,
+        "out": 128,
+        "kernel": [
+          1,
+          1
+        ],
+        "groups": 1
+      },
+      "model.9.cv2.conv": {
+        "in": 512,
+        "out": 256,
+        "kernel": [
+          1,
+          1
+        ],
+        "groups": 1
+      },
+      "model.10.conv": {
+        "in": 256,
+        "out": 128,
+        "kernel": [
+          1,
+          1
+        ],
+        "groups": 1
+      },
+      "model.13.cv1.conv": {
+        "in": 256,
+        "out": 64,
+        "kernel": [
+          1,
+          1
+        ],
+        "groups": 1
+      },
+      "model.13.cv2.conv": {
+        "in": 256,
+        "out": 64,
+        "kernel": [
+          1,
+          1
+        ],
+        "groups": 1
+      },
+      "model.13.cv3.conv": {
+        "in": 128,
+        "out": 128,
+        "kernel": [
+          1,
+          1
+        ],
+        "groups": 1
+      },
+      "model.13.m.0.cv1.conv": {
+        "in": 64,
+        "out": 64,
+        "kernel": [
+          1,
+          1
+        ],
+        "groups": 1
+      },
+      "model.13.m.0.cv2.conv": {
+        "in": 64,
+        "out": 64,
+        "kernel": [
+          3,
+          3
+        ],
+        "groups": 1
+      },
+      "model.14.conv": {
+        "in": 128,
+        "out": 64,
+        "kernel": [
+          1,
+          1
+        ],
+        "groups": 1
+      },
+      "model.17.cv1.conv": {
+        "in": 128,
+        "out": 32,
+        "kernel": [
+          1,
+          1
+        ],
+        "groups": 1
+      },
+      "model.17.cv2.conv": {
+        "in": 128,
+        "out": 32,
+        "kernel": [
+          1,
+          1
+        ],
+        "groups": 1
+      },
+      "model.17.cv3.conv": {
+        "in": 64,
+        "out": 64,
+        "kernel": [
+          1,
+          1
+        ],
+        "groups": 1
+      },
+      "model.17.m.0.cv1.conv": {
+        "in": 32,
+        "out": 32,
+        "kernel": [
+          1,
+          1
+        ],
+        "groups": 1
+      },
+      "model.17.m.0.cv2.conv": {
+        "in": 32,
+        "out": 32,
+        "kernel": [
+          3,
+          3
+        ],
+        "groups": 1
+      },
+      "model.18.conv": {
+        "in": 64,
+        "out": 64,
+        "kernel": [
+          3,
+          3
+        ],
+        "groups": 1
+      },
+      "model.20.cv1.conv": {
+        "in": 128,
+        "out": 64,
+        "kernel": [
+          1,
+          1
+        ],
+        "groups": 1
+      },
+      "model.20.cv2.conv": {
+        "in": 128,
+        "out": 64,
+        "kernel": [
+          1,
+          1
+        ],
+        "groups": 1
+      },
+      "model.20.cv3.conv": {
+        "in": 128,
+        "out": 128,
+        "kernel": [
+          1,
+          1
+        ],
+        "groups": 1
+      },
+      "model.20.m.0.cv1.conv": {
+        "in": 64,
+        "out": 64,
+        "kernel": [
+          1,
+          1
+        ],
+        "groups": 1
+      },
+      "model.20.m.0.cv2.conv": {
+        "in": 64,
+        "out": 64,
+        "kernel": [
+          3,
+          3
+        ],
+        "groups": 1
+      },
+      "model.21.conv": {
+        "in": 128,
+        "out": 128,
+        "kernel": [
+          3,
+          3
+        ],
+        "groups": 1
+      },
+      "model.23.cv1.conv": {
+        "in": 256,
+        "out": 128,
+        "kernel": [
+          1,
+          1
+        ],
+        "groups": 1
+      },
+      "model.23.cv2.conv": {
+        "in": 256,
+        "out": 128,
+        "kernel": [
+          1,
+          1
+        ],
+        "groups": 1
+      },
+      "model.23.cv3.conv": {
+        "in": 256,
+        "out": 256,
+        "kernel": [
+          1,
+          1
+        ],
+        "groups": 1
+      },
+      "model.23.m.0.cv1.conv": {
+        "in": 128,
+        "out": 128,
+        "kernel": [
+          1,
+          1
+        ],
+        "groups": 1
+      },
+      "model.23.m.0.cv2.conv": {
+        "in": 128,
+        "out": 128,
+        "kernel": [
+          3,
+          3
+        ],
+        "groups": 1
+      },
+      "model.24.m.0": {
+        "in": 64,
+        "out": 255,
+        "kernel": [
+          1,
+          1
+        ],
+        "groups": 1
+      },
+      "model.24.m.1": {
+        "in": 128,
+        "out": 255,
+        "kernel": [
+          1,
+          1
+        ],
+        "groups": 1
+      },
+      "model.24.m.2": {
+        "in": 256,
+        "out": 255,
+        "kernel": [
+          1,
+          1
+        ],
+        "groups": 1
+      }
+    },
+    "num_classes": 80
+  },
+  "single_class": {
+    "parameters": 1765270,
+    "macs": 522188200,
+    "flops": 1044376400,
+    "flops_convention": "2 * Torch-Pruning counted MACs, batch=1; includes counted BN/activation ops",
+    "input_size": 320,
+    "conv_shapes": {
+      "model.0.conv": {
+        "in": 3,
+        "out": 16,
+        "kernel": [
+          6,
+          6
+        ],
+        "groups": 1
+      },
+      "model.1.conv": {
+        "in": 16,
+        "out": 32,
+        "kernel": [
+          3,
+          3
+        ],
+        "groups": 1
+      },
+      "model.2.cv1.conv": {
+        "in": 32,
+        "out": 16,
+        "kernel": [
+          1,
+          1
+        ],
+        "groups": 1
+      },
+      "model.2.cv2.conv": {
+        "in": 32,
+        "out": 16,
+        "kernel": [
+          1,
+          1
+        ],
+        "groups": 1
+      },
+      "model.2.cv3.conv": {
+        "in": 32,
+        "out": 32,
+        "kernel": [
+          1,
+          1
+        ],
+        "groups": 1
+      },
+      "model.2.m.0.cv1.conv": {
+        "in": 16,
+        "out": 16,
+        "kernel": [
+          1,
+          1
+        ],
+        "groups": 1
+      },
+      "model.2.m.0.cv2.conv": {
+        "in": 16,
+        "out": 16,
+        "kernel": [
+          3,
+          3
+        ],
+        "groups": 1
+      },
+      "model.3.conv": {
+        "in": 32,
+        "out": 64,
+        "kernel": [
+          3,
+          3
+        ],
+        "groups": 1
+      },
+      "model.4.cv1.conv": {
+        "in": 64,
+        "out": 32,
+        "kernel": [
+          1,
+          1
+        ],
+        "groups": 1
+      },
+      "model.4.cv2.conv": {
+        "in": 64,
+        "out": 32,
+        "kernel": [
+          1,
+          1
+        ],
+        "groups": 1
+      },
+      "model.4.cv3.conv": {
+        "in": 64,
+        "out": 64,
+        "kernel": [
+          1,
+          1
+        ],
+        "groups": 1
+      },
+      "model.4.m.0.cv1.conv": {
+        "in": 32,
+        "out": 32,
+        "kernel": [
+          1,
+          1
+        ],
+        "groups": 1
+      },
+      "model.4.m.0.cv2.conv": {
+        "in": 32,
+        "out": 32,
+        "kernel": [
+          3,
+          3
+        ],
+        "groups": 1
+      },
+      "model.4.m.1.cv1.conv": {
+        "in": 32,
+        "out": 32,
+        "kernel": [
+          1,
+          1
+        ],
+        "groups": 1
+      },
+      "model.4.m.1.cv2.conv": {
+        "in": 32,
+        "out": 32,
+        "kernel": [
+          3,
+          3
+        ],
+        "groups": 1
+      },
+      "model.5.conv": {
+        "in": 64,
+        "out": 128,
+        "kernel": [
+          3,
+          3
+        ],
+        "groups": 1
+      },
+      "model.6.cv1.conv": {
+        "in": 128,
+        "out": 64,
+        "kernel": [
+          1,
+          1
+        ],
+        "groups": 1
+      },
+      "model.6.cv2.conv": {
+        "in": 128,
+        "out": 64,
+        "kernel": [
+          1,
+          1
+        ],
+        "groups": 1
+      },
+      "model.6.cv3.conv": {
+        "in": 128,
+        "out": 128,
+        "kernel": [
+          1,
+          1
+        ],
+        "groups": 1
+      },
+      "model.6.m.0.cv1.conv": {
+        "in": 64,
+        "out": 64,
+        "kernel": [
+          1,
+          1
+        ],
+        "groups": 1
+      },
+      "model.6.m.0.cv2.conv": {
+        "in": 64,
+        "out": 64,
+        "kernel": [
+          3,
+          3
+        ],
+        "groups": 1
+      },
+      "model.6.m.1.cv1.conv": {
+        "in": 64,
+        "out": 64,
+        "kernel": [
+          1,
+          1
+        ],
+        "groups": 1
+      },
+      "model.6.m.1.cv2.conv": {
+        "in": 64,
+        "out": 64,
+        "kernel": [
+          3,
+          3
+        ],
+        "groups": 1
+      },
+      "model.6.m.2.cv1.conv": {
+        "in": 64,
+        "out": 64,
+        "kernel": [
+          1,
+          1
+        ],
+        "groups": 1
+      },
+      "model.6.m.2.cv2.conv": {
+        "in": 64,
+        "out": 64,
+        "kernel": [
+          3,
+          3
+        ],
+        "groups": 1
+      },
+      "model.7.conv": {
+        "in": 128,
+        "out": 256,
+        "kernel": [
+          3,
+          3
+        ],
+        "groups": 1
+      },
+      "model.8.cv1.conv": {
+        "in": 256,
+        "out": 128,
+        "kernel": [
+          1,
+          1
+        ],
+        "groups": 1
+      },
+      "model.8.cv2.conv": {
+        "in": 256,
+        "out": 128,
+        "kernel": [
+          1,
+          1
+        ],
+        "groups": 1
+      },
+      "model.8.cv3.conv": {
+        "in": 256,
+        "out": 256,
+        "kernel": [
+          1,
+          1
+        ],
+        "groups": 1
+      },
+      "model.8.m.0.cv1.conv": {
+        "in": 128,
+        "out": 128,
+        "kernel": [
+          1,
+          1
+        ],
+        "groups": 1
+      },
+      "model.8.m.0.cv2.conv": {
+        "in": 128,
+        "out": 128,
+        "kernel": [
+          3,
+          3
+        ],
+        "groups": 1
+      },
+      "model.9.cv1.conv": {
+        "in": 256,
+        "out": 128,
+        "kernel": [
+          1,
+          1
+        ],
+        "groups": 1
+      },
+      "model.9.cv2.conv": {
+        "in": 512,
+        "out": 256,
+        "kernel": [
+          1,
+          1
+        ],
+        "groups": 1
+      },
+      "model.10.conv": {
+        "in": 256,
+        "out": 128,
+        "kernel": [
+          1,
+          1
+        ],
+        "groups": 1
+      },
+      "model.13.cv1.conv": {
+        "in": 256,
+        "out": 64,
+        "kernel": [
+          1,
+          1
+        ],
+        "groups": 1
+      },
+      "model.13.cv2.conv": {
+        "in": 256,
+        "out": 64,
+        "kernel": [
+          1,
+          1
+        ],
+        "groups": 1
+      },
+      "model.13.cv3.conv": {
+        "in": 128,
+        "out": 128,
+        "kernel": [
+          1,
+          1
+        ],
+        "groups": 1
+      },
+      "model.13.m.0.cv1.conv": {
+        "in": 64,
+        "out": 64,
+        "kernel": [
+          1,
+          1
+        ],
+        "groups": 1
+      },
+      "model.13.m.0.cv2.conv": {
+        "in": 64,
+        "out": 64,
+        "kernel": [
+          3,
+          3
+        ],
+        "groups": 1
+      },
+      "model.14.conv": {
+        "in": 128,
+        "out": 64,
+        "kernel": [
+          1,
+          1
+        ],
+        "groups": 1
+      },
+      "model.17.cv1.conv": {
+        "in": 128,
+        "out": 32,
+        "kernel": [
+          1,
+          1
+        ],
+        "groups": 1
+      },
+      "model.17.cv2.conv": {
+        "in": 128,
+        "out": 32,
+        "kernel": [
+          1,
+          1
+        ],
+        "groups": 1
+      },
+      "model.17.cv3.conv": {
+        "in": 64,
+        "out": 64,
+        "kernel": [
+          1,
+          1
+        ],
+        "groups": 1
+      },
+      "model.17.m.0.cv1.conv": {
+        "in": 32,
+        "out": 32,
+        "kernel": [
+          1,
+          1
+        ],
+        "groups": 1
+      },
+      "model.17.m.0.cv2.conv": {
+        "in": 32,
+        "out": 32,
+        "kernel": [
+          3,
+          3
+        ],
+        "groups": 1
+      },
+      "model.18.conv": {
+        "in": 64,
+        "out": 64,
+        "kernel": [
+          3,
+          3
+        ],
+        "groups": 1
+      },
+      "model.20.cv1.conv": {
+        "in": 128,
+        "out": 64,
+        "kernel": [
+          1,
+          1
+        ],
+        "groups": 1
+      },
+      "model.20.cv2.conv": {
+        "in": 128,
+        "out": 64,
+        "kernel": [
+          1,
+          1
+        ],
+        "groups": 1
+      },
+      "model.20.cv3.conv": {
+        "in": 128,
+        "out": 128,
+        "kernel": [
+          1,
+          1
+        ],
+        "groups": 1
+      },
+      "model.20.m.0.cv1.conv": {
+        "in": 64,
+        "out": 64,
+        "kernel": [
+          1,
+          1
+        ],
+        "groups": 1
+      },
+      "model.20.m.0.cv2.conv": {
+        "in": 64,
+        "out": 64,
+        "kernel": [
+          3,
+          3
+        ],
+        "groups": 1
+      },
+      "model.21.conv": {
+        "in": 128,
+        "out": 128,
+        "kernel": [
+          3,
+          3
+        ],
+        "groups": 1
+      },
+      "model.23.cv1.conv": {
+        "in": 256,
+        "out": 128,
+        "kernel": [
+          1,
+          1
+        ],
+        "groups": 1
+      },
+      "model.23.cv2.conv": {
+        "in": 256,
+        "out": 128,
+        "kernel": [
+          1,
+          1
+        ],
+        "groups": 1
+      },
+      "model.23.cv3.conv": {
+        "in": 256,
+        "out": 256,
+        "kernel": [
+          1,
+          1
+        ],
+        "groups": 1
+      },
+      "model.23.m.0.cv1.conv": {
+        "in": 128,
+        "out": 128,
+        "kernel": [
+          1,
+          1
+        ],
+        "groups": 1
+      },
+      "model.23.m.0.cv2.conv": {
+        "in": 128,
+        "out": 128,
+        "kernel": [
+          3,
+          3
+        ],
+        "groups": 1
+      },
+      "model.24.m.0": {
+        "in": 64,
+        "out": 18,
+        "kernel": [
+          1,
+          1
+        ],
+        "groups": 1
+      },
+      "model.24.m.1": {
+        "in": 128,
+        "out": 18,
+        "kernel": [
+          1,
+          1
+        ],
+        "groups": 1
+      },
+      "model.24.m.2": {
+        "in": 256,
+        "out": 18,
+        "kernel": [
+          1,
+          1
+        ],
+        "groups": 1
+      }
+    },
+    "num_classes": 1
+  },
+  "method": "Replace 255-channel heads by 18-channel heads; copy pretrained box/objectness; constant class logits=8. Supervised vehicle-only objectness fine-tuning is mandatory."
+}

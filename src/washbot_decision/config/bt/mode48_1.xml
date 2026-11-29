@@ -1,0 +1,92 @@
+<root main_tree_to_execute="Mode48_1">
+  <BehaviorTree ID="Mode48_1">
+    <Sequence>
+      <WaitNFC/>
+      <WaitVehicleSurface/>
+      <InitializeVehicleFace/>
+      <RecoveryNode number_of_retries="1000">
+        <PauseTransaction>
+        <ReactiveSequence>
+          <SafetyRecoveryGuard/>
+          <ClosingGuard/>
+          <RepeatUntilLapComplete>
+            <Sequence>
+              <FollowVehicleSide exit_reason="{follow_exit}" corner_intent="{corner_intent}" adjust_trigger="{adjust_trigger}"/>
+              <Switch4 variable="{follow_exit}" case_1="ADJUST" case_2="CORNER" case_3="CLOSING" case_4="PRE_CORNER">
+                <Sequence>
+                  <ValidateAdjustIntent adjust_trigger="{adjust_trigger}"/>
+                  <WaitPhysicallySettled after="FOLLOW"/>
+                  <AdjustFeasibilityGuard>
+                  <IncrementalAdjust>
+                    <Sequence>
+                      <AcquireFreshGeometry/>
+                      <ComputeAdjustGeometry/>
+                      <Nav2SpinOut/>
+                      <WaitPhysicallySettled after="SPIN"/>
+                      <Nav2DriveOnHeading/>
+                      <WaitPhysicallySettled after="DRIVE"/>
+                      <Nav2SpinBack/>
+                      <WaitPhysicallySettled after="SPINBACK"/>
+                      <AcquireFreshGeometry/>
+                      <VerifyLateral/>
+                    </Sequence>
+                  </IncrementalAdjust>
+                  </AdjustFeasibilityGuard>
+                </Sequence>
+                <SubTree ID="CornerFlow" __shared_blackboard="true"/>
+                <ValidateClosing/>
+                <Sequence>
+                  <PreCorner pre_result="{pre_result}" corner_intent="{corner_intent}">
+                    <Sequence>
+                      <WaitPhysicallySettled after="PRE_CORNER_ENTRY"/>
+                      <PlanPreCorner/>
+                      <Nav2SpinOut/>
+                      <WaitPhysicallySettled after="PRE_CORNER_SPIN"/>
+                      <Nav2DriveOnHeading/>
+                      <WaitPhysicallySettled after="PRE_CORNER_DRIVE"/>
+                      <Nav2SpinBack/>
+                      <WaitPhysicallySettled after="PRE_CORNER_SPINBACK"/>
+                    </Sequence>
+                  </PreCorner>
+                  <Switch2 variable="{pre_result}" case_1="CORNER" case_2="FOLLOW">
+                    <SubTree ID="CornerFlow" __shared_blackboard="true"/>
+                    <AlwaysSuccess/>
+                    <AlwaysFailure/>
+                  </Switch2>
+                </Sequence>
+                <AlwaysFailure/>
+              </Switch4>
+            </Sequence>
+          </RepeatUntilLapComplete>
+        </ReactiveSequence>
+        </PauseTransaction>
+        <Sequence>
+          <EnterRecovery/>
+          <WaitStopped/>
+          <WaitForRecovery/>
+          <AcquireFreshGeometry/>
+        </Sequence>
+      </RecoveryNode>
+      <WaitStopped/>
+      <Complete/>
+    </Sequence>
+  </BehaviorTree>
+  <BehaviorTree ID="CornerFlow">
+<Sequence>
+                  <Fallback>
+                    <ResumeNewFace/>
+                    <Sequence>
+                  <ValidateCornerIntent corner_intent="{corner_intent}"/>
+                  <WaitStopped/>
+                  <ComputeCornerPath corner_intent="{corner_intent}"/>
+                  <ExecuteCorner/>
+                    </Sequence>
+                  </Fallback>
+                  <WaitStopped/>
+                  <WaitFreshPostStopScan/>
+                  <ConfirmNewFace/>
+                  <CommitCorner/>
+                </Sequence>
+  </BehaviorTree>
+</root>
+

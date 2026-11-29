@@ -1,0 +1,62 @@
+schema_version: 2
+features:
+- id: auto
+  label: 自动绕车
+  runner: workbay_follow
+  motion_capable: true
+  implementation: native_v2
+  status: ACTIVE
+  safety_contract: Original MCU fault/inhibit/watchdog; no automatic authorization
+  config_sources: []
+  readiness: []
+  artifacts: []
+- id: manual
+  label: 手动控制
+  runner: manual_control
+  motion_capable: true
+  implementation: native_v2
+  status: ACTIVE
+  safety_contract: Original MCU fault/inhibit/watchdog; no automatic authorization
+  config_sources: []
+  readiness: []
+  artifacts: []
+- id: camera
+  label: 相机标定
+  runner: calibration
+  motion_capable: false
+  implementation: native_v2
+  status: ACTIVE
+  safety_contract: No motion I/O
+  config_sources: []
+  readiness: []
+  artifacts: []
+- id: rtab
+  label: RTAB 手动建图
+  runner: mapping
+  motion_capable: true
+  implementation: native_v2
+  status: ACTIVE
+  safety_contract: Original MCU fault/inhibit/watchdog; no automatic authorization
+  config_sources: []
+  readiness: []
+  artifacts: []
+- id: logs
+  label: 查看日志
+  runner: utility
+  motion_capable: false
+  implementation: native_v2
+  status: ACTIVE
+  safety_contract: No motion I/O
+  config_sources: []
+  readiness: []
+  artifacts: []
+- id: dual_bay
+  label: 双工位自主作业
+  runner: dual_bay
+  motion_capable: true
+  implementation: native_v2
+  status: ACTIVE
+  safety_contract: P6 identity and HOME epoch; original safety gates; dry six-point 10s dwell
+  config_sources: [dual_bay.yaml]
+  readiness: [protocol6, camera_two_pose_calibration, sensors, nav2]
+  artifacts: [rtab.db, occupancy.pgm, boundary.json, coverage.json, blindspots.json, events.jsonl]

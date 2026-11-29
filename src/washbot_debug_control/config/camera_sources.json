@@ -1,0 +1,7 @@
+{
+  "src/washbot_sight/washbot_sight/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "src/washbot_sight/washbot_sight/geometry/__init__.py": "4b0f8953e33bb6b8086b2ecac3a0b84279cf1dc46717c90d02b652daeffa0630",
+  "src/washbot_sight/washbot_sight/geometry/camera_geometry.py": "de778916f3d7460c639f3e6f40dd5ea279112aa07f50583ae69f9533bf717acf",
+  "src/washbot_sight/washbot_sight/geometry/ground_plane_mount_calib.py": "0453ee5fce6f51c9fd5a9c7f5a7d5f574f6096ad63bbce1c5be49435530239e4",
+  "src/washbot_sight/washbot_sight/geometry/image_codec.py": "3ac33d3d0a0a7bb01e894c8aaa9b1b99999ca55ca5abdab5f4f33be2dd9f9099"
+}

@@ -1,0 +1,110 @@
+base_driver_node:
+  ros__parameters:
+    protocol_version: "5.0"
+    transport: "udp"
+    serial_port: "/dev/ttyUSB0"
+    baudrate: 115200
+    local_ip: "192.168.10.2"
+    mcu_ip: "192.168.10.5"
+    mcu_port: 20001
+    local_port: 20001
+    verify_udp_peer: false
+    verify_mcu_ip: true
+    verify_mcu_port: true
+    debug_raw_frames: false
+
+    cmd_topic: "/cmd_vel_final"
+    protocol44_base_acceptance_authorized: false
+    odom_topic: "/wheel/odom"
+    base_state_topic: "/base/state"
+    safety_state_topic: "/base/safety_state"
+    ultrasonic_state_topic: "/base/ultrasonic_state"
+    diagnostics_topic: "/diagnostics"
+    maintenance_status_topic: "/base/maintenance_status"
+    base_link_state_topic: "/base/link_state"
+    device_info_topic: "/base/device_info"
+    system_state_topic: "/base/system_state"
+    mode_command_topic: "/base/mode_command"
+    camera_command_topic: "/base/camera_command"
+    communication_rearm_ack_topic: "/base/communication_rearm_ack"
+    set_parameter_service: "/base/set_parameter"
+    get_parameter_service: "/base/get_parameter"
+    clear_fault_service: "/base/clear_fault"
+    set_control_mode_service: "/base/set_control_mode"
+
+    imu_topic: "/imu/data"
+    imu_raw_topic: "/imu/data_raw"
+    imu_frame: "base_link"
+    imu_orientation_covariance: [3.0494412e-06, 0.0, 0.0,
+                                 0.0, 4.7982425e-06, 0.0,
+                                 0.0, 0.0, 0.028035618]
+    imu_angular_velocity_covariance: [1e-06, 0.0, 0.0,
+                                      0.0, 1.4750309e-05, 0.0,
+                                      0.0, 0.0, 0.00073190481]
+    imu_linear_acceleration_covariance: [0.0029927358, 0.0, 0.0,
+                                         0.0, 0.00049820214, 0.0,
+                                         0.0, 0.0, 0.00019970428]
+    imu_stale_threshold_ms: 200
+    device_info_timeout_ms: 3000
+    device_info_required_capability_mask: 11
+    device_info_required_firmware_major: 0
+    device_info_required_firmware_minor: 0
+    device_info_required_firmware_patch: 1
+    device_info_required_hardware_revision: 0
+    system_state_timeout_ms: 300
+    mode_command_resend_ms: 1000
+
+    odom_frame: "odom"
+    base_frame: "base_link"
+    publish_tf: false
+
+    command_send_rate: 50.0
+    cmd_timeout_ms: 100
+    valid_ms: 100
+    state_timeout_ms: 200
+    startup_healthy_frames: 3
+    stopped_linear_threshold: 0.02
+    stopped_angular_threshold: 0.03
+    stopped_confirm_frames: 3
+    odom_valid_frames: 3
+    odom_max_position_step_mm: 250
+    odom_max_yaw_step_mrad: 500
+    odom_max_tick_step: 1000000
+    odom_tick_reset_min_abs: 1000
+    odom_tick_reset_zero_window: 10
+    fault_latch_timeout_s: 60.0
+
+    odom_pose_covariance_xy: 0.05
+    odom_pose_covariance_yaw: 0.10
+    odom_twist_covariance_linear: 0.05
+    odom_twist_covariance_angular: 0.10
+
+    max_vx: 1.0
+    max_wz: 0.6
+    max_linear_accel: 0.8
+    max_angular_accel: 1.5
+    linear_y_warn_threshold: 0.001
+    autonomous_mode: true
+    active_brake_on_stop: true
+
+    session_id: 0
+    initial_tx_seq: 0
+
+    maintenance_response_timeout_ms: 200
+    maintenance_retry_backoff_ms: 50
+    maintenance_max_attempts: 6
+    maintenance_initial_transaction_id: 1
+    maintenance_state_confirm_timeout_ms: 1000
+    maintenance_persist_reboot_timeout_ms: 30000
+    maintenance_rearm_timeout_ms: 5000
+
+    ultrasonic_frames:
+      - "ultrasonic_us0"
+      - "ultrasonic_us1"
+      - "ultrasonic_us2"
+      - "ultrasonic_us3"
+    ultrasonic_field_of_view: 0.52
+    ultrasonic_min_range: 0.02
+    ultrasonic_max_range: 2.0
+    ultrasonic_timeout_ms: 200
+    ultrasonic_valid_frames: 3

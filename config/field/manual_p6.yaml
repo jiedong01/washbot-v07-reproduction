@@ -1,0 +1,11 @@
+# P6的网页端的配置。每次更改配置要重新启动会话，所做的更改将在下次会话启动时生效。
+version: 2
+renewal_interval_ms: 200
+input_timeout_ms: 2000
+disconnect_timeout_ms: 20000
+feedback_timeout_s: 0.5
+stop_timeout_s: 2.0
+web_port: 0
+# P6 Owner 状态目录的绝对路径。如果要复用单独启动的 P6 Owner，请将此项留空。
+owner_state_dir: "/home/sunrise/.config/washbot/p6_owner_rc1"
+

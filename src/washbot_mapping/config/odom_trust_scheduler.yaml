@@ -1,0 +1,35 @@
+odom_trust_scheduler:
+  ros__parameters:
+    wheel_odom_topic: /wheel/odom
+    imu_topic: /imu/data
+    cmd_topic: /cmd_vel_final
+    wheel_odom_ekf_topic: /wheel/odom_ekf
+    imu_ekf_topic: /imu/data_ekf
+    state_topic: /odom_trust/state
+    reason_topic: /odom_trust/reason
+
+    # Straight <-> turn edges (rad/s).
+    wz_turn_enter: 0.05
+    wz_turn_exit: 0.03
+    vx_sign_flip_wz_eps: 0.02
+
+    # Command vs wheel mismatch force MANEUVER.
+    cmd_vx_error: 0.08
+    cmd_wz_error: 0.08
+
+    # Bump: |az - g| (m/s^2) or horizontal jerk (m/s^3).
+    a_bump: 2.0
+    jerk_xy: 15.0
+    gravity_m_s2: 9.81
+
+    maneuver_hold_sec: 0.8
+    bump_hold_sec: 0.4
+
+    # STEADY: trust wheels; inflate IMU gyro.
+    imu_steady_scale: 15.0
+    # MANEUVER: inflate wheel twist; keep IMU at calibrated gyro_z.
+    odom_maneuver_linear_scale: 4.0
+    odom_maneuver_angular_scale: 10.0
+    # BUMP: briefly distrust both.
+    bump_odom_scale: 20.0
+    bump_imu_scale: 20.0

@@ -1,0 +1,42 @@
+{
+  "platform": {
+    "system": "Linux",
+    "node": "yuandong-XPS-8940",
+    "release": "6.8.0-138-generic",
+    "version": "#138~22.04.1-Ubuntu SMP PREEMPT_DYNAMIC Fri Aug  7 13:43:15 UTC ",
+    "machine": "x86_64",
+    "processor": "x86_64"
+  },
+  "backend": "x86 CPU PyTorch FP32 (not X5)",
+  "weights": "downloads/yolov5n.pt",
+  "threads": 6,
+  "repeat": 200,
+  "input_size": 640,
+  "threshold": 0.4,
+  "rss_after_warmup_kib": 653708,
+  "rss_after_repeat_kib": 655180,
+  "peak_rss_kib": 676288,
+  "cpu_percent_one_core": 599.7213602866466,
+  "timing_ms": {
+    "preprocess": {
+      "mean": 1.125537887273822,
+      "p50": 1.1359994823578745,
+      "p95": 1.3037723343586547
+    },
+    "fp32_forward": {
+      "mean": 22.99621363868937,
+      "p50": 22.64682750683278,
+      "p95": 25.48709913098719
+    },
+    "postprocess": {
+      "mean": 1.1788982682628557,
+      "p50": 1.1443165130913258,
+      "p95": 1.4115663274424148
+    },
+    "end_to_end": {
+      "mean": 25.300649794226047,
+      "p50": 25.006301468238235,
+      "p95": 27.82550792908296
+    }
+  }
+}

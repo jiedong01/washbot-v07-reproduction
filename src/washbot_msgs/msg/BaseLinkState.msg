@@ -1,0 +1,71 @@
+# Protocol 4.4 link state plus Protocol 5 decoupled runtime safety state.
+
+uint8 LINK_DISCONNECTED=0
+uint8 LINK_ESTABLISHING_STOP=1
+uint8 LINK_VERIFYING=2
+uint8 LINK_READY=3
+uint8 LINK_BOOT_CHANGED=4
+uint8 LINK_LOST=5
+uint8 LINK_HARD_TIMEOUT_LOCKED=6
+uint8 LINK_SAFETY_LOCKED=7
+uint8 LINK_SESSION_MISMATCH=8
+uint8 LINK_MODE_CHANGING_STOP=9
+uint8 LINK_UNSUPPORTED=255
+
+uint8 CONTROL_MODE_STOP=0
+uint8 CONTROL_MODE_VELOCITY=1
+uint8 CONTROL_MODE_QUICK_STOP=2
+uint8 CONTROL_MODE_DISABLE=3
+uint8 CONTROL_MODE_UNKNOWN=255
+
+uint8 AVAILABILITY_UNKNOWN=0
+uint8 AVAILABILITY_AVAILABLE=1
+uint8 AVAILABILITY_STALE=2
+uint8 AVAILABILITY_FAULT=3
+uint8 AVAILABILITY_UNAVAILABLE=4
+
+uint32 MOTION_INHIBIT_COMMUNICATION_NOT_READY=1
+uint32 MOTION_INHIBIT_COMMUNICATION_REARM_REQUIRED=2
+uint32 MOTION_INHIBIT_BASE_SAFETY=4
+uint32 MOTION_INHIBIT_ULTRASONIC_DANGER=8
+uint32 MOTION_INHIBIT_ULTRASONIC_STALE=16
+uint32 MOTION_INHIBIT_ULTRASONIC_FAULT=32
+uint32 MOTION_INHIBIT_ULTRASONIC_UNAVAILABLE=64
+uint32 MOTION_INHIBIT_MODE_TRANSITION=128
+uint32 MOTION_INHIBIT_IMU_STALE=256
+uint32 MOTION_INHIBIT_IMU_FAULT=512
+uint32 MOTION_INHIBIT_IMU_UNAVAILABLE=1024
+uint32 MOTION_INHIBIT_ODOM_UNAVAILABLE=2048
+uint32 MOTION_INHIBIT_LEGACY=2147483648
+
+std_msgs/Header header
+uint8 state
+bool transport_connected
+bool base_state_fresh
+bool ultrasonic_state_fresh
+bool session_ready
+bool motion_allowed
+bool upper_layer_inhibit
+uint16 session_id
+uint16 boot_id
+uint16 last_tx_seq
+uint16 cmd_seq_echo
+uint8 requested_control_mode
+uint8 observed_control_mode
+bool mode_override_active
+bool mode_request_pending
+bool mode_request_completed
+bool mode_command_echoed
+uint64 mode_request_generation
+uint8 safety_state
+uint32 status_flags
+bool communication_ready
+bool motion_inhibited
+uint32 motion_inhibit_reasons
+bool fresh_twist_required
+bool communication_rearm_required
+uint8 odom_availability
+uint8 ultrasonic_availability
+uint8 imu_availability
+uint64 command_generation
+string reason

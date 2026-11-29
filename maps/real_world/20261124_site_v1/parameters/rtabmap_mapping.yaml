@@ -1,0 +1,48 @@
+rtabmap:
+  ros__parameters:
+    use_sim_time: false
+    frame_id: base_footprint
+    map_frame_id: map
+    odom_frame_id: odom
+    odom_topic: /odom
+
+    wait_for_transform: 0.5
+    tf_tolerance: 0.3
+
+    subscribe_rgb: true
+    subscribe_depth: true
+    subscribe_rgbd: false
+    subscribe_stereo: false
+    subscribe_scan: true
+    subscribe_scan_cloud: false
+    subscribe_odom_info: false
+
+    approx_sync: true
+    sync_queue_size: 50
+    topic_queue_size: 30
+
+    map_always_update: true
+
+    # Laser for 2D occupancy; RGB-D still used for visual/depth constraints.
+    Reg/Strategy: "1"
+    Reg/Force3DoF: "true"
+    Optimizer/Slam2D: "true"
+
+    Grid/Sensor: "0"
+    Grid/RangeMax: "6.0"
+    Grid/CellSize: "0.05"
+    Grid/NormalsSegmentation: "true"
+    Grid/NormalK: "20"
+    Grid/MaxGroundAngle: "0.52"
+    Grid/MaxGroundHeight: "0.10"
+    Grid/MaxObstacleHeight: "2.0"
+    Grid/ClusterRadius: "0.10"
+    Grid/MinClusterSize: "20"
+
+    Icp/MaxCorrespondenceDistance: "0.2"
+    Icp/VoxelSize: "0.05"
+    Icp/Iterations: "30"
+
+    RGBD/LinearUpdate: "0.05"
+    RGBD/AngularUpdate: "0.05"
+    Rtabmap/DetectionRate: "2.0"

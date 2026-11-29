@@ -1,0 +1,55 @@
+hrt_model_exec model_info --model_file install/washbot_vehicle_detector/share/washbot_vehicle_detector/models/vehicle_pruned_int8w_int16a.bin
+[BPU_PLAT]BPU Platform Version(1.3.6)! soc info(x5)
+[HBRT] set log level as 0. version = 3.15.55.0
+[DNN] Runtime version = 1.24.5_(3.15.55 HBRT)
+I0000 00:00:00.000000  6553 vlog_is_on.cc:197] RAW: Set VLOG level for "*" to 3
+[A][DNN][packed_model.cpp:247][Model](2026-10-31,15:09:27.248.696) [HorizonRT] The model builder version = 1.24.3
+Load model to DDR cost 272.335ms.
+This model file has 1 model:
+[vehicle_pruned_640]	
+---------------------------------------------------------------------
+[model name]: vehicle_pruned_640
+
+input[0]: 
+name: images
+input source: HB_DNN_INPUT_FROM_PYRAMID
+valid shape: (1,3,640,640,)
+aligned shape: (1,3,640,640,)
+aligned byte size: 614400
+tensor type: HB_DNN_IMG_TYPE_NV12
+tensor layout: HB_DNN_LAYOUT_NCHW
+quanti type: NONE
+stride: (0,0,0,0,)
+
+output[0]: 
+name: small
+valid shape: (1,80,80,18,)
+aligned shape: (1,80,80,18,)
+aligned byte size: 460800
+tensor type: HB_DNN_TENSOR_TYPE_F32
+tensor layout: HB_DNN_LAYOUT_NCHW
+quanti type: NONE
+stride: (460800,5760,72,4,)
+
+output[1]: 
+name: medium
+valid shape: (1,40,40,18,)
+aligned shape: (1,40,40,18,)
+aligned byte size: 115200
+tensor type: HB_DNN_TENSOR_TYPE_F32
+tensor layout: HB_DNN_LAYOUT_NCHW
+quanti type: NONE
+stride: (115200,2880,72,4,)
+
+output[2]: 
+name: large
+valid shape: (1,20,20,18,)
+aligned shape: (1,20,20,18,)
+aligned byte size: 28800
+tensor type: HB_DNN_TENSOR_TYPE_F32
+tensor layout: HB_DNN_LAYOUT_NCHW
+quanti type: NONE
+stride: (28800,1440,72,4,)
+
+---------------------------------------------------------------------
+

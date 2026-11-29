@@ -1,0 +1,546 @@
+{
+  "implementation_sha": "cc348e7300f7df889a0675d4eb05ba64c76abdb3",
+  "source_workspace": "/home/sunrise/ros2_ws",
+  "audit_directory": "/home/sunrise/washbot_audit/20261015T173650_delivery",
+  "fake_data_used_for_real_evidence": false,
+  "preparation_session": "20261015T103606_mode48_1_01339346a070",
+  "result": "PREPARATION_PARTIAL",
+  "protocol5": {
+    "communication": "READY",
+    "communication_scope": "PASSIVE_TELEMETRY_ONLY",
+    "device_identity": "VERIFIED",
+    "protocol": "VERIFIED",
+    "host_link_state": "NOT_OBSERVED",
+    "host_command_generation": "NOT_OBSERVED",
+    "host_rearm_required": "NOT_OBSERVED",
+    "motion_authorization": "DENIED",
+    "mcu_fault": true,
+    "inhibit": [
+      "ULTRASONIC_FAULT",
+      "ULTRASONIC_STALE",
+      "INTERNAL_FAULT",
+      "BASE_SAFETY_STATE_4",
+      "NOT_AUTO_WORK_RUNNING",
+      "MCU_FAULT"
+    ],
+    "task": "ERROR"
+  },
+  "wire_counts": {
+    "base": 400,
+    "device": 8,
+    "system": 80,
+    "imu": 399
+  },
+  "device_info": {
+    "frame_seq": 5950,
+    "protocol_profile_major": 5,
+    "protocol_profile_minor": 0,
+    "firmware_major": 0,
+    "firmware_minor": 0,
+    "firmware_patch": 1,
+    "hardware_revision": 0,
+    "capability_bits": 27,
+    "build_id": 539363604
+  },
+  "base_last": {
+    "frame_seq": 35214,
+    "boot_id": 1,
+    "session_id_echo": 0,
+    "cmd_seq_echo": 0,
+    "stamp_ms": 5951668,
+    "cmd_age_ms": 65535,
+    "x_mm": 0,
+    "y_mm": 0,
+    "yaw_mrad": 0,
+    "vx_actual_mm_s": 0,
+    "wz_actual_mrad_s": 0,
+    "left_velocity_mm_s": 0,
+    "right_velocity_mm_s": 0,
+    "control_mode": 3,
+    "safety_state": 4,
+    "status_flags": 270532672
+  },
+  "system_last": {
+    "frame_seq": 59492,
+    "boot_id": 1,
+    "session_id_echo": 0,
+    "stamp_ms": 5951611,
+    "mode": 0,
+    "state": 4,
+    "camera_target": 0,
+    "camera_state": 0,
+    "fault_code": 1793
+  },
+  "observation_window": {
+    "start_monotonic": 5936.958160178,
+    "end_monotonic": 5944.99578572
+  },
+  "sensors": {
+    "scan_raw": {
+      "status": "READY",
+      "sample_count": 37,
+      "rate_hz": 10.66868997502586,
+      "receive_age_s": 0.011033541999495355,
+      "freshness_limit_s": 0.3,
+      "sources": [
+        {
+          "node": "/sllidar_node",
+          "gid": "010f56eba48429ae00000000000012030000000000000000",
+          "message_type": "sensor_msgs/msg/LaserScan",
+          "qos": {
+            "reliability": "RELIABLE",
+            "durability": "VOLATILE",
+            "depth": 0
+          },
+          "candidate_pids": [
+            33956
+          ],
+          "identity_status": "CORRELATED_LOCAL_PROCESS"
+        }
+      ],
+      "effective_device": {
+        "serial_port": "/dev/serial/by-id/usb-Silicon_Labs_CP2102N_USB_to_UART_Bridge_Controller_2ebb568e3870f011a61190301045c30f-if00-port0",
+        "baudrate": 460800,
+        "frame_id": "rplidar_link",
+        "parameter_source": "/sllidar_node"
+      }
+    },
+    "scan": {
+      "status": "READY",
+      "sample_count": 37,
+      "rate_hz": 10.683658514299962,
+      "receive_age_s": 0.002426541999739129,
+      "freshness_limit_s": 0.3,
+      "sources": [
+        {
+          "node": "/scan_fov_stitch",
+          "gid": "010f56eba684976c00000000000011030000000000000000",
+          "message_type": "sensor_msgs/msg/LaserScan",
+          "qos": {
+            "reliability": "BEST_EFFORT",
+            "durability": "VOLATILE",
+            "depth": 0
+          },
+          "candidate_pids": [
+            33958
+          ],
+          "identity_status": "CORRELATED_LOCAL_PROCESS"
+        }
+      ],
+      "effective_device": null
+    },
+    "wheel": {
+      "status": "NOT_OBSERVED",
+      "sample_count": 0,
+      "rate_hz": null,
+      "receive_age_s": null,
+      "freshness_limit_s": 0.2,
+      "sources": [],
+      "effective_device": null
+    },
+    "imu": {
+      "status": "NOT_OBSERVED",
+      "sample_count": 0,
+      "rate_hz": null,
+      "receive_age_s": null,
+      "freshness_limit_s": 0.2,
+      "sources": [],
+      "effective_device": null
+    },
+    "odom": {
+      "status": "NOT_OBSERVED",
+      "sample_count": 0,
+      "rate_hz": null,
+      "receive_age_s": null,
+      "freshness_limit_s": 0.2,
+      "sources": [],
+      "effective_device": null
+    },
+    "tf_static": {
+      "status": "READY",
+      "sample_count": 1,
+      "rate_hz": null,
+      "receive_age_s": 6.6660728159995415,
+      "freshness_limit_s": null,
+      "sources": [
+        {
+          "node": "/robot_state_publisher",
+          "gid": "010f56eb9584da2800000000000013030000000000000000",
+          "message_type": "tf2_msgs/msg/TFMessage",
+          "qos": {
+            "reliability": "RELIABLE",
+            "durability": "TRANSIENT_LOCAL",
+            "depth": 0
+          },
+          "candidate_pids": [
+            33941
+          ],
+          "identity_status": "CORRELATED_LOCAL_PROCESS"
+        }
+      ],
+      "effective_device": null
+    },
+    "task": {
+      "status": "READY",
+      "sample_count": 17,
+      "rate_hz": 2.0241295673541124,
+      "receive_age_s": 0.08677734199955012,
+      "freshness_limit_s": 0.5,
+      "sources": [
+        {
+          "node": "/task_manager",
+          "gid": "010f56ebea05555f00000000000011030000000000000000",
+          "message_type": "washbot_msgs/msg/TaskState",
+          "qos": {
+            "reliability": "RELIABLE",
+            "durability": "TRANSIENT_LOCAL",
+            "depth": 0
+          },
+          "candidate_pids": [
+            1514
+          ],
+          "identity_status": "CORRELATED_LOCAL_PROCESS"
+        }
+      ],
+      "effective_device": null
+    }
+  },
+  "tf": {
+    "status": "NOT_READY",
+    "required_edges": [
+      [
+        "base_footprint",
+        "base_link"
+      ],
+      [
+        "odom",
+        "base_footprint"
+      ],
+      [
+        "base_link",
+        "rplidar_link"
+      ]
+    ],
+    "missing_edges": [
+      [
+        "odom",
+        "base_footprint"
+      ]
+    ]
+  },
+  "steps": [
+    "INPUT_CONFIG_SOURCE_PROVENANCE_RESOLVED",
+    "STARTED_lidar",
+    "STARTED_tf",
+    "EKF_BLOCKED_NO_VERIFIED_WHEEL_IMU_INPUTS",
+    "REAL_DATA_OBSERVED",
+    "READ_ONLY_ROS_CONTEXT_CLOSED",
+    "SESSION_CLEANUP_AND_EVIDENCE_SAVED"
+  ],
+  "processes": [
+    {
+      "component": "lidar",
+      "pid": 33932,
+      "pgid": 33932,
+      "session_id": "20261015T103606_mode48_1_01339346a070",
+      "ownership_token": "[REDACTED]",
+      "birth_identity": "593627",
+      "command": [
+        "ros2",
+        "launch",
+        "washbot_bringup",
+        "sllidar_c1_arrow_fov.launch.py",
+        "serial_port:=/dev/serial/by-id/usb-Silicon_Labs_CP2102N_USB_to_UART_Bridge_Controller_2ebb568e3870f011a61190301045c30f-if00-port0"
+      ],
+      "started_at": "2026-10-15T10:36:13.928447+00:00",
+      "started_by_session": true,
+      "state": "stopped",
+      "signal_scope": "process_group",
+      "exit_code": 0,
+      "ownership": "OWNED_BY_SESSION",
+      "created_by_session": "20261015T103606_mode48_1_01339346a070",
+      "transfer_history": []
+    },
+    {
+      "component": "tf",
+      "pid": 33935,
+      "pgid": 33935,
+      "session_id": "20261015T103606_mode48_1_01339346a070",
+      "ownership_token": "[REDACTED]",
+      "birth_identity": "593689",
+      "command": [
+        "ros2",
+        "run",
+        "robot_state_publisher",
+        "robot_state_publisher",
+        "--ros-args",
+        "--params-file",
+        "/home/sunrise/washbot_audit/20261015T173650_delivery/sessions/20261015T103606_mode48_1_01339346a070/robot-description.yaml"
+      ],
+      "started_at": "2026-10-15T10:36:14.549391+00:00",
+      "started_by_session": true,
+      "state": "stopped",
+      "signal_scope": "process_group",
+      "exit_code": 0,
+      "ownership": "OWNED_BY_SESSION",
+      "created_by_session": "20261015T103606_mode48_1_01339346a070",
+      "transfer_history": []
+    },
+    {
+      "component": "passive_packet",
+      "pid": 33937,
+      "pgid": 33937,
+      "session_id": "20261015T103606_mode48_1_01339346a070",
+      "ownership_token": "[REDACTED]",
+      "birth_identity": "593693",
+      "command": [
+        "sudo",
+        "-n",
+        "/usr/bin/python3",
+        "/home/sunrise/ros2_ws/install_v2/washbot_debug_control/lib/python3.10/site-packages/washbot_debug_control/preparation_wire.py",
+        "--execution",
+        "/home/sunrise/washbot_audit/20261015T173650_delivery/sessions/20261015T103606_mode48_1_01339346a070/preparation_execution.json",
+        "--seconds",
+        "8.0",
+        "--output",
+        "/home/sunrise/washbot_audit/20261015T173650_delivery/sessions/20261015T103606_mode48_1_01339346a070/wire.json"
+      ],
+      "started_at": "2026-10-15T10:36:14.590802+00:00",
+      "started_by_session": true,
+      "state": "exited",
+      "signal_scope": "process_group",
+      "exit_code": 0,
+      "ownership": "OWNED_BY_SESSION",
+      "created_by_session": "20261015T103606_mode48_1_01339346a070",
+      "transfer_history": []
+    },
+    {
+      "component": "observed_1514",
+      "identity": {
+        "pid": 1514,
+        "birth": "2558",
+        "boot_id": "01568dd4-feba-4a0e-ab7f-98187f33242f",
+        "uid": 1000,
+        "executable": "/usr/bin/python3.10",
+        "argv_sha256": "eb0136aed81b41571aea299313c7b9ac35baddf4d90ec7b7c4474dfe46510d79",
+        "pgid": 1262,
+        "sid": 1262
+      },
+      "ownership": "ADOPTED_READ_ONLY",
+      "started_by_session": false,
+      "state": "running"
+    },
+    {
+      "component": "observed_1516",
+      "identity": {
+        "pid": 1516,
+        "birth": "2558",
+        "boot_id": "01568dd4-feba-4a0e-ab7f-98187f33242f",
+        "uid": 1000,
+        "executable": "/usr/bin/python3.10",
+        "argv_sha256": "f9d77ddd35bbcaa48cbce82ffd0dda7eb229691f1dd7a2ba979129ec47fad17a",
+        "pgid": 1262,
+        "sid": 1262
+      },
+      "ownership": "ADOPTED_READ_ONLY",
+      "started_by_session": false,
+      "state": "running"
+    }
+  ],
+  "cleanup_state": "CLEANED",
+  "photo_session": "20261015T103917_mode51_28908b361357",
+  "photo_result": "COMPLETED",
+  "real_cancel": {
+    "session_id": "20261015T104432_mode48_1_b3ac4c13b6a4",
+    "source_commit": "cc348e7300f7df889a0675d4eb05ba64c76abdb3",
+    "stop_exit_code": 0,
+    "observer_exit_code": 2,
+    "scope": "REAL_PASSIVE_OBSERVER_ONLY; no device or external-process termination"
+  },
+  "real_cancel_confirmation": {
+    "status": "CLEANUP_CONFIRMED",
+    "session": "20261015T104432_mode48_1_b3ac4c13b6a4",
+    "result": "USER_ABORT",
+    "physical_stop": "NOT_TESTED"
+  },
+  "ci": {
+    "first": {
+      "sha": "6461a1f2c559c1780553cd853966bf85d7cd0ac7",
+      "run_id": 38717757877,
+      "url": "https://github.com/Aatrox114/washbot_ros2/actions/runs/38717757877",
+      "status": "completed",
+      "conclusion": "success"
+    },
+    "latest": {
+      "sha": "cc348e7300f7df889a0675d4eb05ba64c76abdb3",
+      "run_id": 38721188913,
+      "url": "https://github.com/Aatrox114/washbot_ros2/actions/runs/38721188913",
+      "status": "completed",
+      "conclusion": "success",
+      "jobs": [
+        {
+          "id": 116375869820,
+          "name": "offline",
+          "status": "completed",
+          "conclusion": "success",
+          "run_id": 38721188913,
+          "logs_url": null,
+          "steps": [
+            {
+              "name": "Set up job",
+              "status": "completed",
+              "conclusion": "success",
+              "number": 1
+            },
+            {
+              "name": "Run actions/checkout@v4",
+              "status": "completed",
+              "conclusion": "success",
+              "number": 2
+            },
+            {
+              "name": "Run actions/setup-python@v5",
+              "status": "completed",
+              "conclusion": "success",
+              "number": 3
+            },
+            {
+              "name": "Run python -m pip install pytest PyYAML",
+              "status": "completed",
+              "conclusion": "success",
+              "number": 4
+            },
+            {
+              "name": "Run python -m pytest src/washbot_debug_control/test -q -p no:cacheprovider",
+              "status": "completed",
+              "conclusion": "success",
+              "number": 5
+            },
+            {
+              "name": "Run python tools/debug_control_plane_baseline/phase25_audit.py",
+              "status": "completed",
+              "conclusion": "success",
+              "number": 6
+            },
+            {
+              "name": "Run bash -n debug.sh",
+              "status": "completed",
+              "conclusion": "success",
+              "number": 7
+            },
+            {
+              "name": "Run git diff --check && git show --format= --check HEAD",
+              "status": "completed",
+              "conclusion": "success",
+              "number": 8
+            },
+            {
+              "name": "Post Run actions/setup-python@v5",
+              "status": "completed",
+              "conclusion": "success",
+              "number": 15
+            },
+            {
+              "name": "Post Run actions/checkout@v4",
+              "status": "completed",
+              "conclusion": "success",
+              "number": 16
+            },
+            {
+              "name": "Complete job",
+              "status": "completed",
+              "conclusion": "success",
+              "number": 17
+            }
+          ]
+        }
+      ],
+      "offline_tests": "340 passed, 64 skipped; ROS runs separately on ARM"
+    }
+  },
+  "tests": {
+    "full_workbay_and_ros": {
+      "sha": "6461a1f2c559c1780553cd853966bf85d7cd0ac7",
+      "result": "64 passed",
+      "log": "isolated-ros-6461a1f.log"
+    },
+    "final_ros_adapter": {
+      "sha": "cc348e7300f7df889a0675d4eb05ba64c76abdb3",
+      "result": "11 passed",
+      "log": "ros-adapter-followup.log"
+    },
+    "final_workbay_normal": {
+      "sha": "cc348e7300f7df889a0675d4eb05ba64c76abdb3",
+      "result": "3 passed",
+      "log": "workbay-complete-followup.log"
+    }
+  },
+  "hardware_acceptance": "NOT_TESTED",
+  "production_entry_switched": false,
+  "stack_sessions": [
+    {
+      "mode": "48.1",
+      "session_id": "20261015T103729_mode48_1_585892fb2155",
+      "result": "STACK_PREPARATION_PARTIAL",
+      "software": "LOADED_AND_CONFIGURED",
+      "cleanup": "CLEANED",
+      "lifecycle": {
+        "controller_server": {
+          "id": 2,
+          "label": "inactive"
+        },
+        "planner_server": {
+          "id": 2,
+          "label": "inactive"
+        },
+        "behavior_server": {
+          "id": 2,
+          "label": "inactive"
+        },
+        "bt_navigator": {
+          "id": 2,
+          "label": "inactive"
+        },
+        "waypoint_follower": {
+          "id": 2,
+          "label": "inactive"
+        },
+        "mode48_1_perception": {
+          "id": 2,
+          "label": "inactive"
+        },
+        "mode48_1_bt_runner": {
+          "id": 2,
+          "label": "inactive"
+        }
+      }
+    },
+    {
+      "mode": "48.1-legacy",
+      "session_id": "20261015T103759_mode48_1_legacy_bf39320d6cb8",
+      "result": "STACK_PREPARATION_PARTIAL",
+      "software": "LOADED",
+      "cleanup": "CLEANED",
+      "lifecycle": {}
+    },
+    {
+      "mode": "48.2",
+      "session_id": "20261015T103821_mode48_2_44ce7e051316",
+      "result": "STACK_PREPARATION_PARTIAL",
+      "software": "LOADED",
+      "cleanup": "CLEANED",
+      "lifecycle": {}
+    }
+  ],
+  "evidence_sha256": {
+    "installed-followup.json": "4811745a70ea09db3a5ccd8de215f525c78a303a46489beb803d8fbcd1097721",
+    "real-preparation-followup.json": "e977a34a866b99ea296704566b9b95cca3b0b1e85895090f00b42b59f5bd856f",
+    "photo-followup.json": "b665774deba8391dbffb92eaf0881b59d970c28d1386d3b24dc156d3408c605b",
+    "real-cancel-stop.json": "9ba414cd89e7227497819318a7db022b0045bc288de5eff6a2f1601069fae886",
+    "ci-exact-head.json": "ce3e7035f1e62f39b4b3fb557ed8052eb383fce5df4ed710e4bb4aafec79230a",
+    "isolated-ros-6461a1f.log": "84666fd057bf7cd5094688b86fed8264cc65153952a8766bb3faedcdd164ea44",
+    "ros-adapter-followup.log": "43997bf5bdaa472c17721961a888eac3599e024fbca1b2da75d69b770e351d8f",
+    "workbay-complete-followup.log": "d810df4c06cf0927fb2658d127dd43fe86672c7c58bca2b22121ae9908666378",
+    "field-integrity-end.json": "d5cac7ddf8600a923a992e75af981059daf84376d9cb74b94173834369f6ebe1"
+  }
+}

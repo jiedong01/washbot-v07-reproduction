@@ -1,0 +1,895 @@
+{
+  "scenario": "synthetic_wash_bay",
+  "standard_runs": [
+    {
+      "status": "PASS",
+      "execution_state": "completed",
+      "reason": null,
+      "order": [
+        "E1",
+        "S2",
+        "S1",
+        "E2",
+        "S3",
+        "S4"
+      ],
+      "stops": [
+        {
+          "id": "E1",
+          "target_pose": {
+            "x": 2.6221126342070153,
+            "y": 0.0002658127879388693,
+            "yaw": 1.570795932923462
+          },
+          "sent_ns": 5572000000,
+          "status": "completed",
+          "nav_action_status": 4,
+          "arrived_ns": 18852000000,
+          "arrival_truth": {
+            "stamp_ns": 18824000000,
+            "pose": [
+              2.6994857168850133,
+              -0.07605937130420375,
+              1.7028948712136893
+            ],
+            "speed_m_s": 1.1023176768924727e-07,
+            "angular_rad_s": 0.0420936405134853
+          },
+          "dwell_start_ns": 18844000000,
+          "dwell_end_ns": 21868000000,
+          "position_error_m": 0.10868361260924189,
+          "yaw_error_rad": 0.13209893829022734,
+          "navigation_s": 13.28,
+          "dwell_s": 3.024,
+          "dwell_truth_samples": 58,
+          "dwell_truth_displacement_m": 0.0,
+          "next_goal_sent_ns": 21900000000,
+          "dwell_truth_yaw_drift_rad": 0.0,
+          "dwell_pass": true
+        },
+        {
+          "id": "S2",
+          "target_pose": {
+            "x": 1.1396619635440315,
+            "y": 1.4403940675020699,
+            "yaw": 3.1415922597183585
+          },
+          "sent_ns": 21900000000,
+          "status": "completed",
+          "nav_action_status": 4,
+          "arrived_ns": 33152000000,
+          "arrival_truth": {
+            "stamp_ns": 33124000000,
+            "pose": [
+              1.2791540175767466,
+              1.45510393570495,
+              -3.002857288265084
+            ],
+            "speed_m_s": 2.921403143429903e-08,
+            "angular_rad_s": 0.010523412493057549
+          },
+          "dwell_start_ns": 33152000000,
+          "dwell_end_ns": 36176000000,
+          "position_error_m": 0.14026551023260145,
+          "yaw_error_rad": 0.13873575919614378,
+          "navigation_s": 11.252,
+          "dwell_s": 3.024,
+          "dwell_truth_samples": 58,
+          "dwell_truth_displacement_m": 0.0,
+          "next_goal_sent_ns": 36200000000,
+          "dwell_truth_yaw_drift_rad": 0.0,
+          "dwell_pass": true
+        },
+        {
+          "id": "S1",
+          "target_pose": {
+            "x": -1.1396632846270713,
+            "y": 1.4403949652631753,
+            "yaw": 3.1415922597183585
+          },
+          "sent_ns": 36200000000,
+          "status": "completed",
+          "nav_action_status": 4,
+          "arrived_ns": 45852000000,
+          "arrival_truth": {
+            "stamp_ns": 45812000000,
+            "pose": [
+              -0.9890895389745842,
+              1.4449559685178228,
+              -2.985304142492357
+            ],
+            "speed_m_s": 2.048620385414116e-07,
+            "angular_rad_s": 0.06314052734524012
+          },
+          "dwell_start_ns": 45864000000,
+          "dwell_end_ns": 48920000000,
+          "position_error_m": 0.1506428080942094,
+          "yaw_error_rad": 0.1562889049688705,
+          "navigation_s": 9.652,
+          "dwell_s": 3.056,
+          "dwell_truth_samples": 59,
+          "dwell_truth_displacement_m": 0.0,
+          "next_goal_sent_ns": 48952000000,
+          "dwell_truth_yaw_drift_rad": 0.0,
+          "dwell_pass": true
+        },
+        {
+          "id": "E2",
+          "target_pose": {
+            "x": -2.6221150897403582,
+            "y": 0.0002678783394357574,
+            "yaw": -1.5707967206663311
+          },
+          "sent_ns": 48952000000,
+          "status": "completed",
+          "nav_action_status": 4,
+          "arrived_ns": 61852000000,
+          "arrival_truth": {
+            "stamp_ns": 61828000000,
+            "pose": [
+              -2.6234697273969427,
+              0.09353533792574917,
+              -1.443238381741367
+            ],
+            "speed_m_s": 0.0,
+            "angular_rad_s": 0.0
+          },
+          "dwell_start_ns": 61852000000,
+          "dwell_end_ns": 64876000000,
+          "position_error_m": 0.09327729659925421,
+          "yaw_error_rad": 0.12755833892496415,
+          "navigation_s": 12.9,
+          "dwell_s": 3.024,
+          "dwell_truth_samples": 58,
+          "dwell_truth_displacement_m": 0.0,
+          "next_goal_sent_ns": 64900000000,
+          "dwell_truth_yaw_drift_rad": 0.0,
+          "dwell_pass": true
+        },
+        {
+          "id": "S3",
+          "target_pose": {
+            "x": -1.1396644190773744,
+            "y": -1.4398603763746953,
+            "yaw": -3.938714345785854e-07
+          },
+          "sent_ns": 64900000000,
+          "status": "completed",
+          "nav_action_status": 4,
+          "arrived_ns": 77552000000,
+          "arrival_truth": {
+            "stamp_ns": 77532000000,
+            "pose": [
+              -1.1426777456615007,
+              -1.4187234156771864,
+              0.12359080826926859
+            ],
+            "speed_m_s": 0.0,
+            "angular_rad_s": 0.0
+          },
+          "dwell_start_ns": 77540000000,
+          "dwell_end_ns": 80560000000,
+          "position_error_m": 0.021350673165749116,
+          "yaw_error_rad": 0.12359120214070317,
+          "navigation_s": 12.652,
+          "dwell_s": 3.02,
+          "dwell_truth_samples": 58,
+          "dwell_truth_displacement_m": 0.0,
+          "next_goal_sent_ns": 80600000000,
+          "dwell_truth_yaw_drift_rad": 0.0,
+          "dwell_pass": true
+        },
+        {
+          "id": "S4",
+          "target_pose": {
+            "x": 1.1396608290937285,
+            "y": -1.4398612741358006,
+            "yaw": -3.938714345785854e-07
+          },
+          "sent_ns": 80600000000,
+          "status": "completed",
+          "nav_action_status": 4,
+          "arrived_ns": 91600000000,
+          "arrival_truth": {
+            "stamp_ns": 91572000000,
+            "pose": [
+              1.0544190926288632,
+              -1.4174076488157719,
+              0.13073343933729353
+            ],
+            "speed_m_s": 2.6725330942620174e-08,
+            "angular_rad_s": 0.010523409582674503
+          },
+          "dwell_start_ns": 91588000000,
+          "dwell_end_ns": 94620000000,
+          "position_error_m": 0.0881494125082962,
+          "yaw_error_rad": 0.1307338332087281,
+          "navigation_s": 11.0,
+          "dwell_s": 3.032,
+          "dwell_truth_samples": 58,
+          "dwell_truth_displacement_m": 0.0,
+          "next_goal_sent_ns": null,
+          "dwell_truth_yaw_drift_rad": 0.0,
+          "dwell_pass": true
+        }
+      ],
+      "trajectory_samples": 1754,
+      "trajectory_length_m": 15.338175180404892,
+      "min_swept_clearance_lower_m": 0.04992073713512665,
+      "contact_events": 0,
+      "contact_stream_publishers": 1,
+      "contact_messages": 90570,
+      "accepted_dwells": 6,
+      "arrival_poses_pass": true,
+      "elapsed_sim_s": 92.132,
+      "started_ns": 2520000000,
+      "finished_ns": 94652000000,
+      "run": "standard-ti08azz6/trial-01",
+      "positive_nav2_edges": 36,
+      "planned_nav2_edges": 36
+    },
+    {
+      "status": "PASS",
+      "execution_state": "completed",
+      "reason": null,
+      "order": [
+        "E1",
+        "S2",
+        "S1",
+        "E2",
+        "S3",
+        "S4"
+      ],
+      "stops": [
+        {
+          "id": "E1",
+          "target_pose": {
+            "x": 2.6221126342070153,
+            "y": 0.0002658127879388693,
+            "yaw": 1.570795932923462
+          },
+          "sent_ns": 5308000000,
+          "status": "completed",
+          "nav_action_status": 4,
+          "arrived_ns": 18752000000,
+          "arrival_truth": {
+            "stamp_ns": 18720000000,
+            "pose": [
+              2.6913145984200453,
+              -0.05869248583646417,
+              1.7084973342022303
+            ],
+            "speed_m_s": 1.1644562030294236e-07,
+            "angular_rad_s": 0.042093649972230196
+          },
+          "dwell_start_ns": 18740000000,
+          "dwell_end_ns": 21760000000,
+          "position_error_m": 0.09091200595975078,
+          "yaw_error_rad": 0.1377014012787683,
+          "navigation_s": 13.444,
+          "dwell_s": 3.02,
+          "dwell_truth_samples": 58,
+          "dwell_truth_displacement_m": 0.0,
+          "next_goal_sent_ns": 21800000000,
+          "dwell_truth_yaw_drift_rad": 0.0,
+          "dwell_pass": true
+        },
+        {
+          "id": "S2",
+          "target_pose": {
+            "x": 1.1396619635440315,
+            "y": 1.4403940675020699,
+            "yaw": 3.1415922597183585
+          },
+          "sent_ns": 21800000000,
+          "status": "completed",
+          "nav_action_status": 4,
+          "arrived_ns": 34200000000,
+          "arrival_truth": {
+            "stamp_ns": 34164000000,
+            "pose": [
+              1.2532439752855147,
+              1.4391037866958132,
+              -3.0230625805775477
+            ],
+            "speed_m_s": 7.08258170746286e-08,
+            "angular_rad_s": 0.03157021492370404
+          },
+          "dwell_start_ns": 34188000000,
+          "dwell_end_ns": 37220000000,
+          "position_error_m": 0.11358934023842827,
+          "yaw_error_rad": 0.11853046688367996,
+          "navigation_s": 12.4,
+          "dwell_s": 3.032,
+          "dwell_truth_samples": 58,
+          "dwell_truth_displacement_m": 0.0,
+          "next_goal_sent_ns": 37252000000,
+          "dwell_truth_yaw_drift_rad": 0.0,
+          "dwell_pass": true
+        },
+        {
+          "id": "S1",
+          "target_pose": {
+            "x": -1.1396632846270713,
+            "y": 1.4403949652631753,
+            "yaw": 3.1415922597183585
+          },
+          "sent_ns": 37252000000,
+          "status": "completed",
+          "nav_action_status": 4,
+          "arrived_ns": 47700000000,
+          "arrival_truth": {
+            "stamp_ns": 47684000000,
+            "pose": [
+              -0.982098139136258,
+              1.4178729596405502,
+              -2.9941136928659935
+            ],
+            "speed_m_s": 0.0,
+            "angular_rad_s": 0.0
+          },
+          "dwell_start_ns": 47684000000,
+          "dwell_end_ns": 50736000000,
+          "position_error_m": 0.15916662907408305,
+          "yaw_error_rad": 0.14747935459523376,
+          "navigation_s": 10.448,
+          "dwell_s": 3.052,
+          "dwell_truth_samples": 59,
+          "dwell_truth_displacement_m": 0.0,
+          "next_goal_sent_ns": 50752000000,
+          "dwell_truth_yaw_drift_rad": 0.0,
+          "dwell_pass": true
+        },
+        {
+          "id": "E2",
+          "target_pose": {
+            "x": -2.6221150897403582,
+            "y": 0.0002678783394357574,
+            "yaw": -1.5707967206663311
+          },
+          "sent_ns": 50752000000,
+          "status": "completed",
+          "nav_action_status": 4,
+          "arrived_ns": 63300000000,
+          "arrival_truth": {
+            "stamp_ns": 63284000000,
+            "pose": [
+              -2.623975780981941,
+              0.0742875532478799,
+              -1.4368258623684727
+            ],
+            "speed_m_s": 0.0,
+            "angular_rad_s": 0.0
+          },
+          "dwell_start_ns": 63280000000,
+          "dwell_end_ns": 66332000000,
+          "position_error_m": 0.07404305805035513,
+          "yaw_error_rad": 0.13397085829785849,
+          "navigation_s": 12.548,
+          "dwell_s": 3.052,
+          "dwell_truth_samples": 59,
+          "dwell_truth_displacement_m": 0.0,
+          "next_goal_sent_ns": 66352000000,
+          "dwell_truth_yaw_drift_rad": 0.0,
+          "dwell_pass": true
+        },
+        {
+          "id": "S3",
+          "target_pose": {
+            "x": -1.1396644190773744,
+            "y": -1.4398603763746953,
+            "yaw": -3.938714345785854e-07
+          },
+          "sent_ns": 66352000000,
+          "status": "completed",
+          "nav_action_status": 4,
+          "arrived_ns": 79400000000,
+          "arrival_truth": {
+            "stamp_ns": 79352000000,
+            "pose": [
+              -1.1749816534989432,
+              -1.4331178834163119,
+              0.14233579296612056
+            ],
+            "speed_m_s": 1.49289408612384e-07,
+            "angular_rad_s": 0.05261707410681993
+          },
+          "dwell_start_ns": 79380000000,
+          "dwell_end_ns": 82432000000,
+          "position_error_m": 0.03595508668438861,
+          "yaw_error_rad": 0.14233618683755514,
+          "navigation_s": 13.048,
+          "dwell_s": 3.052,
+          "dwell_truth_samples": 59,
+          "dwell_truth_displacement_m": 0.0,
+          "next_goal_sent_ns": 82452000000,
+          "dwell_truth_yaw_drift_rad": 0.0,
+          "dwell_pass": true
+        },
+        {
+          "id": "S4",
+          "target_pose": {
+            "x": 1.1396608290937285,
+            "y": -1.4398612741358006,
+            "yaw": -3.938714345785854e-07
+          },
+          "sent_ns": 82452000000,
+          "status": "completed",
+          "nav_action_status": 4,
+          "arrived_ns": 93052000000,
+          "arrival_truth": {
+            "stamp_ns": 93028000000,
+            "pose": [
+              1.048129644096923,
+              -1.4178146736253334,
+              0.14728757719793953
+            ],
+            "speed_m_s": 3.152566509211983e-08,
+            "angular_rad_s": 0.010523416858632118
+          },
+          "dwell_start_ns": 93044000000,
+          "dwell_end_ns": 96096000000,
+          "position_error_m": 0.0941488737106693,
+          "yaw_error_rad": 0.1472879710693741,
+          "navigation_s": 10.6,
+          "dwell_s": 3.052,
+          "dwell_truth_samples": 59,
+          "dwell_truth_displacement_m": 0.0,
+          "next_goal_sent_ns": null,
+          "dwell_truth_yaw_drift_rad": 0.0,
+          "dwell_pass": true
+        }
+      ],
+      "trajectory_samples": 1793,
+      "trajectory_length_m": 15.368072755979714,
+      "min_swept_clearance_lower_m": 0.044068542494923785,
+      "contact_events": 0,
+      "contact_stream_publishers": 1,
+      "contact_messages": 91364,
+      "accepted_dwells": 6,
+      "arrival_poses_pass": true,
+      "elapsed_sim_s": 94.18,
+      "started_ns": 1920000000,
+      "finished_ns": 96100000000,
+      "run": "standard-kgu619u6/trial-01",
+      "positive_nav2_edges": 36,
+      "planned_nav2_edges": 36
+    },
+    {
+      "status": "PASS",
+      "execution_state": "completed",
+      "reason": null,
+      "order": [
+        "E1",
+        "S2",
+        "S1",
+        "E2",
+        "S3",
+        "S4"
+      ],
+      "stops": [
+        {
+          "id": "E1",
+          "target_pose": {
+            "x": 2.6221126342070153,
+            "y": 0.0002658127879388693,
+            "yaw": 1.570795932923462
+          },
+          "sent_ns": 5484000000,
+          "status": "completed",
+          "nav_action_status": 4,
+          "arrived_ns": 18452000000,
+          "arrival_truth": {
+            "stamp_ns": 18408000000,
+            "pose": [
+              2.7030439918564575,
+              -0.05079040059947996,
+              1.7070966292786913
+            ],
+            "speed_m_s": 2.9073210358557644e-07,
+            "angular_rad_s": 0.10523412347538397
+          },
+          "dwell_start_ns": 18452000000,
+          "dwell_end_ns": 21476000000,
+          "position_error_m": 0.09569023762350871,
+          "yaw_error_rad": 0.13630069635522934,
+          "navigation_s": 12.968,
+          "dwell_s": 3.024,
+          "dwell_truth_samples": 59,
+          "dwell_truth_displacement_m": 0.0,
+          "next_goal_sent_ns": 21500000000,
+          "dwell_truth_yaw_drift_rad": 0.0,
+          "dwell_pass": true
+        },
+        {
+          "id": "S2",
+          "target_pose": {
+            "x": 1.1396619635440315,
+            "y": 1.4403940675020699,
+            "yaw": 3.1415922597183585
+          },
+          "sent_ns": 21500000000,
+          "status": "completed",
+          "nav_action_status": 4,
+          "arrived_ns": 33252000000,
+          "arrival_truth": {
+            "stamp_ns": 33228000000,
+            "pose": [
+              1.2818734194323331,
+              1.4848785283661878,
+              -3.0084643334680035
+            ],
+            "speed_m_s": 0.0,
+            "angular_rad_s": 0.0
+          },
+          "dwell_start_ns": 33240000000,
+          "dwell_end_ns": 36260000000,
+          "position_error_m": 0.1490065953045086,
+          "yaw_error_rad": 0.13312871399322468,
+          "navigation_s": 11.752,
+          "dwell_s": 3.02,
+          "dwell_truth_samples": 58,
+          "dwell_truth_displacement_m": 0.0,
+          "next_goal_sent_ns": 36300000000,
+          "dwell_truth_yaw_drift_rad": 0.0,
+          "dwell_pass": true
+        },
+        {
+          "id": "S1",
+          "target_pose": {
+            "x": -1.1396632846270713,
+            "y": 1.4403949652631753,
+            "yaw": 3.1415922597183585
+          },
+          "sent_ns": 36300000000,
+          "status": "completed",
+          "nav_action_status": 4,
+          "arrived_ns": 46200000000,
+          "arrival_truth": {
+            "stamp_ns": 46176000000,
+            "pose": [
+              -0.9949884669135077,
+              1.4148055290660233,
+              -2.987110840898114
+            ],
+            "speed_m_s": 0.0,
+            "angular_rad_s": 0.0
+          },
+          "dwell_start_ns": 46180000000,
+          "dwell_end_ns": 49180000000,
+          "position_error_m": 0.1469204619014689,
+          "yaw_error_rad": 0.15448220656311307,
+          "navigation_s": 9.9,
+          "dwell_s": 3.0,
+          "dwell_truth_samples": 57,
+          "dwell_truth_displacement_m": 0.0,
+          "next_goal_sent_ns": 49200000000,
+          "dwell_truth_yaw_drift_rad": 0.0,
+          "dwell_pass": true
+        },
+        {
+          "id": "E2",
+          "target_pose": {
+            "x": -2.6221150897403582,
+            "y": 0.0002678783394357574,
+            "yaw": -1.5707967206663311
+          },
+          "sent_ns": 49200000000,
+          "status": "completed",
+          "nav_action_status": 4,
+          "arrived_ns": 61800000000,
+          "arrival_truth": {
+            "stamp_ns": 61776000000,
+            "pose": [
+              -2.605027302325347,
+              0.0989499094102491,
+              -1.444396342780148
+            ],
+            "speed_m_s": 0.0,
+            "angular_rad_s": 0.0
+          },
+          "dwell_start_ns": 61796000000,
+          "dwell_end_ns": 64820000000,
+          "position_error_m": 0.1001505653254218,
+          "yaw_error_rad": 0.12640037788618308,
+          "navigation_s": 12.6,
+          "dwell_s": 3.024,
+          "dwell_truth_samples": 58,
+          "dwell_truth_displacement_m": 0.0,
+          "next_goal_sent_ns": 64852000000,
+          "dwell_truth_yaw_drift_rad": 0.0,
+          "dwell_pass": true
+        },
+        {
+          "id": "S3",
+          "target_pose": {
+            "x": -1.1396644190773744,
+            "y": -1.4398603763746953,
+            "yaw": -3.938714345785854e-07
+          },
+          "sent_ns": 64852000000,
+          "status": "completed",
+          "nav_action_status": 4,
+          "arrived_ns": 77700000000,
+          "arrival_truth": {
+            "stamp_ns": 77688000000,
+            "pose": [
+              -1.1643687907894056,
+              -1.4275217070332975,
+              0.1462066310399485
+            ],
+            "speed_m_s": 0.0,
+            "angular_rad_s": 0.0
+          },
+          "dwell_start_ns": 77680000000,
+          "dwell_end_ns": 80724000000,
+          "position_error_m": 0.027614285122062432,
+          "yaw_error_rad": 0.14620702491138307,
+          "navigation_s": 12.848,
+          "dwell_s": 3.044,
+          "dwell_truth_samples": 59,
+          "dwell_truth_displacement_m": 0.0,
+          "next_goal_sent_ns": 80752000000,
+          "dwell_truth_yaw_drift_rad": 0.0,
+          "dwell_pass": true
+        },
+        {
+          "id": "S4",
+          "target_pose": {
+            "x": 1.1396608290937285,
+            "y": -1.4398612741358006,
+            "yaw": -3.938714345785854e-07
+          },
+          "sent_ns": 80752000000,
+          "status": "completed",
+          "nav_action_status": 4,
+          "arrived_ns": 91000000000,
+          "arrival_truth": {
+            "stamp_ns": 90948000000,
+            "pose": [
+              1.0381956443274991,
+              -1.4237129881003923,
+              0.13827344129304803
+            ],
+            "speed_m_s": 2.6593779470806576e-07,
+            "angular_rad_s": 0.09471071971347556
+          },
+          "dwell_start_ns": 90980000000,
+          "dwell_end_ns": 94024000000,
+          "position_error_m": 0.10274215717769616,
+          "yaw_error_rad": 0.1382738351644826,
+          "navigation_s": 10.248,
+          "dwell_s": 3.044,
+          "dwell_truth_samples": 59,
+          "dwell_truth_displacement_m": 0.0,
+          "next_goal_sent_ns": null,
+          "dwell_truth_yaw_drift_rad": 0.0,
+          "dwell_pass": true
+        }
+      ],
+      "trajectory_samples": 1747,
+      "trajectory_length_m": 15.297530381952,
+      "min_swept_clearance_lower_m": 0.044068542494923785,
+      "contact_events": 0,
+      "contact_stream_publishers": 1,
+      "contact_messages": 89034,
+      "accepted_dwells": 6,
+      "arrival_poses_pass": true,
+      "elapsed_sim_s": 92.132,
+      "started_ns": 1920000000,
+      "finished_ns": 94052000000,
+      "run": "standard-kgu619u6/trial-02",
+      "positive_nav2_edges": 36,
+      "planned_nav2_edges": 36
+    }
+  ],
+  "standard_perception": [
+    {
+      "run": "standard-ti08azz6",
+      "views": 4,
+      "summary": {
+        "generated_count": 6,
+        "valid_count": 6,
+        "blocked_count": 0,
+        "unknown_count": 0
+      },
+      "vehicle": {
+        "length_m": 4.144227723947781,
+        "width_m": 1.7802553416380942,
+        "center_m": [
+          -1.227766671411543e-06,
+          0.00026684556368732434
+        ],
+        "yaw_rad": -3.938714345785854e-07,
+        "fit_quality": {
+          "observed_faces": 4,
+          "total_faces": 4,
+          "visible_perimeter_ratio": 0.9968557983455001,
+          "uses_size_prior": false,
+          "p95_normal_error_m": 0.02721126795667189,
+          "ray_supported_dimensions": 2,
+          "uncertainty": "scan_sampling_and_map_registration"
+        }
+      },
+      "metrics": {
+        "center_error_m": 0.0002668483881731447,
+        "undirected_yaw_error_deg": 2.256717087211606e-05,
+        "length_error_m": -0.005772276052219638,
+        "width_error_m": 0.0002553416380941531,
+        "contour_iou": 0.9983100853025678
+      }
+    },
+    {
+      "run": "standard-kgu619u6",
+      "views": 4,
+      "summary": {
+        "generated_count": 6,
+        "valid_count": 6,
+        "blocked_count": 0,
+        "unknown_count": 0
+      },
+      "vehicle": {
+        "length_m": 4.144227723947781,
+        "width_m": 1.7802553416380942,
+        "center_m": [
+          -1.227766671411543e-06,
+          0.00026684556368732434
+        ],
+        "yaw_rad": -3.938714345785854e-07,
+        "fit_quality": {
+          "observed_faces": 4,
+          "total_faces": 4,
+          "visible_perimeter_ratio": 0.9968557983455001,
+          "uses_size_prior": false,
+          "p95_normal_error_m": 0.02721126795667189,
+          "ray_supported_dimensions": 2,
+          "uncertainty": "scan_sampling_and_map_registration"
+        }
+      },
+      "metrics": {
+        "center_error_m": 0.0002668483881731447,
+        "undirected_yaw_error_deg": 2.256717087211606e-05,
+        "length_error_m": -0.005772276052219638,
+        "width_error_m": 0.0002553416380941531,
+        "contour_iou": 0.9983100853025678
+      }
+    }
+  ],
+  "original_site": {
+    "capture_status": "PARTIAL",
+    "views": [
+      "view_-135",
+      "view_-45"
+    ],
+    "summary": {
+      "generated_count": 6,
+      "valid_count": 4,
+      "blocked_count": 0,
+      "unknown_count": 2
+    },
+    "points": [
+      [
+        "S1",
+        "unknown",
+        [
+          "footprint_in_unknown",
+          "target_face_depends_on_size_prior"
+        ]
+      ],
+      [
+        "S2",
+        "unknown",
+        [
+          "footprint_in_unknown",
+          "target_face_depends_on_size_prior"
+        ]
+      ],
+      [
+        "S3",
+        "valid",
+        []
+      ],
+      [
+        "S4",
+        "valid",
+        []
+      ],
+      [
+        "E1",
+        "valid",
+        []
+      ],
+      [
+        "E2",
+        "valid",
+        []
+      ]
+    ],
+    "metrics": {
+      "detected": true,
+      "reference_present": true,
+      "center_error_m": 0.018930359360572885,
+      "undirected_yaw_error_deg": 0.04455861353136163,
+      "length_error_m": -9.917509918100365e-05,
+      "width_error_m": 0.040000000000000036,
+      "contour_iou": 0.977780911891115,
+      "wheel_errors_m": {
+        "W1": 0.05697301300942817,
+        "W2": 0.059480432529306515,
+        "W3": 0.03563529972272568,
+        "W4": 0.03459722879203675
+      },
+      "workpoints": [
+        {
+          "id": "S1",
+          "position_error_m": 0.049921673195340834,
+          "yaw_error_deg": 0.044558613531369584,
+          "nozzle_to_actual_surface_normal_m": 0.40803985447643526,
+          "nozzle_to_actual_feature_m": 0.5539921464949378,
+          "true_clearance_m": 0.09591269574040553,
+          "reported_clearance_m": 0.09591269574040553,
+          "status": "unknown"
+        },
+        {
+          "id": "S2",
+          "position_error_m": 0.05316134262092961,
+          "yaw_error_deg": 0.044558613531369584,
+          "nozzle_to_actual_surface_normal_m": 0.4098148996104778,
+          "nozzle_to_actual_feature_m": 0.5559232289755492,
+          "true_clearance_m": 0.18328376676698507,
+          "reported_clearance_m": 0.18328376676698507,
+          "status": "unknown"
+        },
+        {
+          "id": "S3",
+          "position_error_m": 0.03465503414647553,
+          "yaw_error_deg": 0.044558613531356865,
+          "nozzle_to_actual_surface_normal_m": 0.37195937136838986,
+          "nozzle_to_actual_feature_m": 0.5181066076201968,
+          "true_clearance_m": 0.09011682007394728,
+          "reported_clearance_m": 0.09011682007394728,
+          "status": "valid"
+        },
+        {
+          "id": "S4",
+          "position_error_m": 0.032956149552351564,
+          "yaw_error_deg": 0.044558613531356865,
+          "nozzle_to_actual_surface_normal_m": 0.37018432623434766,
+          "nozzle_to_actual_feature_m": 0.5162462687704747,
+          "true_clearance_m": 0.14054934096865537,
+          "reported_clearance_m": 0.14054934096865537,
+          "status": "valid"
+        },
+        {
+          "id": "E1",
+          "position_error_m": 0.02097232959616964,
+          "yaw_error_deg": 0.04455861353139503,
+          "nozzle_to_actual_surface_normal_m": 0.3696362230930264,
+          "nozzle_to_actual_feature_m": 0.370222625610971,
+          "true_clearance_m": 0.34948066947920703,
+          "reported_clearance_m": 0.3499999999999998,
+          "status": "valid"
+        },
+        {
+          "id": "E2",
+          "position_error_m": 0.01688840380438325,
+          "yaw_error_deg": 0.044558613531356865,
+          "nozzle_to_actual_surface_normal_m": 0.37026312308043835,
+          "nozzle_to_actual_feature_m": 0.37065438964045133,
+          "true_clearance_m": 0.35010762237413584,
+          "reported_clearance_m": 0.34999999999999976,
+          "status": "valid"
+        }
+      ]
+    },
+    "run": "site-7jl0cj21",
+    "failure": "behavior_server/change_state response timed out at the third lidar station",
+    "nav_trial_started": false
+  },
+  "desktop_video": {
+    "path": "standard-9q8gnlf9/tour-desktop.mp4",
+    "status": "PARTIAL",
+    "completed_points": 4,
+    "duration_s": 75.33333333333333
+  }
+}

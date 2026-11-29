@@ -1,0 +1,15 @@
+schema_version: 1
+base_frame: base_footprint
+# Same planar origin as the archived base_link. Read the exact site Nav2 footprint.
+nav2_params: src/washbot_bringup/config/nav2_params.yaml
+tool:
+  # Simulation reference only. No measured nozzle transform exists in the capture URDF.
+  # Menu 6 service_targets uses a feature-facing dock yaw and 0.55 m base/body offset.
+  source: simulation_reference_menu6_feature_facing
+  offset_base_m: [0.18, 0.0]
+  axis_yaw_base_rad: 0.0
+  working_distance_m: 0.37
+  distance_reference: nozzle_to_body_surface_along_normal
+# Without an identified axle profile, use the production rectangle wheel estimator.
+# It scales wheelbase and track with the perceived body dimensions and bounds both.
+wheel_prior: washbot_decision.rectangle_wheel_stops.rectangle_to_wheel_stops

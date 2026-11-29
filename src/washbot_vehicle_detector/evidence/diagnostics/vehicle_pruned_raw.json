@@ -1,0 +1,2009 @@
+{
+  "before": {
+    "parameters": 1765270,
+    "macs": 2088752800,
+    "flops": 4177505600,
+    "flops_convention": "2 * Torch-Pruning counted MACs, batch=1; includes counted BN/activation ops",
+    "input_size": 640,
+    "conv_shapes": {
+      "model.0.conv": {
+        "in": 3,
+        "out": 16,
+        "kernel": [
+          6,
+          6
+        ],
+        "groups": 1
+      },
+      "model.1.conv": {
+        "in": 16,
+        "out": 32,
+        "kernel": [
+          3,
+          3
+        ],
+        "groups": 1
+      },
+      "model.2.cv1.conv": {
+        "in": 32,
+        "out": 16,
+        "kernel": [
+          1,
+          1
+        ],
+        "groups": 1
+      },
+      "model.2.cv2.conv": {
+        "in": 32,
+        "out": 16,
+        "kernel": [
+          1,
+          1
+        ],
+        "groups": 1
+      },
+      "model.2.cv3.conv": {
+        "in": 32,
+        "out": 32,
+        "kernel": [
+          1,
+          1
+        ],
+        "groups": 1
+      },
+      "model.2.m.0.cv1.conv": {
+        "in": 16,
+        "out": 16,
+        "kernel": [
+          1,
+          1
+        ],
+        "groups": 1
+      },
+      "model.2.m.0.cv2.conv": {
+        "in": 16,
+        "out": 16,
+        "kernel": [
+          3,
+          3
+        ],
+        "groups": 1
+      },
+      "model.3.conv": {
+        "in": 32,
+        "out": 64,
+        "kernel": [
+          3,
+          3
+        ],
+        "groups": 1
+      },
+      "model.4.cv1.conv": {
+        "in": 64,
+        "out": 32,
+        "kernel": [
+          1,
+          1
+        ],
+        "groups": 1
+      },
+      "model.4.cv2.conv": {
+        "in": 64,
+        "out": 32,
+        "kernel": [
+          1,
+          1
+        ],
+        "groups": 1
+      },
+      "model.4.cv3.conv": {
+        "in": 64,
+        "out": 64,
+        "kernel": [
+          1,
+          1
+        ],
+        "groups": 1
+      },
+      "model.4.m.0.cv1.conv": {
+        "in": 32,
+        "out": 32,
+        "kernel": [
+          1,
+          1
+        ],
+        "groups": 1
+      },
+      "model.4.m.0.cv2.conv": {
+        "in": 32,
+        "out": 32,
+        "kernel": [
+          3,
+          3
+        ],
+        "groups": 1
+      },
+      "model.4.m.1.cv1.conv": {
+        "in": 32,
+        "out": 32,
+        "kernel": [
+          1,
+          1
+        ],
+        "groups": 1
+      },
+      "model.4.m.1.cv2.conv": {
+        "in": 32,
+        "out": 32,
+        "kernel": [
+          3,
+          3
+        ],
+        "groups": 1
+      },
+      "model.5.conv": {
+        "in": 64,
+        "out": 128,
+        "kernel": [
+          3,
+          3
+        ],
+        "groups": 1
+      },
+      "model.6.cv1.conv": {
+        "in": 128,
+        "out": 64,
+        "kernel": [
+          1,
+          1
+        ],
+        "groups": 1
+      },
+      "model.6.cv2.conv": {
+        "in": 128,
+        "out": 64,
+        "kernel": [
+          1,
+          1
+        ],
+        "groups": 1
+      },
+      "model.6.cv3.conv": {
+        "in": 128,
+        "out": 128,
+        "kernel": [
+          1,
+          1
+        ],
+        "groups": 1
+      },
+      "model.6.m.0.cv1.conv": {
+        "in": 64,
+        "out": 64,
+        "kernel": [
+          1,
+          1
+        ],
+        "groups": 1
+      },
+      "model.6.m.0.cv2.conv": {
+        "in": 64,
+        "out": 64,
+        "kernel": [
+          3,
+          3
+        ],
+        "groups": 1
+      },
+      "model.6.m.1.cv1.conv": {
+        "in": 64,
+        "out": 64,
+        "kernel": [
+          1,
+          1
+        ],
+        "groups": 1
+      },
+      "model.6.m.1.cv2.conv": {
+        "in": 64,
+        "out": 64,
+        "kernel": [
+          3,
+          3
+        ],
+        "groups": 1
+      },
+      "model.6.m.2.cv1.conv": {
+        "in": 64,
+        "out": 64,
+        "kernel": [
+          1,
+          1
+        ],
+        "groups": 1
+      },
+      "model.6.m.2.cv2.conv": {
+        "in": 64,
+        "out": 64,
+        "kernel": [
+          3,
+          3
+        ],
+        "groups": 1
+      },
+      "model.7.conv": {
+        "in": 128,
+        "out": 256,
+        "kernel": [
+          3,
+          3
+        ],
+        "groups": 1
+      },
+      "model.8.cv1.conv": {
+        "in": 256,
+        "out": 128,
+        "kernel": [
+          1,
+          1
+        ],
+        "groups": 1
+      },
+      "model.8.cv2.conv": {
+        "in": 256,
+        "out": 128,
+        "kernel": [
+          1,
+          1
+        ],
+        "groups": 1
+      },
+      "model.8.cv3.conv": {
+        "in": 256,
+        "out": 256,
+        "kernel": [
+          1,
+          1
+        ],
+        "groups": 1
+      },
+      "model.8.m.0.cv1.conv": {
+        "in": 128,
+        "out": 128,
+        "kernel": [
+          1,
+          1
+        ],
+        "groups": 1
+      },
+      "model.8.m.0.cv2.conv": {
+        "in": 128,
+        "out": 128,
+        "kernel": [
+          3,
+          3
+        ],
+        "groups": 1
+      },
+      "model.9.cv1.conv": {
+        "in": 256,
+        "out": 128,
+        "kernel": [
+          1,
+          1
+        ],
+        "groups": 1
+      },
+      "model.9.cv2.conv": {
+        "in": 512,
+        "out": 256,
+        "kernel": [
+          1,
+          1
+        ],
+        "groups": 1
+      },
+      "model.10.conv": {
+        "in": 256,
+        "out": 128,
+        "kernel": [
+          1,
+          1
+        ],
+        "groups": 1
+      },
+      "model.13.cv1.conv": {
+        "in": 256,
+        "out": 64,
+        "kernel": [
+          1,
+          1
+        ],
+        "groups": 1
+      },
+      "model.13.cv2.conv": {
+        "in": 256,
+        "out": 64,
+        "kernel": [
+          1,
+          1
+        ],
+        "groups": 1
+      },
+      "model.13.cv3.conv": {
+        "in": 128,
+        "out": 128,
+        "kernel": [
+          1,
+          1
+        ],
+        "groups": 1
+      },
+      "model.13.m.0.cv1.conv": {
+        "in": 64,
+        "out": 64,
+        "kernel": [
+          1,
+          1
+        ],
+        "groups": 1
+      },
+      "model.13.m.0.cv2.conv": {
+        "in": 64,
+        "out": 64,
+        "kernel": [
+          3,
+          3
+        ],
+        "groups": 1
+      },
+      "model.14.conv": {
+        "in": 128,
+        "out": 64,
+        "kernel": [
+          1,
+          1
+        ],
+        "groups": 1
+      },
+      "model.17.cv1.conv": {
+        "in": 128,
+        "out": 32,
+        "kernel": [
+          1,
+          1
+        ],
+        "groups": 1
+      },
+      "model.17.cv2.conv": {
+        "in": 128,
+        "out": 32,
+        "kernel": [
+          1,
+          1
+        ],
+        "groups": 1
+      },
+      "model.17.cv3.conv": {
+        "in": 64,
+        "out": 64,
+        "kernel": [
+          1,
+          1
+        ],
+        "groups": 1
+      },
+      "model.17.m.0.cv1.conv": {
+        "in": 32,
+        "out": 32,
+        "kernel": [
+          1,
+          1
+        ],
+        "groups": 1
+      },
+      "model.17.m.0.cv2.conv": {
+        "in": 32,
+        "out": 32,
+        "kernel": [
+          3,
+          3
+        ],
+        "groups": 1
+      },
+      "model.18.conv": {
+        "in": 64,
+        "out": 64,
+        "kernel": [
+          3,
+          3
+        ],
+        "groups": 1
+      },
+      "model.20.cv1.conv": {
+        "in": 128,
+        "out": 64,
+        "kernel": [
+          1,
+          1
+        ],
+        "groups": 1
+      },
+      "model.20.cv2.conv": {
+        "in": 128,
+        "out": 64,
+        "kernel": [
+          1,
+          1
+        ],
+        "groups": 1
+      },
+      "model.20.cv3.conv": {
+        "in": 128,
+        "out": 128,
+        "kernel": [
+          1,
+          1
+        ],
+        "groups": 1
+      },
+      "model.20.m.0.cv1.conv": {
+        "in": 64,
+        "out": 64,
+        "kernel": [
+          1,
+          1
+        ],
+        "groups": 1
+      },
+      "model.20.m.0.cv2.conv": {
+        "in": 64,
+        "out": 64,
+        "kernel": [
+          3,
+          3
+        ],
+        "groups": 1
+      },
+      "model.21.conv": {
+        "in": 128,
+        "out": 128,
+        "kernel": [
+          3,
+          3
+        ],
+        "groups": 1
+      },
+      "model.23.cv1.conv": {
+        "in": 256,
+        "out": 128,
+        "kernel": [
+          1,
+          1
+        ],
+        "groups": 1
+      },
+      "model.23.cv2.conv": {
+        "in": 256,
+        "out": 128,
+        "kernel": [
+          1,
+          1
+        ],
+        "groups": 1
+      },
+      "model.23.cv3.conv": {
+        "in": 256,
+        "out": 256,
+        "kernel": [
+          1,
+          1
+        ],
+        "groups": 1
+      },
+      "model.23.m.0.cv1.conv": {
+        "in": 128,
+        "out": 128,
+        "kernel": [
+          1,
+          1
+        ],
+        "groups": 1
+      },
+      "model.23.m.0.cv2.conv": {
+        "in": 128,
+        "out": 128,
+        "kernel": [
+          3,
+          3
+        ],
+        "groups": 1
+      },
+      "model.24.m.0": {
+        "in": 64,
+        "out": 18,
+        "kernel": [
+          1,
+          1
+        ],
+        "groups": 1
+      },
+      "model.24.m.1": {
+        "in": 128,
+        "out": 18,
+        "kernel": [
+          1,
+          1
+        ],
+        "groups": 1
+      },
+      "model.24.m.2": {
+        "in": 256,
+        "out": 18,
+        "kernel": [
+          1,
+          1
+        ],
+        "groups": 1
+      }
+    },
+    "num_classes": 1
+  },
+  "after": {
+    "parameters": 1343798,
+    "macs": 1590212000,
+    "flops": 3180424000,
+    "flops_convention": "2 * Torch-Pruning counted MACs, batch=1; includes counted BN/activation ops",
+    "input_size": 640,
+    "conv_shapes": {
+      "model.0.conv": {
+        "in": 3,
+        "out": 16,
+        "kernel": [
+          6,
+          6
+        ],
+        "groups": 1
+      },
+      "model.1.conv": {
+        "in": 16,
+        "out": 24,
+        "kernel": [
+          3,
+          3
+        ],
+        "groups": 1
+      },
+      "model.2.cv1.conv": {
+        "in": 24,
+        "out": 16,
+        "kernel": [
+          1,
+          1
+        ],
+        "groups": 1
+      },
+      "model.2.cv2.conv": {
+        "in": 24,
+        "out": 16,
+        "kernel": [
+          1,
+          1
+        ],
+        "groups": 1
+      },
+      "model.2.cv3.conv": {
+        "in": 32,
+        "out": 24,
+        "kernel": [
+          1,
+          1
+        ],
+        "groups": 1
+      },
+      "model.2.m.0.cv1.conv": {
+        "in": 16,
+        "out": 16,
+        "kernel": [
+          1,
+          1
+        ],
+        "groups": 1
+      },
+      "model.2.m.0.cv2.conv": {
+        "in": 16,
+        "out": 16,
+        "kernel": [
+          3,
+          3
+        ],
+        "groups": 1
+      },
+      "model.3.conv": {
+        "in": 24,
+        "out": 56,
+        "kernel": [
+          3,
+          3
+        ],
+        "groups": 1
+      },
+      "model.4.cv1.conv": {
+        "in": 56,
+        "out": 24,
+        "kernel": [
+          1,
+          1
+        ],
+        "groups": 1
+      },
+      "model.4.cv2.conv": {
+        "in": 56,
+        "out": 24,
+        "kernel": [
+          1,
+          1
+        ],
+        "groups": 1
+      },
+      "model.4.cv3.conv": {
+        "in": 48,
+        "out": 56,
+        "kernel": [
+          1,
+          1
+        ],
+        "groups": 1
+      },
+      "model.4.m.0.cv1.conv": {
+        "in": 24,
+        "out": 24,
+        "kernel": [
+          1,
+          1
+        ],
+        "groups": 1
+      },
+      "model.4.m.0.cv2.conv": {
+        "in": 24,
+        "out": 24,
+        "kernel": [
+          3,
+          3
+        ],
+        "groups": 1
+      },
+      "model.4.m.1.cv1.conv": {
+        "in": 24,
+        "out": 24,
+        "kernel": [
+          1,
+          1
+        ],
+        "groups": 1
+      },
+      "model.4.m.1.cv2.conv": {
+        "in": 24,
+        "out": 24,
+        "kernel": [
+          3,
+          3
+        ],
+        "groups": 1
+      },
+      "model.5.conv": {
+        "in": 56,
+        "out": 112,
+        "kernel": [
+          3,
+          3
+        ],
+        "groups": 1
+      },
+      "model.6.cv1.conv": {
+        "in": 112,
+        "out": 56,
+        "kernel": [
+          1,
+          1
+        ],
+        "groups": 1
+      },
+      "model.6.cv2.conv": {
+        "in": 112,
+        "out": 56,
+        "kernel": [
+          1,
+          1
+        ],
+        "groups": 1
+      },
+      "model.6.cv3.conv": {
+        "in": 112,
+        "out": 112,
+        "kernel": [
+          1,
+          1
+        ],
+        "groups": 1
+      },
+      "model.6.m.0.cv1.conv": {
+        "in": 56,
+        "out": 56,
+        "kernel": [
+          1,
+          1
+        ],
+        "groups": 1
+      },
+      "model.6.m.0.cv2.conv": {
+        "in": 56,
+        "out": 56,
+        "kernel": [
+          3,
+          3
+        ],
+        "groups": 1
+      },
+      "model.6.m.1.cv1.conv": {
+        "in": 56,
+        "out": 56,
+        "kernel": [
+          1,
+          1
+        ],
+        "groups": 1
+      },
+      "model.6.m.1.cv2.conv": {
+        "in": 56,
+        "out": 56,
+        "kernel": [
+          3,
+          3
+        ],
+        "groups": 1
+      },
+      "model.6.m.2.cv1.conv": {
+        "in": 56,
+        "out": 56,
+        "kernel": [
+          1,
+          1
+        ],
+        "groups": 1
+      },
+      "model.6.m.2.cv2.conv": {
+        "in": 56,
+        "out": 56,
+        "kernel": [
+          3,
+          3
+        ],
+        "groups": 1
+      },
+      "model.7.conv": {
+        "in": 112,
+        "out": 224,
+        "kernel": [
+          3,
+          3
+        ],
+        "groups": 1
+      },
+      "model.8.cv1.conv": {
+        "in": 224,
+        "out": 112,
+        "kernel": [
+          1,
+          1
+        ],
+        "groups": 1
+      },
+      "model.8.cv2.conv": {
+        "in": 224,
+        "out": 112,
+        "kernel": [
+          1,
+          1
+        ],
+        "groups": 1
+      },
+      "model.8.cv3.conv": {
+        "in": 224,
+        "out": 224,
+        "kernel": [
+          1,
+          1
+        ],
+        "groups": 1
+      },
+      "model.8.m.0.cv1.conv": {
+        "in": 112,
+        "out": 112,
+        "kernel": [
+          1,
+          1
+        ],
+        "groups": 1
+      },
+      "model.8.m.0.cv2.conv": {
+        "in": 112,
+        "out": 112,
+        "kernel": [
+          3,
+          3
+        ],
+        "groups": 1
+      },
+      "model.9.cv1.conv": {
+        "in": 224,
+        "out": 112,
+        "kernel": [
+          1,
+          1
+        ],
+        "groups": 1
+      },
+      "model.9.cv2.conv": {
+        "in": 448,
+        "out": 224,
+        "kernel": [
+          1,
+          1
+        ],
+        "groups": 1
+      },
+      "model.10.conv": {
+        "in": 224,
+        "out": 112,
+        "kernel": [
+          1,
+          1
+        ],
+        "groups": 1
+      },
+      "model.13.cv1.conv": {
+        "in": 224,
+        "out": 56,
+        "kernel": [
+          1,
+          1
+        ],
+        "groups": 1
+      },
+      "model.13.cv2.conv": {
+        "in": 224,
+        "out": 56,
+        "kernel": [
+          1,
+          1
+        ],
+        "groups": 1
+      },
+      "model.13.cv3.conv": {
+        "in": 112,
+        "out": 112,
+        "kernel": [
+          1,
+          1
+        ],
+        "groups": 1
+      },
+      "model.13.m.0.cv1.conv": {
+        "in": 56,
+        "out": 56,
+        "kernel": [
+          1,
+          1
+        ],
+        "groups": 1
+      },
+      "model.13.m.0.cv2.conv": {
+        "in": 56,
+        "out": 56,
+        "kernel": [
+          3,
+          3
+        ],
+        "groups": 1
+      },
+      "model.14.conv": {
+        "in": 112,
+        "out": 56,
+        "kernel": [
+          1,
+          1
+        ],
+        "groups": 1
+      },
+      "model.17.cv1.conv": {
+        "in": 112,
+        "out": 24,
+        "kernel": [
+          1,
+          1
+        ],
+        "groups": 1
+      },
+      "model.17.cv2.conv": {
+        "in": 112,
+        "out": 24,
+        "kernel": [
+          1,
+          1
+        ],
+        "groups": 1
+      },
+      "model.17.cv3.conv": {
+        "in": 48,
+        "out": 56,
+        "kernel": [
+          1,
+          1
+        ],
+        "groups": 1
+      },
+      "model.17.m.0.cv1.conv": {
+        "in": 24,
+        "out": 24,
+        "kernel": [
+          1,
+          1
+        ],
+        "groups": 1
+      },
+      "model.17.m.0.cv2.conv": {
+        "in": 24,
+        "out": 24,
+        "kernel": [
+          3,
+          3
+        ],
+        "groups": 1
+      },
+      "model.18.conv": {
+        "in": 56,
+        "out": 56,
+        "kernel": [
+          3,
+          3
+        ],
+        "groups": 1
+      },
+      "model.20.cv1.conv": {
+        "in": 112,
+        "out": 56,
+        "kernel": [
+          1,
+          1
+        ],
+        "groups": 1
+      },
+      "model.20.cv2.conv": {
+        "in": 112,
+        "out": 56,
+        "kernel": [
+          1,
+          1
+        ],
+        "groups": 1
+      },
+      "model.20.cv3.conv": {
+        "in": 112,
+        "out": 112,
+        "kernel": [
+          1,
+          1
+        ],
+        "groups": 1
+      },
+      "model.20.m.0.cv1.conv": {
+        "in": 56,
+        "out": 56,
+        "kernel": [
+          1,
+          1
+        ],
+        "groups": 1
+      },
+      "model.20.m.0.cv2.conv": {
+        "in": 56,
+        "out": 56,
+        "kernel": [
+          3,
+          3
+        ],
+        "groups": 1
+      },
+      "model.21.conv": {
+        "in": 112,
+        "out": 112,
+        "kernel": [
+          3,
+          3
+        ],
+        "groups": 1
+      },
+      "model.23.cv1.conv": {
+        "in": 224,
+        "out": 112,
+        "kernel": [
+          1,
+          1
+        ],
+        "groups": 1
+      },
+      "model.23.cv2.conv": {
+        "in": 224,
+        "out": 112,
+        "kernel": [
+          1,
+          1
+        ],
+        "groups": 1
+      },
+      "model.23.cv3.conv": {
+        "in": 224,
+        "out": 224,
+        "kernel": [
+          1,
+          1
+        ],
+        "groups": 1
+      },
+      "model.23.m.0.cv1.conv": {
+        "in": 112,
+        "out": 112,
+        "kernel": [
+          1,
+          1
+        ],
+        "groups": 1
+      },
+      "model.23.m.0.cv2.conv": {
+        "in": 112,
+        "out": 112,
+        "kernel": [
+          3,
+          3
+        ],
+        "groups": 1
+      },
+      "model.24.m.0": {
+        "in": 56,
+        "out": 18,
+        "kernel": [
+          1,
+          1
+        ],
+        "groups": 1
+      },
+      "model.24.m.1": {
+        "in": 112,
+        "out": 18,
+        "kernel": [
+          1,
+          1
+        ],
+        "groups": 1
+      },
+      "model.24.m.2": {
+        "in": 224,
+        "out": 18,
+        "kernel": [
+          1,
+          1
+        ],
+        "groups": 1
+      }
+    },
+    "num_classes": 1
+  },
+  "requested_channel_ratio": 0.125,
+  "round_to": 8,
+  "parameter_reduction": 0.2387578104199357,
+  "flops_reduction": 0.23867869859947044,
+  "groups": [
+    "\n--------------------------------\n          Pruning Group\n--------------------------------\n[0] prune_out_channels on network.model.17.cv3.conv (Conv2d(64, 64, kernel_size=(1, 1), stride=(1, 1), bias=False)) => prune_out_channels on network.model.17.cv3.conv (Conv2d(64, 64, kernel_size=(1, 1), stride=(1, 1), bias=False)), len(idxs)=8\n[1] prune_out_channels on network.model.17.cv3.conv (Conv2d(64, 64, kernel_size=(1, 1), stride=(1, 1), bias=False)) => prune_out_channels on network.model.17.cv3.bn (BatchNorm2d(64, eps=0.001, momentum=0.03, affine=True, track_running_stats=True)), len(idxs)=8\n[2] prune_out_channels on network.model.17.cv3.bn (BatchNorm2d(64, eps=0.001, momentum=0.03, affine=True, track_running_stats=True)) => prune_out_channels on _ElementWiseOp_2(SiluBackward0), len(idxs)=8\n[3] prune_out_channels on _ElementWiseOp_2(SiluBackward0) => prune_in_channels on network.model.24.m.0 (Conv2d(64, 18, kernel_size=(1, 1), stride=(1, 1))), len(idxs)=8\n[4] prune_out_channels on _ElementWiseOp_2(SiluBackward0) => prune_in_channels on network.model.18.conv (Conv2d(64, 64, kernel_size=(3, 3), stride=(2, 2), padding=(1, 1), bias=False)), len(idxs)=8\n--------------------------------\n",
+    "\n--------------------------------\n          Pruning Group\n--------------------------------\n[0] prune_out_channels on network.model.17.cv2.conv (Conv2d(128, 32, kernel_size=(1, 1), stride=(1, 1), bias=False)) => prune_out_channels on network.model.17.cv2.conv (Conv2d(128, 32, kernel_size=(1, 1), stride=(1, 1), bias=False)), len(idxs)=8\n[1] prune_out_channels on network.model.17.cv2.conv (Conv2d(128, 32, kernel_size=(1, 1), stride=(1, 1), bias=False)) => prune_out_channels on network.model.17.cv2.bn (BatchNorm2d(32, eps=0.001, momentum=0.03, affine=True, track_running_stats=True)), len(idxs)=8\n[2] prune_out_channels on network.model.17.cv2.bn (BatchNorm2d(32, eps=0.001, momentum=0.03, affine=True, track_running_stats=True)) => prune_out_channels on _ElementWiseOp_5(SiluBackward0), len(idxs)=8\n[3] prune_out_channels on _ElementWiseOp_5(SiluBackward0) => prune_out_channels on _ConcatOp_3([0, 32, 64]), len(idxs)=8\n[4] prune_out_channels on _ConcatOp_3([0, 32, 64]) => prune_in_channels on network.model.17.cv3.conv (Conv2d(64, 56, kernel_size=(1, 1), stride=(1, 1), bias=False)), len(idxs)=8\n--------------------------------\n",
+    "\n--------------------------------\n          Pruning Group\n--------------------------------\n[0] prune_out_channels on network.model.4.cv3.conv (Conv2d(64, 64, kernel_size=(1, 1), stride=(1, 1), bias=False)) => prune_out_channels on network.model.4.cv3.conv (Conv2d(64, 64, kernel_size=(1, 1), stride=(1, 1), bias=False)), len(idxs)=8\n[1] prune_out_channels on network.model.4.cv3.conv (Conv2d(64, 64, kernel_size=(1, 1), stride=(1, 1), bias=False)) => prune_out_channels on network.model.4.cv3.bn (BatchNorm2d(64, eps=0.001, momentum=0.03, affine=True, track_running_stats=True)), len(idxs)=8\n[2] prune_out_channels on network.model.4.cv3.bn (BatchNorm2d(64, eps=0.001, momentum=0.03, affine=True, track_running_stats=True)) => prune_out_channels on _ElementWiseOp_8(SiluBackward0), len(idxs)=8\n[3] prune_out_channels on _ElementWiseOp_8(SiluBackward0) => prune_out_channels on _ConcatOp_6([0, 64, 128]), len(idxs)=8\n[4] prune_out_channels on _ElementWiseOp_8(SiluBackward0) => prune_in_channels on network.model.5.conv (Conv2d(64, 128, kernel_size=(3, 3), stride=(2, 2), padding=(1, 1), bias=False)), len(idxs)=8\n[5] prune_out_channels on _ConcatOp_6([0, 64, 128]) => prune_in_channels on network.model.17.cv2.conv (Conv2d(128, 24, kernel_size=(1, 1), stride=(1, 1), bias=False)), len(idxs)=8\n[6] prune_out_channels on _ConcatOp_6([0, 64, 128]) => prune_in_channels on network.model.17.cv1.conv (Conv2d(128, 32, kernel_size=(1, 1), stride=(1, 1), bias=False)), len(idxs)=8\n--------------------------------\n",
+    "\n--------------------------------\n          Pruning Group\n--------------------------------\n[0] prune_out_channels on network.model.4.cv2.conv (Conv2d(64, 32, kernel_size=(1, 1), stride=(1, 1), bias=False)) => prune_out_channels on network.model.4.cv2.conv (Conv2d(64, 32, kernel_size=(1, 1), stride=(1, 1), bias=False)), len(idxs)=8\n[1] prune_out_channels on network.model.4.cv2.conv (Conv2d(64, 32, kernel_size=(1, 1), stride=(1, 1), bias=False)) => prune_out_channels on network.model.4.cv2.bn (BatchNorm2d(32, eps=0.001, momentum=0.03, affine=True, track_running_stats=True)), len(idxs)=8\n[2] prune_out_channels on network.model.4.cv2.bn (BatchNorm2d(32, eps=0.001, momentum=0.03, affine=True, track_running_stats=True)) => prune_out_channels on _ElementWiseOp_11(SiluBackward0), len(idxs)=8\n[3] prune_out_channels on _ElementWiseOp_11(SiluBackward0) => prune_out_channels on _ConcatOp_9([0, 32, 64]), len(idxs)=8\n[4] prune_out_channels on _ConcatOp_9([0, 32, 64]) => prune_in_channels on network.model.4.cv3.conv (Conv2d(64, 56, kernel_size=(1, 1), stride=(1, 1), bias=False)), len(idxs)=8\n--------------------------------\n",
+    "\n--------------------------------\n          Pruning Group\n--------------------------------\n[0] prune_out_channels on network.model.3.conv (Conv2d(32, 64, kernel_size=(3, 3), stride=(2, 2), padding=(1, 1), bias=False)) => prune_out_channels on network.model.3.conv (Conv2d(32, 64, kernel_size=(3, 3), stride=(2, 2), padding=(1, 1), bias=False)), len(idxs)=8\n[1] prune_out_channels on network.model.3.conv (Conv2d(32, 64, kernel_size=(3, 3), stride=(2, 2), padding=(1, 1), bias=False)) => prune_out_channels on network.model.3.bn (BatchNorm2d(64, eps=0.001, momentum=0.03, affine=True, track_running_stats=True)), len(idxs)=8\n[2] prune_out_channels on network.model.3.bn (BatchNorm2d(64, eps=0.001, momentum=0.03, affine=True, track_running_stats=True)) => prune_out_channels on _ElementWiseOp_12(SiluBackward0), len(idxs)=8\n[3] prune_out_channels on _ElementWiseOp_12(SiluBackward0) => prune_in_channels on network.model.4.cv2.conv (Conv2d(64, 24, kernel_size=(1, 1), stride=(1, 1), bias=False)), len(idxs)=8\n[4] prune_out_channels on _ElementWiseOp_12(SiluBackward0) => prune_in_channels on network.model.4.cv1.conv (Conv2d(64, 32, kernel_size=(1, 1), stride=(1, 1), bias=False)), len(idxs)=8\n--------------------------------\n",
+    "\n--------------------------------\n          Pruning Group\n--------------------------------\n[0] prune_out_channels on network.model.2.cv3.conv (Conv2d(32, 32, kernel_size=(1, 1), stride=(1, 1), bias=False)) => prune_out_channels on network.model.2.cv3.conv (Conv2d(32, 32, kernel_size=(1, 1), stride=(1, 1), bias=False)), len(idxs)=8\n[1] prune_out_channels on network.model.2.cv3.conv (Conv2d(32, 32, kernel_size=(1, 1), stride=(1, 1), bias=False)) => prune_out_channels on network.model.2.cv3.bn (BatchNorm2d(32, eps=0.001, momentum=0.03, affine=True, track_running_stats=True)), len(idxs)=8\n[2] prune_out_channels on network.model.2.cv3.bn (BatchNorm2d(32, eps=0.001, momentum=0.03, affine=True, track_running_stats=True)) => prune_out_channels on _ElementWiseOp_13(SiluBackward0), len(idxs)=8\n[3] prune_out_channels on _ElementWiseOp_13(SiluBackward0) => prune_in_channels on network.model.3.conv (Conv2d(32, 56, kernel_size=(3, 3), stride=(2, 2), padding=(1, 1), bias=False)), len(idxs)=8\n--------------------------------\n",
+    "\n--------------------------------\n          Pruning Group\n--------------------------------\n[0] prune_out_channels on network.model.1.conv (Conv2d(16, 32, kernel_size=(3, 3), stride=(2, 2), padding=(1, 1), bias=False)) => prune_out_channels on network.model.1.conv (Conv2d(16, 32, kernel_size=(3, 3), stride=(2, 2), padding=(1, 1), bias=False)), len(idxs)=8\n[1] prune_out_channels on network.model.1.conv (Conv2d(16, 32, kernel_size=(3, 3), stride=(2, 2), padding=(1, 1), bias=False)) => prune_out_channels on network.model.1.bn (BatchNorm2d(32, eps=0.001, momentum=0.03, affine=True, track_running_stats=True)), len(idxs)=8\n[2] prune_out_channels on network.model.1.bn (BatchNorm2d(32, eps=0.001, momentum=0.03, affine=True, track_running_stats=True)) => prune_out_channels on _ElementWiseOp_17(SiluBackward0), len(idxs)=8\n[3] prune_out_channels on _ElementWiseOp_17(SiluBackward0) => prune_in_channels on network.model.2.cv2.conv (Conv2d(32, 16, kernel_size=(1, 1), stride=(1, 1), bias=False)), len(idxs)=8\n[4] prune_out_channels on _ElementWiseOp_17(SiluBackward0) => prune_in_channels on network.model.2.cv1.conv (Conv2d(32, 16, kernel_size=(1, 1), stride=(1, 1), bias=False)), len(idxs)=8\n--------------------------------\n",
+    "\n--------------------------------\n          Pruning Group\n--------------------------------\n[0] prune_out_channels on network.model.4.m.1.cv2.conv (Conv2d(32, 32, kernel_size=(3, 3), stride=(1, 1), padding=(1, 1), bias=False)) => prune_out_channels on network.model.4.m.1.cv2.conv (Conv2d(32, 32, kernel_size=(3, 3), stride=(1, 1), padding=(1, 1), bias=False)), len(idxs)=8\n[1] prune_out_channels on network.model.4.m.1.cv2.conv (Conv2d(32, 32, kernel_size=(3, 3), stride=(1, 1), padding=(1, 1), bias=False)) => prune_out_channels on network.model.4.m.1.cv2.bn (BatchNorm2d(32, eps=0.001, momentum=0.03, affine=True, track_running_stats=True)), len(idxs)=8\n[2] prune_out_channels on network.model.4.m.1.cv2.bn (BatchNorm2d(32, eps=0.001, momentum=0.03, affine=True, track_running_stats=True)) => prune_out_channels on _ElementWiseOp_23(SiluBackward0), len(idxs)=8\n[3] prune_out_channels on _ElementWiseOp_23(SiluBackward0) => prune_out_channels on _ElementWiseOp_10(AddBackward0), len(idxs)=8\n[4] prune_out_channels on _ElementWiseOp_10(AddBackward0) => prune_out_channels on _ElementWiseOp_22(AddBackward0), len(idxs)=8\n[5] prune_out_channels on _ElementWiseOp_10(AddBackward0) => prune_out_channels on _ConcatOp_9([0, 32, 56]), len(idxs)=8\n[6] prune_out_channels on _ConcatOp_9([0, 32, 56]) => prune_in_channels on network.model.4.cv3.conv (Conv2d(56, 56, kernel_size=(1, 1), stride=(1, 1), bias=False)), len(idxs)=8\n[7] prune_out_channels on _ElementWiseOp_22(AddBackward0) => prune_out_channels on _ElementWiseOp_25(SiluBackward0), len(idxs)=8\n[8] prune_out_channels on _ElementWiseOp_22(AddBackward0) => prune_out_channels on _ElementWiseOp_26(SiluBackward0), len(idxs)=8\n[9] prune_out_channels on _ElementWiseOp_22(AddBackward0) => prune_in_channels on network.model.4.m.1.cv1.conv (Conv2d(32, 32, kernel_size=(1, 1), stride=(1, 1), bias=False)), len(idxs)=8\n[10] prune_out_channels on _ElementWiseOp_26(SiluBackward0) => prune_out_channels on network.model.4.m.0.cv2.bn (BatchNorm2d(32, eps=0.001, momentum=0.03, affine=True, track_running_stats=True)), len(idxs)=8\n[11] prune_out_channels on network.model.4.m.0.cv2.bn (BatchNorm2d(32, eps=0.001, momentum=0.03, affine=True, track_running_stats=True)) => prune_out_channels on network.model.4.m.0.cv2.conv (Conv2d(32, 32, kernel_size=(3, 3), stride=(1, 1), padding=(1, 1), bias=False)), len(idxs)=8\n[12] prune_out_channels on _ElementWiseOp_25(SiluBackward0) => prune_out_channels on network.model.4.cv1.bn (BatchNorm2d(32, eps=0.001, momentum=0.03, affine=True, track_running_stats=True)), len(idxs)=8\n[13] prune_out_channels on _ElementWiseOp_25(SiluBackward0) => prune_in_channels on network.model.4.m.0.cv1.conv (Conv2d(32, 32, kernel_size=(1, 1), stride=(1, 1), bias=False)), len(idxs)=8\n[14] prune_out_channels on network.model.4.cv1.bn (BatchNorm2d(32, eps=0.001, momentum=0.03, affine=True, track_running_stats=True)) => prune_out_channels on network.model.4.cv1.conv (Conv2d(56, 32, kernel_size=(1, 1), stride=(1, 1), bias=False)), len(idxs)=8\n--------------------------------\n",
+    "\n--------------------------------\n          Pruning Group\n--------------------------------\n[0] prune_out_channels on network.model.4.m.1.cv1.conv (Conv2d(24, 32, kernel_size=(1, 1), stride=(1, 1), bias=False)) => prune_out_channels on network.model.4.m.1.cv1.conv (Conv2d(24, 32, kernel_size=(1, 1), stride=(1, 1), bias=False)), len(idxs)=8\n[1] prune_out_channels on network.model.4.m.1.cv1.conv (Conv2d(24, 32, kernel_size=(1, 1), stride=(1, 1), bias=False)) => prune_out_channels on network.model.4.m.1.cv1.bn (BatchNorm2d(32, eps=0.001, momentum=0.03, affine=True, track_running_stats=True)), len(idxs)=8\n[2] prune_out_channels on network.model.4.m.1.cv1.bn (BatchNorm2d(32, eps=0.001, momentum=0.03, affine=True, track_running_stats=True)) => prune_out_channels on _ElementWiseOp_24(SiluBackward0), len(idxs)=8\n[3] prune_out_channels on _ElementWiseOp_24(SiluBackward0) => prune_in_channels on network.model.4.m.1.cv2.conv (Conv2d(32, 24, kernel_size=(3, 3), stride=(1, 1), padding=(1, 1), bias=False)), len(idxs)=8\n--------------------------------\n",
+    "\n--------------------------------\n          Pruning Group\n--------------------------------\n[0] prune_out_channels on network.model.4.m.0.cv1.conv (Conv2d(24, 32, kernel_size=(1, 1), stride=(1, 1), bias=False)) => prune_out_channels on network.model.4.m.0.cv1.conv (Conv2d(24, 32, kernel_size=(1, 1), stride=(1, 1), bias=False)), len(idxs)=8\n[1] prune_out_channels on network.model.4.m.0.cv1.conv (Conv2d(24, 32, kernel_size=(1, 1), stride=(1, 1), bias=False)) => prune_out_channels on network.model.4.m.0.cv1.bn (BatchNorm2d(32, eps=0.001, momentum=0.03, affine=True, track_running_stats=True)), len(idxs)=8\n[2] prune_out_channels on network.model.4.m.0.cv1.bn (BatchNorm2d(32, eps=0.001, momentum=0.03, affine=True, track_running_stats=True)) => prune_out_channels on _ElementWiseOp_27(SiluBackward0), len(idxs)=8\n[3] prune_out_channels on _ElementWiseOp_27(SiluBackward0) => prune_in_channels on network.model.4.m.0.cv2.conv (Conv2d(32, 24, kernel_size=(3, 3), stride=(1, 1), padding=(1, 1), bias=False)), len(idxs)=8\n--------------------------------\n",
+    "\n--------------------------------\n          Pruning Group\n--------------------------------\n[0] prune_out_channels on network.model.14.conv (Conv2d(128, 64, kernel_size=(1, 1), stride=(1, 1), bias=False)) => prune_out_channels on network.model.14.conv (Conv2d(128, 64, kernel_size=(1, 1), stride=(1, 1), bias=False)), len(idxs)=8\n[1] prune_out_channels on network.model.14.conv (Conv2d(128, 64, kernel_size=(1, 1), stride=(1, 1), bias=False)) => prune_out_channels on network.model.14.bn (BatchNorm2d(64, eps=0.001, momentum=0.03, affine=True, track_running_stats=True)), len(idxs)=8\n[2] prune_out_channels on network.model.14.bn (BatchNorm2d(64, eps=0.001, momentum=0.03, affine=True, track_running_stats=True)) => prune_out_channels on _ElementWiseOp_28(SiluBackward0), len(idxs)=8\n[3] prune_out_channels on _ElementWiseOp_28(SiluBackward0) => prune_out_channels on _ElementWiseOp_7(UpsampleNearest2DBackward0), len(idxs)=8\n[4] prune_out_channels on _ElementWiseOp_28(SiluBackward0) => prune_out_channels on _ConcatOp_74([0, 64, 128]), len(idxs)=8\n[5] prune_out_channels on _ConcatOp_74([0, 64, 128]) => prune_in_channels on network.model.20.cv2.conv (Conv2d(128, 64, kernel_size=(1, 1), stride=(1, 1), bias=False)), len(idxs)=8\n[6] prune_out_channels on _ConcatOp_74([0, 64, 128]) => prune_in_channels on network.model.20.cv1.conv (Conv2d(128, 64, kernel_size=(1, 1), stride=(1, 1), bias=False)), len(idxs)=8\n[7] prune_out_channels on _ElementWiseOp_7(UpsampleNearest2DBackward0) => prune_out_channels on _ConcatOp_6([0, 64, 120]), len(idxs)=8\n[8] prune_out_channels on _ConcatOp_6([0, 64, 120]) => prune_in_channels on network.model.17.cv2.conv (Conv2d(120, 24, kernel_size=(1, 1), stride=(1, 1), bias=False)), len(idxs)=8\n[9] prune_out_channels on _ConcatOp_6([0, 64, 120]) => prune_in_channels on network.model.17.cv1.conv (Conv2d(120, 32, kernel_size=(1, 1), stride=(1, 1), bias=False)), len(idxs)=8\n--------------------------------\n",
+    "\n--------------------------------\n          Pruning Group\n--------------------------------\n[0] prune_out_channels on network.model.13.cv3.conv (Conv2d(128, 128, kernel_size=(1, 1), stride=(1, 1), bias=False)) => prune_out_channels on network.model.13.cv3.conv (Conv2d(128, 128, kernel_size=(1, 1), stride=(1, 1), bias=False)), len(idxs)=16\n[1] prune_out_channels on network.model.13.cv3.conv (Conv2d(128, 128, kernel_size=(1, 1), stride=(1, 1), bias=False)) => prune_out_channels on network.model.13.cv3.bn (BatchNorm2d(128, eps=0.001, momentum=0.03, affine=True, track_running_stats=True)), len(idxs)=16\n[2] prune_out_channels on network.model.13.cv3.bn (BatchNorm2d(128, eps=0.001, momentum=0.03, affine=True, track_running_stats=True)) => prune_out_channels on _ElementWiseOp_29(SiluBackward0), len(idxs)=16\n[3] prune_out_channels on _ElementWiseOp_29(SiluBackward0) => prune_in_channels on network.model.14.conv (Conv2d(128, 56, kernel_size=(1, 1), stride=(1, 1), bias=False)), len(idxs)=16\n--------------------------------\n",
+    "\n--------------------------------\n          Pruning Group\n--------------------------------\n[0] prune_out_channels on network.model.13.cv2.conv (Conv2d(256, 64, kernel_size=(1, 1), stride=(1, 1), bias=False)) => prune_out_channels on network.model.13.cv2.conv (Conv2d(256, 64, kernel_size=(1, 1), stride=(1, 1), bias=False)), len(idxs)=8\n[1] prune_out_channels on network.model.13.cv2.conv (Conv2d(256, 64, kernel_size=(1, 1), stride=(1, 1), bias=False)) => prune_out_channels on network.model.13.cv2.bn (BatchNorm2d(64, eps=0.001, momentum=0.03, affine=True, track_running_stats=True)), len(idxs)=8\n[2] prune_out_channels on network.model.13.cv2.bn (BatchNorm2d(64, eps=0.001, momentum=0.03, affine=True, track_running_stats=True)) => prune_out_channels on _ElementWiseOp_32(SiluBackward0), len(idxs)=8\n[3] prune_out_channels on _ElementWiseOp_32(SiluBackward0) => prune_out_channels on _ConcatOp_30([0, 64, 128]), len(idxs)=8\n[4] prune_out_channels on _ConcatOp_30([0, 64, 128]) => prune_in_channels on network.model.13.cv3.conv (Conv2d(128, 112, kernel_size=(1, 1), stride=(1, 1), bias=False)), len(idxs)=8\n--------------------------------\n",
+    "\n--------------------------------\n          Pruning Group\n--------------------------------\n[0] prune_out_channels on network.model.6.cv3.conv (Conv2d(128, 128, kernel_size=(1, 1), stride=(1, 1), bias=False)) => prune_out_channels on network.model.6.cv3.conv (Conv2d(128, 128, kernel_size=(1, 1), stride=(1, 1), bias=False)), len(idxs)=16\n[1] prune_out_channels on network.model.6.cv3.conv (Conv2d(128, 128, kernel_size=(1, 1), stride=(1, 1), bias=False)) => prune_out_channels on network.model.6.cv3.bn (BatchNorm2d(128, eps=0.001, momentum=0.03, affine=True, track_running_stats=True)), len(idxs)=16\n[2] prune_out_channels on network.model.6.cv3.bn (BatchNorm2d(128, eps=0.001, momentum=0.03, affine=True, track_running_stats=True)) => prune_out_channels on _ElementWiseOp_35(SiluBackward0), len(idxs)=16\n[3] prune_out_channels on _ElementWiseOp_35(SiluBackward0) => prune_out_channels on _ConcatOp_33([0, 128, 256]), len(idxs)=16\n[4] prune_out_channels on _ElementWiseOp_35(SiluBackward0) => prune_in_channels on network.model.7.conv (Conv2d(128, 256, kernel_size=(3, 3), stride=(2, 2), padding=(1, 1), bias=False)), len(idxs)=16\n[5] prune_out_channels on _ConcatOp_33([0, 128, 256]) => prune_in_channels on network.model.13.cv2.conv (Conv2d(256, 56, kernel_size=(1, 1), stride=(1, 1), bias=False)), len(idxs)=16\n[6] prune_out_channels on _ConcatOp_33([0, 128, 256]) => prune_in_channels on network.model.13.cv1.conv (Conv2d(256, 64, kernel_size=(1, 1), stride=(1, 1), bias=False)), len(idxs)=16\n--------------------------------\n",
+    "\n--------------------------------\n          Pruning Group\n--------------------------------\n[0] prune_out_channels on network.model.6.cv2.conv (Conv2d(128, 64, kernel_size=(1, 1), stride=(1, 1), bias=False)) => prune_out_channels on network.model.6.cv2.conv (Conv2d(128, 64, kernel_size=(1, 1), stride=(1, 1), bias=False)), len(idxs)=8\n[1] prune_out_channels on network.model.6.cv2.conv (Conv2d(128, 64, kernel_size=(1, 1), stride=(1, 1), bias=False)) => prune_out_channels on network.model.6.cv2.bn (BatchNorm2d(64, eps=0.001, momentum=0.03, affine=True, track_running_stats=True)), len(idxs)=8\n[2] prune_out_channels on network.model.6.cv2.bn (BatchNorm2d(64, eps=0.001, momentum=0.03, affine=True, track_running_stats=True)) => prune_out_channels on _ElementWiseOp_38(SiluBackward0), len(idxs)=8\n[3] prune_out_channels on _ElementWiseOp_38(SiluBackward0) => prune_out_channels on _ConcatOp_36([0, 64, 128]), len(idxs)=8\n[4] prune_out_channels on _ConcatOp_36([0, 64, 128]) => prune_in_channels on network.model.6.cv3.conv (Conv2d(128, 112, kernel_size=(1, 1), stride=(1, 1), bias=False)), len(idxs)=8\n--------------------------------\n",
+    "\n--------------------------------\n          Pruning Group\n--------------------------------\n[0] prune_out_channels on network.model.5.conv (Conv2d(56, 128, kernel_size=(3, 3), stride=(2, 2), padding=(1, 1), bias=False)) => prune_out_channels on network.model.5.conv (Conv2d(56, 128, kernel_size=(3, 3), stride=(2, 2), padding=(1, 1), bias=False)), len(idxs)=16\n[1] prune_out_channels on network.model.5.conv (Conv2d(56, 128, kernel_size=(3, 3), stride=(2, 2), padding=(1, 1), bias=False)) => prune_out_channels on network.model.5.bn (BatchNorm2d(128, eps=0.001, momentum=0.03, affine=True, track_running_stats=True)), len(idxs)=16\n[2] prune_out_channels on network.model.5.bn (BatchNorm2d(128, eps=0.001, momentum=0.03, affine=True, track_running_stats=True)) => prune_out_channels on _ElementWiseOp_39(SiluBackward0), len(idxs)=16\n[3] prune_out_channels on _ElementWiseOp_39(SiluBackward0) => prune_in_channels on network.model.6.cv2.conv (Conv2d(128, 56, kernel_size=(1, 1), stride=(1, 1), bias=False)), len(idxs)=16\n[4] prune_out_channels on _ElementWiseOp_39(SiluBackward0) => prune_in_channels on network.model.6.cv1.conv (Conv2d(128, 64, kernel_size=(1, 1), stride=(1, 1), bias=False)), len(idxs)=16\n--------------------------------\n",
+    "\n--------------------------------\n          Pruning Group\n--------------------------------\n[0] prune_out_channels on network.model.6.m.2.cv2.conv (Conv2d(64, 64, kernel_size=(3, 3), stride=(1, 1), padding=(1, 1), bias=False)) => prune_out_channels on network.model.6.m.2.cv2.conv (Conv2d(64, 64, kernel_size=(3, 3), stride=(1, 1), padding=(1, 1), bias=False)), len(idxs)=8\n[1] prune_out_channels on network.model.6.m.2.cv2.conv (Conv2d(64, 64, kernel_size=(3, 3), stride=(1, 1), padding=(1, 1), bias=False)) => prune_out_channels on network.model.6.m.2.cv2.bn (BatchNorm2d(64, eps=0.001, momentum=0.03, affine=True, track_running_stats=True)), len(idxs)=8\n[2] prune_out_channels on network.model.6.m.2.cv2.bn (BatchNorm2d(64, eps=0.001, momentum=0.03, affine=True, track_running_stats=True)) => prune_out_channels on _ElementWiseOp_41(SiluBackward0), len(idxs)=8\n[3] prune_out_channels on _ElementWiseOp_41(SiluBackward0) => prune_out_channels on _ElementWiseOp_37(AddBackward0), len(idxs)=8\n[4] prune_out_channels on _ElementWiseOp_37(AddBackward0) => prune_out_channels on _ElementWiseOp_40(AddBackward0), len(idxs)=8\n[5] prune_out_channels on _ElementWiseOp_37(AddBackward0) => prune_out_channels on _ConcatOp_36([0, 64, 120]), len(idxs)=8\n[6] prune_out_channels on _ConcatOp_36([0, 64, 120]) => prune_in_channels on network.model.6.cv3.conv (Conv2d(120, 112, kernel_size=(1, 1), stride=(1, 1), bias=False)), len(idxs)=8\n[7] prune_out_channels on _ElementWiseOp_40(AddBackward0) => prune_out_channels on _ElementWiseOp_43(AddBackward0), len(idxs)=8\n[8] prune_out_channels on _ElementWiseOp_40(AddBackward0) => prune_out_channels on _ElementWiseOp_44(SiluBackward0), len(idxs)=8\n[9] prune_out_channels on _ElementWiseOp_40(AddBackward0) => prune_in_channels on network.model.6.m.2.cv1.conv (Conv2d(64, 64, kernel_size=(1, 1), stride=(1, 1), bias=False)), len(idxs)=8\n[10] prune_out_channels on _ElementWiseOp_44(SiluBackward0) => prune_out_channels on network.model.6.m.1.cv2.bn (BatchNorm2d(64, eps=0.001, momentum=0.03, affine=True, track_running_stats=True)), len(idxs)=8\n[11] prune_out_channels on network.model.6.m.1.cv2.bn (BatchNorm2d(64, eps=0.001, momentum=0.03, affine=True, track_running_stats=True)) => prune_out_channels on network.model.6.m.1.cv2.conv (Conv2d(64, 64, kernel_size=(3, 3), stride=(1, 1), padding=(1, 1), bias=False)), len(idxs)=8\n[12] prune_out_channels on _ElementWiseOp_43(AddBackward0) => prune_out_channels on _ElementWiseOp_46(SiluBackward0), len(idxs)=8\n[13] prune_out_channels on _ElementWiseOp_43(AddBackward0) => prune_out_channels on _ElementWiseOp_47(SiluBackward0), len(idxs)=8\n[14] prune_out_channels on _ElementWiseOp_43(AddBackward0) => prune_in_channels on network.model.6.m.1.cv1.conv (Conv2d(64, 64, kernel_size=(1, 1), stride=(1, 1), bias=False)), len(idxs)=8\n[15] prune_out_channels on _ElementWiseOp_47(SiluBackward0) => prune_out_channels on network.model.6.m.0.cv2.bn (BatchNorm2d(64, eps=0.001, momentum=0.03, affine=True, track_running_stats=True)), len(idxs)=8\n[16] prune_out_channels on network.model.6.m.0.cv2.bn (BatchNorm2d(64, eps=0.001, momentum=0.03, affine=True, track_running_stats=True)) => prune_out_channels on network.model.6.m.0.cv2.conv (Conv2d(64, 64, kernel_size=(3, 3), stride=(1, 1), padding=(1, 1), bias=False)), len(idxs)=8\n[17] prune_out_channels on _ElementWiseOp_46(SiluBackward0) => prune_out_channels on network.model.6.cv1.bn (BatchNorm2d(64, eps=0.001, momentum=0.03, affine=True, track_running_stats=True)), len(idxs)=8\n[18] prune_out_channels on _ElementWiseOp_46(SiluBackward0) => prune_in_channels on network.model.6.m.0.cv1.conv (Conv2d(64, 64, kernel_size=(1, 1), stride=(1, 1), bias=False)), len(idxs)=8\n[19] prune_out_channels on network.model.6.cv1.bn (BatchNorm2d(64, eps=0.001, momentum=0.03, affine=True, track_running_stats=True)) => prune_out_channels on network.model.6.cv1.conv (Conv2d(112, 64, kernel_size=(1, 1), stride=(1, 1), bias=False)), len(idxs)=8\n--------------------------------\n",
+    "\n--------------------------------\n          Pruning Group\n--------------------------------\n[0] prune_out_channels on network.model.6.m.2.cv1.conv (Conv2d(56, 64, kernel_size=(1, 1), stride=(1, 1), bias=False)) => prune_out_channels on network.model.6.m.2.cv1.conv (Conv2d(56, 64, kernel_size=(1, 1), stride=(1, 1), bias=False)), len(idxs)=8\n[1] prune_out_channels on network.model.6.m.2.cv1.conv (Conv2d(56, 64, kernel_size=(1, 1), stride=(1, 1), bias=False)) => prune_out_channels on network.model.6.m.2.cv1.bn (BatchNorm2d(64, eps=0.001, momentum=0.03, affine=True, track_running_stats=True)), len(idxs)=8\n[2] prune_out_channels on network.model.6.m.2.cv1.bn (BatchNorm2d(64, eps=0.001, momentum=0.03, affine=True, track_running_stats=True)) => prune_out_channels on _ElementWiseOp_42(SiluBackward0), len(idxs)=8\n[3] prune_out_channels on _ElementWiseOp_42(SiluBackward0) => prune_in_channels on network.model.6.m.2.cv2.conv (Conv2d(64, 56, kernel_size=(3, 3), stride=(1, 1), padding=(1, 1), bias=False)), len(idxs)=8\n--------------------------------\n",
+    "\n--------------------------------\n          Pruning Group\n--------------------------------\n[0] prune_out_channels on network.model.6.m.1.cv1.conv (Conv2d(56, 64, kernel_size=(1, 1), stride=(1, 1), bias=False)) => prune_out_channels on network.model.6.m.1.cv1.conv (Conv2d(56, 64, kernel_size=(1, 1), stride=(1, 1), bias=False)), len(idxs)=8\n[1] prune_out_channels on network.model.6.m.1.cv1.conv (Conv2d(56, 64, kernel_size=(1, 1), stride=(1, 1), bias=False)) => prune_out_channels on network.model.6.m.1.cv1.bn (BatchNorm2d(64, eps=0.001, momentum=0.03, affine=True, track_running_stats=True)), len(idxs)=8\n[2] prune_out_channels on network.model.6.m.1.cv1.bn (BatchNorm2d(64, eps=0.001, momentum=0.03, affine=True, track_running_stats=True)) => prune_out_channels on _ElementWiseOp_45(SiluBackward0), len(idxs)=8\n[3] prune_out_channels on _ElementWiseOp_45(SiluBackward0) => prune_in_channels on network.model.6.m.1.cv2.conv (Conv2d(64, 56, kernel_size=(3, 3), stride=(1, 1), padding=(1, 1), bias=False)), len(idxs)=8\n--------------------------------\n",
+    "\n--------------------------------\n          Pruning Group\n--------------------------------\n[0] prune_out_channels on network.model.6.m.0.cv1.conv (Conv2d(56, 64, kernel_size=(1, 1), stride=(1, 1), bias=False)) => prune_out_channels on network.model.6.m.0.cv1.conv (Conv2d(56, 64, kernel_size=(1, 1), stride=(1, 1), bias=False)), len(idxs)=8\n[1] prune_out_channels on network.model.6.m.0.cv1.conv (Conv2d(56, 64, kernel_size=(1, 1), stride=(1, 1), bias=False)) => prune_out_channels on network.model.6.m.0.cv1.bn (BatchNorm2d(64, eps=0.001, momentum=0.03, affine=True, track_running_stats=True)), len(idxs)=8\n[2] prune_out_channels on network.model.6.m.0.cv1.bn (BatchNorm2d(64, eps=0.001, momentum=0.03, affine=True, track_running_stats=True)) => prune_out_channels on _ElementWiseOp_48(SiluBackward0), len(idxs)=8\n[3] prune_out_channels on _ElementWiseOp_48(SiluBackward0) => prune_in_channels on network.model.6.m.0.cv2.conv (Conv2d(64, 56, kernel_size=(3, 3), stride=(1, 1), padding=(1, 1), bias=False)), len(idxs)=8\n--------------------------------\n",
+    "\n--------------------------------\n          Pruning Group\n--------------------------------\n[0] prune_out_channels on network.model.10.conv (Conv2d(256, 128, kernel_size=(1, 1), stride=(1, 1), bias=False)) => prune_out_channels on network.model.10.conv (Conv2d(256, 128, kernel_size=(1, 1), stride=(1, 1), bias=False)), len(idxs)=16\n[1] prune_out_channels on network.model.10.conv (Conv2d(256, 128, kernel_size=(1, 1), stride=(1, 1), bias=False)) => prune_out_channels on network.model.10.bn (BatchNorm2d(128, eps=0.001, momentum=0.03, affine=True, track_running_stats=True)), len(idxs)=16\n[2] prune_out_channels on network.model.10.bn (BatchNorm2d(128, eps=0.001, momentum=0.03, affine=True, track_running_stats=True)) => prune_out_channels on _ElementWiseOp_49(SiluBackward0), len(idxs)=16\n[3] prune_out_channels on _ElementWiseOp_49(SiluBackward0) => prune_out_channels on _ElementWiseOp_34(UpsampleNearest2DBackward0), len(idxs)=16\n[4] prune_out_channels on _ElementWiseOp_49(SiluBackward0) => prune_out_channels on _ConcatOp_84([0, 128, 256]), len(idxs)=16\n[5] prune_out_channels on _ConcatOp_84([0, 128, 256]) => prune_in_channels on network.model.23.cv2.conv (Conv2d(256, 128, kernel_size=(1, 1), stride=(1, 1), bias=False)), len(idxs)=16\n[6] prune_out_channels on _ConcatOp_84([0, 128, 256]) => prune_in_channels on network.model.23.cv1.conv (Conv2d(256, 128, kernel_size=(1, 1), stride=(1, 1), bias=False)), len(idxs)=16\n[7] prune_out_channels on _ElementWiseOp_34(UpsampleNearest2DBackward0) => prune_out_channels on _ConcatOp_33([0, 128, 240]), len(idxs)=16\n[8] prune_out_channels on _ConcatOp_33([0, 128, 240]) => prune_in_channels on network.model.13.cv2.conv (Conv2d(240, 56, kernel_size=(1, 1), stride=(1, 1), bias=False)), len(idxs)=16\n[9] prune_out_channels on _ConcatOp_33([0, 128, 240]) => prune_in_channels on network.model.13.cv1.conv (Conv2d(240, 64, kernel_size=(1, 1), stride=(1, 1), bias=False)), len(idxs)=16\n--------------------------------\n",
+    "\n--------------------------------\n          Pruning Group\n--------------------------------\n[0] prune_out_channels on network.model.9.cv2.conv (Conv2d(512, 256, kernel_size=(1, 1), stride=(1, 1), bias=False)) => prune_out_channels on network.model.9.cv2.conv (Conv2d(512, 256, kernel_size=(1, 1), stride=(1, 1), bias=False)), len(idxs)=32\n[1] prune_out_channels on network.model.9.cv2.conv (Conv2d(512, 256, kernel_size=(1, 1), stride=(1, 1), bias=False)) => prune_out_channels on network.model.9.cv2.bn (BatchNorm2d(256, eps=0.001, momentum=0.03, affine=True, track_running_stats=True)), len(idxs)=32\n[2] prune_out_channels on network.model.9.cv2.bn (BatchNorm2d(256, eps=0.001, momentum=0.03, affine=True, track_running_stats=True)) => prune_out_channels on _ElementWiseOp_50(SiluBackward0), len(idxs)=32\n[3] prune_out_channels on _ElementWiseOp_50(SiluBackward0) => prune_in_channels on network.model.10.conv (Conv2d(256, 112, kernel_size=(1, 1), stride=(1, 1), bias=False)), len(idxs)=32\n--------------------------------\n",
+    "\n--------------------------------\n          Pruning Group\n--------------------------------\n[0] prune_out_channels on network.model.9.cv1.conv (Conv2d(256, 128, kernel_size=(1, 1), stride=(1, 1), bias=False)) => prune_out_channels on network.model.9.cv1.conv (Conv2d(256, 128, kernel_size=(1, 1), stride=(1, 1), bias=False)), len(idxs)=16\n[1] prune_out_channels on network.model.9.cv1.conv (Conv2d(256, 128, kernel_size=(1, 1), stride=(1, 1), bias=False)) => prune_out_channels on network.model.9.cv1.bn (BatchNorm2d(128, eps=0.001, momentum=0.03, affine=True, track_running_stats=True)), len(idxs)=16\n[2] prune_out_channels on network.model.9.cv1.bn (BatchNorm2d(128, eps=0.001, momentum=0.03, affine=True, track_running_stats=True)) => prune_out_channels on _ElementWiseOp_52(SiluBackward0), len(idxs)=16\n[3] prune_out_channels on _ElementWiseOp_52(SiluBackward0) => prune_out_channels on _ConcatOp_51([0, 128, 256, 384, 512]), len(idxs)=64\n[4] prune_out_channels on _ElementWiseOp_52(SiluBackward0) => prune_out_channels on _ElementWiseOp_53(MaxPool2DWithIndicesBackward0), len(idxs)=16\n[5] prune_out_channels on _ElementWiseOp_53(MaxPool2DWithIndicesBackward0) => prune_out_channels on _ElementWiseOp_54(MaxPool2DWithIndicesBackward0), len(idxs)=16\n[6] prune_out_channels on _ElementWiseOp_54(MaxPool2DWithIndicesBackward0) => prune_out_channels on _ElementWiseOp_55(MaxPool2DWithIndicesBackward0), len(idxs)=16\n[7] prune_out_channels on _ConcatOp_51([0, 128, 256, 384, 512]) => prune_in_channels on network.model.9.cv2.conv (Conv2d(512, 224, kernel_size=(1, 1), stride=(1, 1), bias=False)), len(idxs)=64\n--------------------------------\n",
+    "\n--------------------------------\n          Pruning Group\n--------------------------------\n[0] prune_out_channels on network.model.8.cv3.conv (Conv2d(256, 256, kernel_size=(1, 1), stride=(1, 1), bias=False)) => prune_out_channels on network.model.8.cv3.conv (Conv2d(256, 256, kernel_size=(1, 1), stride=(1, 1), bias=False)), len(idxs)=32\n[1] prune_out_channels on network.model.8.cv3.conv (Conv2d(256, 256, kernel_size=(1, 1), stride=(1, 1), bias=False)) => prune_out_channels on network.model.8.cv3.bn (BatchNorm2d(256, eps=0.001, momentum=0.03, affine=True, track_running_stats=True)), len(idxs)=32\n[2] prune_out_channels on network.model.8.cv3.bn (BatchNorm2d(256, eps=0.001, momentum=0.03, affine=True, track_running_stats=True)) => prune_out_channels on _ElementWiseOp_56(SiluBackward0), len(idxs)=32\n[3] prune_out_channels on _ElementWiseOp_56(SiluBackward0) => prune_in_channels on network.model.9.cv1.conv (Conv2d(256, 112, kernel_size=(1, 1), stride=(1, 1), bias=False)), len(idxs)=32\n--------------------------------\n",
+    "\n--------------------------------\n          Pruning Group\n--------------------------------\n[0] prune_out_channels on network.model.8.cv2.conv (Conv2d(256, 128, kernel_size=(1, 1), stride=(1, 1), bias=False)) => prune_out_channels on network.model.8.cv2.conv (Conv2d(256, 128, kernel_size=(1, 1), stride=(1, 1), bias=False)), len(idxs)=16\n[1] prune_out_channels on network.model.8.cv2.conv (Conv2d(256, 128, kernel_size=(1, 1), stride=(1, 1), bias=False)) => prune_out_channels on network.model.8.cv2.bn (BatchNorm2d(128, eps=0.001, momentum=0.03, affine=True, track_running_stats=True)), len(idxs)=16\n[2] prune_out_channels on network.model.8.cv2.bn (BatchNorm2d(128, eps=0.001, momentum=0.03, affine=True, track_running_stats=True)) => prune_out_channels on _ElementWiseOp_59(SiluBackward0), len(idxs)=16\n[3] prune_out_channels on _ElementWiseOp_59(SiluBackward0) => prune_out_channels on _ConcatOp_57([0, 128, 256]), len(idxs)=16\n[4] prune_out_channels on _ConcatOp_57([0, 128, 256]) => prune_in_channels on network.model.8.cv3.conv (Conv2d(256, 224, kernel_size=(1, 1), stride=(1, 1), bias=False)), len(idxs)=16\n--------------------------------\n",
+    "\n--------------------------------\n          Pruning Group\n--------------------------------\n[0] prune_out_channels on network.model.7.conv (Conv2d(112, 256, kernel_size=(3, 3), stride=(2, 2), padding=(1, 1), bias=False)) => prune_out_channels on network.model.7.conv (Conv2d(112, 256, kernel_size=(3, 3), stride=(2, 2), padding=(1, 1), bias=False)), len(idxs)=32\n[1] prune_out_channels on network.model.7.conv (Conv2d(112, 256, kernel_size=(3, 3), stride=(2, 2), padding=(1, 1), bias=False)) => prune_out_channels on network.model.7.bn (BatchNorm2d(256, eps=0.001, momentum=0.03, affine=True, track_running_stats=True)), len(idxs)=32\n[2] prune_out_channels on network.model.7.bn (BatchNorm2d(256, eps=0.001, momentum=0.03, affine=True, track_running_stats=True)) => prune_out_channels on _ElementWiseOp_60(SiluBackward0), len(idxs)=32\n[3] prune_out_channels on _ElementWiseOp_60(SiluBackward0) => prune_in_channels on network.model.8.cv2.conv (Conv2d(256, 112, kernel_size=(1, 1), stride=(1, 1), bias=False)), len(idxs)=32\n[4] prune_out_channels on _ElementWiseOp_60(SiluBackward0) => prune_in_channels on network.model.8.cv1.conv (Conv2d(256, 128, kernel_size=(1, 1), stride=(1, 1), bias=False)), len(idxs)=32\n--------------------------------\n",
+    "\n--------------------------------\n          Pruning Group\n--------------------------------\n[0] prune_out_channels on network.model.8.m.0.cv2.conv (Conv2d(128, 128, kernel_size=(3, 3), stride=(1, 1), padding=(1, 1), bias=False)) => prune_out_channels on network.model.8.m.0.cv2.conv (Conv2d(128, 128, kernel_size=(3, 3), stride=(1, 1), padding=(1, 1), bias=False)), len(idxs)=16\n[1] prune_out_channels on network.model.8.m.0.cv2.conv (Conv2d(128, 128, kernel_size=(3, 3), stride=(1, 1), padding=(1, 1), bias=False)) => prune_out_channels on network.model.8.m.0.cv2.bn (BatchNorm2d(128, eps=0.001, momentum=0.03, affine=True, track_running_stats=True)), len(idxs)=16\n[2] prune_out_channels on network.model.8.m.0.cv2.bn (BatchNorm2d(128, eps=0.001, momentum=0.03, affine=True, track_running_stats=True)) => prune_out_channels on _ElementWiseOp_62(SiluBackward0), len(idxs)=16\n[3] prune_out_channels on _ElementWiseOp_62(SiluBackward0) => prune_out_channels on _ElementWiseOp_58(AddBackward0), len(idxs)=16\n[4] prune_out_channels on _ElementWiseOp_58(AddBackward0) => prune_out_channels on _ElementWiseOp_61(SiluBackward0), len(idxs)=16\n[5] prune_out_channels on _ElementWiseOp_58(AddBackward0) => prune_out_channels on _ConcatOp_57([0, 128, 240]), len(idxs)=16\n[6] prune_out_channels on _ConcatOp_57([0, 128, 240]) => prune_in_channels on network.model.8.cv3.conv (Conv2d(240, 224, kernel_size=(1, 1), stride=(1, 1), bias=False)), len(idxs)=16\n[7] prune_out_channels on _ElementWiseOp_61(SiluBackward0) => prune_out_channels on network.model.8.cv1.bn (BatchNorm2d(128, eps=0.001, momentum=0.03, affine=True, track_running_stats=True)), len(idxs)=16\n[8] prune_out_channels on _ElementWiseOp_61(SiluBackward0) => prune_in_channels on network.model.8.m.0.cv1.conv (Conv2d(128, 128, kernel_size=(1, 1), stride=(1, 1), bias=False)), len(idxs)=16\n[9] prune_out_channels on network.model.8.cv1.bn (BatchNorm2d(128, eps=0.001, momentum=0.03, affine=True, track_running_stats=True)) => prune_out_channels on network.model.8.cv1.conv (Conv2d(224, 128, kernel_size=(1, 1), stride=(1, 1), bias=False)), len(idxs)=16\n--------------------------------\n",
+    "\n--------------------------------\n          Pruning Group\n--------------------------------\n[0] prune_out_channels on network.model.8.m.0.cv1.conv (Conv2d(112, 128, kernel_size=(1, 1), stride=(1, 1), bias=False)) => prune_out_channels on network.model.8.m.0.cv1.conv (Conv2d(112, 128, kernel_size=(1, 1), stride=(1, 1), bias=False)), len(idxs)=16\n[1] prune_out_channels on network.model.8.m.0.cv1.conv (Conv2d(112, 128, kernel_size=(1, 1), stride=(1, 1), bias=False)) => prune_out_channels on network.model.8.m.0.cv1.bn (BatchNorm2d(128, eps=0.001, momentum=0.03, affine=True, track_running_stats=True)), len(idxs)=16\n[2] prune_out_channels on network.model.8.m.0.cv1.bn (BatchNorm2d(128, eps=0.001, momentum=0.03, affine=True, track_running_stats=True)) => prune_out_channels on _ElementWiseOp_63(SiluBackward0), len(idxs)=16\n[3] prune_out_channels on _ElementWiseOp_63(SiluBackward0) => prune_in_channels on network.model.8.m.0.cv2.conv (Conv2d(128, 112, kernel_size=(3, 3), stride=(1, 1), padding=(1, 1), bias=False)), len(idxs)=16\n--------------------------------\n",
+    "\n--------------------------------\n          Pruning Group\n--------------------------------\n[0] prune_out_channels on network.model.13.m.0.cv2.conv (Conv2d(64, 64, kernel_size=(3, 3), stride=(1, 1), padding=(1, 1), bias=False)) => prune_out_channels on network.model.13.m.0.cv2.conv (Conv2d(64, 64, kernel_size=(3, 3), stride=(1, 1), padding=(1, 1), bias=False)), len(idxs)=8\n[1] prune_out_channels on network.model.13.m.0.cv2.conv (Conv2d(64, 64, kernel_size=(3, 3), stride=(1, 1), padding=(1, 1), bias=False)) => prune_out_channels on network.model.13.m.0.cv2.bn (BatchNorm2d(64, eps=0.001, momentum=0.03, affine=True, track_running_stats=True)), len(idxs)=8\n[2] prune_out_channels on network.model.13.m.0.cv2.bn (BatchNorm2d(64, eps=0.001, momentum=0.03, affine=True, track_running_stats=True)) => prune_out_channels on _ElementWiseOp_31(SiluBackward0), len(idxs)=8\n[3] prune_out_channels on _ElementWiseOp_31(SiluBackward0) => prune_out_channels on _ConcatOp_30([0, 64, 120]), len(idxs)=8\n[4] prune_out_channels on _ConcatOp_30([0, 64, 120]) => prune_in_channels on network.model.13.cv3.conv (Conv2d(120, 112, kernel_size=(1, 1), stride=(1, 1), bias=False)), len(idxs)=8\n--------------------------------\n",
+    "\n--------------------------------\n          Pruning Group\n--------------------------------\n[0] prune_out_channels on network.model.13.m.0.cv1.conv (Conv2d(64, 64, kernel_size=(1, 1), stride=(1, 1), bias=False)) => prune_out_channels on network.model.13.m.0.cv1.conv (Conv2d(64, 64, kernel_size=(1, 1), stride=(1, 1), bias=False)), len(idxs)=8\n[1] prune_out_channels on network.model.13.m.0.cv1.conv (Conv2d(64, 64, kernel_size=(1, 1), stride=(1, 1), bias=False)) => prune_out_channels on network.model.13.m.0.cv1.bn (BatchNorm2d(64, eps=0.001, momentum=0.03, affine=True, track_running_stats=True)), len(idxs)=8\n[2] prune_out_channels on network.model.13.m.0.cv1.bn (BatchNorm2d(64, eps=0.001, momentum=0.03, affine=True, track_running_stats=True)) => prune_out_channels on _ElementWiseOp_64(SiluBackward0), len(idxs)=8\n[3] prune_out_channels on _ElementWiseOp_64(SiluBackward0) => prune_in_channels on network.model.13.m.0.cv2.conv (Conv2d(64, 56, kernel_size=(3, 3), stride=(1, 1), padding=(1, 1), bias=False)), len(idxs)=8\n--------------------------------\n",
+    "\n--------------------------------\n          Pruning Group\n--------------------------------\n[0] prune_out_channels on network.model.13.cv1.conv (Conv2d(224, 64, kernel_size=(1, 1), stride=(1, 1), bias=False)) => prune_out_channels on network.model.13.cv1.conv (Conv2d(224, 64, kernel_size=(1, 1), stride=(1, 1), bias=False)), len(idxs)=8\n[1] prune_out_channels on network.model.13.cv1.conv (Conv2d(224, 64, kernel_size=(1, 1), stride=(1, 1), bias=False)) => prune_out_channels on network.model.13.cv1.bn (BatchNorm2d(64, eps=0.001, momentum=0.03, affine=True, track_running_stats=True)), len(idxs)=8\n[2] prune_out_channels on network.model.13.cv1.bn (BatchNorm2d(64, eps=0.001, momentum=0.03, affine=True, track_running_stats=True)) => prune_out_channels on _ElementWiseOp_65(SiluBackward0), len(idxs)=8\n[3] prune_out_channels on _ElementWiseOp_65(SiluBackward0) => prune_in_channels on network.model.13.m.0.cv1.conv (Conv2d(64, 56, kernel_size=(1, 1), stride=(1, 1), bias=False)), len(idxs)=8\n--------------------------------\n",
+    "\n--------------------------------\n          Pruning Group\n--------------------------------\n[0] prune_out_channels on network.model.17.m.0.cv2.conv (Conv2d(32, 32, kernel_size=(3, 3), stride=(1, 1), padding=(1, 1), bias=False)) => prune_out_channels on network.model.17.m.0.cv2.conv (Conv2d(32, 32, kernel_size=(3, 3), stride=(1, 1), padding=(1, 1), bias=False)), len(idxs)=8\n[1] prune_out_channels on network.model.17.m.0.cv2.conv (Conv2d(32, 32, kernel_size=(3, 3), stride=(1, 1), padding=(1, 1), bias=False)) => prune_out_channels on network.model.17.m.0.cv2.bn (BatchNorm2d(32, eps=0.001, momentum=0.03, affine=True, track_running_stats=True)), len(idxs)=8\n[2] prune_out_channels on network.model.17.m.0.cv2.bn (BatchNorm2d(32, eps=0.001, momentum=0.03, affine=True, track_running_stats=True)) => prune_out_channels on _ElementWiseOp_4(SiluBackward0), len(idxs)=8\n[3] prune_out_channels on _ElementWiseOp_4(SiluBackward0) => prune_out_channels on _ConcatOp_3([0, 32, 56]), len(idxs)=8\n[4] prune_out_channels on _ConcatOp_3([0, 32, 56]) => prune_in_channels on network.model.17.cv3.conv (Conv2d(56, 56, kernel_size=(1, 1), stride=(1, 1), bias=False)), len(idxs)=8\n--------------------------------\n",
+    "\n--------------------------------\n          Pruning Group\n--------------------------------\n[0] prune_out_channels on network.model.17.m.0.cv1.conv (Conv2d(32, 32, kernel_size=(1, 1), stride=(1, 1), bias=False)) => prune_out_channels on network.model.17.m.0.cv1.conv (Conv2d(32, 32, kernel_size=(1, 1), stride=(1, 1), bias=False)), len(idxs)=8\n[1] prune_out_channels on network.model.17.m.0.cv1.conv (Conv2d(32, 32, kernel_size=(1, 1), stride=(1, 1), bias=False)) => prune_out_channels on network.model.17.m.0.cv1.bn (BatchNorm2d(32, eps=0.001, momentum=0.03, affine=True, track_running_stats=True)), len(idxs)=8\n[2] prune_out_channels on network.model.17.m.0.cv1.bn (BatchNorm2d(32, eps=0.001, momentum=0.03, affine=True, track_running_stats=True)) => prune_out_channels on _ElementWiseOp_66(SiluBackward0), len(idxs)=8\n[3] prune_out_channels on _ElementWiseOp_66(SiluBackward0) => prune_in_channels on network.model.17.m.0.cv2.conv (Conv2d(32, 24, kernel_size=(3, 3), stride=(1, 1), padding=(1, 1), bias=False)), len(idxs)=8\n--------------------------------\n",
+    "\n--------------------------------\n          Pruning Group\n--------------------------------\n[0] prune_out_channels on network.model.17.cv1.conv (Conv2d(112, 32, kernel_size=(1, 1), stride=(1, 1), bias=False)) => prune_out_channels on network.model.17.cv1.conv (Conv2d(112, 32, kernel_size=(1, 1), stride=(1, 1), bias=False)), len(idxs)=8\n[1] prune_out_channels on network.model.17.cv1.conv (Conv2d(112, 32, kernel_size=(1, 1), stride=(1, 1), bias=False)) => prune_out_channels on network.model.17.cv1.bn (BatchNorm2d(32, eps=0.001, momentum=0.03, affine=True, track_running_stats=True)), len(idxs)=8\n[2] prune_out_channels on network.model.17.cv1.bn (BatchNorm2d(32, eps=0.001, momentum=0.03, affine=True, track_running_stats=True)) => prune_out_channels on _ElementWiseOp_67(SiluBackward0), len(idxs)=8\n[3] prune_out_channels on _ElementWiseOp_67(SiluBackward0) => prune_in_channels on network.model.17.m.0.cv1.conv (Conv2d(32, 24, kernel_size=(1, 1), stride=(1, 1), bias=False)), len(idxs)=8\n--------------------------------\n",
+    "\n--------------------------------\n          Pruning Group\n--------------------------------\n[0] prune_out_channels on network.model.20.cv3.conv (Conv2d(128, 128, kernel_size=(1, 1), stride=(1, 1), bias=False)) => prune_out_channels on network.model.20.cv3.conv (Conv2d(128, 128, kernel_size=(1, 1), stride=(1, 1), bias=False)), len(idxs)=16\n[1] prune_out_channels on network.model.20.cv3.conv (Conv2d(128, 128, kernel_size=(1, 1), stride=(1, 1), bias=False)) => prune_out_channels on network.model.20.cv3.bn (BatchNorm2d(128, eps=0.001, momentum=0.03, affine=True, track_running_stats=True)), len(idxs)=16\n[2] prune_out_channels on network.model.20.cv3.bn (BatchNorm2d(128, eps=0.001, momentum=0.03, affine=True, track_running_stats=True)) => prune_out_channels on _ElementWiseOp_70(SiluBackward0), len(idxs)=16\n[3] prune_out_channels on _ElementWiseOp_70(SiluBackward0) => prune_in_channels on network.model.24.m.1 (Conv2d(128, 18, kernel_size=(1, 1), stride=(1, 1))), len(idxs)=16\n[4] prune_out_channels on _ElementWiseOp_70(SiluBackward0) => prune_in_channels on network.model.21.conv (Conv2d(128, 128, kernel_size=(3, 3), stride=(2, 2), padding=(1, 1), bias=False)), len(idxs)=16\n--------------------------------\n",
+    "\n--------------------------------\n          Pruning Group\n--------------------------------\n[0] prune_out_channels on network.model.20.cv2.conv (Conv2d(120, 64, kernel_size=(1, 1), stride=(1, 1), bias=False)) => prune_out_channels on network.model.20.cv2.conv (Conv2d(120, 64, kernel_size=(1, 1), stride=(1, 1), bias=False)), len(idxs)=8\n[1] prune_out_channels on network.model.20.cv2.conv (Conv2d(120, 64, kernel_size=(1, 1), stride=(1, 1), bias=False)) => prune_out_channels on network.model.20.cv2.bn (BatchNorm2d(64, eps=0.001, momentum=0.03, affine=True, track_running_stats=True)), len(idxs)=8\n[2] prune_out_channels on network.model.20.cv2.bn (BatchNorm2d(64, eps=0.001, momentum=0.03, affine=True, track_running_stats=True)) => prune_out_channels on _ElementWiseOp_73(SiluBackward0), len(idxs)=8\n[3] prune_out_channels on _ElementWiseOp_73(SiluBackward0) => prune_out_channels on _ConcatOp_71([0, 64, 128]), len(idxs)=8\n[4] prune_out_channels on _ConcatOp_71([0, 64, 128]) => prune_in_channels on network.model.20.cv3.conv (Conv2d(128, 112, kernel_size=(1, 1), stride=(1, 1), bias=False)), len(idxs)=8\n--------------------------------\n",
+    "\n--------------------------------\n          Pruning Group\n--------------------------------\n[0] prune_out_channels on network.model.18.conv (Conv2d(56, 64, kernel_size=(3, 3), stride=(2, 2), padding=(1, 1), bias=False)) => prune_out_channels on network.model.18.conv (Conv2d(56, 64, kernel_size=(3, 3), stride=(2, 2), padding=(1, 1), bias=False)), len(idxs)=8\n[1] prune_out_channels on network.model.18.conv (Conv2d(56, 64, kernel_size=(3, 3), stride=(2, 2), padding=(1, 1), bias=False)) => prune_out_channels on network.model.18.bn (BatchNorm2d(64, eps=0.001, momentum=0.03, affine=True, track_running_stats=True)), len(idxs)=8\n[2] prune_out_channels on network.model.18.bn (BatchNorm2d(64, eps=0.001, momentum=0.03, affine=True, track_running_stats=True)) => prune_out_channels on _ElementWiseOp_75(SiluBackward0), len(idxs)=8\n[3] prune_out_channels on _ElementWiseOp_75(SiluBackward0) => prune_out_channels on _ConcatOp_74([0, 64, 120]), len(idxs)=8\n[4] prune_out_channels on _ConcatOp_74([0, 64, 120]) => prune_in_channels on network.model.20.cv2.conv (Conv2d(120, 56, kernel_size=(1, 1), stride=(1, 1), bias=False)), len(idxs)=8\n[5] prune_out_channels on _ConcatOp_74([0, 64, 120]) => prune_in_channels on network.model.20.cv1.conv (Conv2d(120, 64, kernel_size=(1, 1), stride=(1, 1), bias=False)), len(idxs)=8\n--------------------------------\n",
+    "\n--------------------------------\n          Pruning Group\n--------------------------------\n[0] prune_out_channels on network.model.20.m.0.cv2.conv (Conv2d(64, 64, kernel_size=(3, 3), stride=(1, 1), padding=(1, 1), bias=False)) => prune_out_channels on network.model.20.m.0.cv2.conv (Conv2d(64, 64, kernel_size=(3, 3), stride=(1, 1), padding=(1, 1), bias=False)), len(idxs)=8\n[1] prune_out_channels on network.model.20.m.0.cv2.conv (Conv2d(64, 64, kernel_size=(3, 3), stride=(1, 1), padding=(1, 1), bias=False)) => prune_out_channels on network.model.20.m.0.cv2.bn (BatchNorm2d(64, eps=0.001, momentum=0.03, affine=True, track_running_stats=True)), len(idxs)=8\n[2] prune_out_channels on network.model.20.m.0.cv2.bn (BatchNorm2d(64, eps=0.001, momentum=0.03, affine=True, track_running_stats=True)) => prune_out_channels on _ElementWiseOp_72(SiluBackward0), len(idxs)=8\n[3] prune_out_channels on _ElementWiseOp_72(SiluBackward0) => prune_out_channels on _ConcatOp_71([0, 64, 120]), len(idxs)=8\n[4] prune_out_channels on _ConcatOp_71([0, 64, 120]) => prune_in_channels on network.model.20.cv3.conv (Conv2d(120, 112, kernel_size=(1, 1), stride=(1, 1), bias=False)), len(idxs)=8\n--------------------------------\n",
+    "\n--------------------------------\n          Pruning Group\n--------------------------------\n[0] prune_out_channels on network.model.20.m.0.cv1.conv (Conv2d(64, 64, kernel_size=(1, 1), stride=(1, 1), bias=False)) => prune_out_channels on network.model.20.m.0.cv1.conv (Conv2d(64, 64, kernel_size=(1, 1), stride=(1, 1), bias=False)), len(idxs)=8\n[1] prune_out_channels on network.model.20.m.0.cv1.conv (Conv2d(64, 64, kernel_size=(1, 1), stride=(1, 1), bias=False)) => prune_out_channels on network.model.20.m.0.cv1.bn (BatchNorm2d(64, eps=0.001, momentum=0.03, affine=True, track_running_stats=True)), len(idxs)=8\n[2] prune_out_channels on network.model.20.m.0.cv1.bn (BatchNorm2d(64, eps=0.001, momentum=0.03, affine=True, track_running_stats=True)) => prune_out_channels on _ElementWiseOp_76(SiluBackward0), len(idxs)=8\n[3] prune_out_channels on _ElementWiseOp_76(SiluBackward0) => prune_in_channels on network.model.20.m.0.cv2.conv (Conv2d(64, 56, kernel_size=(3, 3), stride=(1, 1), padding=(1, 1), bias=False)), len(idxs)=8\n--------------------------------\n",
+    "\n--------------------------------\n          Pruning Group\n--------------------------------\n[0] prune_out_channels on network.model.20.cv1.conv (Conv2d(112, 64, kernel_size=(1, 1), stride=(1, 1), bias=False)) => prune_out_channels on network.model.20.cv1.conv (Conv2d(112, 64, kernel_size=(1, 1), stride=(1, 1), bias=False)), len(idxs)=8\n[1] prune_out_channels on network.model.20.cv1.conv (Conv2d(112, 64, kernel_size=(1, 1), stride=(1, 1), bias=False)) => prune_out_channels on network.model.20.cv1.bn (BatchNorm2d(64, eps=0.001, momentum=0.03, affine=True, track_running_stats=True)), len(idxs)=8\n[2] prune_out_channels on network.model.20.cv1.bn (BatchNorm2d(64, eps=0.001, momentum=0.03, affine=True, track_running_stats=True)) => prune_out_channels on _ElementWiseOp_77(SiluBackward0), len(idxs)=8\n[3] prune_out_channels on _ElementWiseOp_77(SiluBackward0) => prune_in_channels on network.model.20.m.0.cv1.conv (Conv2d(64, 56, kernel_size=(1, 1), stride=(1, 1), bias=False)), len(idxs)=8\n--------------------------------\n",
+    "\n--------------------------------\n          Pruning Group\n--------------------------------\n[0] prune_out_channels on network.model.23.cv3.conv (Conv2d(256, 256, kernel_size=(1, 1), stride=(1, 1), bias=False)) => prune_out_channels on network.model.23.cv3.conv (Conv2d(256, 256, kernel_size=(1, 1), stride=(1, 1), bias=False)), len(idxs)=32\n[1] prune_out_channels on network.model.23.cv3.conv (Conv2d(256, 256, kernel_size=(1, 1), stride=(1, 1), bias=False)) => prune_out_channels on network.model.23.cv3.bn (BatchNorm2d(256, eps=0.001, momentum=0.03, affine=True, track_running_stats=True)), len(idxs)=32\n[2] prune_out_channels on network.model.23.cv3.bn (BatchNorm2d(256, eps=0.001, momentum=0.03, affine=True, track_running_stats=True)) => prune_out_channels on _ElementWiseOp_80(SiluBackward0), len(idxs)=32\n[3] prune_out_channels on _ElementWiseOp_80(SiluBackward0) => prune_in_channels on network.model.24.m.2 (Conv2d(256, 18, kernel_size=(1, 1), stride=(1, 1))), len(idxs)=32\n--------------------------------\n",
+    "\n--------------------------------\n          Pruning Group\n--------------------------------\n[0] prune_out_channels on network.model.23.cv2.conv (Conv2d(240, 128, kernel_size=(1, 1), stride=(1, 1), bias=False)) => prune_out_channels on network.model.23.cv2.conv (Conv2d(240, 128, kernel_size=(1, 1), stride=(1, 1), bias=False)), len(idxs)=16\n[1] prune_out_channels on network.model.23.cv2.conv (Conv2d(240, 128, kernel_size=(1, 1), stride=(1, 1), bias=False)) => prune_out_channels on network.model.23.cv2.bn (BatchNorm2d(128, eps=0.001, momentum=0.03, affine=True, track_running_stats=True)), len(idxs)=16\n[2] prune_out_channels on network.model.23.cv2.bn (BatchNorm2d(128, eps=0.001, momentum=0.03, affine=True, track_running_stats=True)) => prune_out_channels on _ElementWiseOp_83(SiluBackward0), len(idxs)=16\n[3] prune_out_channels on _ElementWiseOp_83(SiluBackward0) => prune_out_channels on _ConcatOp_81([0, 128, 256]), len(idxs)=16\n[4] prune_out_channels on _ConcatOp_81([0, 128, 256]) => prune_in_channels on network.model.23.cv3.conv (Conv2d(256, 224, kernel_size=(1, 1), stride=(1, 1), bias=False)), len(idxs)=16\n--------------------------------\n",
+    "\n--------------------------------\n          Pruning Group\n--------------------------------\n[0] prune_out_channels on network.model.21.conv (Conv2d(112, 128, kernel_size=(3, 3), stride=(2, 2), padding=(1, 1), bias=False)) => prune_out_channels on network.model.21.conv (Conv2d(112, 128, kernel_size=(3, 3), stride=(2, 2), padding=(1, 1), bias=False)), len(idxs)=16\n[1] prune_out_channels on network.model.21.conv (Conv2d(112, 128, kernel_size=(3, 3), stride=(2, 2), padding=(1, 1), bias=False)) => prune_out_channels on network.model.21.bn (BatchNorm2d(128, eps=0.001, momentum=0.03, affine=True, track_running_stats=True)), len(idxs)=16\n[2] prune_out_channels on network.model.21.bn (BatchNorm2d(128, eps=0.001, momentum=0.03, affine=True, track_running_stats=True)) => prune_out_channels on _ElementWiseOp_85(SiluBackward0), len(idxs)=16\n[3] prune_out_channels on _ElementWiseOp_85(SiluBackward0) => prune_out_channels on _ConcatOp_84([0, 128, 240]), len(idxs)=16\n[4] prune_out_channels on _ConcatOp_84([0, 128, 240]) => prune_in_channels on network.model.23.cv2.conv (Conv2d(240, 112, kernel_size=(1, 1), stride=(1, 1), bias=False)), len(idxs)=16\n[5] prune_out_channels on _ConcatOp_84([0, 128, 240]) => prune_in_channels on network.model.23.cv1.conv (Conv2d(240, 128, kernel_size=(1, 1), stride=(1, 1), bias=False)), len(idxs)=16\n--------------------------------\n",
+    "\n--------------------------------\n          Pruning Group\n--------------------------------\n[0] prune_out_channels on network.model.23.m.0.cv2.conv (Conv2d(128, 128, kernel_size=(3, 3), stride=(1, 1), padding=(1, 1), bias=False)) => prune_out_channels on network.model.23.m.0.cv2.conv (Conv2d(128, 128, kernel_size=(3, 3), stride=(1, 1), padding=(1, 1), bias=False)), len(idxs)=16\n[1] prune_out_channels on network.model.23.m.0.cv2.conv (Conv2d(128, 128, kernel_size=(3, 3), stride=(1, 1), padding=(1, 1), bias=False)) => prune_out_channels on network.model.23.m.0.cv2.bn (BatchNorm2d(128, eps=0.001, momentum=0.03, affine=True, track_running_stats=True)), len(idxs)=16\n[2] prune_out_channels on network.model.23.m.0.cv2.bn (BatchNorm2d(128, eps=0.001, momentum=0.03, affine=True, track_running_stats=True)) => prune_out_channels on _ElementWiseOp_82(SiluBackward0), len(idxs)=16\n[3] prune_out_channels on _ElementWiseOp_82(SiluBackward0) => prune_out_channels on _ConcatOp_81([0, 128, 240]), len(idxs)=16\n[4] prune_out_channels on _ConcatOp_81([0, 128, 240]) => prune_in_channels on network.model.23.cv3.conv (Conv2d(240, 224, kernel_size=(1, 1), stride=(1, 1), bias=False)), len(idxs)=16\n--------------------------------\n",
+    "\n--------------------------------\n          Pruning Group\n--------------------------------\n[0] prune_out_channels on network.model.23.m.0.cv1.conv (Conv2d(128, 128, kernel_size=(1, 1), stride=(1, 1), bias=False)) => prune_out_channels on network.model.23.m.0.cv1.conv (Conv2d(128, 128, kernel_size=(1, 1), stride=(1, 1), bias=False)), len(idxs)=16\n[1] prune_out_channels on network.model.23.m.0.cv1.conv (Conv2d(128, 128, kernel_size=(1, 1), stride=(1, 1), bias=False)) => prune_out_channels on network.model.23.m.0.cv1.bn (BatchNorm2d(128, eps=0.001, momentum=0.03, affine=True, track_running_stats=True)), len(idxs)=16\n[2] prune_out_channels on network.model.23.m.0.cv1.bn (BatchNorm2d(128, eps=0.001, momentum=0.03, affine=True, track_running_stats=True)) => prune_out_channels on _ElementWiseOp_86(SiluBackward0), len(idxs)=16\n[3] prune_out_channels on _ElementWiseOp_86(SiluBackward0) => prune_in_channels on network.model.23.m.0.cv2.conv (Conv2d(128, 112, kernel_size=(3, 3), stride=(1, 1), padding=(1, 1), bias=False)), len(idxs)=16\n--------------------------------\n",
+    "\n--------------------------------\n          Pruning Group\n--------------------------------\n[0] prune_out_channels on network.model.23.cv1.conv (Conv2d(224, 128, kernel_size=(1, 1), stride=(1, 1), bias=False)) => prune_out_channels on network.model.23.cv1.conv (Conv2d(224, 128, kernel_size=(1, 1), stride=(1, 1), bias=False)), len(idxs)=16\n[1] prune_out_channels on network.model.23.cv1.conv (Conv2d(224, 128, kernel_size=(1, 1), stride=(1, 1), bias=False)) => prune_out_channels on network.model.23.cv1.bn (BatchNorm2d(128, eps=0.001, momentum=0.03, affine=True, track_running_stats=True)), len(idxs)=16\n[2] prune_out_channels on network.model.23.cv1.bn (BatchNorm2d(128, eps=0.001, momentum=0.03, affine=True, track_running_stats=True)) => prune_out_channels on _ElementWiseOp_87(SiluBackward0), len(idxs)=16\n[3] prune_out_channels on _ElementWiseOp_87(SiluBackward0) => prune_in_channels on network.model.23.m.0.cv1.conv (Conv2d(128, 112, kernel_size=(1, 1), stride=(1, 1), bias=False)), len(idxs)=16\n--------------------------------\n"
+  ],
+  "history": [
+    [
+      "network.model.17.cv3.conv",
+      true,
+      [
+        5,
+        18,
+        26,
+        27,
+        34,
+        37,
+        45,
+        51
+      ]
+    ],
+    [
+      "network.model.17.cv2.conv",
+      true,
+      [
+        4,
+        5,
+        10,
+        18,
+        19,
+        20,
+        23,
+        31
+      ]
+    ],
+    [
+      "network.model.4.cv3.conv",
+      true,
+      [
+        2,
+        4,
+        33,
+        40,
+        46,
+        48,
+        54,
+        61
+      ]
+    ],
+    [
+      "network.model.4.cv2.conv",
+      true,
+      [
+        3,
+        4,
+        7,
+        21,
+        23,
+        26,
+        27,
+        31
+      ]
+    ],
+    [
+      "network.model.3.conv",
+      true,
+      [
+        6,
+        11,
+        14,
+        19,
+        21,
+        31,
+        37,
+        42
+      ]
+    ],
+    [
+      "network.model.2.cv3.conv",
+      true,
+      [
+        2,
+        6,
+        12,
+        15,
+        19,
+        25,
+        27,
+        29
+      ]
+    ],
+    [
+      "network.model.1.conv",
+      true,
+      [
+        1,
+        5,
+        6,
+        20,
+        24,
+        25,
+        28,
+        31
+      ]
+    ],
+    [
+      "network.model.4.m.1.cv2.conv",
+      true,
+      [
+        4,
+        9,
+        16,
+        21,
+        27,
+        28,
+        29,
+        30
+      ]
+    ],
+    [
+      "network.model.4.m.1.cv1.conv",
+      true,
+      [
+        2,
+        19,
+        20,
+        21,
+        25,
+        27,
+        28,
+        30
+      ]
+    ],
+    [
+      "network.model.4.m.0.cv1.conv",
+      true,
+      [
+        0,
+        7,
+        19,
+        23,
+        25,
+        29,
+        30,
+        31
+      ]
+    ],
+    [
+      "network.model.14.conv",
+      true,
+      [
+        3,
+        9,
+        10,
+        22,
+        35,
+        37,
+        40,
+        51
+      ]
+    ],
+    [
+      "network.model.13.cv3.conv",
+      true,
+      [
+        6,
+        29,
+        42,
+        44,
+        45,
+        51,
+        59,
+        61,
+        67,
+        70,
+        75,
+        79,
+        90,
+        93,
+        94,
+        108
+      ]
+    ],
+    [
+      "network.model.13.cv2.conv",
+      true,
+      [
+        5,
+        6,
+        13,
+        17,
+        19,
+        42,
+        43,
+        55
+      ]
+    ],
+    [
+      "network.model.6.cv3.conv",
+      true,
+      [
+        5,
+        7,
+        20,
+        26,
+        30,
+        32,
+        33,
+        41,
+        49,
+        52,
+        55,
+        61,
+        92,
+        106,
+        113,
+        114
+      ]
+    ],
+    [
+      "network.model.6.cv2.conv",
+      true,
+      [
+        0,
+        1,
+        3,
+        14,
+        18,
+        38,
+        45,
+        56
+      ]
+    ],
+    [
+      "network.model.5.conv",
+      true,
+      [
+        0,
+        5,
+        17,
+        27,
+        29,
+        44,
+        45,
+        47,
+        57,
+        58,
+        69,
+        79,
+        81,
+        86,
+        99,
+        105
+      ]
+    ],
+    [
+      "network.model.6.m.2.cv2.conv",
+      true,
+      [
+        3,
+        4,
+        16,
+        17,
+        33,
+        34,
+        49,
+        63
+      ]
+    ],
+    [
+      "network.model.6.m.2.cv1.conv",
+      true,
+      [
+        0,
+        2,
+        9,
+        26,
+        29,
+        30,
+        31,
+        56
+      ]
+    ],
+    [
+      "network.model.6.m.1.cv1.conv",
+      true,
+      [
+        1,
+        2,
+        6,
+        10,
+        25,
+        52,
+        55,
+        56
+      ]
+    ],
+    [
+      "network.model.6.m.0.cv1.conv",
+      true,
+      [
+        4,
+        7,
+        26,
+        34,
+        37,
+        39,
+        59,
+        60
+      ]
+    ],
+    [
+      "network.model.10.conv",
+      true,
+      [
+        1,
+        4,
+        11,
+        25,
+        42,
+        58,
+        66,
+        82,
+        86,
+        91,
+        96,
+        104,
+        113,
+        115,
+        119,
+        126
+      ]
+    ],
+    [
+      "network.model.9.cv2.conv",
+      true,
+      [
+        0,
+        9,
+        12,
+        14,
+        19,
+        29,
+        33,
+        34,
+        35,
+        42,
+        43,
+        45,
+        54,
+        67,
+        85,
+        92,
+        101,
+        111,
+        112,
+        118,
+        124,
+        142,
+        144,
+        146,
+        173,
+        184,
+        187,
+        196,
+        203,
+        227,
+        250,
+        254
+      ]
+    ],
+    [
+      "network.model.9.cv1.conv",
+      true,
+      [
+        1,
+        19,
+        20,
+        27,
+        44,
+        53,
+        54,
+        64,
+        74,
+        79,
+        81,
+        82,
+        88,
+        90,
+        91,
+        94
+      ]
+    ],
+    [
+      "network.model.8.cv3.conv",
+      true,
+      [
+        2,
+        4,
+        11,
+        18,
+        24,
+        38,
+        43,
+        54,
+        55,
+        61,
+        91,
+        94,
+        103,
+        119,
+        120,
+        128,
+        138,
+        141,
+        149,
+        152,
+        164,
+        170,
+        177,
+        186,
+        204,
+        205,
+        210,
+        211,
+        216,
+        234,
+        242,
+        244
+      ]
+    ],
+    [
+      "network.model.8.cv2.conv",
+      true,
+      [
+        3,
+        10,
+        13,
+        34,
+        44,
+        47,
+        55,
+        69,
+        72,
+        74,
+        79,
+        87,
+        103,
+        110,
+        111,
+        113
+      ]
+    ],
+    [
+      "network.model.7.conv",
+      true,
+      [
+        2,
+        3,
+        7,
+        16,
+        22,
+        24,
+        28,
+        31,
+        53,
+        54,
+        55,
+        79,
+        107,
+        116,
+        120,
+        127,
+        132,
+        138,
+        148,
+        165,
+        174,
+        176,
+        189,
+        194,
+        195,
+        197,
+        204,
+        208,
+        209,
+        211,
+        213,
+        229
+      ]
+    ],
+    [
+      "network.model.8.m.0.cv2.conv",
+      true,
+      [
+        9,
+        12,
+        25,
+        28,
+        35,
+        38,
+        56,
+        66,
+        73,
+        77,
+        79,
+        84,
+        87,
+        105,
+        111,
+        115
+      ]
+    ],
+    [
+      "network.model.8.m.0.cv1.conv",
+      true,
+      [
+        14,
+        19,
+        21,
+        23,
+        25,
+        27,
+        38,
+        41,
+        44,
+        49,
+        52,
+        75,
+        78,
+        96,
+        97,
+        102
+      ]
+    ],
+    [
+      "network.model.13.m.0.cv2.conv",
+      true,
+      [
+        7,
+        18,
+        37,
+        41,
+        44,
+        51,
+        52,
+        56
+      ]
+    ],
+    [
+      "network.model.13.m.0.cv1.conv",
+      true,
+      [
+        13,
+        17,
+        21,
+        23,
+        27,
+        47,
+        49,
+        63
+      ]
+    ],
+    [
+      "network.model.13.cv1.conv",
+      true,
+      [
+        8,
+        13,
+        16,
+        22,
+        33,
+        40,
+        42,
+        62
+      ]
+    ],
+    [
+      "network.model.17.m.0.cv2.conv",
+      true,
+      [
+        10,
+        14,
+        15,
+        18,
+        22,
+        25,
+        28,
+        29
+      ]
+    ],
+    [
+      "network.model.17.m.0.cv1.conv",
+      true,
+      [
+        16,
+        17,
+        19,
+        20,
+        26,
+        28,
+        30,
+        31
+      ]
+    ],
+    [
+      "network.model.17.cv1.conv",
+      true,
+      [
+        0,
+        17,
+        18,
+        20,
+        22,
+        25,
+        27,
+        31
+      ]
+    ],
+    [
+      "network.model.20.cv3.conv",
+      true,
+      [
+        2,
+        6,
+        11,
+        14,
+        17,
+        19,
+        32,
+        39,
+        74,
+        78,
+        100,
+        104,
+        106,
+        120,
+        125,
+        126
+      ]
+    ],
+    [
+      "network.model.20.cv2.conv",
+      true,
+      [
+        11,
+        12,
+        17,
+        33,
+        37,
+        52,
+        53,
+        54
+      ]
+    ],
+    [
+      "network.model.18.conv",
+      true,
+      [
+        15,
+        16,
+        18,
+        20,
+        33,
+        41,
+        54,
+        62
+      ]
+    ],
+    [
+      "network.model.20.m.0.cv2.conv",
+      true,
+      [
+        5,
+        6,
+        7,
+        9,
+        11,
+        28,
+        42,
+        61
+      ]
+    ],
+    [
+      "network.model.20.m.0.cv1.conv",
+      true,
+      [
+        8,
+        14,
+        15,
+        21,
+        38,
+        44,
+        48,
+        50
+      ]
+    ],
+    [
+      "network.model.20.cv1.conv",
+      true,
+      [
+        8,
+        14,
+        16,
+        18,
+        22,
+        39,
+        53,
+        54
+      ]
+    ],
+    [
+      "network.model.23.cv3.conv",
+      true,
+      [
+        1,
+        6,
+        9,
+        15,
+        42,
+        46,
+        57,
+        77,
+        79,
+        80,
+        94,
+        95,
+        102,
+        112,
+        118,
+        128,
+        131,
+        132,
+        147,
+        160,
+        164,
+        169,
+        187,
+        192,
+        199,
+        202,
+        207,
+        214,
+        220,
+        224,
+        237,
+        239
+      ]
+    ],
+    [
+      "network.model.23.cv2.conv",
+      true,
+      [
+        1,
+        2,
+        19,
+        24,
+        51,
+        59,
+        68,
+        73,
+        85,
+        90,
+        91,
+        96,
+        101,
+        119,
+        124,
+        126
+      ]
+    ],
+    [
+      "network.model.21.conv",
+      true,
+      [
+        3,
+        34,
+        47,
+        49,
+        54,
+        62,
+        65,
+        75,
+        80,
+        83,
+        94,
+        96,
+        98,
+        107,
+        123,
+        126
+      ]
+    ],
+    [
+      "network.model.23.m.0.cv2.conv",
+      true,
+      [
+        15,
+        29,
+        30,
+        35,
+        41,
+        45,
+        46,
+        51,
+        64,
+        67,
+        71,
+        75,
+        78,
+        79,
+        85,
+        117
+      ]
+    ],
+    [
+      "network.model.23.m.0.cv1.conv",
+      true,
+      [
+        3,
+        6,
+        14,
+        17,
+        23,
+        28,
+        30,
+        33,
+        47,
+        70,
+        78,
+        101,
+        102,
+        107,
+        111,
+        127
+      ]
+    ],
+    [
+      "network.model.23.cv1.conv",
+      true,
+      [
+        19,
+        21,
+        29,
+        31,
+        37,
+        41,
+        61,
+        63,
+        64,
+        68,
+        88,
+        99,
+        100,
+        103,
+        126,
+        127
+      ]
+    ]
+  ],
+  "checkpoint_bytes": 5947636
+}

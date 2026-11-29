@@ -1,0 +1,11 @@
+base_driver_node:
+  ros__parameters:
+    protocol_version: "6.0-rc1"
+    transport: "udp"
+    state_dir: ""
+    local_ip: "0.0.0.0"
+    local_port: 20001
+    mcu_ip: "192.168.10.5"
+    mcu_port: 20001
+    odom_frame: "odom"
+    base_frame: "base_link"

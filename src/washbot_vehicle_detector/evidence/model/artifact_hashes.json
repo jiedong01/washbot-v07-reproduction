@@ -1,0 +1,34 @@
+{
+  "downloads/yolov5n.pt": {
+    "bytes": 4062133,
+    "sha256": "4f180cf23ba0717ada0badd6c685026d73d48f184d00fc159c2641284b2ac0a3"
+  },
+  "downloads/yolov5n_baseline_640_nv12.bin": {
+    "bytes": 2430384,
+    "sha256": "c6447df0909520ada1f955a51d0f68ee6bc229fe8c7f5144a0646693bd8a3941"
+  },
+  "experiments/vehicle_baseline_640.pt": {
+    "bytes": 7591752,
+    "sha256": "3ff8ccaa30403d254e00341a38796ed88f7b1a0f5e462020d455cd7977efcaa2"
+  },
+  "experiments/vehicle_taylor50_raw.pt": {
+    "bytes": 6456326,
+    "sha256": "c9de2f71645966012f12be42f96f244b780589d4cca551cb2521923018604f72"
+  },
+  "experiments/vehicle_taylor50_recovered.pt": {
+    "bytes": 6481730,
+    "sha256": "a26ddcbff220a6bda8bc97ddf71ce09adc1d5c80b96869d953f4385accdcbd1b"
+  },
+  "experiments/vehicle_pruned_640.onnx": {
+    "bytes": 5947916,
+    "sha256": "d13a98177a7efaba17641afa7bb27d559057556a5cca6952ca92e6c190f6343a"
+  },
+  "experiments/compile_pruned_int16/output/vehicle_pruned_640.bin": {
+    "bytes": 6818039,
+    "sha256": "ad0d72dccc5bea80611afc4aa727f1767c4ba0b5f20a1ac47cdf820c136d1a55"
+  },
+  "experiments/compile_pruned_max/output/vehicle_pruned_640.bin": {
+    "bytes": 1968563,
+    "sha256": "2b92dcc46439de42bdbaee3dfe07d517ae1119da8bdded1ac632bf0721419de4"
+  }
+}

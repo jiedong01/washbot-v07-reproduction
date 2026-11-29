@@ -1,0 +1,639 @@
+{
+  "site_id": "20261124_site_v1",
+  "frame_id": "map",
+  "date_local": "2026-11-26",
+  "timezone": "Asia/Shanghai",
+  "branch": "feat/real-to-sim-semantic-bays",
+  "baseline": {
+    "tag": "washbot-offline-sim-20261125",
+    "commit": "914ce94671eb07c5b9b3cc458e9ddefc7e7a89e0",
+    "raw_data_commit": "f57efb07b7d6c3de201c13701296951f187215fd",
+    "raw_db_bytes": 81350656,
+    "raw_db_sha256": "2ffa239c66b27450e5e091e67dc9f308b3fa0749599541e3d8e677b971d19350",
+    "occupancy_yaml": "215144bfbeae6461868aa53660d253b1306556a21ece93488de9c89890b89df9",
+    "occupancy_pgm": "dc2b7ad8197d9ffd5836614de183957dfab1b15ae8cba05f2ec510c41458e34c",
+    "live_ros_data_sha256": "63754169d14a780d8b9a5b663a8200bbf05b9f0e13e2145119927c24f3fe8cc7",
+    "external_lidar": "34300099fadfc772965962dec837bf436706188f"
+  },
+  "map": {
+    "width": 203,
+    "height": 167,
+    "resolution": 0.05000000074505806,
+    "origin": [
+      -5.375000080093741,
+      -4.5750000681728125,
+      0.0
+    ],
+    "free_cells": 11279,
+    "occupied_cells": 577,
+    "unknown_cells": 22045,
+    "trajectory_length_m": 9.884869901850283,
+    "collision_boxes": 75,
+    "occupied_projection_cells": 577,
+    "laser_slice_mismatch_cells": 0,
+    "free_intrusion_cells": 0,
+    "unknown_intrusion_cells": 0,
+    "extrusion_height_m": 0.75,
+    "clouds": {
+      "laser": {
+        "status": "observed",
+        "points": 36112,
+        "within_image": 34586,
+        "points_over_occupied": 31085,
+        "xyz_min_m": [
+          -12.400130271911621,
+          -12.919026374816895,
+          0.41100001335144043
+        ],
+        "xyz_max_m": [
+          4.697911262512207,
+          4.60769510269165,
+          0.41100001335144043
+        ],
+        "occupied_z_p05_p50_p95_m": [
+          0.41100001335144043,
+          0.41100001335144043,
+          0.41100001335144043
+        ]
+      },
+      "rgbd": {
+        "status": "observed",
+        "points": 187319,
+        "within_image": 187319,
+        "points_over_occupied": 4163,
+        "xyz_min_m": [
+          -1.1641812324523926,
+          -2.0333189964294434,
+          0.20945262908935547
+        ],
+        "xyz_max_m": [
+          4.555920600891113,
+          3.0730440616607666,
+          1.7536300420761108
+        ],
+        "occupied_z_p05_p50_p95_m": [
+          0.8130993843078613,
+          1.0436897277832031,
+          1.2531554579734803
+        ]
+      }
+    },
+    "robot": {
+      "chassis_m": [
+        0.36,
+        0.36,
+        0.26
+      ],
+      "body_mass_kg": 12.0,
+      "drive_wheel_radius_m": 0.06,
+      "track_m": 0.3,
+      "wheel_width_m": 0.03,
+      "laser_world_at_spawn_m": [
+        0.0,
+        0.1605,
+        0.41100000000000003
+      ],
+      "laser_yaw_rad": 1.570796,
+      "approximate_caster_radius_m": 0.025,
+      "ground_clearance_m": 0.035
+    }
+  },
+  "navigation": [
+    {
+      "source": "validation",
+      "reachable_successes": 6,
+      "reachable_requests": 6,
+      "expected_unreachable_action_status": 6,
+      "truth_trace_length_m": 10.96601823113812,
+      "contacts": 0,
+      "minimum_physical_clearance_m": 0.06582615388900503,
+      "footprint_measurements": 2890,
+      "truth_endpoint_xy_error_range_m": [
+        0.11549810689381383,
+        0.18179612241723525
+      ],
+      "truth_endpoint_yaw_error_range_rad": [
+        0.12267959186045309,
+        0.1480707519101619
+      ],
+      "localization_p95_xy_m_yaw_rad": [
+        0.03547331354353403,
+        0.01802844993709848
+      ],
+      "unique_tf_edges": 7,
+      "continuous": {
+        "sim_s": 600.028,
+        "wall_s": 604.076120667858,
+        "rtf": 0.9932986580178298,
+        "missing_pose_samples": 0,
+        "largest_sample_gap_sim_s": 0.20800000000008367
+      },
+      "laser": {
+        "finite_matches": 257,
+        "beams": 360,
+        "hit_miss_agreement": 1.0,
+        "range_p95_error_m": 0.0321123416652273
+      }
+    },
+    {
+      "source": "validation/navigation-Su0KKv/validation",
+      "reachable_successes": 6,
+      "reachable_requests": 6,
+      "expected_unreachable_action_status": 6,
+      "truth_trace_length_m": 10.925883730122592,
+      "contacts": 0,
+      "minimum_physical_clearance_m": 0.04833493775815634,
+      "footprint_measurements": 2894,
+      "truth_endpoint_xy_error_range_m": [
+        0.0958357584714683,
+        0.1616917963911683
+      ],
+      "truth_endpoint_yaw_error_range_rad": [
+        0.10168922256755786,
+        0.1406381289049094
+      ],
+      "localization_p95_xy_m_yaw_rad": [
+        0.03803197753287032,
+        0.01667992144292917
+      ],
+      "unique_tf_edges": 7,
+      "continuous": {
+        "sim_s": 600.0279999999999,
+        "wall_s": 604.4256096971221,
+        "rtf": 0.9927243160670742,
+        "missing_pose_samples": 0,
+        "largest_sample_gap_sim_s": 0.20800000000008367
+      },
+      "laser": {
+        "finite_matches": 257,
+        "beams": 360,
+        "hit_miss_agreement": 1.0,
+        "range_p95_error_m": 0.0321123416652273
+      }
+    },
+    {
+      "source": "validation/navigation-5MIR5u/validation",
+      "reachable_successes": 6,
+      "reachable_requests": 6,
+      "expected_unreachable_action_status": 6,
+      "truth_trace_length_m": 11.358131018364462,
+      "contacts": 0,
+      "minimum_physical_clearance_m": 0.12223164574600959,
+      "footprint_measurements": 2894,
+      "truth_endpoint_xy_error_range_m": [
+        0.08675552336590976,
+        0.16856070391287248
+      ],
+      "truth_endpoint_yaw_error_range_rad": [
+        0.12715487144017296,
+        0.1618066851005671
+      ],
+      "localization_p95_xy_m_yaw_rad": [
+        0.04748625042590122,
+        0.021663728552523732
+      ],
+      "unique_tf_edges": 7,
+      "continuous": {
+        "sim_s": 600.0279999999999,
+        "wall_s": 604.5042197590228,
+        "rtf": 0.9925952216498881,
+        "missing_pose_samples": 0,
+        "largest_sample_gap_sim_s": 0.20800000000008367
+      },
+      "laser": {
+        "finite_matches": 257,
+        "beams": 360,
+        "hit_miss_agreement": 1.0,
+        "range_p95_error_m": 0.0321123416652273
+      }
+    }
+  ],
+  "contact_positive_control": {
+    "status": "PASS",
+    "pairs": [
+      [
+        "washbot::chassis::body_collision",
+        "sim_test_obstacle::box::collision"
+      ]
+    ],
+    "contact_events": 1,
+    "travel_to_contact_m": 0.17714461748219235
+  },
+  "geometry": {
+    "count": 1,
+    "candidates": [
+      {
+        "id": "bay_01",
+        "corners_m": [
+          [
+            -1.3075003589349967,
+            -1.2597040306014717
+          ],
+          [
+            4.59670367263089,
+            -0.19182072534703953
+          ],
+          [
+            4.122386145320565,
+            2.4306263559103574
+          ],
+          [
+            -1.7818178862453222,
+            1.362743050655925
+          ]
+        ],
+        "center_m": [
+          1.4074428931927836,
+          0.5854611626544426
+        ],
+        "yaw_rad": 0.1789338540176968,
+        "length_m": 6.000000000000001,
+        "width_m": 2.664996399755396,
+        "score": 0.8888586932486383,
+        "coverage": {
+          "free_ratio": 0.9988235281822323,
+          "occupied_ratio": 0.0002559085595496569,
+          "unknown_ratio": 0.0009205632582180423,
+          "outside_map_ratio": 0.0
+        },
+        "evidence": [
+          "两段已知占据边界长 6.04 / 5.33 m，约束了长轴方向与横向范围。",
+          "已观测自由面积占 99.9%，两端邻近通行采样中较高一侧有 60.4% 容得下参考底盘。",
+          "尺寸先验取自 dual_bay.yaml，端点、实际边界间距与栅格内缩量均参与搜索。"
+        ],
+        "uncertainties": [
+          "占据边缘限定了几何范围，地面标线的内缩距离和开放端位置均待视觉和现场核对。",
+          "图幅外和未观测单元计入未知。map 具有局部 SLAM 误差，车头方向未指定。"
+        ]
+      }
+    ],
+    "count_evidence": {
+      "fitted_segments": 3,
+      "supported_parallel_pairs": 1,
+      "pair_comparisons": [],
+      "note": "数量由相对的已知占据长边、栅格覆盖和候选间交叠共同确定。"
+    },
+    "digest": "257e58f8b5bd6d7b92156a5a7af2466ae3b13e6d45bc94c9e19f6706eae462a7"
+  },
+  "orthomosaic": {
+    "width": 812,
+    "height": 668,
+    "cell_m": 0.012500000186264515,
+    "source_frames": 328,
+    "optimized": 122,
+    "without_optimized": 206,
+    "coverage_ratio": 0.2677778679095012,
+    "coverage_m2": 22.694844426359055,
+    "known_free_coverage_ratio": 0.3931698288855395,
+    "depth_supported_area_m2": 17.208438012851406,
+    "consistency": {
+      "status": "keyframes_required",
+      "matches": 10989,
+      "pairs_matched": 252,
+      "p50_m": 0.17434856201580184,
+      "p95_m": 0.7253452637224087,
+      "threshold_m": 0.10000000149011612,
+      "metric": "XY separation of reciprocal SIFT matches after an independent image homography filter",
+      "applicability": "Internal agreement only. Split by viewpoint in reprojection_pairs.json.",
+      "pairs_file": "reprojection_pairs.json",
+      "matches_file": "reprojection_matches.csv"
+    },
+    "same_mark": {
+      "feature": "Intersection of the dark rectangular floor seam and lower edge of the curved white paint",
+      "observations": [
+        {
+          "id": 224,
+          "pixel": [
+            209,
+            54
+          ],
+          "map_xyz_m": [
+            3.3021322384504113,
+            -0.7184156602853053,
+            1.2459405294542725
+          ],
+          "raw_depth_mm": 0
+        },
+        {
+          "id": 238,
+          "pixel": [
+            289,
+            30
+          ],
+          "map_xyz_m": [
+            3.536446350824903,
+            -0.8001777743401013,
+            1.3134304864205895
+          ],
+          "raw_depth_mm": 2626
+        }
+      ],
+      "pick_uncertainty_px": 3,
+      "method": "Visually inspected the same small mark in each archived JPEG. Both samples are inside their floor support mask. This feature measures internal mosaic agreement.",
+      "map_xy_difference_m": 0.24816959232056504,
+      "image": "landmark_check.png"
+    },
+    "repeat": {
+      "status": "PASS",
+      "file_hashes_compared": 912,
+      "stable_manifest_sha256": "42de2ba402e120e705d2e3bb860468e1bda10351a7e492e9cf4cc89aa05570f9"
+    }
+  },
+  "model": {
+    "model": "gpt-6.1-terra",
+    "reasoning_effort": "max",
+    "image_id": "ground_sheet_ef4494fe555d9307",
+    "status": "PASS",
+    "geometry_validation": "NO_BOUNDARY_PROPOSED",
+    "bays": [
+      {
+        "comparison": null,
+        "confidence": 0.42,
+        "corners_m": [],
+        "evidence": [
+          "frame_269 · 白色条带局部可见，是否限定工位及对应哪条边均不确定。",
+          "frame_269 · 排水篦及其边缘，不能作为工位漆线。",
+          "frame_238 · 同一地面纹理点，两次配准相差0.248米；单点不能确定边向。"
+        ],
+        "id": "bay_01",
+        "localized_evidence": [
+          {
+            "description": "白色条带局部可见，是否限定工位及对应哪条边均不确定。",
+            "edge_index": -1,
+            "feature": "L1",
+            "observed": [
+              true,
+              true
+            ],
+            "points_m": [
+              [
+                1.7974945154181245,
+                -0.7511964055945184
+              ],
+              [
+                0.7664458903293354,
+                -0.8571996152798731
+              ]
+            ],
+            "points_px": [
+              {
+                "x": 317,
+                "y": 86
+              },
+              {
+                "x": 517,
+                "y": 117
+              }
+            ],
+            "source_id": "frame_269"
+          },
+          {
+            "description": "排水篦及其边缘，不能作为工位漆线。",
+            "edge_index": -1,
+            "feature": "L2",
+            "observed": [
+              true,
+              true
+            ],
+            "points_m": [
+              [
+                2.3070144080830675,
+                0.3276972191353633
+              ],
+              [
+                0.9297700838800093,
+                -0.22959635019081892
+              ]
+            ],
+            "points_px": [
+              {
+                "x": 139,
+                "y": 278
+              },
+              {
+                "x": 471,
+                "y": 237
+              }
+            ],
+            "source_id": "frame_269"
+          },
+          {
+            "description": "同一地面纹理点，两次配准相差0.248米；单点不能确定边向。",
+            "edge_index": -1,
+            "feature": "P1",
+            "observed": [
+              true
+            ],
+            "points_m": [
+              [
+                3.536446350824903,
+                -0.8001777743401013
+              ]
+            ],
+            "points_px": [
+              {
+                "x": 236,
+                "y": 21
+              }
+            ],
+            "source_id": "frame_238"
+          }
+        ],
+        "method": "none",
+        "proposed_corners_m": [],
+        "requires_manual_confirmation": true,
+        "same_bay_as": "",
+        "status": "insufficient_evidence",
+        "uncertainties": [
+          "E0与白色条带的对应未证实；E1、E2、E3缺少可靠的限定漆线。",
+          "正射一致性P95约0.725米，需结合关键帧及现场复核。"
+        ],
+        "usable": false,
+        "validation_errors": []
+      }
+    ],
+    "request_sha256": "f64d98abaf7d896f2005c870e35a5fa68f0e6b8daf336435b95ab1f795add47d",
+    "accounting": {
+      "completed_model_responses": 2,
+      "gateway_accounted_usd": 0.09599,
+      "generations_without_matched_charge": 0,
+      "input_tokens": 6330,
+      "model_generations_with_usage": 3,
+      "output_tokens": 17616,
+      "responses_post_attempts": 4,
+      "total_tokens": 23946
+    },
+    "raw_response_sha256": "91b1570634b74b2f61ba1a38bb11b070c42d4d89c24142ab023621e2d35d58cb",
+    "last_generation_wall_s": 108.50087953312322,
+    "projection": {
+      "max_roundtrip_px": 1.2710574864626038e-13,
+      "observed_anchors": 5,
+      "scope": "Numerical reprojection in the archived camera/map calibration, not absolute accuracy"
+    },
+    "replay": "PASS"
+  },
+  "editor": {
+    "acceptance": {
+      "T17": {
+        "loaded_layers": {
+          "occupancy": [
+            203,
+            167
+          ],
+          "ortho": [
+            812,
+            668
+          ],
+          "quality": [
+            812,
+            668
+          ],
+          "observed": [
+            812,
+            668
+          ],
+          "laser": [
+            812,
+            668
+          ],
+          "rgbd": [
+            812,
+            668
+          ],
+          "free": [
+            203,
+            167
+          ],
+          "occupied": [
+            203,
+            167
+          ],
+          "unknown": [
+            203,
+            167
+          ]
+        },
+        "frame_count": 6,
+        "real_ai_status": "PASS",
+        "rgb_viewer_tested": true,
+        "actual_request_image_and_comparison_opened": true
+      },
+      "T18": {
+        "base": {
+          "128": [
+            128,
+            128,
+            128
+          ],
+          "0": [
+            0,
+            0,
+            0
+          ],
+          "254": [
+            254,
+            254,
+            254
+          ]
+        },
+        "after_zoom_pan": {
+          "128": [
+            128,
+            128,
+            128
+          ],
+          "0": [
+            0,
+            0,
+            0
+          ],
+          "254": [
+            254,
+            254,
+            254
+          ]
+        },
+        "watermark": "map metres at cell centres"
+      },
+      "T10": {
+        "unknown_canvas_value": [
+          128,
+          128,
+          128
+        ],
+        "unknown_cell_count": 22045
+      },
+      "T19": {
+        "whole_bay_delta_m": 0.3958591234694514,
+        "rectangular_corner_delta_m": 0.3091547088485418,
+        "free_corner_delta_m": 0.31742244684398613,
+        "rotate_undo_add_remove_restore": true,
+        "ai_restore_available": false,
+        "accepted_ai_restore_display_fixture": true
+      },
+      "semantic_reader": {
+        "pending_declined": true,
+        "wrong_map_declined": true,
+        "confirmed_fixture_ids": [
+          "bay_01"
+        ],
+        "polygons_equal": true,
+        "verified_source_hashes": [
+          "ai",
+          "ai_response",
+          "geometry",
+          "vision"
+        ]
+      },
+      "T20_T21_T22": {
+        "fixture_revision": 2,
+        "confirmed_at": "2026-11-26T08:15:47.910888+00:00",
+        "reloaded_exactly": true,
+        "stale_write_status": 409,
+        "invalid_polygon_status": 400
+      }
+    },
+    "field_at_delivery": {
+      "confirmation_status": "pending",
+      "confirmed_at": null,
+      "revision": 0
+    }
+  },
+  "workstation": {
+    "geometry": {
+      "wall_s": 0.17308778688311577,
+      "cpu_s": 0.171723114,
+      "peak_rss_kib": 139776,
+      "cpu_only": true,
+      "model_calls": 0
+    },
+    "vision": {
+      "wall_s": 15.32781644188799,
+      "decode_wall_s": 2.4419280129950494,
+      "fusion_wall_s": 12.07079388294369,
+      "validation_wall_s": 0.8150950470007956,
+      "cpu_s": 15.459100235000001,
+      "parent_peak_rss_kib": 239556,
+      "child_peak_rss_kib": 146724,
+      "processing": "XPS CPU, one OpenCV worker, no GPU or model requests"
+    },
+    "sim_gui": {
+      "scope": "live Gazebo server and GUI, RViz, ROS graph, stationary",
+      "wall_sample_s": 8.083126221084967,
+      "process_pss_mib": 1531.5751953125,
+      "gpu_process_framebuffer_mib": 366,
+      "average_cpu_cores": 1.2866309043735318
+    },
+    "review": {
+      "scope": "localhost /api/inspect with frame evidence, existing persisted bay, 15 sequential requests",
+      "server_pss_mib": 84.341796875,
+      "latency_ms_p50": 3.8846060633659363,
+      "latency_ms_p95": 4.3123682495206594
+    }
+  },
+  "local_recording": {
+    "path": "evidence/navigation-and-bay-review.mp4",
+    "duration_s": 55.0,
+    "sha256": "9b38d54496adfe063f97411408bbac0fc9ec8574f13fff225792981e7b11ae47"
+  }
+}

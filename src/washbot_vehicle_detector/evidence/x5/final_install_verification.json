@@ -1,0 +1,35 @@
+{
+  "status": "PASS",
+  "package_share": "/home/sunrise/ros2_ws/install/washbot_vehicle_detector/share/washbot_vehicle_detector",
+  "imported_module": "/home/sunrise/ros2_ws/install/washbot_vehicle_detector/lib/python3.10/site-packages/washbot_vehicle_detector/__init__.py",
+  "model_path": "/home/sunrise/ros2_ws/install/washbot_vehicle_detector/share/washbot_vehicle_detector/models/vehicle_pruned_int8w_int16a.bin",
+  "model_sha256": "ad0d72dccc5bea80611afc4aa727f1767c4ba0b5f20a1ac47cdf820c136d1a55",
+  "bin_bytes": 6818039,
+  "positive": {
+    "present": true,
+    "detections": [
+      {
+        "bbox": [
+          24.915803909301758,
+          0.0,
+          640.0,
+          400.0
+        ],
+        "score": 0.6036081314086914,
+        "class_name": "vehicle"
+      }
+    ]
+  },
+  "positive_timings_ms": {
+    "preprocess": 6.768364997697063,
+    "bpu_runtime_call": 18.857139002648182,
+    "postprocess": 5.790700000943616,
+    "end_to_end": 31.41620400128886
+  },
+  "negative": {
+    "present": false,
+    "detections": []
+  },
+  "training_frameworks_imported": [],
+  "source_and_installed_metadata_report_match": true
+}

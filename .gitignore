@@ -1,0 +1,121 @@
+# ROS2 build outputs
+build/
+install/
+log/
+/build_v2/
+/install_v2/
+/log_v2/
+/.washbot_v2_candidate.json
+# Independently pinned source; import into src using washbot_external.repos.
+/src/sllidar_ros2/
+.protocol41_*/
+.protocol42_*/
+/rosbag/
+/rosbag2_*/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# VS Code cache
+.vscode/.browse_c_cpp.db*
+.vscode/ipch/
+
+# Temporary files
+*.tmp
+*.bak
+*.swp
+*~
+
+# Runtime/debug outputs. Curated maps and bags can be tracked by path.
+/debug_maps/
+/debug_sessions/
+/captures/tmp/
+/captures/*.pcap
+/captures/*.pcapng
+/test-results/
+/Testing/Temporary/
+
+# Generic C/C++ build outputs
+**/build/
+**/cmake-build-*/
+**/*.o
+**/*.so
+**/*.a
+**/*.out
+
+# Lidar SDK local build/cache
+third_party/unilidar_sdk2/**/build/
+third_party/unilidar_sdk2/**/*.o
+third_party/unilidar_sdk2/**/*.so
+third_party/unilidar_sdk2/**/*.a
+
+# Do not upload inner git backup
+third_party/unilidar_sdk2/.git_backup_unilidar/
+# Unilidar SDK build outputs
+third_party/unilidar_sdk2/unitree_lidar_sdk/bin/
+third_party/unilidar_sdk2/**/build/
+third_party/unilidar_sdk2/**/*.o
+third_party/unilidar_sdk2/**/*.so
+third_party/unilidar_sdk2/**/*.a
+
+# Manual photo capture sessions (images, clouds, device logs)
+/captures/photo_mode/
+
+# Local tools, CMake scratch and editor state
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+/.venv-vehicle/
+.idea/
+.vscode/.cache/
+.DS_Store
+Thumbs.db
+
+# Machine-specific environment and credentials
+.env
+.env.*
+!.env.example
+!.env.sample
+!.env.template
+!.env.*.example
+.envrc.local
+/.env.d/
+/.local-config/
+.git-credentials
+.netrc
+.aws/credentials
+credentials.local.*
+.ssh/
+id_rsa
+id_ed25519
+id_ecdsa
+id_dsa
+id_rsa_*
+!id_rsa_*.pub
+id_ed25519_*
+!id_ed25519_*.pub
+*.private-key
+*.p12
+*.pfx
+
+# Dated field recovery / delivery archives retained on the RDK.
+/codex_product/
+/dual_bay_backups/
+/dual_bay_delivery_20261103/
+/bay_alignment_delivery_20261111/
+/washbot_cleanup_20261119/
+/washbot_input_timeout_20261119/
+/washbot_p6_recovery_20261119/
+
+# Optional field photos and their unredacted image report.
+/src/washbot_vehicle_detector/samples/no_vehicle_office.jpg
+/src/washbot_vehicle_detector/samples/vehicle_oak.png
+/src/washbot_vehicle_detector/tools/site_reference/rgb_0001_20260927_153751_936491.png
+/src/washbot_vehicle_detector/tools/site_reference/rgb_0001_20260927_155743_275206.png
+/src/washbot_vehicle_detector/evidence/video_test_20261031/TEST_REPORT.pdf
+/site_runs/

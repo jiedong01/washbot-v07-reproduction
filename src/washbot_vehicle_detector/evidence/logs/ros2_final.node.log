@@ -1,0 +1,24 @@
+[INFO] [launch]: All log files can be found below /tmp/washbot_vehicle_ros_logs_final/2026-10-31-14-56-38-970379-washbot-5963
+[INFO] [launch]: Default logging verbosity is set to INFO
+[INFO] [vehicle_detector-1]: process started with pid [5973]
+[vehicle_detector-1] [BPU_PLAT]BPU Platform Version(1.3.6)! soc info(x5)
+[vehicle_detector-1] [HBRT] set log level as 0. version = 3.15.55.0
+[vehicle_detector-1] [DNN] Runtime version = 1.24.5_(3.15.55 HBRT)
+[vehicle_detector-1] [A][DNN][packed_model.cpp:247][Model](2026-10-31,14:56:41.617.831) [HorizonRT] The model builder version = 1.24.3
+[vehicle_detector-1] [INFO] [1793429801.932688380] [vehicle_detector]: Loaded one vehicle model on hobot_dnn.pyeasy_dnn / X5 BPU; caching /washbot/camera/color/image_raw; waiting for /vehicle/detect
+[vehicle_detector-1] [ERROR] [1793429804.494235765] [vehicle_detector]: Vehicle detection failed: Unrecognized image encoding [invalid_encoding]
+[WARNING] [launch]: user interrupted with ctrl-c (SIGINT)
+[INFO] [vehicle_detector-1]: sending signal 'SIGINT' to process[vehicle_detector-1]
+[vehicle_detector-1] Traceback (most recent call last):
+[vehicle_detector-1]   File "/home/sunrise/ros2_ws/install/washbot_vehicle_detector/lib/washbot_vehicle_detector/vehicle_detector", line 33, in <module>
+[vehicle_detector-1]     sys.exit(load_entry_point('washbot-vehicle-detector==0.1.0', 'console_scripts', 'vehicle_detector')())
+[vehicle_detector-1]   File "/home/sunrise/ros2_ws/install/washbot_vehicle_detector/lib/python3.10/site-packages/washbot_vehicle_detector/node.py", line 96, in main
+[vehicle_detector-1]     node.destroy_node()
+[vehicle_detector-1]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/node.py", line 1692, in destroy_node
+[vehicle_detector-1]     self.destroy_service(self._services[0])
+[vehicle_detector-1]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/node.py", line 1616, in destroy_service
+[vehicle_detector-1]     service.destroy()
+[vehicle_detector-1]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/service.py", line 93, in destroy
+[vehicle_detector-1]     self.__service.destroy_when_not_in_use()
+[vehicle_detector-1] KeyboardInterrupt
+[ERROR] [vehicle_detector-1]: process has died [pid 5973, exit code -2, cmd '/home/sunrise/ros2_ws/install/washbot_vehicle_detector/lib/washbot_vehicle_detector/vehicle_detector --ros-args --params-file /home/sunrise/ros2_ws/install/washbot_vehicle_detector/share/washbot_vehicle_detector/config/detector.yaml --params-file /tmp/launch_params_7sps27iq'].

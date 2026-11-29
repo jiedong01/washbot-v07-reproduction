@@ -1,0 +1,7 @@
+# Explicit development overlay; load AFTER base_driver_protocol5.yaml.
+# Physical hardware: ULTRASONIC + IMU_ON_MCU. No Camera or Spray.
+base_driver_node:
+  ros__parameters:
+    hardware_profile: "motion_only"
+    device_info_required_capability_mask: 9
+    spray_enabled: false

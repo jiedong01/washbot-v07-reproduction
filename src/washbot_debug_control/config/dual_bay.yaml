@@ -1,0 +1,25 @@
+schema_version: 1
+# Physical deployment requires both full transforms and common-plane validation.
+camera_poses:
+  LEVEL: null
+  DOWN: null
+camera_validation: null
+# Existing nav2_params.yaml marks the 0.4m chassis footprint as temporary.
+# Supply measured full-robot polygon (m, base_footprint) and its source.
+physical_footprint_validation: null
+camera_settle_s: 2.0
+sweep_interval_s: 8.0
+sweep_half_range_deg: 15.0
+confidence: 0.90
+confirm_stationary_s: 30.0
+dwell_s: 10.0
+max_replans: 3
+blocked_wait_s: 2.0
+footprint_radius_m: 0.30
+clearance_m: 0.12
+bay_width_m: 3.0
+bay_length_m: 6.0
+prior_width_m: 8.0
+prior_length_m: 7.0
+# Must be measured for the real two-bay field; generic prior is never evidence.
+entrance_evidence_required: true

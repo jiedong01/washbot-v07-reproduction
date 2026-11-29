@@ -1,0 +1,8 @@
+vehicle_detector:
+  ros__parameters:
+    image_topic: /washbot/camera/color/image_raw
+    confidence_threshold: 0.40
+    nms_threshold: 0.45
+    input_size: 640
+    model_path: ""
+    max_image_age_seconds: 5.0

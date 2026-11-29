@@ -1,0 +1,50 @@
+{
+  "status": "PASS",
+  "input_mode": "archived photo replay, not a live camera",
+  "ros_domain_id": "166",
+  "checks": {
+    "no_image_is_error": {
+      "error": "no_image",
+      "detail": "No camera image has been received"
+    },
+    "positive_service_bool_and_boxes": {
+      "present": true,
+      "detections": [
+        {
+          "bbox": [
+            24.915803909301758,
+            0.0,
+            640.0,
+            400.0
+          ],
+          "score": 0.6036081314086914,
+          "class_name": "vehicle"
+        }
+      ]
+    },
+    "successful_negative_is_distinct": {
+      "present": false,
+      "detections": []
+    },
+    "bad_image_is_error_without_false_bool": {
+      "error": "inference_failed",
+      "detail": "Unrecognized image encoding [invalid_encoding]"
+    },
+    "idle_does_not_execute_bpu": true,
+    "stale_image_is_error": {
+      "error": "stale_image",
+      "detail": "Latest image is older than max_image_age_seconds"
+    }
+  },
+  "service_roundtrip_ms": [
+    2.9955380014143884,
+    39.24982600437943,
+    76.97836200532038,
+    10.453652997966856,
+    5.124367991811596
+  ],
+  "idle_cpu_percent_one_core": 1.3448378238074485,
+  "node_rss_kib": 152860,
+  "node_exit_code": 0,
+  "initialization_success_log_count": 1
+}

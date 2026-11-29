@@ -1,0 +1,2083 @@
+{
+  "count": 120,
+  "size": 640,
+  "seed": 20261030,
+  "layout": "NCHW float32 RGB 0..255, letterbox114; compiler scale=1/255",
+  "training_only": true,
+  "samples": [
+    {
+      "id": "000000128351",
+      "source_split": "train2017",
+      "labels": [
+        "0 0.486562 0.602254 0.750812 0.386513",
+        "0 0.886641 0.615328 0.0538125 0.0825241",
+        "0 0.967398 0.617466 0.0652031 0.0838343",
+        "0 0.973391 0.632457 0.0532188 0.0709634",
+        "0 0.925594 0.623131 0.0320937 0.0353565",
+        "0 0.941023 0.600742 0.0131406 0.0222929"
+      ],
+      "positive": true,
+      "split": "train",
+      "coco_url": "http://images.cocodataset.org/train2017/000000128351.jpg",
+      "url": "https://s3.amazonaws.com/images.cocodataset.org/train2017/000000128351.jpg",
+      "sha256": "e7fc2b90d20033e7c89056aa193ba8296a01f2884d310aadd5dc3e1f8d8e705e",
+      "bytes": 210021,
+      "calibration_image": "000000128351.jpg",
+      "calibration_tensor_sha256": "2bb7e1e35db9dcce835b1edc741ad7a9b3068b96cbff0e95788e43e13a324986"
+    },
+    {
+      "id": "000000258794",
+      "source_split": "train2017",
+      "labels": [
+        "0 0.062625 0.326969 0.0590938 0.0945625",
+        "0 0.730594 0.375677 0.08975 0.100062",
+        "0 0.420297 0.447646 0.461406 0.527958",
+        "0 0.21375 0.241302 0.244781 0.433188"
+      ],
+      "positive": true,
+      "split": "train",
+      "coco_url": "http://images.cocodataset.org/train2017/000000258794.jpg",
+      "url": "https://s3.amazonaws.com/images.cocodataset.org/train2017/000000258794.jpg",
+      "sha256": "427c86a36ea411d82360d21b2d639724f2cf169993548c177d78fe72aa950b3d",
+      "bytes": 180071,
+      "calibration_image": "000000258794.jpg",
+      "calibration_tensor_sha256": "5ab39a585892dc9310880948d34fd1e7138f45c90239b79705cfb197d1381bc4"
+    },
+    {
+      "id": "000000149679",
+      "source_split": "train2017",
+      "labels": [
+        "0 0.492211 0.329073 0.451391 0.320479",
+        "0 0.817266 0.470854 0.363219 0.678917",
+        "0 0.302656 0.232583 0.0932813 0.0733333",
+        "0 0.144898 0.233771 0.0383281 0.063375",
+        "0 0.324828 0.18275 0.0565625 0.0377083"
+      ],
+      "positive": true,
+      "split": "train",
+      "coco_url": "http://images.cocodataset.org/train2017/000000149679.jpg",
+      "url": "https://s3.amazonaws.com/images.cocodataset.org/train2017/000000149679.jpg",
+      "sha256": "60f49f5ec81c17e24bfbf414dd8ce46642baf7c8e7af3b34cf0d210f384f9533",
+      "bytes": 183114,
+      "calibration_image": "000000149679.jpg",
+      "calibration_tensor_sha256": "7fb41b96ebb6da9b4aa5b9757cb7d5faec4fe9a6c77273d21f8306916e12c741"
+    },
+    {
+      "id": "000000121235",
+      "source_split": "train2017",
+      "labels": [
+        "0 0.0932422 0.516162 0.0920781 0.0872585",
+        "0 0.0227031 0.518695 0.0454062 0.0855352",
+        "0 0.567352 0.543903 0.865297 0.912193"
+      ],
+      "positive": true,
+      "split": "train",
+      "coco_url": "http://images.cocodataset.org/train2017/000000121235.jpg",
+      "url": "https://s3.amazonaws.com/images.cocodataset.org/train2017/000000121235.jpg",
+      "sha256": "4c417b1d22ed0bd6be4c19a59bb631192fe39d5afe5a32146a3dd899cfdc95b0",
+      "bytes": 232304,
+      "calibration_image": "000000121235.jpg",
+      "calibration_tensor_sha256": "f6d21802cf3910b1f1dd2b46359e046461b3f30fdf44ad23e4a8fe5e80c24b38"
+    },
+    {
+      "id": "000000280898",
+      "source_split": "train2017",
+      "labels": [
+        "0 0.482578 0.602295 0.669094 0.534988"
+      ],
+      "positive": true,
+      "split": "train",
+      "coco_url": "http://images.cocodataset.org/train2017/000000280898.jpg",
+      "url": "https://s3.amazonaws.com/images.cocodataset.org/train2017/000000280898.jpg",
+      "sha256": "6c4269daff901c4cc96a32b5c541c0219f94bbed4fb232a4dbd57369ea176655",
+      "bytes": 259239,
+      "calibration_image": "000000280898.jpg",
+      "calibration_tensor_sha256": "131608d3951a5ae41e7f387421dd030fef35abeeb42c08de1af8ebb0d2cb7e83"
+    },
+    {
+      "id": "000000479805",
+      "source_split": "train2017",
+      "labels": [
+        "0 0.222333 0.670469 0.442167 0.238219",
+        "0 0.455094 0.632766 0.0716042 0.0502812",
+        "0 0.440281 0.611789 0.0438542 0.0198906"
+      ],
+      "positive": true,
+      "split": "train",
+      "coco_url": "http://images.cocodataset.org/train2017/000000479805.jpg",
+      "url": "https://s3.amazonaws.com/images.cocodataset.org/train2017/000000479805.jpg",
+      "sha256": "f55fc2deb2593db4e3d9275c16b64f828e8caedad20e7f0482521485695a6671",
+      "bytes": 90540,
+      "calibration_image": "000000479805.jpg",
+      "calibration_tensor_sha256": "daf1536cb5d1a9dd5331a1bcc7b9e4143d6a9501f52dcde2bfd61f6a490a7c4b"
+    },
+    {
+      "id": "000000492974",
+      "source_split": "train2017",
+      "labels": [
+        "0 0.0469141 0.912726 0.0911406 0.144397",
+        "0 0.530742 0.710113 0.938516 0.548317"
+      ],
+      "positive": true,
+      "split": "train",
+      "coco_url": "http://images.cocodataset.org/train2017/000000492974.jpg",
+      "url": "https://s3.amazonaws.com/images.cocodataset.org/train2017/000000492974.jpg",
+      "sha256": "a17f163d606181bd396f31005525aed0eb895dd117ea64a450410109b102557f",
+      "bytes": 129013,
+      "calibration_image": "000000492974.jpg",
+      "calibration_tensor_sha256": "c62a762e200acc29c7924cd0271621ae3fc74efea6d5bb23ca4183caf613a3a7"
+    },
+    {
+      "id": "000000237419",
+      "source_split": "train2017",
+      "labels": [
+        "0 0.650984 0.380514 0.356469 0.226972"
+      ],
+      "positive": true,
+      "split": "train",
+      "coco_url": "http://images.cocodataset.org/train2017/000000237419.jpg",
+      "url": "https://s3.amazonaws.com/images.cocodataset.org/train2017/000000237419.jpg",
+      "sha256": "ddc1c12f997fa303607b4169f11d0a12feef25f7167fd016ea418b65e10febde",
+      "bytes": 112880,
+      "calibration_image": "000000237419.jpg",
+      "calibration_tensor_sha256": "d4ef9b70f16df20576d3a8fa4c868f272520f0327c4d3eead3a460d89daffc26"
+    },
+    {
+      "id": "000000195685",
+      "source_split": "train2017",
+      "labels": [
+        "0 0.532138 0.480764 0.919497 0.907678",
+        "0 0.985511 0.461412 0.028978 0.0339958"
+      ],
+      "positive": true,
+      "split": "train",
+      "coco_url": "http://images.cocodataset.org/train2017/000000195685.jpg",
+      "url": "https://s3.amazonaws.com/images.cocodataset.org/train2017/000000195685.jpg",
+      "sha256": "1b4d5071ac7081018a953a008d950678d265f0a1202f48bee9dac329281e490b",
+      "bytes": 162764,
+      "calibration_image": "000000195685.jpg",
+      "calibration_tensor_sha256": "0dcb4b7eec1ac49e5941c834d6e0c4a27e914a99879ac16c53d26f13ad4c6df2"
+    },
+    {
+      "id": "000000542594",
+      "source_split": "train2017",
+      "labels": [
+        "0 0.097125 0.59768 0.123333 0.0633906"
+      ],
+      "positive": true,
+      "split": "train",
+      "coco_url": "http://images.cocodataset.org/train2017/000000542594.jpg",
+      "url": "https://s3.amazonaws.com/images.cocodataset.org/train2017/000000542594.jpg",
+      "sha256": "93e0f192657466cda2eabcaefd665354364aeefff2b732fab4c519489e756719",
+      "bytes": 203681,
+      "calibration_image": "000000542594.jpg",
+      "calibration_tensor_sha256": "fbbc58f28db17661ac81d2224f40ffad1e33f08dbc5c1e8f1a8a7e4549ee8736"
+    },
+    {
+      "id": "000000531224",
+      "source_split": "train2017",
+      "labels": [
+        "0 0.974828 0.565531 0.0503437 0.108854",
+        "0 0.148953 0.500594 0.0710937 0.0399375",
+        "0 0.537641 0.442323 0.734844 0.651687",
+        "0 0.0293828 0.598375 0.0587656 0.130125",
+        "0 0.930555 0.4605 0.109266 0.21975",
+        "0 0.881789 0.556896 0.0170156 0.115458"
+      ],
+      "positive": true,
+      "split": "train",
+      "coco_url": "http://images.cocodataset.org/train2017/000000531224.jpg",
+      "url": "https://s3.amazonaws.com/images.cocodataset.org/train2017/000000531224.jpg",
+      "sha256": "5932e30da7eb4e5f8fce19e57e83b67157d91ec33d15a0848ca793fcf722a24b",
+      "bytes": 181343,
+      "calibration_image": "000000531224.jpg",
+      "calibration_tensor_sha256": "0e522352148da2ddf6074235cd0bcf19fe479a06aaa5ba8b4e4af787aa5906bd"
+    },
+    {
+      "id": "000000560254",
+      "source_split": "train2017",
+      "labels": [
+        "0 0.0539063 0.535105 0.0785625 0.0994379",
+        "0 0.326844 0.479778 0.470781 0.537073"
+      ],
+      "positive": true,
+      "split": "train",
+      "coco_url": "http://images.cocodataset.org/train2017/000000560254.jpg",
+      "url": "https://s3.amazonaws.com/images.cocodataset.org/train2017/000000560254.jpg",
+      "sha256": "d4f568482347caed9ef87e6819f04102cf5dc064467f0d5603ae3203f3cf85d0",
+      "bytes": 207238,
+      "calibration_image": "000000560254.jpg",
+      "calibration_tensor_sha256": "1478ec7473f6b61ad8d5a7083602d2fc2592834051b39f32522e026166044d11"
+    },
+    {
+      "id": "000000285096",
+      "source_split": "train2017",
+      "labels": [
+        "0 0.972336 0.20951 0.0553281 0.0427292",
+        "0 0.112813 0.19974 0.0378437 0.0270208"
+      ],
+      "positive": true,
+      "split": "train",
+      "coco_url": "http://images.cocodataset.org/train2017/000000285096.jpg",
+      "url": "https://s3.amazonaws.com/images.cocodataset.org/train2017/000000285096.jpg",
+      "sha256": "8e4ecea7a8bed266761ed4150231723a8f1f22b91d68935aa5df0e0b90a912bd",
+      "bytes": 362899,
+      "calibration_image": "000000285096.jpg",
+      "calibration_tensor_sha256": "740c7418aafb9b5a131144f7e2b8e95402195df30d9a6ce3c0bd429f46a174c7"
+    },
+    {
+      "id": "000000234948",
+      "source_split": "train2017",
+      "labels": [
+        "0 0.5 0.5 1 1"
+      ],
+      "positive": true,
+      "split": "train",
+      "coco_url": "http://images.cocodataset.org/train2017/000000234948.jpg",
+      "url": "https://s3.amazonaws.com/images.cocodataset.org/train2017/000000234948.jpg",
+      "sha256": "992d13939a784c9b5bce42cbe72c9fc86479229226e4f9d41b9c3689ae43042a",
+      "bytes": 172288,
+      "calibration_image": "000000234948.jpg",
+      "calibration_tensor_sha256": "89042c2205d63ae80e7f34231cfe63cf4b270dfd9b83b23410ef411a44908287"
+    },
+    {
+      "id": "000000275843",
+      "source_split": "train2017",
+      "labels": [
+        "0 0.0976719 0.748756 0.114719 0.137749",
+        "0 0.207641 0.730818 0.0729375 0.11737",
+        "0 0.448883 0.539135 0.409047 0.589313",
+        "0 0.0378828 0.706019 0.0630156 0.0799052",
+        "0 0.662727 0.782713 0.0465156 0.0842891"
+      ],
+      "positive": true,
+      "split": "train",
+      "coco_url": "http://images.cocodataset.org/train2017/000000275843.jpg",
+      "url": "https://s3.amazonaws.com/images.cocodataset.org/train2017/000000275843.jpg",
+      "sha256": "12988454ac54f51b31bb9bd9154dd5f1f10aa13fdc7979cd37810eeaf8fa0048",
+      "bytes": 193519,
+      "calibration_image": "000000275843.jpg",
+      "calibration_tensor_sha256": "aa4da6116dadbba8f6fdb615f965c1ceb9148fd39421df55849364e8c25c79a8"
+    },
+    {
+      "id": "000000046743",
+      "source_split": "train2017",
+      "labels": [
+        "0 0.802625 0.226969 0.39475 0.453937",
+        "0 0.619469 0.152602 0.0626458 0.116391",
+        "0 0.518208 0.0680937 0.0303333 0.0163438",
+        "0 0.620552 0.0838672 0.0859792 0.103172",
+        "0 0.797833 0.242461 0.404333 0.484922"
+      ],
+      "positive": true,
+      "split": "train",
+      "coco_url": "http://images.cocodataset.org/train2017/000000046743.jpg",
+      "url": "https://s3.amazonaws.com/images.cocodataset.org/train2017/000000046743.jpg",
+      "sha256": "6fff09e55af24a1bd05c784624355a0751a0eddba6c1ebba90e7683fc4f05530",
+      "bytes": 272549,
+      "calibration_image": "000000046743.jpg",
+      "calibration_tensor_sha256": "c2206c3e223a3f978585d562eeb5df7648c661e8400500b9446b09cdcdd67e2c"
+    },
+    {
+      "id": "000000114087",
+      "source_split": "train2017",
+      "labels": [
+        "0 0.303187 0.602885 0.129969 0.0617292",
+        "0 0.760156 0.58999 0.133969 0.0844792",
+        "0 0.0189844 0.623979 0.0379688 0.0528333",
+        "0 0.679805 0.59351 0.0402656 0.0536875",
+        "0 0.51343 0.558635 0.188266 0.173271",
+        "0 0.0118203 0.70701 0.0236406 0.129062",
+        "0 0.687078 0.764802 0.625844 0.451688",
+        "0 0.630375 0.5655 0.0548125 0.08275",
+        "0 0.758609 0.588479 0.131312 0.0824583"
+      ],
+      "positive": true,
+      "split": "train",
+      "coco_url": "http://images.cocodataset.org/train2017/000000114087.jpg",
+      "url": "https://s3.amazonaws.com/images.cocodataset.org/train2017/000000114087.jpg",
+      "sha256": "67d413914f34b6888dc6735dc9e43fb9d583987d0bb239da301407c363c7f2fb",
+      "bytes": 286437,
+      "calibration_image": "000000114087.jpg",
+      "calibration_tensor_sha256": "b5221fc523fa8e3bc8711700bce7b1ccde5c7663ae370e0c9b1bae9049f0aa92"
+    },
+    {
+      "id": "000000497504",
+      "source_split": "train2017",
+      "labels": [
+        "0 0.295508 0.828854 0.130234 0.117583",
+        "0 0.457562 0.849438 0.0861563 0.0929167",
+        "0 0.723633 0.824563 0.0994531 0.0442083",
+        "0 0.539695 0.824812 0.0327969 0.0477083",
+        "0 0.393766 0.822406 0.0395 0.0386042",
+        "0 0.364297 0.821542 0.0156563 0.0259167",
+        "0 0.510797 0.815771 0.0210938 0.0230833",
+        "0 0.52107 0.821396 0.0117031 0.0293333"
+      ],
+      "positive": true,
+      "split": "train",
+      "coco_url": "http://images.cocodataset.org/train2017/000000497504.jpg",
+      "url": "https://s3.amazonaws.com/images.cocodataset.org/train2017/000000497504.jpg",
+      "sha256": "5daf9087851e23b551f2f7d8978d32af39a24931663a39dac0bf65aa609be90f",
+      "bytes": 109913,
+      "calibration_image": "000000497504.jpg",
+      "calibration_tensor_sha256": "a5ffe365a8338bc6fcec52096b3267aa540de475a941f084e4fc024cf15435e3"
+    },
+    {
+      "id": "000000357290",
+      "source_split": "train2017",
+      "labels": [
+        "0 0.468271 0.554359 0.0334583 0.0237813",
+        "0 0.513073 0.550641 0.0691042 0.0624062"
+      ],
+      "positive": true,
+      "split": "train",
+      "coco_url": "http://images.cocodataset.org/train2017/000000357290.jpg",
+      "url": "https://s3.amazonaws.com/images.cocodataset.org/train2017/000000357290.jpg",
+      "sha256": "e0bfdb4070ba64856ffd2986fcd8e428e9cb372375cc4f6df334bef16ec26c1e",
+      "bytes": 119147,
+      "calibration_image": "000000357290.jpg",
+      "calibration_tensor_sha256": "cbe752d82977e9dcdbfd9bb33f1b6bebec99adddcbd2cde4ce4df65731210659"
+    },
+    {
+      "id": "000000184313",
+      "source_split": "train2017",
+      "labels": [
+        "0 0.0357578 0.659927 0.0715156 0.143104",
+        "0 0.0353047 0.65351 0.0706094 0.147687"
+      ],
+      "positive": true,
+      "split": "train",
+      "coco_url": "http://images.cocodataset.org/train2017/000000184313.jpg",
+      "url": "https://s3.amazonaws.com/images.cocodataset.org/train2017/000000184313.jpg",
+      "sha256": "7e6ae99b6f14078273358c3f04d8d2ba7171d153d716a854405a5a5b6042414a",
+      "bytes": 163883,
+      "calibration_image": "000000184313.jpg",
+      "calibration_tensor_sha256": "c748c5f84e2214af5c82eb37863c5917233f985d9ddeeaafc9ecf0385b256539"
+    },
+    {
+      "id": "000000072052",
+      "source_split": "train2017",
+      "labels": [
+        "0 0.59753 0.903153 0.51558 0.171161",
+        "0 0.89854 0.960066 0.1058 0.0769129",
+        "0 0.09631 0.883536 0.18906 0.195303",
+        "0 0.58934 0.907533 0.53888 0.182454"
+      ],
+      "positive": true,
+      "split": "train",
+      "coco_url": "http://images.cocodataset.org/train2017/000000072052.jpg",
+      "url": "https://s3.amazonaws.com/images.cocodataset.org/train2017/000000072052.jpg",
+      "sha256": "a26b5ddd8e12eecd6154e24550286f2ea58470d6de7e56a727342c065e13bb36",
+      "bytes": 142366,
+      "calibration_image": "000000072052.jpg",
+      "calibration_tensor_sha256": "bed41c9180ec1c2a18e47effa1897db94f841cd3628f5f50390c1ab098183e58"
+    },
+    {
+      "id": "000000514676",
+      "source_split": "train2017",
+      "labels": [
+        "0 0.200648 0.673028 0.265922 0.294379",
+        "0 0.201125 0.708769 0.259063 0.231002"
+      ],
+      "positive": true,
+      "split": "train",
+      "coco_url": "http://images.cocodataset.org/train2017/000000514676.jpg",
+      "url": "https://s3.amazonaws.com/images.cocodataset.org/train2017/000000514676.jpg",
+      "sha256": "e3abafebaaebd513904f359054567db427216b5486f1fb8b089e72f238f4346a",
+      "bytes": 137429,
+      "calibration_image": "000000514676.jpg",
+      "calibration_tensor_sha256": "baee3159fc9accb861bb73fd3036e26e0b6fc6b2b9c305bf44240597d69646cb"
+    },
+    {
+      "id": "000000379766",
+      "source_split": "train2017",
+      "labels": [
+        "0 0.375195 0.6016 0.113109 0.136706",
+        "0 0.772719 0.512941 0.454563 0.734494",
+        "0 0.906359 0.847976 0.182469 0.279294",
+        "0 0.410023 0.556659 0.0796406 0.124141",
+        "0 0.198469 0.776847 0.390969 0.417976",
+        "0 0.535289 0.591718 0.0442344 0.1064",
+        "0 0.0309219 0.538341 0.0614375 0.0724",
+        "0 0.516023 0.536518 0.0637656 0.0731765",
+        "0 0.34807 0.515 0.0273281 0.0300941",
+        "0 0.236141 0.506012 0.0258437 0.0447294",
+        "0 0.275797 0.530071 0.0760625 0.0923765",
+        "0 0.201492 0.506576 0.0469531 0.0532941",
+        "0 0.488195 0.533871 0.0162344 0.0575294",
+        "0 0.0317344 0.537588 0.0634687 0.0723529",
+        "0 0.532516 0.557953 0.049375 0.0626353"
+      ],
+      "positive": true,
+      "split": "train",
+      "coco_url": "http://images.cocodataset.org/train2017/000000379766.jpg",
+      "url": "https://s3.amazonaws.com/images.cocodataset.org/train2017/000000379766.jpg",
+      "sha256": "911cbf90ed0470a6afd8802d074ce8fc7d8b45c1d6c6b76af44000aa1ff4c575",
+      "bytes": 118366,
+      "calibration_image": "000000379766.jpg",
+      "calibration_tensor_sha256": "3b958e92bef5c3e7609095285b6b513f0748672b3885ca4de85e9b192cbf8575"
+    },
+    {
+      "id": "000000507520",
+      "source_split": "train2017",
+      "labels": [
+        "0 0.283367 0.375281 0.161922 0.287658",
+        "0 0.208398 0.440808 0.0225469 0.0880796",
+        "0 0.62975 0.470316 0.314406 0.411452"
+      ],
+      "positive": true,
+      "split": "train",
+      "coco_url": "http://images.cocodataset.org/train2017/000000507520.jpg",
+      "url": "https://s3.amazonaws.com/images.cocodataset.org/train2017/000000507520.jpg",
+      "sha256": "96f22d7035faa83724548c04b399662996da5706b2267c5fa4bd79af2e68dc01",
+      "bytes": 155535,
+      "calibration_image": "000000507520.jpg",
+      "calibration_tensor_sha256": "900b912c0d0b4d65559709a50748fc0ddf9c21e272c8d0edfd364b4056eba607"
+    },
+    {
+      "id": "000000566395",
+      "source_split": "train2017",
+      "labels": [
+        "0 0.685773 0.766427 0.452828 0.34676",
+        "0 0.0385781 0.795719 0.0442813 0.0421674",
+        "0 0.0957031 0.778412 0.0589063 0.0629185",
+        "0 0.28782 0.830182 0.271547 0.315858",
+        "0 0.138383 0.748584 0.00960937 0.0121888",
+        "0 0.131375 0.771856 0.0094375 0.0161588",
+        "0 0.143727 0.792189 0.0313594 0.0188412",
+        "0 0.0661797 0.800976 0.0122031 0.0198927"
+      ],
+      "positive": true,
+      "split": "train",
+      "coco_url": "http://images.cocodataset.org/train2017/000000566395.jpg",
+      "url": "https://s3.amazonaws.com/images.cocodataset.org/train2017/000000566395.jpg",
+      "sha256": "3d0b1367323a09235a2c1fb78881c3d6e0f46bffeb99a6dd47e5a3318f8e6669",
+      "bytes": 221417,
+      "calibration_image": "000000566395.jpg",
+      "calibration_tensor_sha256": "259f64c6e1cd2723b10f91ff70c6dfeb295a169aeaf9b5fcdaf3e16a67377147"
+    },
+    {
+      "id": "000000274860",
+      "source_split": "train2017",
+      "labels": [
+        "0 0.432023 0.557115 0.0352344 0.0381042"
+      ],
+      "positive": true,
+      "split": "train",
+      "coco_url": "http://images.cocodataset.org/train2017/000000274860.jpg",
+      "url": "https://s3.amazonaws.com/images.cocodataset.org/train2017/000000274860.jpg",
+      "sha256": "9b18d7dd4f36a75e9a2164fffcdd6a7e96054b32d5e64d032cf6273ce1f21a48",
+      "bytes": 154174,
+      "calibration_image": "000000274860.jpg",
+      "calibration_tensor_sha256": "bbe28bf9fda81b7fad974452f198593f617e1369dfad81da3f6f65613aa1e465"
+    },
+    {
+      "id": "000000316140",
+      "source_split": "train2017",
+      "labels": [
+        "0 0.135359 0.569323 0.175281 0.118354",
+        "0 0.810133 0.734469 0.379734 0.286604",
+        "0 0.608023 0.497781 0.781703 0.477396"
+      ],
+      "positive": true,
+      "split": "train",
+      "coco_url": "http://images.cocodataset.org/train2017/000000316140.jpg",
+      "url": "https://s3.amazonaws.com/images.cocodataset.org/train2017/000000316140.jpg",
+      "sha256": "c15590e14e1d5d56c9ae8aeb605ddf463712158b95909a7495c4c07e1ae626d5",
+      "bytes": 340971,
+      "calibration_image": "000000316140.jpg",
+      "calibration_tensor_sha256": "4bf52a62493cd0f6663f4db330f9548e3eb109620481d1ded26fb7d97c006029"
+    },
+    {
+      "id": "000000209835",
+      "source_split": "train2017",
+      "labels": [
+        "0 0.830377 0.0813672 0.339245 0.159141"
+      ],
+      "positive": true,
+      "split": "train",
+      "coco_url": "http://images.cocodataset.org/train2017/000000209835.jpg",
+      "url": "https://s3.amazonaws.com/images.cocodataset.org/train2017/000000209835.jpg",
+      "sha256": "e925186d3beb5fd7a798f571d21ae37ba609a5fff6724b6aadb7299539f0d580",
+      "bytes": 128363,
+      "calibration_image": "000000209835.jpg",
+      "calibration_tensor_sha256": "51a0b79fb0ea4fa30c0d521998f7f0255065c19ad0dafa648cccd3056d75dda2"
+    },
+    {
+      "id": "000000560009",
+      "source_split": "train2017",
+      "labels": [
+        "0 0.58525 0.524112 0.2255 0.294451",
+        "0 0.776641 0.271158 0.0555 0.0396806",
+        "0 0.915219 0.320669 0.06425 0.0783433"
+      ],
+      "positive": true,
+      "split": "train",
+      "coco_url": "http://images.cocodataset.org/train2017/000000560009.jpg",
+      "url": "https://s3.amazonaws.com/images.cocodataset.org/train2017/000000560009.jpg",
+      "sha256": "9e4e64a01e155afac4ce534684a798d007d7e56afce03f82c26a6a29ae7b4c22",
+      "bytes": 159396,
+      "calibration_image": "000000560009.jpg",
+      "calibration_tensor_sha256": "df3f0b7de201cd6affe8736a086ffad8f72d68c3aba3f708f2ebcb7335f7d74f"
+    },
+    {
+      "id": "000000160490",
+      "source_split": "train2017",
+      "labels": [
+        "0 0.841255 0.309578 0.0459414 0.0294063",
+        "0 0.841851 0.311078 0.044749 0.03125"
+      ],
+      "positive": true,
+      "split": "train",
+      "coco_url": "http://images.cocodataset.org/train2017/000000160490.jpg",
+      "url": "https://s3.amazonaws.com/images.cocodataset.org/train2017/000000160490.jpg",
+      "sha256": "6b24417dbef8e7c3130bdf6e8695716e9b82549ff7f0c4513b41506e3259cacd",
+      "bytes": 290652,
+      "calibration_image": "000000160490.jpg",
+      "calibration_tensor_sha256": "1aa3e03ddfb0c234365105121e43f9e590d4a529bf5472858a7e0a970a9ca08e"
+    },
+    {
+      "id": "000000324413",
+      "source_split": "train2017",
+      "labels": [
+        "0 0.9565 0.805181 0.0861563 0.364861",
+        "0 0.459484 0.496625 0.590313 0.786528",
+        "0 0.0833438 0.689667 0.113156 0.168833",
+        "0 0.0174375 0.6905 0.034875 0.138444"
+      ],
+      "positive": true,
+      "split": "train",
+      "coco_url": "http://images.cocodataset.org/train2017/000000324413.jpg",
+      "url": "https://s3.amazonaws.com/images.cocodataset.org/train2017/000000324413.jpg",
+      "sha256": "0f04ca1a44504c5ee61c4a504ce014a39e281f96bfab5b03361932226369c085",
+      "bytes": 157440,
+      "calibration_image": "000000324413.jpg",
+      "calibration_tensor_sha256": "0f3d6ecf2826c0fe98dcc37741fcaf3e7a0e526899b89e24783e7bdbfcd56f07"
+    },
+    {
+      "id": "000000021452",
+      "source_split": "train2017",
+      "labels": [
+        "0 0.442555 0.578147 0.818797 0.808601"
+      ],
+      "positive": true,
+      "split": "train",
+      "coco_url": "http://images.cocodataset.org/train2017/000000021452.jpg",
+      "url": "https://s3.amazonaws.com/images.cocodataset.org/train2017/000000021452.jpg",
+      "sha256": "bad6142e7fa76d86e076aea0499b04dadb1db83dbe662769181934f3aa3eaca7",
+      "bytes": 202542,
+      "calibration_image": "000000021452.jpg",
+      "calibration_tensor_sha256": "c7ba311c9d2589fe6602ef66d2c10531d93008df5e10bfdb563008bf57be50d8"
+    },
+    {
+      "id": "000000522661",
+      "source_split": "train2017",
+      "labels": [
+        "0 0.403586 0.598875 0.807172 0.616583"
+      ],
+      "positive": true,
+      "split": "train",
+      "coco_url": "http://images.cocodataset.org/train2017/000000522661.jpg",
+      "url": "https://s3.amazonaws.com/images.cocodataset.org/train2017/000000522661.jpg",
+      "sha256": "27ff20de5c019a0d4fe1cb36e10bb53d9f36856403dbaf88426901c92c78023a",
+      "bytes": 97019,
+      "calibration_image": "000000522661.jpg",
+      "calibration_tensor_sha256": "e6221927ed828a65d3bcf6f353857bc6897e5775d49852b63394d9f2c9d4196c"
+    },
+    {
+      "id": "000000224395",
+      "source_split": "train2017",
+      "labels": [
+        "0 0.824711 0.467412 0.151984 0.11356",
+        "0 0.622453 0.454098 0.048875 0.0329274",
+        "0 0.573969 0.457096 0.0714687 0.0225761",
+        "0 0.482109 0.476288 0.109781 0.0761358",
+        "0 0.318844 0.459169 0.044625 0.0196019",
+        "0 0.333117 0.449063 0.0455469 0.0155504",
+        "0 0.270102 0.460094 0.0532656 0.0183138",
+        "0 0.229844 0.465738 0.059125 0.0155972",
+        "0 0.663383 0.459496 0.0498281 0.0222248",
+        "0 0.342625 0.485621 0.0255312 0.0532084",
+        "0 0.0546719 0.443583 0.0444688 0.0171897",
+        "0 0.283641 0.451616 0.0238438 0.0198126",
+        "0 0.102328 0.447564 0.0491875 0.0169555",
+        "0 0.119898 0.439625 0.0167344 0.0173302"
+      ],
+      "positive": true,
+      "split": "train",
+      "coco_url": "http://images.cocodataset.org/train2017/000000224395.jpg",
+      "url": "https://s3.amazonaws.com/images.cocodataset.org/train2017/000000224395.jpg",
+      "sha256": "da0bcf4dd303cd221d1cf1c9d22a598d7b6c0f82644ebf944b81a683e1b8297d",
+      "bytes": 221519,
+      "calibration_image": "000000224395.jpg",
+      "calibration_tensor_sha256": "c54a5a8421892da68b6040fc179021742a2192f6fc93cb0c842b11969f20ce66"
+    },
+    {
+      "id": "000000354205",
+      "source_split": "train2017",
+      "labels": [
+        "0 0.915109 0.694594 0.064875 0.0876875",
+        "0 0.0239375 0.627792 0.047875 0.0391667"
+      ],
+      "positive": true,
+      "split": "train",
+      "coco_url": "http://images.cocodataset.org/train2017/000000354205.jpg",
+      "url": "https://s3.amazonaws.com/images.cocodataset.org/train2017/000000354205.jpg",
+      "sha256": "c67d12658870389c147a8c270f7c4e23d6e5d88ae905d48407c0a589da3c386a",
+      "bytes": 223848,
+      "calibration_image": "000000354205.jpg",
+      "calibration_tensor_sha256": "387934eb5fbc78e3f6606c45cbe9e7e4dafa997b88161fc99ec52c935ac59437"
+    },
+    {
+      "id": "000000160102",
+      "source_split": "train2017",
+      "labels": [
+        "0 0.971938 0.208911 0.056125 0.182693"
+      ],
+      "positive": true,
+      "split": "train",
+      "coco_url": "http://images.cocodataset.org/train2017/000000160102.jpg",
+      "url": "https://s3.amazonaws.com/images.cocodataset.org/train2017/000000160102.jpg",
+      "sha256": "c6f72018c10d393fb77e2b2436ef8778453e81c7997a25909b9be78b16d80cfe",
+      "bytes": 93163,
+      "calibration_image": "000000160102.jpg",
+      "calibration_tensor_sha256": "9daf3a7cad9ce9a6bb9beab4136b223b9fb103137ae2dac7923a95e894e99f7a"
+    },
+    {
+      "id": "000000236332",
+      "source_split": "train2017",
+      "labels": [
+        "0 0.847031 0.605656 0.0840208 0.083875"
+      ],
+      "positive": true,
+      "split": "train",
+      "coco_url": "http://images.cocodataset.org/train2017/000000236332.jpg",
+      "url": "https://s3.amazonaws.com/images.cocodataset.org/train2017/000000236332.jpg",
+      "sha256": "7a0aa6b4c0569eb7e4019cbb52da935e9b5a2cc965c77df930c65ed5ad35cac3",
+      "bytes": 109787,
+      "calibration_image": "000000236332.jpg",
+      "calibration_tensor_sha256": "1e50fd6495e8c81ebb9f237c295427a9ac5ba60af7163bcc35be086b6fb4aa10"
+    },
+    {
+      "id": "000000091954",
+      "source_split": "train2017",
+      "labels": [
+        "0 0.590742 0.66049 0.666672 0.412354"
+      ],
+      "positive": true,
+      "split": "train",
+      "coco_url": "http://images.cocodataset.org/train2017/000000091954.jpg",
+      "url": "https://s3.amazonaws.com/images.cocodataset.org/train2017/000000091954.jpg",
+      "sha256": "837c0be9373300844f6dbec172bb8c8d896fd98dc99d3a1f0aea01ce67dd1f3a",
+      "bytes": 247630,
+      "calibration_image": "000000091954.jpg",
+      "calibration_tensor_sha256": "842ed6ad8ae2d1c91ca59a7ad59abef4810b5a215c58cb1656bf42d06846f58e"
+    },
+    {
+      "id": "000000572001",
+      "source_split": "train2017",
+      "labels": [
+        "0 0.14946 0.0700667 0.0594 0.03752",
+        "0 0.12315 0.0664267 0.12106 0.0733333",
+        "0 0.03134 0.0836267 0.06268 0.0701333"
+      ],
+      "positive": true,
+      "split": "train",
+      "coco_url": "http://images.cocodataset.org/train2017/000000572001.jpg",
+      "url": "https://s3.amazonaws.com/images.cocodataset.org/train2017/000000572001.jpg",
+      "sha256": "8c0bba5fc002a46fb90fa6ded56d43855251858fe390e63ab59922bb04213b6a",
+      "bytes": 148722,
+      "calibration_image": "000000572001.jpg",
+      "calibration_tensor_sha256": "85be678d675874d52f07837b91ff4fdd0604154f00ef63fbbbab730121c5f658"
+    },
+    {
+      "id": "000000471981",
+      "source_split": "train2017",
+      "labels": [
+        "0 0.589266 0.843068 0.07625 0.0522717",
+        "0 0.651281 0.829696 0.0619375 0.056815",
+        "0 0.568234 0.707178 0.0359688 0.031452",
+        "0 0.300484 0.568852 0.0943438 0.071897"
+      ],
+      "positive": true,
+      "split": "train",
+      "coco_url": "http://images.cocodataset.org/train2017/000000471981.jpg",
+      "url": "https://s3.amazonaws.com/images.cocodataset.org/train2017/000000471981.jpg",
+      "sha256": "b8942b85cd611219bf13cb6eaad60669124e0193fca5c107083e2cfd78908007",
+      "bytes": 110386,
+      "calibration_image": "000000471981.jpg",
+      "calibration_tensor_sha256": "681b25275db1ab1f92fa478d16033f14862ba6c551640e6808c247179711a011"
+    },
+    {
+      "id": "000000548253",
+      "source_split": "train2017",
+      "labels": [
+        "0 0.20232 0.577167 0.100453 0.13075",
+        "0 0.0607188 0.583937 0.0803438 0.10325",
+        "0 0.0165469 0.590323 0.0330937 0.183438",
+        "0 0.106219 0.567688 0.0364063 0.0600417",
+        "0 0.44157 0.469104 0.306734 0.39775"
+      ],
+      "positive": true,
+      "split": "train",
+      "coco_url": "http://images.cocodataset.org/train2017/000000548253.jpg",
+      "url": "https://s3.amazonaws.com/images.cocodataset.org/train2017/000000548253.jpg",
+      "sha256": "72f677a613794c0c7a36415a7531cc5e1c3a5b02176caf9c3a5f577d7143ce6c",
+      "bytes": 163626,
+      "calibration_image": "000000548253.jpg",
+      "calibration_tensor_sha256": "47bfa3ce383c575b639def167ceec83ff28bcf59703b4f4849fa27a50dd453f4"
+    },
+    {
+      "id": "000000121779",
+      "source_split": "train2017",
+      "labels": [
+        "0 0.10928 0.407199 0.08424 0.114062",
+        "0 0.16838 0.367899 0.04612 0.0223529",
+        "0 0.90224 0.459958 0.19552 0.236723",
+        "0 0.31929 0.387437 0.09794 0.0497199",
+        "0 0.03768 0.385994 0.07536 0.228403",
+        "0 0.92989 0.598081 0.14022 0.0629972"
+      ],
+      "positive": true,
+      "split": "train",
+      "coco_url": "http://images.cocodataset.org/train2017/000000121779.jpg",
+      "url": "https://s3.amazonaws.com/images.cocodataset.org/train2017/000000121779.jpg",
+      "sha256": "632430850b465050ef540416a876c21d3d206330d6bcfab1b1f8512e7e9127c1",
+      "bytes": 146474,
+      "calibration_image": "000000121779.jpg",
+      "calibration_tensor_sha256": "c4739d75a9a6401b914660369543ecc08bf6ae2d99aca70569e5015e641a0395"
+    },
+    {
+      "id": "000000152436",
+      "source_split": "train2017",
+      "labels": [
+        "0 0.0651875 0.920156 0.129625 0.0467187",
+        "0 0.0252812 0.93325 0.0505625 0.0522188"
+      ],
+      "positive": true,
+      "split": "train",
+      "coco_url": "http://images.cocodataset.org/train2017/000000152436.jpg",
+      "url": "https://s3.amazonaws.com/images.cocodataset.org/train2017/000000152436.jpg",
+      "sha256": "9d07573812587d771742cdceab045fab0763436987ae14e7d5baae03221a64b4",
+      "bytes": 150996,
+      "calibration_image": "000000152436.jpg",
+      "calibration_tensor_sha256": "3429063d54e482a25740e9346068bef32b0b0983753b03e1f4121f3d786b8452"
+    },
+    {
+      "id": "000000553800",
+      "source_split": "train2017",
+      "labels": [
+        "0 0.90807 0.59749 0.177422 0.253771",
+        "0 0.322758 0.44875 0.291578 0.19775",
+        "0 0.886406 0.480469 0.227188 0.341437",
+        "0 0.526344 0.500219 0.134531 0.244396"
+      ],
+      "positive": true,
+      "split": "train",
+      "coco_url": "http://images.cocodataset.org/train2017/000000553800.jpg",
+      "url": "https://s3.amazonaws.com/images.cocodataset.org/train2017/000000553800.jpg",
+      "sha256": "9ed73b33e57fe01ff61d82b06d8170c4948700ffda87af99274ec088f8d5a7a9",
+      "bytes": 155061,
+      "calibration_image": "000000553800.jpg",
+      "calibration_tensor_sha256": "c6cedcda5edb4cadff3ee948d18e0825485bbd7f67bbd5b89c5cb65220c89512"
+    },
+    {
+      "id": "000000347453",
+      "source_split": "train2017",
+      "labels": [
+        "0 0.36382 0.543358 0.2524 0.245701",
+        "0 0.54764 0.591672 0.12284 0.22",
+        "0 0.34933 0.817567 0.69566 0.34009",
+        "0 0.77528 0.684418 0.44724 0.246746"
+      ],
+      "positive": true,
+      "split": "train",
+      "coco_url": "http://images.cocodataset.org/train2017/000000347453.jpg",
+      "url": "https://s3.amazonaws.com/images.cocodataset.org/train2017/000000347453.jpg",
+      "sha256": "ade4ece4e2050b9acaec0f8e752d5c7807def66a4a2e3ca8f6b4601f0e7f4f23",
+      "bytes": 124811,
+      "calibration_image": "000000347453.jpg",
+      "calibration_tensor_sha256": "d6383cbf51ec2eceb4e72ea91737738d6fc4824aafa7ab4e85dbb88a5a07bd7b"
+    },
+    {
+      "id": "000000044958",
+      "source_split": "train2017",
+      "labels": [
+        "0 0.421352 0.541573 0.842703 0.916854",
+        "0 0.873656 0.416552 0.245938 0.543104",
+        "0 0.745766 0.251125 0.221781 0.205417",
+        "0 0.0905625 0.199844 0.178563 0.136354",
+        "0 0.641203 0.188062 0.0412187 0.0608333",
+        "0 0.818187 0.170125 0.109094 0.0753333"
+      ],
+      "positive": true,
+      "split": "train",
+      "coco_url": "http://images.cocodataset.org/train2017/000000044958.jpg",
+      "url": "https://s3.amazonaws.com/images.cocodataset.org/train2017/000000044958.jpg",
+      "sha256": "a6e6127d7840d3634b65c9c9fec263b4f86e498dfa5157d0ac7b225cedb636f2",
+      "bytes": 133171,
+      "calibration_image": "000000044958.jpg",
+      "calibration_tensor_sha256": "c7751c443cb93a8b5dfd54d482994ff7cc77fb55f6e6818dcb5b0a9d166d6cb0"
+    },
+    {
+      "id": "000000117413",
+      "source_split": "train2017",
+      "labels": [
+        "0 0.187367 0.393056 0.372766 0.413091",
+        "0 0.813648 0.357354 0.231609 0.255222",
+        "0 0.397461 0.232951 0.761859 0.448197"
+      ],
+      "positive": true,
+      "split": "train",
+      "coco_url": "http://images.cocodataset.org/train2017/000000117413.jpg",
+      "url": "https://s3.amazonaws.com/images.cocodataset.org/train2017/000000117413.jpg",
+      "sha256": "cc1b2e8bfc33a9fc350db5c8687b9950e0080ece04dac160789bb6fb5ecd6185",
+      "bytes": 232088,
+      "calibration_image": "000000117413.jpg",
+      "calibration_tensor_sha256": "4e55e94d83805ea6582f7fb02e9034208b362653f04a6efbf46d3ae8edddae17"
+    },
+    {
+      "id": "000000467071",
+      "source_split": "train2017",
+      "labels": [
+        "0 0.316359 0.508988 0.573031 0.802259",
+        "0 0.414672 0.467718 0.138469 0.242165",
+        "0 0.737344 0.534506 0.525312 0.877106",
+        "0 0.917836 0.450565 0.164328 0.321365"
+      ],
+      "positive": true,
+      "split": "train",
+      "coco_url": "http://images.cocodataset.org/train2017/000000467071.jpg",
+      "url": "https://s3.amazonaws.com/images.cocodataset.org/train2017/000000467071.jpg",
+      "sha256": "509af38671ddf4a8ba30ee2f3ff3efc417e0329ef8f5d2cd3276056633acfc83",
+      "bytes": 201508,
+      "calibration_image": "000000467071.jpg",
+      "calibration_tensor_sha256": "d581048c7a197ef5823fb3039636ef8a8c4fda5a87d634a43ef13171677b3b2e"
+    },
+    {
+      "id": "000000018473",
+      "source_split": "train2017",
+      "labels": [],
+      "positive": false,
+      "split": "train",
+      "coco_url": "http://images.cocodataset.org/train2017/000000018473.jpg",
+      "url": "https://s3.amazonaws.com/images.cocodataset.org/train2017/000000018473.jpg",
+      "sha256": "65b1edc6647fc90b383e691d07aed6a1f940055940838cb81ed709578fec39eb",
+      "bytes": 198632,
+      "calibration_image": "000000018473.jpg",
+      "calibration_tensor_sha256": "abc557a55b8df51bb5cbf826fe0f451a92d652a6ab7158b7d9334053e070f913"
+    },
+    {
+      "id": "000000574930",
+      "source_split": "train2017",
+      "labels": [],
+      "positive": false,
+      "split": "train",
+      "coco_url": "http://images.cocodataset.org/train2017/000000574930.jpg",
+      "url": "https://s3.amazonaws.com/images.cocodataset.org/train2017/000000574930.jpg",
+      "sha256": "cba71d1a1464a68018870e845b9105cf9ff73779cd639de595902bf1cff465aa",
+      "bytes": 131272,
+      "calibration_image": "000000574930.jpg",
+      "calibration_tensor_sha256": "9a0d29940efaa3b1262f49f181aef8595413cf6bbeb8ae9a36cdbef3c6a7fa71"
+    },
+    {
+      "id": "000000299305",
+      "source_split": "train2017",
+      "labels": [],
+      "positive": false,
+      "split": "train",
+      "coco_url": "http://images.cocodataset.org/train2017/000000299305.jpg",
+      "url": "https://s3.amazonaws.com/images.cocodataset.org/train2017/000000299305.jpg",
+      "sha256": "5ed1b8089d42b58063dc57c35eafa6e313b1b79415bd3c668779d44bad84fa96",
+      "bytes": 47894,
+      "calibration_image": "000000299305.jpg",
+      "calibration_tensor_sha256": "bf14439ae7a63c9584bd9298e04ae091991ccf168232fd3f3aa7be2650b02eb9"
+    },
+    {
+      "id": "000000392020",
+      "source_split": "train2017",
+      "labels": [],
+      "positive": false,
+      "split": "train",
+      "coco_url": "http://images.cocodataset.org/train2017/000000392020.jpg",
+      "url": "https://s3.amazonaws.com/images.cocodataset.org/train2017/000000392020.jpg",
+      "sha256": "e3b5815e4206d77b84ff0a1e1ba90c3068817bd085579ba11c9c795aea12026c",
+      "bytes": 182943,
+      "calibration_image": "000000392020.jpg",
+      "calibration_tensor_sha256": "dd519fdb12bc50c93b6d75071863ecc15e405d9033f2ddb13ca884fd86b51c56"
+    },
+    {
+      "id": "000000454325",
+      "source_split": "train2017",
+      "labels": [],
+      "positive": false,
+      "split": "train",
+      "coco_url": "http://images.cocodataset.org/train2017/000000454325.jpg",
+      "url": "https://s3.amazonaws.com/images.cocodataset.org/train2017/000000454325.jpg",
+      "sha256": "c424b9c0867259e6f380560915f6c4d2d6867d6d3dde193a166e73f1877287c9",
+      "bytes": 70941,
+      "calibration_image": "000000454325.jpg",
+      "calibration_tensor_sha256": "0482783f087a70bacc4f88c205905dc438edfdfd2a171fb5eacdaee5c599b8b0"
+    },
+    {
+      "id": "000000224776",
+      "source_split": "train2017",
+      "labels": [],
+      "positive": false,
+      "split": "train",
+      "coco_url": "http://images.cocodataset.org/train2017/000000224776.jpg",
+      "url": "https://s3.amazonaws.com/images.cocodataset.org/train2017/000000224776.jpg",
+      "sha256": "d12689bf2006bde43d90f4b3d052823042af506e9569788214777bf13f109019",
+      "bytes": 195107,
+      "calibration_image": "000000224776.jpg",
+      "calibration_tensor_sha256": "5b39997f49668bc6acc5eec5e7dee2c596d9452a3e809156d2334d8bff9de330"
+    },
+    {
+      "id": "000000161777",
+      "source_split": "train2017",
+      "labels": [],
+      "positive": false,
+      "split": "train",
+      "coco_url": "http://images.cocodataset.org/train2017/000000161777.jpg",
+      "url": "https://s3.amazonaws.com/images.cocodataset.org/train2017/000000161777.jpg",
+      "sha256": "d67a2831531c5b164023213eec07dabf79243a2dc0e49c94e4ce0adeb0bfb541",
+      "bytes": 361117,
+      "calibration_image": "000000161777.jpg",
+      "calibration_tensor_sha256": "d4599a44d61daaa94506491fd8815e84d1f1ef2784c0c6098f537f2d8c1ac4e2"
+    },
+    {
+      "id": "000000281774",
+      "source_split": "train2017",
+      "labels": [],
+      "positive": false,
+      "split": "train",
+      "coco_url": "http://images.cocodataset.org/train2017/000000281774.jpg",
+      "url": "https://s3.amazonaws.com/images.cocodataset.org/train2017/000000281774.jpg",
+      "sha256": "9cfaff8ec7d357d2e6254ceef57f0f540f3f5c9fddf4c9cacc15840d41c18cb8",
+      "bytes": 139410,
+      "calibration_image": "000000281774.jpg",
+      "calibration_tensor_sha256": "303d561cc53d0ee26560b0ae5836b1f2d4edcca2222feaaf5c2ae64c532a58ca"
+    },
+    {
+      "id": "000000282841",
+      "source_split": "train2017",
+      "labels": [],
+      "positive": false,
+      "split": "train",
+      "coco_url": "http://images.cocodataset.org/train2017/000000282841.jpg",
+      "url": "https://s3.amazonaws.com/images.cocodataset.org/train2017/000000282841.jpg",
+      "sha256": "03842ba3c3b3d487e8c01a223d8b316dd1a0ce152954ec335a44473577a456a7",
+      "bytes": 124371,
+      "calibration_image": "000000282841.jpg",
+      "calibration_tensor_sha256": "e56e76cf1ac428a7737ec8d8b2d46bb97851dd2e8600f7fd8cf3f86db3cf427b"
+    },
+    {
+      "id": "000000216802",
+      "source_split": "train2017",
+      "labels": [],
+      "positive": false,
+      "split": "train",
+      "coco_url": "http://images.cocodataset.org/train2017/000000216802.jpg",
+      "url": "https://s3.amazonaws.com/images.cocodataset.org/train2017/000000216802.jpg",
+      "sha256": "e1cf49df20591641b46fb83b25d47cc3c9907b6dff4a7c17398406dd25d7f25b",
+      "bytes": 112010,
+      "calibration_image": "000000216802.jpg",
+      "calibration_tensor_sha256": "2c47c895957fbfa1df59f637280c2e9dc844a91c0fcab23b5fb84192900ce799"
+    },
+    {
+      "id": "000000236126",
+      "source_split": "train2017",
+      "labels": [],
+      "positive": false,
+      "split": "train",
+      "coco_url": "http://images.cocodataset.org/train2017/000000236126.jpg",
+      "url": "https://s3.amazonaws.com/images.cocodataset.org/train2017/000000236126.jpg",
+      "sha256": "af5d9b69223648b0d402bf8bdf103931d837fc6d7bf9b8559e76767090a0bf04",
+      "bytes": 207761,
+      "calibration_image": "000000236126.jpg",
+      "calibration_tensor_sha256": "6070dfe7aed187bdc441703fc9d6f1f6b94ed648e08bcd8385bb646cc9539a4d"
+    },
+    {
+      "id": "000000021989",
+      "source_split": "train2017",
+      "labels": [],
+      "positive": false,
+      "split": "train",
+      "coco_url": "http://images.cocodataset.org/train2017/000000021989.jpg",
+      "url": "https://s3.amazonaws.com/images.cocodataset.org/train2017/000000021989.jpg",
+      "sha256": "604e1fbdd731839726486d2a3f514d1444d3aca96ca65a7d3945a5f1041396ed",
+      "bytes": 209403,
+      "calibration_image": "000000021989.jpg",
+      "calibration_tensor_sha256": "e1973aa7f2853583a92708299757e8af1a7a1f3522cff6f7fd447a400c076814"
+    },
+    {
+      "id": "000000064865",
+      "source_split": "train2017",
+      "labels": [],
+      "positive": false,
+      "split": "train",
+      "coco_url": "http://images.cocodataset.org/train2017/000000064865.jpg",
+      "url": "https://s3.amazonaws.com/images.cocodataset.org/train2017/000000064865.jpg",
+      "sha256": "c09870245d6cbe3b7d2e47bf1264ac21be4b991c5c2328742da425764ef7d081",
+      "bytes": 295969,
+      "calibration_image": "000000064865.jpg",
+      "calibration_tensor_sha256": "e13a1e71c671ecbd1593243feb76f0bf509cdcc1bd47ad75ec8b34031b8bbab3"
+    },
+    {
+      "id": "000000207027",
+      "source_split": "train2017",
+      "labels": [],
+      "positive": false,
+      "split": "train",
+      "coco_url": "http://images.cocodataset.org/train2017/000000207027.jpg",
+      "url": "https://s3.amazonaws.com/images.cocodataset.org/train2017/000000207027.jpg",
+      "sha256": "817b348354a8d007e74731ee63ea8af2b8a16cb650078b6ad67a962cfb0de636",
+      "bytes": 236356,
+      "calibration_image": "000000207027.jpg",
+      "calibration_tensor_sha256": "f1bcd559e34b2b3a87e8613e10a2fd176f57b7369f2f3870b7fb23c271e21b3a"
+    },
+    {
+      "id": "000000300791",
+      "source_split": "train2017",
+      "labels": [],
+      "positive": false,
+      "split": "train",
+      "coco_url": "http://images.cocodataset.org/train2017/000000300791.jpg",
+      "url": "https://s3.amazonaws.com/images.cocodataset.org/train2017/000000300791.jpg",
+      "sha256": "359a51a37c9d1787615be8b53cfaa172c020698e322709dcf3c0c5437f03a1a2",
+      "bytes": 161653,
+      "calibration_image": "000000300791.jpg",
+      "calibration_tensor_sha256": "80ef4d700bca1b7b5e33ba34986cf6ad6576d94d76a0808a493255fc307f9c37"
+    },
+    {
+      "id": "000000154424",
+      "source_split": "train2017",
+      "labels": [],
+      "positive": false,
+      "split": "train",
+      "coco_url": "http://images.cocodataset.org/train2017/000000154424.jpg",
+      "url": "https://s3.amazonaws.com/images.cocodataset.org/train2017/000000154424.jpg",
+      "sha256": "758fad14ccedcc18dab13095cbb9d105c881b3ade3cafea9ea7c6ef44d6f569c",
+      "bytes": 50034,
+      "calibration_image": "000000154424.jpg",
+      "calibration_tensor_sha256": "5d7eee8fe2993c2b4e646a600ed3a96048646e28ed8348ab21a4b8c2a0d0888f"
+    },
+    {
+      "id": "000000351975",
+      "source_split": "train2017",
+      "labels": [],
+      "positive": false,
+      "split": "train",
+      "coco_url": "http://images.cocodataset.org/train2017/000000351975.jpg",
+      "url": "https://s3.amazonaws.com/images.cocodataset.org/train2017/000000351975.jpg",
+      "sha256": "b09437d5f56461f672fb4a76919542f1d860db2193a912c90fc5efbcdc2b713b",
+      "bytes": 91646,
+      "calibration_image": "000000351975.jpg",
+      "calibration_tensor_sha256": "e5b51b664942671216c34a75e479ac764d5302224559f9424afe585508790743"
+    },
+    {
+      "id": "000000229419",
+      "source_split": "train2017",
+      "labels": [],
+      "positive": false,
+      "split": "train",
+      "coco_url": "http://images.cocodataset.org/train2017/000000229419.jpg",
+      "url": "https://s3.amazonaws.com/images.cocodataset.org/train2017/000000229419.jpg",
+      "sha256": "42430ef26037c16e0ff4faf2b907623691947a538d3388aebdef4bb9129fc503",
+      "bytes": 229540,
+      "calibration_image": "000000229419.jpg",
+      "calibration_tensor_sha256": "939b295be917e7101c17f18087c8c8ec93668751e1b400b8fd779b4040982828"
+    },
+    {
+      "id": "000000171270",
+      "source_split": "train2017",
+      "labels": [],
+      "positive": false,
+      "split": "train",
+      "coco_url": "http://images.cocodataset.org/train2017/000000171270.jpg",
+      "url": "https://s3.amazonaws.com/images.cocodataset.org/train2017/000000171270.jpg",
+      "sha256": "f13ac35c59b56280295668ee587a1005d37e38a62091c679bcf3cdf305503a13",
+      "bytes": 264576,
+      "calibration_image": "000000171270.jpg",
+      "calibration_tensor_sha256": "8ab5dbb1d77cab372005a9c867e61375c304ec997f7253a9ef1f404d86b63f66"
+    },
+    {
+      "id": "000000555296",
+      "source_split": "train2017",
+      "labels": [],
+      "positive": false,
+      "split": "train",
+      "coco_url": "http://images.cocodataset.org/train2017/000000555296.jpg",
+      "url": "https://s3.amazonaws.com/images.cocodataset.org/train2017/000000555296.jpg",
+      "sha256": "79a8e9a6f6044de2471e37e15e06da7d285c93ecd076bf5a13229f08e5b2be1a",
+      "bytes": 86554,
+      "calibration_image": "000000555296.jpg",
+      "calibration_tensor_sha256": "06720c1832fe7018c8593e051ea7738ea0c3155ba56e5c31345f05af446b948b"
+    },
+    {
+      "id": "000000328464",
+      "source_split": "train2017",
+      "labels": [],
+      "positive": false,
+      "split": "train",
+      "coco_url": "http://images.cocodataset.org/train2017/000000328464.jpg",
+      "url": "https://s3.amazonaws.com/images.cocodataset.org/train2017/000000328464.jpg",
+      "sha256": "c5e184279b0679129c7b8ab5d0f544485854f0233d8553a396cda0c899ee4b68",
+      "bytes": 100889,
+      "calibration_image": "000000328464.jpg",
+      "calibration_tensor_sha256": "381fe09d3a5a0fc483e9dbe83591b84d5f153ab513c2de5943f1e017e406bf17"
+    },
+    {
+      "id": "000000398649",
+      "source_split": "train2017",
+      "labels": [],
+      "positive": false,
+      "split": "train",
+      "coco_url": "http://images.cocodataset.org/train2017/000000398649.jpg",
+      "url": "https://s3.amazonaws.com/images.cocodataset.org/train2017/000000398649.jpg",
+      "sha256": "e8b9ea1821bf61da4ac6a8964367444e007c84f82e3b91eec6be054b4ed0b15a",
+      "bytes": 187949,
+      "calibration_image": "000000398649.jpg",
+      "calibration_tensor_sha256": "5b3be1a63c4748157b00a341c0ab0d44d0f495751ac1e38fc9c0420c26421b02"
+    },
+    {
+      "id": "000000551763",
+      "source_split": "train2017",
+      "labels": [],
+      "positive": false,
+      "split": "train",
+      "coco_url": "http://images.cocodataset.org/train2017/000000551763.jpg",
+      "url": "https://s3.amazonaws.com/images.cocodataset.org/train2017/000000551763.jpg",
+      "sha256": "d136b07ee58488928fd8f9286e6958a81c7bd0ddf73608c2a21198f5d0a1fadb",
+      "bytes": 181357,
+      "calibration_image": "000000551763.jpg",
+      "calibration_tensor_sha256": "9c3f4d46e3e4ec4bd4b167bc9ee3f9e829df490ee9a27b656e74058f451816f1"
+    },
+    {
+      "id": "000000197193",
+      "source_split": "train2017",
+      "labels": [],
+      "positive": false,
+      "split": "train",
+      "coco_url": "http://images.cocodataset.org/train2017/000000197193.jpg",
+      "url": "https://s3.amazonaws.com/images.cocodataset.org/train2017/000000197193.jpg",
+      "sha256": "91cb4b28fd22da878a129c6439bce798ec29921da1a9c8e123088c513db15ff9",
+      "bytes": 196215,
+      "calibration_image": "000000197193.jpg",
+      "calibration_tensor_sha256": "51a1f4e1541983e3c9612cfc59eb1419714d472594662f8fb8289737609e5ec5"
+    },
+    {
+      "id": "000000241208",
+      "source_split": "train2017",
+      "labels": [],
+      "positive": false,
+      "split": "train",
+      "coco_url": "http://images.cocodataset.org/train2017/000000241208.jpg",
+      "url": "https://s3.amazonaws.com/images.cocodataset.org/train2017/000000241208.jpg",
+      "sha256": "fb8adf2ceb9b7ff377f4df694a3a78083f168f1c667bf3f2d197aad77a387cda",
+      "bytes": 152895,
+      "calibration_image": "000000241208.jpg",
+      "calibration_tensor_sha256": "b8cdcfa01b76b59d827d12c1263424964c5eb9624fd1f57e48cde61b9630aa89"
+    },
+    {
+      "id": "000000038479",
+      "source_split": "train2017",
+      "labels": [],
+      "positive": false,
+      "split": "train",
+      "coco_url": "http://images.cocodataset.org/train2017/000000038479.jpg",
+      "url": "https://s3.amazonaws.com/images.cocodataset.org/train2017/000000038479.jpg",
+      "sha256": "825d9044192014c3757dadb268b47fa4e0d7581ca921861dabebc7f953a1cac5",
+      "bytes": 82641,
+      "calibration_image": "000000038479.jpg",
+      "calibration_tensor_sha256": "bb95f66022b642410090f14a2ab0fe6f7ab812624d10950cde734a82bd7c136e"
+    },
+    {
+      "id": "000000225104",
+      "source_split": "train2017",
+      "labels": [],
+      "positive": false,
+      "split": "train",
+      "coco_url": "http://images.cocodataset.org/train2017/000000225104.jpg",
+      "url": "https://s3.amazonaws.com/images.cocodataset.org/train2017/000000225104.jpg",
+      "sha256": "77556b8ab60f71ae02206231b68c6ef65efd4f718d4eda227ff2d62bac2dad06",
+      "bytes": 150090,
+      "calibration_image": "000000225104.jpg",
+      "calibration_tensor_sha256": "52bd7a0faad9bfa5deff8f469324540953e9907a6dcde8c779297fe46b2945da"
+    },
+    {
+      "id": "000000493769",
+      "source_split": "train2017",
+      "labels": [],
+      "positive": false,
+      "split": "train",
+      "coco_url": "http://images.cocodataset.org/train2017/000000493769.jpg",
+      "url": "https://s3.amazonaws.com/images.cocodataset.org/train2017/000000493769.jpg",
+      "sha256": "fecdc605c77fceb93f1f7446104224439bcd17b997bc990cf69d30349c5ee991",
+      "bytes": 167848,
+      "calibration_image": "000000493769.jpg",
+      "calibration_tensor_sha256": "95ea7c9429a36e1ae14b3bbe65704581166c7af9c344d65d229289430bccdf07"
+    },
+    {
+      "id": "000000007424",
+      "source_split": "train2017",
+      "labels": [],
+      "positive": false,
+      "split": "train",
+      "coco_url": "http://images.cocodataset.org/train2017/000000007424.jpg",
+      "url": "https://s3.amazonaws.com/images.cocodataset.org/train2017/000000007424.jpg",
+      "sha256": "2a59d0cc9e1fb067acb56679f9e056cf14af1e7210b70646bac9b34ddacff5f0",
+      "bytes": 126350,
+      "calibration_image": "000000007424.jpg",
+      "calibration_tensor_sha256": "bac16d73a8ff6881dff83683003135a4f69768e97e243afd7783202d5dc064f5"
+    },
+    {
+      "id": "000000305740",
+      "source_split": "train2017",
+      "labels": [],
+      "positive": false,
+      "split": "train",
+      "coco_url": "http://images.cocodataset.org/train2017/000000305740.jpg",
+      "url": "https://s3.amazonaws.com/images.cocodataset.org/train2017/000000305740.jpg",
+      "sha256": "15e9f8ad0bb3629fae0db870af708750b4aaa994b1e9cfcd06fa7a3ed6887f3a",
+      "bytes": 78886,
+      "calibration_image": "000000305740.jpg",
+      "calibration_tensor_sha256": "0af8493846a11ad7f0245e2ec82b555dc3c885567e4cb01f71c0a33bc28ce6be"
+    },
+    {
+      "id": "000000442886",
+      "source_split": "train2017",
+      "labels": [],
+      "positive": false,
+      "split": "train",
+      "coco_url": "http://images.cocodataset.org/train2017/000000442886.jpg",
+      "url": "https://s3.amazonaws.com/images.cocodataset.org/train2017/000000442886.jpg",
+      "sha256": "89745a56137917cfe1294fa736535538944212ea8dea09de350f60cf257f7e79",
+      "bytes": 207372,
+      "calibration_image": "000000442886.jpg",
+      "calibration_tensor_sha256": "3fef454dbcf11836012f9816373ae26cebea8b7188ac82ad63a3e84fddb8134d"
+    },
+    {
+      "id": "000000514529",
+      "source_split": "train2017",
+      "labels": [],
+      "positive": false,
+      "split": "train",
+      "coco_url": "http://images.cocodataset.org/train2017/000000514529.jpg",
+      "url": "https://s3.amazonaws.com/images.cocodataset.org/train2017/000000514529.jpg",
+      "sha256": "f10ca009143598986f8130ab7697f6426e4adea53fd2a9307aacc47cdda4132f",
+      "bytes": 82732,
+      "calibration_image": "000000514529.jpg",
+      "calibration_tensor_sha256": "8f430fa6e65d71b84704e34ebce20a029229a84b85615e3ef561a9fcac38d1b7"
+    },
+    {
+      "id": "000000435931",
+      "source_split": "train2017",
+      "labels": [],
+      "positive": false,
+      "split": "train",
+      "coco_url": "http://images.cocodataset.org/train2017/000000435931.jpg",
+      "url": "https://s3.amazonaws.com/images.cocodataset.org/train2017/000000435931.jpg",
+      "sha256": "c447045da76a53229ebb47533cde9612d0111abc7b308eac559aebd7e48a0ef1",
+      "bytes": 122652,
+      "calibration_image": "000000435931.jpg",
+      "calibration_tensor_sha256": "1577a7adfc99e991f366a66f17820d4ac9c3833311b3f0e1d9b98ff39827f599"
+    },
+    {
+      "id": "000000551338",
+      "source_split": "train2017",
+      "labels": [],
+      "positive": false,
+      "split": "train",
+      "coco_url": "http://images.cocodataset.org/train2017/000000551338.jpg",
+      "url": "https://s3.amazonaws.com/images.cocodataset.org/train2017/000000551338.jpg",
+      "sha256": "4b22e0aecd7221029a54ebd781441e6021c1b36cb6ac4428c03709b3a5bedc5e",
+      "bytes": 103700,
+      "calibration_image": "000000551338.jpg",
+      "calibration_tensor_sha256": "21cfab3490de0f5266435f24f4be2a0f60a3c9fea1e93df4381aff43360a62b1"
+    },
+    {
+      "id": "000000426903",
+      "source_split": "train2017",
+      "labels": [],
+      "positive": false,
+      "split": "train",
+      "coco_url": "http://images.cocodataset.org/train2017/000000426903.jpg",
+      "url": "https://s3.amazonaws.com/images.cocodataset.org/train2017/000000426903.jpg",
+      "sha256": "8996bb3d0d1958ac35317c8cca7cb0e408e9506cbb13711e47ac20c4da1bf910",
+      "bytes": 170404,
+      "calibration_image": "000000426903.jpg",
+      "calibration_tensor_sha256": "1df0478e552024817f9439eb11dc1153b560cbf8d378b8d51a2c3f052108b047"
+    },
+    {
+      "id": "000000352241",
+      "source_split": "train2017",
+      "labels": [],
+      "positive": false,
+      "split": "train",
+      "coco_url": "http://images.cocodataset.org/train2017/000000352241.jpg",
+      "url": "https://s3.amazonaws.com/images.cocodataset.org/train2017/000000352241.jpg",
+      "sha256": "69c967b17f169af841c051e2c02b35bc83f42a6138f419f5df8b154cc4a819a8",
+      "bytes": 106261,
+      "calibration_image": "000000352241.jpg",
+      "calibration_tensor_sha256": "503b4f54570d2c4499ee66d6b5a5adf72e7144ee8e91078d5caf6aeb9cdddebc"
+    },
+    {
+      "id": "000000265810",
+      "source_split": "train2017",
+      "labels": [],
+      "positive": false,
+      "split": "train",
+      "coco_url": "http://images.cocodataset.org/train2017/000000265810.jpg",
+      "url": "https://s3.amazonaws.com/images.cocodataset.org/train2017/000000265810.jpg",
+      "sha256": "c66c4273cba8de9669acf0751df4914f0ec04baafd5f8e9aadbb6e824fdf66ec",
+      "bytes": 190172,
+      "calibration_image": "000000265810.jpg",
+      "calibration_tensor_sha256": "cf0a60b09db36e8f93a194b067464a8977e8654ab2ab2f50b78b3773236c9957"
+    },
+    {
+      "id": "000000197745",
+      "source_split": "train2017",
+      "labels": [],
+      "positive": false,
+      "split": "train",
+      "coco_url": "http://images.cocodataset.org/train2017/000000197745.jpg",
+      "url": "https://s3.amazonaws.com/images.cocodataset.org/train2017/000000197745.jpg",
+      "sha256": "3c11a01c744ff6dd7e3968d99198fb437a107540dba9ef5b8aded05a5ddc599d",
+      "bytes": 152751,
+      "calibration_image": "000000197745.jpg",
+      "calibration_tensor_sha256": "3ac57dedf2b30e8584a7000f37952516d27faf6a9a71dec0bbfde736e49ecbd4"
+    },
+    {
+      "id": "000000005352",
+      "source_split": "train2017",
+      "labels": [],
+      "positive": false,
+      "split": "train",
+      "coco_url": "http://images.cocodataset.org/train2017/000000005352.jpg",
+      "url": "https://s3.amazonaws.com/images.cocodataset.org/train2017/000000005352.jpg",
+      "sha256": "f1e6e6e2c15923941061362974f05626b01e3d0f0d7d54514dbcaca8690b2cbb",
+      "bytes": 214157,
+      "calibration_image": "000000005352.jpg",
+      "calibration_tensor_sha256": "6fb54982e9bbfe9a18dcf97380dcf936f0c3c5712c3415a07ba6efc08f2e2b14"
+    },
+    {
+      "id": "000000062397",
+      "source_split": "train2017",
+      "labels": [],
+      "positive": false,
+      "split": "train",
+      "coco_url": "http://images.cocodataset.org/train2017/000000062397.jpg",
+      "url": "https://s3.amazonaws.com/images.cocodataset.org/train2017/000000062397.jpg",
+      "sha256": "252b7209f1e0f85fbdc7739a4cc40de0a6cb888f9e6ad9cbcdb58d69fe325f3b",
+      "bytes": 207413,
+      "calibration_image": "000000062397.jpg",
+      "calibration_tensor_sha256": "dd8e74304a3d09891fc7910165f8ba67f1d3133f789f8ccfa259888cea5f1051"
+    },
+    {
+      "id": "000000413122",
+      "source_split": "train2017",
+      "labels": [],
+      "positive": false,
+      "split": "train",
+      "coco_url": "http://images.cocodataset.org/train2017/000000413122.jpg",
+      "url": "https://s3.amazonaws.com/images.cocodataset.org/train2017/000000413122.jpg",
+      "sha256": "b7d9ca3812e5760e5acc851919b53874516184a7dc16c62e32df171de6215617",
+      "bytes": 53559,
+      "calibration_image": "000000413122.jpg",
+      "calibration_tensor_sha256": "08aa36e26647450988c4d61825a4ebf2c4186d3ce10fd706009d5366f9daa33b"
+    },
+    {
+      "id": "000000539418",
+      "source_split": "train2017",
+      "labels": [],
+      "positive": false,
+      "split": "train",
+      "coco_url": "http://images.cocodataset.org/train2017/000000539418.jpg",
+      "url": "https://s3.amazonaws.com/images.cocodataset.org/train2017/000000539418.jpg",
+      "sha256": "bd8ae6ebde46ce3c054ba8217b6b6387e02b5f9c8303444fb8db91bff502c756",
+      "bytes": 117522,
+      "calibration_image": "000000539418.jpg",
+      "calibration_tensor_sha256": "5b5682975003fd50523ba086e28bbfecd63daf4ac160f56ab5c5d89947c053b6"
+    },
+    {
+      "id": "000000318854",
+      "source_split": "train2017",
+      "labels": [],
+      "positive": false,
+      "split": "train",
+      "coco_url": "http://images.cocodataset.org/train2017/000000318854.jpg",
+      "url": "https://s3.amazonaws.com/images.cocodataset.org/train2017/000000318854.jpg",
+      "sha256": "b8c562d7ff6e8a4075d7b71b1029c5982020f11346b28c4392bb7d7cddfbc3b1",
+      "bytes": 132184,
+      "calibration_image": "000000318854.jpg",
+      "calibration_tensor_sha256": "38dbdcabc777d77fa7ff6f7207bead3809721f61f4a512f972d189da668e47f8"
+    },
+    {
+      "id": "000000258165",
+      "source_split": "train2017",
+      "labels": [],
+      "positive": false,
+      "split": "train",
+      "coco_url": "http://images.cocodataset.org/train2017/000000258165.jpg",
+      "url": "https://s3.amazonaws.com/images.cocodataset.org/train2017/000000258165.jpg",
+      "sha256": "0e8f1fdc01d3a0282c784b2635d6e18694b1f90ad053328bc2c5fe3d35648515",
+      "bytes": 108199,
+      "calibration_image": "000000258165.jpg",
+      "calibration_tensor_sha256": "b5408fda965a67c43f389ee611d87ffbedfbdb98814016e7cfd40bd9d84b6277"
+    },
+    {
+      "id": "000000160463",
+      "source_split": "train2017",
+      "labels": [],
+      "positive": false,
+      "split": "train",
+      "coco_url": "http://images.cocodataset.org/train2017/000000160463.jpg",
+      "url": "https://s3.amazonaws.com/images.cocodataset.org/train2017/000000160463.jpg",
+      "sha256": "1f5d80bd9c78190907dd5a467d2eaabdf889864847f855b01fe24a45acfb235e",
+      "bytes": 119930,
+      "calibration_image": "000000160463.jpg",
+      "calibration_tensor_sha256": "a8526a8a6dbb40a08680cd4c81a856546c1107a30b3f31686498fa61e81fb22f"
+    },
+    {
+      "id": "000000027778",
+      "source_split": "train2017",
+      "labels": [],
+      "positive": false,
+      "split": "train",
+      "coco_url": "http://images.cocodataset.org/train2017/000000027778.jpg",
+      "url": "https://s3.amazonaws.com/images.cocodataset.org/train2017/000000027778.jpg",
+      "sha256": "a9cd917e18ce35f6fc557fe8e586eea7e6122a818fc770f2c1c1882ae48d05ae",
+      "bytes": 142520,
+      "calibration_image": "000000027778.jpg",
+      "calibration_tensor_sha256": "6523c8c07ab5edcd5b24ca5874a652b5599b4e4193d9cb42225ce0942cdd49ef"
+    },
+    {
+      "id": "000000161743",
+      "source_split": "train2017",
+      "labels": [],
+      "positive": false,
+      "split": "train",
+      "coco_url": "http://images.cocodataset.org/train2017/000000161743.jpg",
+      "url": "https://s3.amazonaws.com/images.cocodataset.org/train2017/000000161743.jpg",
+      "sha256": "ee45ea115563633cd30686ad019c45e56b7cad442c32581e3fd0500a7e6275da",
+      "bytes": 129399,
+      "calibration_image": "000000161743.jpg",
+      "calibration_tensor_sha256": "7490cf778a35b08ff624a2171ca71d4bda64a71eb781d2ce2ce79eefa05f239f"
+    },
+    {
+      "id": "000000013302",
+      "source_split": "train2017",
+      "labels": [],
+      "positive": false,
+      "split": "train",
+      "coco_url": "http://images.cocodataset.org/train2017/000000013302.jpg",
+      "url": "https://s3.amazonaws.com/images.cocodataset.org/train2017/000000013302.jpg",
+      "sha256": "af2fb2df9f50f70e749174ff6af62dd7b1efa228ee4f01099e1e3ad11647dbb1",
+      "bytes": 90080,
+      "calibration_image": "000000013302.jpg",
+      "calibration_tensor_sha256": "2d2b32ced8e995bf4e277a5bda64ae4f8081a68a28473cf030673029ada59126"
+    },
+    {
+      "file": "site_train_0_right_70.jpg",
+      "source": "rgb_0001_20260927_153751_936491.png",
+      "source_sha256": "0550d7f3f386819c30567d06449b99c18faabb092bb8452e7d887044c2d8f404",
+      "manual_original_bbox": [
+        5,
+        5,
+        635,
+        397
+      ],
+      "crop": [
+        240,
+        0,
+        640,
+        400
+      ],
+      "brightness_factor": 0.7,
+      "sha256": "148b1ce4205b609ba78841c666dc455fc8cf1c766fde40ff90b2536149d68677",
+      "split": "train",
+      "id": "site_train_0_right_70",
+      "calibration_image": "site_train_0_right_70.jpg",
+      "source_split": "site_train",
+      "positive": true,
+      "calibration_tensor_sha256": "d7deb79913eb209e9fff4ac3bb5c33ef87a74d0d4bde13280e65fbd44b9d3dd4"
+    },
+    {
+      "file": "site_train_1_full_40.jpg",
+      "source": "rgb_0001_20260927_155743_275206.png",
+      "source_sha256": "8da683a6df3ecd4e29955d3f0716bb7798fd20d891cd96f580cd668e7fc2fc05",
+      "manual_original_bbox": [
+        153,
+        0,
+        579,
+        270
+      ],
+      "crop": [
+        0,
+        0,
+        640,
+        400
+      ],
+      "brightness_factor": 0.4,
+      "sha256": "9ad3bac9a9b68087d37d65677d0eee6c7c9bb265a169986ebf5aa303d7a5aff9",
+      "split": "train",
+      "id": "site_train_1_full_40",
+      "calibration_image": "site_train_1_full_40.jpg",
+      "source_split": "site_train",
+      "positive": true,
+      "calibration_tensor_sha256": "9566064e3d836a0b0e641f6ebf1e70ff5f8de4f29ee188c2141ce6ecaac03d99"
+    },
+    {
+      "file": "site_train_1_full_70.jpg",
+      "source": "rgb_0001_20260927_155743_275206.png",
+      "source_sha256": "8da683a6df3ecd4e29955d3f0716bb7798fd20d891cd96f580cd668e7fc2fc05",
+      "manual_original_bbox": [
+        153,
+        0,
+        579,
+        270
+      ],
+      "crop": [
+        0,
+        0,
+        640,
+        400
+      ],
+      "brightness_factor": 0.7,
+      "sha256": "c09d4619f856611330087baba0fd5a7a35c8759ddf688ffdad65ffb91cac2e08",
+      "split": "train",
+      "id": "site_train_1_full_70",
+      "calibration_image": "site_train_1_full_70.jpg",
+      "source_split": "site_train",
+      "positive": true,
+      "calibration_tensor_sha256": "fd362b4e8a76400664e6049e1b6a3b77035e5ead95636d11949038b66d11539a"
+    },
+    {
+      "file": "site_train_1_left_40.jpg",
+      "source": "rgb_0001_20260927_155743_275206.png",
+      "source_sha256": "8da683a6df3ecd4e29955d3f0716bb7798fd20d891cd96f580cd668e7fc2fc05",
+      "manual_original_bbox": [
+        153,
+        0,
+        579,
+        270
+      ],
+      "crop": [
+        0,
+        0,
+        400,
+        400
+      ],
+      "brightness_factor": 0.4,
+      "sha256": "6d00351da5bb9b6cdf1b70457c3a0622bf4fb87a96078152be93f8c53154e8a9",
+      "split": "train",
+      "id": "site_train_1_left_40",
+      "calibration_image": "site_train_1_left_40.jpg",
+      "source_split": "site_train",
+      "positive": true,
+      "calibration_tensor_sha256": "6ce161e1af6d8ddb0ca2e6edf702bce87fea99c9ae162af2b6d83f8b4e14aafa"
+    },
+    {
+      "file": "site_train_0_full_130.jpg",
+      "source": "rgb_0001_20260927_153751_936491.png",
+      "source_sha256": "0550d7f3f386819c30567d06449b99c18faabb092bb8452e7d887044c2d8f404",
+      "manual_original_bbox": [
+        5,
+        5,
+        635,
+        397
+      ],
+      "crop": [
+        0,
+        0,
+        640,
+        400
+      ],
+      "brightness_factor": 1.3,
+      "sha256": "e6bcbdb9d2d1d41f052f6f7c58a6ead321972cae2461f4d4edb2cf30850f513a",
+      "split": "train",
+      "id": "site_train_0_full_130",
+      "calibration_image": "site_train_0_full_130.jpg",
+      "source_split": "site_train",
+      "positive": true,
+      "calibration_tensor_sha256": "dcf67693f2aa40ddfc8d2d0556083e61f991db8109e451545b46d82efd0f7cb9"
+    },
+    {
+      "file": "site_train_0_full_40.jpg",
+      "source": "rgb_0001_20260927_153751_936491.png",
+      "source_sha256": "0550d7f3f386819c30567d06449b99c18faabb092bb8452e7d887044c2d8f404",
+      "manual_original_bbox": [
+        5,
+        5,
+        635,
+        397
+      ],
+      "crop": [
+        0,
+        0,
+        640,
+        400
+      ],
+      "brightness_factor": 0.4,
+      "sha256": "54dcb80fc1241bccbb86ab78363c2dffd4d6f5916f2c320a86cc671e410354e7",
+      "split": "train",
+      "id": "site_train_0_full_40",
+      "calibration_image": "site_train_0_full_40.jpg",
+      "source_split": "site_train",
+      "positive": true,
+      "calibration_tensor_sha256": "b2f65431451334d72dd365d13c855237a1bb0b170dc7786a177421bbaf28ac72"
+    },
+    {
+      "file": "site_train_0_right_100.jpg",
+      "source": "rgb_0001_20260927_153751_936491.png",
+      "source_sha256": "0550d7f3f386819c30567d06449b99c18faabb092bb8452e7d887044c2d8f404",
+      "manual_original_bbox": [
+        5,
+        5,
+        635,
+        397
+      ],
+      "crop": [
+        240,
+        0,
+        640,
+        400
+      ],
+      "brightness_factor": 1.0,
+      "sha256": "2704513ca02491140d5e8c5cadf4f3f274846be635019397e15cd6f70ade7c96",
+      "split": "train",
+      "id": "site_train_0_right_100",
+      "calibration_image": "site_train_0_right_100.jpg",
+      "source_split": "site_train",
+      "positive": true,
+      "calibration_tensor_sha256": "c649b1204da569e540f68df0e434ce75827b2c2f79fd760a97ce7f8b991047b9"
+    },
+    {
+      "file": "site_train_0_right_130.jpg",
+      "source": "rgb_0001_20260927_153751_936491.png",
+      "source_sha256": "0550d7f3f386819c30567d06449b99c18faabb092bb8452e7d887044c2d8f404",
+      "manual_original_bbox": [
+        5,
+        5,
+        635,
+        397
+      ],
+      "crop": [
+        240,
+        0,
+        640,
+        400
+      ],
+      "brightness_factor": 1.3,
+      "sha256": "6f0505565c3be1d64985de33d4f98ee40a84c95da37f0e356ccd88c3865574e5",
+      "split": "train",
+      "id": "site_train_0_right_130",
+      "calibration_image": "site_train_0_right_130.jpg",
+      "source_split": "site_train",
+      "positive": true,
+      "calibration_tensor_sha256": "f59a3ca316cd439a93b46ef6aef41a0eb3dc64b9fd89bd8d908ddd370d8c7750"
+    },
+    {
+      "file": "site_train_1_right_100.jpg",
+      "source": "rgb_0001_20260927_155743_275206.png",
+      "source_sha256": "8da683a6df3ecd4e29955d3f0716bb7798fd20d891cd96f580cd668e7fc2fc05",
+      "manual_original_bbox": [
+        153,
+        0,
+        579,
+        270
+      ],
+      "crop": [
+        240,
+        0,
+        640,
+        400
+      ],
+      "brightness_factor": 1.0,
+      "sha256": "fcf29a7fd83aa30486e478016874d7c784bea4f0ff4a26374755764689ebcbb5",
+      "split": "train",
+      "id": "site_train_1_right_100",
+      "calibration_image": "site_train_1_right_100.jpg",
+      "source_split": "site_train",
+      "positive": true,
+      "calibration_tensor_sha256": "d5f7d49326c91b3c73c93c15ce9bbe0094dc6f8f1fc3201556a3e04c17fc02b7"
+    },
+    {
+      "file": "site_train_1_full_130.jpg",
+      "source": "rgb_0001_20260927_155743_275206.png",
+      "source_sha256": "8da683a6df3ecd4e29955d3f0716bb7798fd20d891cd96f580cd668e7fc2fc05",
+      "manual_original_bbox": [
+        153,
+        0,
+        579,
+        270
+      ],
+      "crop": [
+        0,
+        0,
+        640,
+        400
+      ],
+      "brightness_factor": 1.3,
+      "sha256": "c6f00bacfeaddfbfe58a55e95e0e152141a88dc88417ea6aac53a705343ccd72",
+      "split": "train",
+      "id": "site_train_1_full_130",
+      "calibration_image": "site_train_1_full_130.jpg",
+      "source_split": "site_train",
+      "positive": true,
+      "calibration_tensor_sha256": "24b3de7e48b8ffff40d2d711f1003d8ea4dc2b0083958f0590b7d3a0eaffafa3"
+    },
+    {
+      "file": "site_train_0_right_40.jpg",
+      "source": "rgb_0001_20260927_153751_936491.png",
+      "source_sha256": "0550d7f3f386819c30567d06449b99c18faabb092bb8452e7d887044c2d8f404",
+      "manual_original_bbox": [
+        5,
+        5,
+        635,
+        397
+      ],
+      "crop": [
+        240,
+        0,
+        640,
+        400
+      ],
+      "brightness_factor": 0.4,
+      "sha256": "c3ea1360ea1d29393b09be95946fe55e55209fc69e800f1127b24d5fd3b4fa5d",
+      "split": "train",
+      "id": "site_train_0_right_40",
+      "calibration_image": "site_train_0_right_40.jpg",
+      "source_split": "site_train",
+      "positive": true,
+      "calibration_tensor_sha256": "53ccf82ddf6297c830c2153460b5023a1301d158baecab91bc8564eb8ef1b48d"
+    },
+    {
+      "file": "site_train_1_right_40.jpg",
+      "source": "rgb_0001_20260927_155743_275206.png",
+      "source_sha256": "8da683a6df3ecd4e29955d3f0716bb7798fd20d891cd96f580cd668e7fc2fc05",
+      "manual_original_bbox": [
+        153,
+        0,
+        579,
+        270
+      ],
+      "crop": [
+        240,
+        0,
+        640,
+        400
+      ],
+      "brightness_factor": 0.4,
+      "sha256": "a3434c4c5fe2c5ce350b48a8bbc1be987603fab68802e769c251240788dcfba6",
+      "split": "train",
+      "id": "site_train_1_right_40",
+      "calibration_image": "site_train_1_right_40.jpg",
+      "source_split": "site_train",
+      "positive": true,
+      "calibration_tensor_sha256": "9a5f947d950bec5c3b2ddf97a83d4f4510e5cac48e33e96a48cc0d7e4dd3e539"
+    },
+    {
+      "file": "site_train_1_right_130.jpg",
+      "source": "rgb_0001_20260927_155743_275206.png",
+      "source_sha256": "8da683a6df3ecd4e29955d3f0716bb7798fd20d891cd96f580cd668e7fc2fc05",
+      "manual_original_bbox": [
+        153,
+        0,
+        579,
+        270
+      ],
+      "crop": [
+        240,
+        0,
+        640,
+        400
+      ],
+      "brightness_factor": 1.3,
+      "sha256": "591c44cafc44fbba2e595da088250873387073332f5a3d81e8661d36389f7731",
+      "split": "train",
+      "id": "site_train_1_right_130",
+      "calibration_image": "site_train_1_right_130.jpg",
+      "source_split": "site_train",
+      "positive": true,
+      "calibration_tensor_sha256": "76020efec2189ab1b0b39b15163ca43de677b5d50f6aa71f3947fcbb8ec29ac1"
+    },
+    {
+      "file": "site_train_0_full_70.jpg",
+      "source": "rgb_0001_20260927_153751_936491.png",
+      "source_sha256": "0550d7f3f386819c30567d06449b99c18faabb092bb8452e7d887044c2d8f404",
+      "manual_original_bbox": [
+        5,
+        5,
+        635,
+        397
+      ],
+      "crop": [
+        0,
+        0,
+        640,
+        400
+      ],
+      "brightness_factor": 0.7,
+      "sha256": "d0107450122534efa151936335aa15cbb8abe859b37f2757baac2a0cfe24e640",
+      "split": "train",
+      "id": "site_train_0_full_70",
+      "calibration_image": "site_train_0_full_70.jpg",
+      "source_split": "site_train",
+      "positive": true,
+      "calibration_tensor_sha256": "8bb360a32488965ddaa77d964c75d0ee16a7b85516accf52f8d66a2268d8cebc"
+    },
+    {
+      "file": "site_train_1_right_70.jpg",
+      "source": "rgb_0001_20260927_155743_275206.png",
+      "source_sha256": "8da683a6df3ecd4e29955d3f0716bb7798fd20d891cd96f580cd668e7fc2fc05",
+      "manual_original_bbox": [
+        153,
+        0,
+        579,
+        270
+      ],
+      "crop": [
+        240,
+        0,
+        640,
+        400
+      ],
+      "brightness_factor": 0.7,
+      "sha256": "c4523535bae34e31bfc6211353293a2e14f6bd2a101ce2fa21868e8e808748ad",
+      "split": "train",
+      "id": "site_train_1_right_70",
+      "calibration_image": "site_train_1_right_70.jpg",
+      "source_split": "site_train",
+      "positive": true,
+      "calibration_tensor_sha256": "632ff6ff36e294820ea8f01019b664ecd437791b73aad3c86f39507f3d52bbfe"
+    },
+    {
+      "file": "site_train_0_full_100.jpg",
+      "source": "rgb_0001_20260927_153751_936491.png",
+      "source_sha256": "0550d7f3f386819c30567d06449b99c18faabb092bb8452e7d887044c2d8f404",
+      "manual_original_bbox": [
+        5,
+        5,
+        635,
+        397
+      ],
+      "crop": [
+        0,
+        0,
+        640,
+        400
+      ],
+      "brightness_factor": 1.0,
+      "sha256": "5a82ed24c67fde16bb48f68368e5d5c771488efee4ab7a1cd68b423bf9b65374",
+      "split": "train",
+      "id": "site_train_0_full_100",
+      "calibration_image": "site_train_0_full_100.jpg",
+      "source_split": "site_train",
+      "positive": true,
+      "calibration_tensor_sha256": "8ad78d7f124817c9734d7cb8f27c8352189b55a9ce2eb211f93175d84cafe99f"
+    },
+    {
+      "file": "site_train_0_left_100.jpg",
+      "source": "rgb_0001_20260927_153751_936491.png",
+      "source_sha256": "0550d7f3f386819c30567d06449b99c18faabb092bb8452e7d887044c2d8f404",
+      "manual_original_bbox": [
+        5,
+        5,
+        635,
+        397
+      ],
+      "crop": [
+        0,
+        0,
+        400,
+        400
+      ],
+      "brightness_factor": 1.0,
+      "sha256": "3d4eca64b7b09d129b9e0e80d8c982169b3d3f7c8d1cf95bd8938a2c2d795d75",
+      "split": "train",
+      "id": "site_train_0_left_100",
+      "calibration_image": "site_train_0_left_100.jpg",
+      "source_split": "site_train",
+      "positive": true,
+      "calibration_tensor_sha256": "62a2a5d6d7352ef0a60dd04b52344c87afa081e035f780e3b8839d48fc6f8e6c"
+    },
+    {
+      "file": "site_train_1_left_100.jpg",
+      "source": "rgb_0001_20260927_155743_275206.png",
+      "source_sha256": "8da683a6df3ecd4e29955d3f0716bb7798fd20d891cd96f580cd668e7fc2fc05",
+      "manual_original_bbox": [
+        153,
+        0,
+        579,
+        270
+      ],
+      "crop": [
+        0,
+        0,
+        400,
+        400
+      ],
+      "brightness_factor": 1.0,
+      "sha256": "9123eca8d67b4952e01f2e0554879ac574b33b0916b23333465c10fb919ffb4d",
+      "split": "train",
+      "id": "site_train_1_left_100",
+      "calibration_image": "site_train_1_left_100.jpg",
+      "source_split": "site_train",
+      "positive": true,
+      "calibration_tensor_sha256": "fb762c0214599eef9f8110343c93ceb73fa7d23f96422976a5519c3f076665ff"
+    },
+    {
+      "file": "site_train_1_left_70.jpg",
+      "source": "rgb_0001_20260927_155743_275206.png",
+      "source_sha256": "8da683a6df3ecd4e29955d3f0716bb7798fd20d891cd96f580cd668e7fc2fc05",
+      "manual_original_bbox": [
+        153,
+        0,
+        579,
+        270
+      ],
+      "crop": [
+        0,
+        0,
+        400,
+        400
+      ],
+      "brightness_factor": 0.7,
+      "sha256": "c772f39f72229f3257d97fe9881fa8c28eb5b38d1103be601fd5063ca2fd6db4",
+      "split": "train",
+      "id": "site_train_1_left_70",
+      "calibration_image": "site_train_1_left_70.jpg",
+      "source_split": "site_train",
+      "positive": true,
+      "calibration_tensor_sha256": "97696bbdfc05d517e84bbfbed38cbe8419e0a8af5ff9c9bb78e160d7533d5adf"
+    },
+    {
+      "file": "site_train_0_left_40.jpg",
+      "source": "rgb_0001_20260927_153751_936491.png",
+      "source_sha256": "0550d7f3f386819c30567d06449b99c18faabb092bb8452e7d887044c2d8f404",
+      "manual_original_bbox": [
+        5,
+        5,
+        635,
+        397
+      ],
+      "crop": [
+        0,
+        0,
+        400,
+        400
+      ],
+      "brightness_factor": 0.4,
+      "sha256": "459665cf39d34436611585951ffa199f9b52fb70067725e95c003c4386cc82da",
+      "split": "train",
+      "id": "site_train_0_left_40",
+      "calibration_image": "site_train_0_left_40.jpg",
+      "source_split": "site_train",
+      "positive": true,
+      "calibration_tensor_sha256": "17ed79122713709796436528c3140c5cc72d130d51028de9d6619704eda6f526"
+    },
+    {
+      "file": "site_train_0_left_70.jpg",
+      "source": "rgb_0001_20260927_153751_936491.png",
+      "source_sha256": "0550d7f3f386819c30567d06449b99c18faabb092bb8452e7d887044c2d8f404",
+      "manual_original_bbox": [
+        5,
+        5,
+        635,
+        397
+      ],
+      "crop": [
+        0,
+        0,
+        400,
+        400
+      ],
+      "brightness_factor": 0.7,
+      "sha256": "32e2655dade8432428831bb84c75c2314a93f97c8d24316fdfcf5a137479ec90",
+      "split": "train",
+      "id": "site_train_0_left_70",
+      "calibration_image": "site_train_0_left_70.jpg",
+      "source_split": "site_train",
+      "positive": true,
+      "calibration_tensor_sha256": "21e320b24e5732037512d18d349d6495c2c6e888fbaa79ad9b5afd2c356ea272"
+    },
+    {
+      "file": "site_train_1_full_100.jpg",
+      "source": "rgb_0001_20260927_155743_275206.png",
+      "source_sha256": "8da683a6df3ecd4e29955d3f0716bb7798fd20d891cd96f580cd668e7fc2fc05",
+      "manual_original_bbox": [
+        153,
+        0,
+        579,
+        270
+      ],
+      "crop": [
+        0,
+        0,
+        640,
+        400
+      ],
+      "brightness_factor": 1.0,
+      "sha256": "8679eece346bd408cc2295d016a269911456f9cc7bb867369f0474e4fc9c7d71",
+      "split": "train",
+      "id": "site_train_1_full_100",
+      "calibration_image": "site_train_1_full_100.jpg",
+      "source_split": "site_train",
+      "positive": true,
+      "calibration_tensor_sha256": "67c337770e8726da5a153063a2bbf25d6cb5c6ca7666d4679c126a66f8c22acd"
+    },
+    {
+      "file": "site_train_0_left_130.jpg",
+      "source": "rgb_0001_20260927_153751_936491.png",
+      "source_sha256": "0550d7f3f386819c30567d06449b99c18faabb092bb8452e7d887044c2d8f404",
+      "manual_original_bbox": [
+        5,
+        5,
+        635,
+        397
+      ],
+      "crop": [
+        0,
+        0,
+        400,
+        400
+      ],
+      "brightness_factor": 1.3,
+      "sha256": "3b43b30f8aeb8e11da2df74edb93574ec9b80aa1da6cecf20d627b0f59852e18",
+      "split": "train",
+      "id": "site_train_0_left_130",
+      "calibration_image": "site_train_0_left_130.jpg",
+      "source_split": "site_train",
+      "positive": true,
+      "calibration_tensor_sha256": "edbd9209713ae883d72e25c5580cdec5669b82178780397bea64b0df6b12e011"
+    },
+    {
+      "file": "site_train_1_left_130.jpg",
+      "source": "rgb_0001_20260927_155743_275206.png",
+      "source_sha256": "8da683a6df3ecd4e29955d3f0716bb7798fd20d891cd96f580cd668e7fc2fc05",
+      "manual_original_bbox": [
+        153,
+        0,
+        579,
+        270
+      ],
+      "crop": [
+        0,
+        0,
+        400,
+        400
+      ],
+      "brightness_factor": 1.3,
+      "sha256": "1493c00ad7a682e446a8b16e62cfdfa6d83a36863749b71b2c9ec94128879b3b",
+      "split": "train",
+      "id": "site_train_1_left_130",
+      "calibration_image": "site_train_1_left_130.jpg",
+      "source_split": "site_train",
+      "positive": true,
+      "calibration_tensor_sha256": "4f969f978afc172d254ab04b8a404c92bdfb07404079eea18451f30c18b0674d"
+    }
+  ]
+}

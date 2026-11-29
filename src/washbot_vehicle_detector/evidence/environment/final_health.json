@@ -1,0 +1,8 @@
+{
+  "time": "2026-10-31T15:03:09.006190",
+  "root_device": "/dev/root",
+  "root_options": "rw,relatime",
+  "ext4_errors_count": 0,
+  "storage_errors": [],
+  "write_guard_ok": true
+}

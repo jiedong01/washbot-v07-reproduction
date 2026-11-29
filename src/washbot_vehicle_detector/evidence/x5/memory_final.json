@@ -1,0 +1,41 @@
+{
+  "count": 5000,
+  "seconds": 172.50102705800964,
+  "snapshots": [
+    {
+      "iteration": 0,
+      "rss_after_gc_kib": 98928
+    },
+    {
+      "iteration": 1000,
+      "rss_before_gc_kib": 99744,
+      "rss_after_gc_kib": 99744,
+      "python_collected": 0
+    },
+    {
+      "iteration": 2000,
+      "rss_before_gc_kib": 99744,
+      "rss_after_gc_kib": 99744,
+      "python_collected": 0
+    },
+    {
+      "iteration": 3000,
+      "rss_before_gc_kib": 99744,
+      "rss_after_gc_kib": 99744,
+      "python_collected": 0
+    },
+    {
+      "iteration": 4000,
+      "rss_before_gc_kib": 99744,
+      "rss_after_gc_kib": 99744,
+      "python_collected": 0
+    },
+    {
+      "iteration": 5000,
+      "rss_before_gc_kib": 99744,
+      "rss_after_gc_kib": 99744,
+      "python_collected": 0
+    }
+  ],
+  "rss_growth_kib": 816
+}

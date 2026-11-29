@@ -1,0 +1,296 @@
+[
+  {
+    "image": "rgb_0001_20260927_153751_936491.png",
+    "input": "limited_nv12",
+    "result": {
+      "present": true,
+      "detections": [
+        {
+          "bbox": [
+            11.704171180725098,
+            0.0,
+            629.45751953125,
+            398.793212890625
+          ],
+          "score": 0.4299945831298828,
+          "class_name": "vehicle"
+        }
+      ]
+    },
+    "max_objectness": 0.43013888597488403
+  },
+  {
+    "image": "rgb_0001_20260927_153751_936491.png",
+    "input": "full_nv12",
+    "result": {
+      "present": true,
+      "detections": [
+        {
+          "bbox": [
+            9.861978530883789,
+            0.0,
+            634.8619384765625,
+            395.6092529296875
+          ],
+          "score": 0.39030298590660095,
+          "class_name": "vehicle"
+        }
+      ]
+    },
+    "max_objectness": 0.3904339671134949
+  },
+  {
+    "image": "rgb_0001_20260927_153751_936491.png",
+    "input": "ideal_full_444",
+    "result": {
+      "present": true,
+      "detections": [
+        {
+          "bbox": [
+            7.483269691467285,
+            0.0,
+            635.8981323242188,
+            398.47332763671875
+          ],
+          "score": 0.4114719033241272,
+          "class_name": "vehicle"
+        }
+      ]
+    },
+    "max_objectness": 0.4116099774837494
+  },
+  {
+    "image": "rgb_0001_20260927_154027_907246.png",
+    "input": "limited_nv12",
+    "result": {
+      "present": true,
+      "detections": [
+        {
+          "bbox": [
+            6.711825847625732,
+            0.0,
+            637.1993408203125,
+            393.02484130859375
+          ],
+          "score": 0.4561145603656769,
+          "class_name": "vehicle"
+        }
+      ]
+    },
+    "max_objectness": 0.4562676250934601
+  },
+  {
+    "image": "rgb_0001_20260927_154027_907246.png",
+    "input": "full_nv12",
+    "result": {
+      "present": true,
+      "detections": [
+        {
+          "bbox": [
+            6.8744354248046875,
+            0.08889007568359375,
+            635.2125854492188,
+            395.15765380859375
+          ],
+          "score": 0.4100024700164795,
+          "class_name": "vehicle"
+        }
+      ]
+    },
+    "max_objectness": 0.4101400673389435
+  },
+  {
+    "image": "rgb_0001_20260927_154027_907246.png",
+    "input": "ideal_full_444",
+    "result": {
+      "present": true,
+      "detections": [
+        {
+          "bbox": [
+            5.661001682281494,
+            1.7182769775390625,
+            636.6859741210938,
+            395.67230224609375
+          ],
+          "score": 0.40022900700569153,
+          "class_name": "vehicle"
+        }
+      ]
+    },
+    "max_objectness": 0.4003632962703705
+  },
+  {
+    "image": "rgb_0001_20260927_155743_275206.png",
+    "input": "limited_nv12",
+    "result": {
+      "present": true,
+      "detections": [
+        {
+          "bbox": [
+            147.56346130371094,
+            0.0,
+            573.325927734375,
+            269.21990966796875
+          ],
+          "score": 0.9048907160758972,
+          "class_name": "vehicle"
+        }
+      ]
+    },
+    "max_objectness": 0.9051943421363831
+  },
+  {
+    "image": "rgb_0001_20260927_155743_275206.png",
+    "input": "full_nv12",
+    "result": {
+      "present": true,
+      "detections": [
+        {
+          "bbox": [
+            135.74948120117188,
+            0.0,
+            578.3169555664062,
+            268.572509765625
+          ],
+          "score": 0.8902341723442078,
+          "class_name": "vehicle"
+        }
+      ]
+    },
+    "max_objectness": 0.890532910823822
+  },
+  {
+    "image": "rgb_0001_20260927_155743_275206.png",
+    "input": "ideal_full_444",
+    "result": {
+      "present": true,
+      "detections": [
+        {
+          "bbox": [
+            140.73182678222656,
+            0.0,
+            566.98291015625,
+            268.4200744628906
+          ],
+          "score": 0.8902341723442078,
+          "class_name": "vehicle"
+        }
+      ]
+    },
+    "max_objectness": 0.890532910823822
+  },
+  {
+    "image": "rgb_0001_20260927_160103_457251.png",
+    "input": "limited_nv12",
+    "result": {
+      "present": false,
+      "detections": []
+    },
+    "max_objectness": 0.07683468610048294
+  },
+  {
+    "image": "rgb_0001_20260927_160103_457251.png",
+    "input": "full_nv12",
+    "result": {
+      "present": false,
+      "detections": []
+    },
+    "max_objectness": 0.06894724816083908
+  },
+  {
+    "image": "rgb_0001_20260927_160103_457251.png",
+    "input": "ideal_full_444",
+    "result": {
+      "present": false,
+      "detections": []
+    },
+    "max_objectness": 0.12362445890903473
+  },
+  {
+    "image": "rgb_0001_20260927_160510_439799.png",
+    "input": "limited_nv12",
+    "result": {
+      "present": false,
+      "detections": []
+    },
+    "max_objectness": 0.14969228208065033
+  },
+  {
+    "image": "rgb_0001_20260927_160510_439799.png",
+    "input": "full_nv12",
+    "result": {
+      "present": false,
+      "detections": []
+    },
+    "max_objectness": 0.18370583653450012
+  },
+  {
+    "image": "rgb_0001_20260927_160510_439799.png",
+    "input": "ideal_full_444",
+    "result": {
+      "present": false,
+      "detections": []
+    },
+    "max_objectness": 0.1608060896396637
+  },
+  {
+    "image": "rgb_0003_20260927_154030_926557.png",
+    "input": "limited_nv12",
+    "result": {
+      "present": true,
+      "detections": [
+        {
+          "bbox": [
+            11.454957008361816,
+            0.0,
+            634.8822631835938,
+            396.4921875
+          ],
+          "score": 0.46564751863479614,
+          "class_name": "vehicle"
+        }
+      ]
+    },
+    "max_objectness": 0.46580377221107483
+  },
+  {
+    "image": "rgb_0003_20260927_154030_926557.png",
+    "input": "full_nv12",
+    "result": {
+      "present": true,
+      "detections": [
+        {
+          "bbox": [
+            5.3937225341796875,
+            1.2927780151367188,
+            637.3017578125,
+            390.28875732421875
+          ],
+          "score": 0.38926321268081665,
+          "class_name": "vehicle"
+        }
+      ]
+    },
+    "max_objectness": 0.3893938362598419
+  },
+  {
+    "image": "rgb_0003_20260927_154030_926557.png",
+    "input": "ideal_full_444",
+    "result": {
+      "present": true,
+      "detections": [
+        {
+          "bbox": [
+            5.893948554992676,
+            1.755096435546875,
+            635.3833618164062,
+            392.65020751953125
+          ],
+          "score": 0.39180657267570496,
+          "class_name": "vehicle"
+        }
+      ]
+    },
+    "max_objectness": 0.39193806052207947
+  }
+]

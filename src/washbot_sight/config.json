@@ -1,0 +1,24 @@
+{
+  "onnx": "models/best0.onnx",
+  "bpu": "models/bpu/merged8_b2_6_640_bayese_v2.bin",
+  "inference_backend": "cpu",
+  "input_size": [640, 640],
+  "preview_size": [640, 640],
+  "fps": 15,
+  "task": "semantic",
+  "normalize": {
+    "mean": [0.485, 0.456, 0.406],
+    "std": [0.229, 0.224, 0.225]
+  },
+  "labels": [
+    "background",
+    "foreground",
+    "plate",
+    "wheel",
+    "front_window",
+    "back_window",
+    "side_window",
+    "door"
+  ],
+  "comment": "Latest SegFormer-B2 merged8 @640: best0.onnx (pidnet_aug_640). Default CPU FP32. BPU old b2_6 quant kept for --backend bpu only."
+}

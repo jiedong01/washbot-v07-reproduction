@@ -1,0 +1,101 @@
+{
+  "schema": "washbot.protocol44.step43-review.v1",
+  "result": "NOT_TESTED",
+  "real_hardware": false,
+  "real_motion": false,
+  "supervised": false,
+  "real_power_cycle": false,
+  "software_controls_power": false,
+  "campaign_id": "",
+  "reviewed_at": "",
+  "software_baseline": "",
+  "hardware_id": "",
+  "lower_firmware_id": "",
+  "prerequisites": {
+    "step41_real": "NOT_TESTED",
+    "step42_real": "NOT_TESTED",
+    "physical_estop": "NOT_TESTED",
+    "known_good_snapshot_approved": "NOT_TESTED"
+  },
+  "parameter_snapshots": {
+    "before": {
+      "parameter_version": 0,
+      "source": "NOT_RECORDED",
+      "parameters": {
+        "0x0001": "NOT_RECORDED", "0x0002": "NOT_RECORDED", "0x0003": "NOT_RECORDED", "0x0004": "NOT_RECORDED", "0x0005": "NOT_RECORDED",
+        "0x0006": "NOT_RECORDED", "0x0007": "NOT_RECORDED", "0x0008": "NOT_RECORDED", "0x0009": "NOT_RECORDED", "0x000A": "NOT_RECORDED",
+        "0x0010": "NOT_RECORDED", "0x0011": "NOT_RECORDED", "0x0012": "NOT_RECORDED", "0x0013": "NOT_RECORDED", "0x0014": "NOT_RECORDED",
+        "0x0015": "NOT_RECORDED", "0x0016": "NOT_RECORDED", "0x0017": "NOT_RECORDED", "0x0018": "NOT_RECORDED", "0x0019": "NOT_RECORDED", "0x001A": "NOT_RECORDED"
+      }
+    },
+    "known_good": {
+      "parameter_version": 0,
+      "source": "NOT_RECORDED",
+      "parameters": {
+        "0x0001": "NOT_RECORDED", "0x0002": "NOT_RECORDED", "0x0003": "NOT_RECORDED", "0x0004": "NOT_RECORDED", "0x0005": "NOT_RECORDED",
+        "0x0006": "NOT_RECORDED", "0x0007": "NOT_RECORDED", "0x0008": "NOT_RECORDED", "0x0009": "NOT_RECORDED", "0x000A": "NOT_RECORDED",
+        "0x0010": "NOT_RECORDED", "0x0011": "NOT_RECORDED", "0x0012": "NOT_RECORDED", "0x0013": "NOT_RECORDED", "0x0014": "NOT_RECORDED",
+        "0x0015": "NOT_RECORDED", "0x0016": "NOT_RECORDED", "0x0017": "NOT_RECORDED", "0x0018": "NOT_RECORDED", "0x0019": "NOT_RECORDED", "0x001A": "NOT_RECORDED"
+      }
+    },
+    "final": {
+      "parameter_version": 0,
+      "source": "NOT_RECORDED",
+      "parameters": {
+        "0x0001": "NOT_RECORDED", "0x0002": "NOT_RECORDED", "0x0003": "NOT_RECORDED", "0x0004": "NOT_RECORDED", "0x0005": "NOT_RECORDED",
+        "0x0006": "NOT_RECORDED", "0x0007": "NOT_RECORDED", "0x0008": "NOT_RECORDED", "0x0009": "NOT_RECORDED", "0x000A": "NOT_RECORDED",
+        "0x0010": "NOT_RECORDED", "0x0011": "NOT_RECORDED", "0x0012": "NOT_RECORDED", "0x0013": "NOT_RECORDED", "0x0014": "NOT_RECORDED",
+        "0x0015": "NOT_RECORDED", "0x0016": "NOT_RECORDED", "0x0017": "NOT_RECORDED", "0x0018": "NOT_RECORDED", "0x0019": "NOT_RECORDED", "0x001A": "NOT_RECORDED"
+      }
+    }
+  },
+  "operations": [
+    {"case_id": "full_parameter_snapshot", "result": "NOT_TESTED", "request_type": "GET_PARAM", "response": "NOT_RECORDED", "transaction_id": 0, "result_code": 0, "error_code": 0, "value_before": 0, "value_after": 0, "value_after_reboot": 0, "parameter_version_before": 0, "parameter_version_after": 0, "parameter_version_after_reboot": 0, "source_after_reboot": "NOT_APPLICABLE", "persisted_after_reboot": false, "committed_write_count_before": 0, "committed_write_count_after": 0, "fault_bit_after": false},
+    {"case_id": "volatile_write_readback", "result": "NOT_TESTED", "request_type": "SET_PARAM", "response": "NOT_RECORDED", "transaction_id": 0, "result_code": 0, "error_code": 0, "value_before": 0, "value_after": 0, "value_after_reboot": 0, "parameter_version_before": 0, "parameter_version_after": 0, "parameter_version_after_reboot": 0, "source_after_reboot": "NOT_APPLICABLE", "persisted_after_reboot": false, "committed_write_count_before": 0, "committed_write_count_after": 0, "fault_bit_after": false},
+    {"case_id": "volatile_reboot_restore", "result": "NOT_TESTED", "request_type": "FLASH_BOOT", "response": "NOT_RECORDED", "transaction_id": 0, "result_code": 0, "error_code": 0, "value_before": 0, "value_after": 0, "value_after_reboot": 0, "parameter_version_before": 0, "parameter_version_after": 0, "parameter_version_after_reboot": 0, "source_after_reboot": "NOT_RECORDED", "persisted_after_reboot": false, "committed_write_count_before": 0, "committed_write_count_after": 0, "fault_bit_after": false},
+    {"case_id": "persistent_write_reboot", "result": "NOT_TESTED", "request_type": "SET_PARAM", "response": "NOT_RECORDED", "transaction_id": 0, "result_code": 0, "error_code": 0, "value_before": 0, "value_after": 0, "value_after_reboot": 0, "parameter_version_before": 0, "parameter_version_after": 0, "parameter_version_after_reboot": 0, "source_after_reboot": "NOT_RECORDED", "persisted_after_reboot": false, "committed_write_count_before": 0, "committed_write_count_after": 0, "fault_bit_after": false},
+    {"case_id": "invalid_parameter_nack", "result": "NOT_TESTED", "request_type": "SET_PARAM", "response": "NOT_RECORDED", "transaction_id": 0, "result_code": 0, "error_code": 0, "value_before": 0, "value_after": 0, "value_after_reboot": 0, "parameter_version_before": 0, "parameter_version_after": 0, "parameter_version_after_reboot": 0, "source_after_reboot": "NOT_APPLICABLE", "persisted_after_reboot": false, "committed_write_count_before": 0, "committed_write_count_after": 0, "fault_bit_after": false},
+    {"case_id": "out_of_range_nack", "result": "NOT_TESTED", "request_type": "SET_PARAM", "response": "NOT_RECORDED", "transaction_id": 0, "result_code": 0, "error_code": 0, "value_before": 0, "value_after": 0, "value_after_reboot": 0, "parameter_version_before": 0, "parameter_version_after": 0, "parameter_version_after_reboot": 0, "source_after_reboot": "NOT_APPLICABLE", "persisted_after_reboot": false, "committed_write_count_before": 0, "committed_write_count_after": 0, "fault_bit_after": false},
+    {"case_id": "moving_write_nack", "result": "NOT_TESTED", "request_type": "SET_PARAM", "response": "NOT_RECORDED", "transaction_id": 0, "result_code": 0, "error_code": 0, "value_before": 0, "value_after": 0, "value_after_reboot": 0, "parameter_version_before": 0, "parameter_version_after": 0, "parameter_version_after_reboot": 0, "source_after_reboot": "NOT_APPLICABLE", "persisted_after_reboot": false, "committed_write_count_before": 0, "committed_write_count_after": 0, "fault_bit_after": false},
+    {"case_id": "ack_loss_identical_retry", "result": "NOT_TESTED", "request_type": "SET_PARAM", "response": "NOT_RECORDED", "transaction_id": 0, "result_code": 0, "error_code": 0, "value_before": 0, "value_after": 0, "value_after_reboot": 0, "parameter_version_before": 0, "parameter_version_after": 0, "parameter_version_after_reboot": 0, "source_after_reboot": "NOT_RECORDED", "persisted_after_reboot": false, "committed_write_count_before": 0, "committed_write_count_after": 0, "fault_bit_after": false},
+    {"case_id": "duplicate_transaction_single_write", "result": "NOT_TESTED", "request_type": "SET_PARAM", "response": "NOT_RECORDED", "transaction_id": 0, "result_code": 0, "error_code": 0, "value_before": 0, "value_after": 0, "value_after_reboot": 0, "parameter_version_before": 0, "parameter_version_after": 0, "parameter_version_after_reboot": 0, "source_after_reboot": "NOT_RECORDED", "persisted_after_reboot": false, "committed_write_count_before": 0, "committed_write_count_after": 0, "fault_bit_after": false},
+    {"case_id": "duplicate_conflict_nack", "result": "NOT_TESTED", "request_type": "SET_PARAM", "response": "NOT_RECORDED", "transaction_id": 0, "result_code": 0, "error_code": 0, "value_before": 0, "value_after": 0, "value_after_reboot": 0, "parameter_version_before": 0, "parameter_version_after": 0, "parameter_version_after_reboot": 0, "source_after_reboot": "NOT_APPLICABLE", "persisted_after_reboot": false, "committed_write_count_before": 0, "committed_write_count_after": 0, "fault_bit_after": false},
+    {"case_id": "power_loss_no_torn_commit", "result": "NOT_TESTED", "request_type": "SET_PARAM", "response": "NOT_RECORDED", "transaction_id": 0, "result_code": 0, "error_code": 0, "value_before": 0, "value_after": 0, "value_after_reboot": 0, "parameter_version_before": 0, "parameter_version_after": 0, "parameter_version_after_reboot": 0, "source_after_reboot": "NOT_RECORDED", "persisted_after_reboot": false, "committed_write_count_before": 0, "committed_write_count_after": 0, "fault_bit_after": false},
+    {"case_id": "flash_write_failure_no_change", "result": "NOT_TESTED", "request_type": "SET_PARAM", "response": "NOT_RECORDED", "transaction_id": 0, "result_code": 0, "error_code": 0, "value_before": 0, "value_after": 0, "value_after_reboot": 0, "parameter_version_before": 0, "parameter_version_after": 0, "parameter_version_after_reboot": 0, "source_after_reboot": "NOT_APPLICABLE", "persisted_after_reboot": false, "committed_write_count_before": 0, "committed_write_count_after": 0, "fault_bit_after": false},
+    {"case_id": "primary_crc_fallback", "result": "NOT_TESTED", "request_type": "FLASH_BOOT", "response": "NOT_RECORDED", "transaction_id": 0, "result_code": 0, "error_code": 0, "value_before": 0, "value_after": 0, "value_after_reboot": 0, "expected_fallback_value": 0, "parameter_version_before": 0, "parameter_version_after": 0, "parameter_version_after_reboot": 0, "source_after_reboot": "NOT_RECORDED", "persisted_after_reboot": false, "committed_write_count_before": 0, "committed_write_count_after": 0, "fault_bit_after": false},
+    {"case_id": "all_banks_invalid_default_fallback", "result": "NOT_TESTED", "request_type": "FLASH_BOOT", "response": "NOT_RECORDED", "transaction_id": 0, "result_code": 0, "error_code": 0, "value_before": 0, "value_after": 0, "value_after_reboot": 0, "expected_default_value": 0, "parameter_version_before": 0, "parameter_version_after": 0, "parameter_version_after_reboot": 0, "source_after_reboot": "NOT_RECORDED", "persisted_after_reboot": false, "committed_write_count_before": 0, "committed_write_count_after": 0, "fault_bit_after": false},
+    {"case_id": "clear_active_recoverable_nack", "result": "NOT_TESTED", "request_type": "CLEAR_FAULT", "response": "NOT_RECORDED", "transaction_id": 0, "result_code": 0, "error_code": 0, "value_before": 0, "value_after": 0, "value_after_reboot": 0, "parameter_version_before": 0, "parameter_version_after": 0, "parameter_version_after_reboot": 0, "source_after_reboot": "NOT_APPLICABLE", "persisted_after_reboot": false, "committed_write_count_before": 0, "committed_write_count_after": 0, "fault_bit_after": true},
+    {"case_id": "clear_recovered_fault_ack", "result": "NOT_TESTED", "request_type": "CLEAR_FAULT", "response": "NOT_RECORDED", "transaction_id": 0, "result_code": 0, "error_code": 0, "value_before": 0, "value_after": 0, "value_after_reboot": 0, "parameter_version_before": 0, "parameter_version_after": 0, "parameter_version_after_reboot": 0, "source_after_reboot": "NOT_APPLICABLE", "persisted_after_reboot": false, "committed_write_count_before": 0, "committed_write_count_after": 0, "fault_bit_after": false},
+    {"case_id": "clear_estop_nack", "result": "NOT_TESTED", "request_type": "CLEAR_FAULT", "response": "NOT_RECORDED", "transaction_id": 0, "result_code": 0, "error_code": 0, "value_before": 0, "value_after": 0, "value_after_reboot": 0, "parameter_version_before": 0, "parameter_version_after": 0, "parameter_version_after_reboot": 0, "source_after_reboot": "NOT_APPLICABLE", "persisted_after_reboot": false, "committed_write_count_before": 0, "committed_write_count_after": 0, "fault_bit_after": true},
+    {"case_id": "clear_obstacle_nack", "result": "NOT_TESTED", "request_type": "CLEAR_FAULT", "response": "NOT_RECORDED", "transaction_id": 0, "result_code": 0, "error_code": 0, "value_before": 0, "value_after": 0, "value_after_reboot": 0, "parameter_version_before": 0, "parameter_version_after": 0, "parameter_version_after_reboot": 0, "source_after_reboot": "NOT_APPLICABLE", "persisted_after_reboot": false, "committed_write_count_before": 0, "committed_write_count_after": 0, "fault_bit_after": true},
+    {"case_id": "known_good_restore", "result": "NOT_TESTED", "request_type": "SET_PARAM", "response": "NOT_RECORDED", "transaction_id": 0, "result_code": 0, "error_code": 0, "value_before": 0, "value_after": 0, "value_after_reboot": 0, "expected_known_good_value": 0, "parameter_version_before": 0, "parameter_version_after": 0, "parameter_version_after_reboot": 0, "source_after_reboot": "NOT_RECORDED", "persisted_after_reboot": false, "committed_write_count_before": 0, "committed_write_count_after": 0, "fault_bit_after": false}
+  ],
+  "flash": {
+    "structure_version": 0,
+    "crc_checked": false,
+    "commit_marker_checked": false,
+    "dual_bank_confirmed": false,
+    "power_removed_by_hardware_operator": false,
+    "known_good_restored": false,
+    "committed_write_count_before": 0,
+    "committed_write_count_after": 0,
+    "approved_write_budget": 0
+  },
+  "evidence": {
+    "maintenance_records": [],
+    "artifacts": [
+      {"kind": "wire_capture", "path": "", "sha256": ""},
+      {"kind": "lower_flash_log", "path": "", "sha256": ""},
+      {"kind": "power_cycle_log", "path": "", "sha256": ""},
+      {"kind": "fault_injection_log", "path": "", "sha256": ""},
+      {"kind": "parameter_snapshot", "path": "", "sha256": ""}
+    ]
+  },
+  "signoff": {
+    "upper_computer": {"status": "NOT_SIGNED", "reviewed_by": ""},
+    "lower_controller": {"status": "NOT_SIGNED", "reviewed_by": ""},
+    "hardware_safety": {"status": "NOT_SIGNED", "reviewed_by": ""},
+    "test": {"status": "NOT_SIGNED", "reviewed_by": ""}
+  },
+  "notes": "Copy this template for one signed maintenance campaign. The recorder is read-only; service calls, fault injection, bank corruption, and physical power removal must follow the approved runbook and be performed by the responsible humans."
+}

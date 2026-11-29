@@ -1,0 +1,7 @@
+cmake_minimum_required(VERSION 3.16)
+project(site_rgbd_export LANGUAGES C CXX)
+find_package(RTABMap REQUIRED COMPONENTS core)
+find_package(SQLite3 REQUIRED)
+add_executable(export_rgbd export_rgbd.cpp)
+target_compile_features(export_rgbd PRIVATE cxx_std_17)
+target_link_libraries(export_rgbd PRIVATE rtabmap::core SQLite::SQLite3)

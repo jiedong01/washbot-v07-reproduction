@@ -1,0 +1,207 @@
+schema_version: 2
+features:
+- id: auto
+  label: 自动绕车
+  runner: workbay_follow
+  motion_capable: true
+  implementation: native_v2
+  status: ACTIVE
+  safety_contract: Original MCU fault/inhibit/watchdog; no automatic authorization
+  config_sources: []
+  readiness: []
+  artifacts: []
+- id: manual
+  label: 手动控制
+  runner: manual_control
+  motion_capable: true
+  implementation: native_v2
+  status: ACTIVE
+  safety_contract: Original MCU fault/inhibit/watchdog; no automatic authorization
+  config_sources: []
+  readiness: []
+  artifacts: []
+- id: camera
+  label: 相机标定
+  runner: calibration
+  motion_capable: false
+  implementation: native_v2
+  status: ACTIVE
+  safety_contract: No motion I/O
+  config_sources: []
+  readiness: []
+  artifacts: []
+- id: rtab
+  label: RTAB 手动建图
+  runner: mapping
+  motion_capable: true
+  implementation: native_v2
+  status: ACTIVE
+  safety_contract: Original MCU fault/inhibit/watchdog; no automatic authorization
+  config_sources: []
+  readiness: []
+  artifacts: []
+- id: logs
+  label: 查看日志
+  runner: utility
+  motion_capable: false
+  implementation: native_v2
+  status: ACTIVE
+  safety_contract: No motion I/O
+  config_sources: []
+  readiness: []
+  artifacts: []
+- id: dual_bay
+  label: 双工位自主作业
+  runner: dual_bay
+  motion_capable: true
+  implementation: native_v2
+component_profiles:
+  '32.8':
+    id: '32.8'
+    label: debug_vision_geometry_run ground-mount "$@"
+    status: ACTIVE
+    runner: validation
+    implementation: native_v2
+    motion_capable: false
+    safety_contract: null
+    readiness:
+    - environment
+    conflicts: []
+    artifacts: []
+    config_sources: []
+    launches: []
+    persistent_hardware_mutation: false
+    static_profile: '32.8'
+  '47':
+    id: '47'
+    label: 一键：…+RTAB+语义0.5m捕获+键盘；退出导出PLY
+    status: ACTIVE
+    runner: multistage_mapping
+    implementation: native_v2
+    motion_capable: true
+    safety_contract: existing_legacy_chain_unchanged
+    readiness:
+    - environment
+    conflicts: []
+    artifacts: []
+    config_sources: []
+    launches: []
+    persistent_hardware_mutation: false
+    static_profile: '47'
+    migration_audit_source: debug.sh:debug_rtabmap_washbot_topics_test
+  '48.1':
+    id: '48.1'
+    label: debug_wheel_stop_modes_run 48.1
+    status: ACTIVE
+    runner: workbay_follow
+    implementation: native_v2
+    motion_capable: true
+    safety_contract: existing_legacy_chain_unchanged
+    readiness:
+    - protocol5_base
+    - lidar
+    - odom
+    - imu
+    - tf
+    - nav2
+    - mode48_motion_gate
+    conflicts:
+    - legacy_follow
+    - geometry_follow
+    - nav2
+    artifacts:
+    - map
+    - posegraph
+    - vehicle_envelope
+    config_sources:
+    - package: washbot_mode48_interfaces
+      path: config/vehicle_side_policy.json
+    launches:
+    - package: washbot_bringup
+      file: washbot_workbay_mapping.launch.py
+    controller: nav2_bt
+    persistent_hardware_mutation: true
+    static_profile: '48.1'
+    migration_audit_source: debug.sh:debug_wheel_stop_modes_run
+  48.1-legacy:
+    id: 48.1-legacy
+    label: debug_wheel_stop_follow_session false mode48_1_geometry
+    status: LEGACY
+    runner: workbay_follow
+    implementation: native_v2
+    motion_capable: true
+    safety_contract: existing_legacy_chain_unchanged
+    readiness:
+    - protocol5_base
+    - lidar
+    - odom
+    - imu
+    - tf
+    conflicts:
+    - legacy_follow
+    - geometry_follow
+    - nav2
+    artifacts:
+    - map
+    - posegraph
+    - vehicle_envelope
+    config_sources:
+    - package: washbot_mode48_interfaces
+      path: config/vehicle_side_policy.json
+    launches:
+    - package: washbot_bringup
+      file: washbot_workbay_mapping.launch.py
+    controller: geometry
+    persistent_hardware_mutation: true
+    static_profile: 48.1-legacy
+    migration_audit_source: debug.sh:debug_wheel_stop_follow_session
+  '48.2':
+    id: '48.2'
+    label: debug_wheel_stop_modes_run 48.2
+    status: ACTIVE
+    runner: workbay_follow
+    implementation: native_v2
+    motion_capable: true
+    safety_contract: existing_legacy_chain_unchanged
+    readiness:
+    - protocol5_base
+    - lidar
+    - odom
+    - imu
+    - tf
+    conflicts:
+    - legacy_follow
+    - geometry_follow
+    - nav2
+    artifacts:
+    - map
+    - posegraph
+    - vehicle_envelope
+    - semantic_cloud
+    - wheel_stops
+    config_sources:
+    - package: washbot_decision
+      path: config/vehicle_lidar_follow.yaml
+    launches:
+    - package: washbot_bringup
+      file: washbot_workbay_mapping.launch.py
+    controller: legacy_follow
+    persistent_hardware_mutation: true
+    static_profile: '48.2'
+    migration_audit_source: debug.sh:debug_wheel_stop_modes_run
+  '51':
+    id: '51'
+    label: 现场 RGB-D 拍照（V2 相机会话；运动需要独立验收）
+    status: ACTIVE
+    runner: utility
+    implementation: native_v2
+    motion_capable: false
+    config_sources:
+    - package: washbot_sight
+      path: config/oak_usb2_rgbd.yaml
+    launches: []
+    readiness:
+    - ros_graph
+    conflicts: []
+    artifacts:
+    - report

@@ -1,0 +1,43 @@
+# Dimensions in metres. Vehicle offsets and fixture station coordinates are in the
+# test bay's undirected coordinate frame. The web planner uses the dimensions only.
+map_id: 20261124_site_v1
+# Desktop demo HOME in map coordinates (x, y, yaw). Capture stations are below.
+demo_home_map: [4.00, 2.20, 3.141592653589793]
+vehicle:
+  length_m: 5.0
+  width_m: 1.9
+  height_m: 1.5
+  wheelbase_m: 2.8
+  track_m: 1.6
+  tyre_radius_m: 0.32
+  tyre_width_m: 0.18
+# Chassis initializations in individually launched copies of the same empty world.
+stations:
+  northwest: [-3.65, 1.52, 0.0]
+  southwest: [-3.60, -1.45, 0.0]
+  east: [2.78, 0.66, 0.0]
+cases:
+  V01: {label: 空工位, empty: true}
+  V02: {label: 标准停车}
+  V03: {label: 偏左停车, lateral_m: 0.19}
+  V04: {label: 偏右停车, lateral_m: -0.19}
+  V05: {label: 斜向停车, yaw_deg: 5.5}
+  V06: {label: 反向停车, yaw_deg: 180.0}
+  V07:
+    label: 短轴距车辆
+    demo_home_map: [4.05, 0.20, 1.5707963267948966]
+    dimensions: {length_m: 4.15, width_m: 1.78, height_m: 1.43, wheelbase_m: 2.35, track_m: 1.49}
+  V08: {label: 长轴距车辆, dimensions: {length_m: 5.12, width_m: 1.92, height_m: 1.56, wheelbase_m: 3.15, track_m: 1.62}}
+  V09: {label: 宽车, dimensions: {length_m: 4.86, width_m: 2.13, height_m: 1.58, track_m: 1.78}}
+  V10: {label: 单视点及局部遮挡, stations: [northwest], obstruction: {center: [-2.82, 0.58], size: [0.12, 0.68, 0.72]}}
+  V11: {label: 端部独立障碍, longitudinal_m: -0.55, obstruction: {center: [2.50, 0.0], size: [0.22, 0.28, 0.62]}}
+  V12: {label: 靠近侧边界, lateral_m: 0.27}
+  V13: {label: 开放端未知区域, longitudinal_m: -0.55}
+demo_cases:
+  V17:
+    label: 2.60 米 × 1.20 米车辆巡点演示
+    longitudinal_m: 0.015
+    lateral_m: -0.016
+    yaw_deg: 0.634043
+    demo_home_map: [4.05, 0.20, 1.5707963267948966]
+    dimensions: {length_m: 2.60, width_m: 1.20, height_m: 1.20, wheelbase_m: 1.80, track_m: 1.02}

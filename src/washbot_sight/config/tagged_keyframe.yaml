@@ -1,0 +1,33 @@
+tagged_keyframe_node:
+  ros__parameters:
+    rgb_topic: /washbot/camera/color/image_raw
+    aligned_depth_topic: /washbot/camera/aligned_depth_to_color/image_raw
+    camera_info_topic: /washbot/camera/color/camera_info
+    cloud_topic: /washbot/map/vehicle_parts_cloud
+    markers_topic: /washbot/map/vehicle_parts_markers
+    snapshot_topic: /washbot/map/vehicle_parts_snapshot
+    diagnostics_topic: /washbot/map/vehicle_parts_diagnostics
+    capture_service_name: /washbot/semantic/capture
+    reset_service_name: /washbot/semantic/reset
+    export_service_name: /washbot/semantic/export_cloud
+    target_frame: map
+    config_path: ''
+    preprocess_mode: stretch
+    snapshot_directory: ~/ros2_ws/maps/semantic
+    export_directory: ~/ros2_ws/maps/semantic/exports
+    export_formats: ply,pcd
+    auto_export_cloud_on_capture: false
+    map_name: workbay_map
+    sync_queue_size: 12
+    capture_queue_size: 16
+    voxel_size_m: 0.05
+    max_rgb_depth_dt_ms: 20.0
+    tf_timeout_sec: 0.3
+    max_linear_speed_mps: 0.05
+    max_angular_speed_rps: 0.05
+    odom_topic: /odom
+    idle_sync_stride: 5
+    part_class_ids: [2, 3, 4, 5, 6, 7]
+    sample_stride_px: 2
+    min_part_pixels: 100
+    inference_backend: cpu

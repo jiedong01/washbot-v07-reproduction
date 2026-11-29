@@ -1,0 +1,122 @@
+2026-10-30T18:32:12+08:00
+3.4.1
+Linux washbot 6.1.83 #4 SMP PREEMPT Fri Dec 19 10:54:38 CST 2025 aarch64 aarch64 aarch64 GNU/Linux
+/dev/mmcblk1p2 ext4   rw,relatime
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/root       115G   14G   97G  13% /
+0
+[    4.139748] EXT4-fs (mmcblk1p2): mounted filesystem with ordered data mode. Quota mode: none.
+[    7.284945] systemd-journald[275]: File /var/log/journal/27b188d70ccc48d0a79c7117a8dd9aa3/system.journal corrupted or uncleanly shut down, renaming and replacing.
+hobot-dnn	3.0.1-20251208164739
+hobot-spdev	3.0.8-20251208164547
+# AGENTS.md
+
+## Project name
+
+Washbot ROS2 project.
+
+This project is for an intelligent car-washing robot. The robot uses ROS2 Humble on Ubuntu, Unitree L2 LiDAR, IMU, possible RGB-D/stereo camera, and communicates with a lower-level controller.
+
+## Hardware context
+
+- Main computer: Ubuntu / RDK X5 / desktop development machine.
+- LiDAR: Unitree L2.
+- ROS2 version: Humble.
+- Main LiDAR topics may include:
+  - /unilidar/cloud
+  - /unilidar/imu
+  - /scan
+  - /tf
+  - /tf_static
+  - /odom
+- Important frames:
+  - odom
+  - unilidar_lidar
+  - base_link
+
+## Development rules
+
+1. Do not rewrite large parts of the project unless explicitly asked.
+2. Prefer minimal, high-confidence changes.
+3. Before modifying code, explain:
+   - what file will be changed
+   - why it needs to be changed
+   - how to test it
+4. Do not edit generated folders:
+   - build/
+   - install/
+   - log/
+5. Do not modify third-party SDK files unless the task is specifically about SDK compatibility.
+6. For ROS2 code changes, always provide build and test commands.
+7. For serial / UDP / LiDAR work, be careful with protocol headers and baud rates.
+8. For robot motion control, safety first:
+   - never assume motors can be tested on the ground without supervision
+   - prefer dry-run, logging, and simulated input first
+   - remind the user to keep emergency stop available
+
+## Common build commands
+
+```bash
+cd ~/ros2_ws
+source /opt/ros/humble/setup.bash
+colcon build --symlink-install
+source install/setup.bash
+hrt_model_exec model_info --model_file /opt/hobot/model/x5/basic/yolov5s_v7_640x640_nv12.bin
+[BPU_PLAT]BPU Platform Version(1.3.6)! soc info(x5)
+[HBRT] set log level as 0. version = 3.15.55.0
+[DNN] Runtime version = 1.24.5_(3.15.55 HBRT)
+[A][DNN][packed_model.cpp:247][Model](2026-10-30,18:32:13.47.51) [HorizonRT] The model builder version = 1.23.5
+[W][DNN]bpu_model_info.cpp:491][Version](2026-10-30,18:32:13.155.387) Model: yolov5s_v7_640x640_bayese_nv12. Inconsistency between the hbrt library version 3.15.55.0 and the model build version 3.15.47.0 detected, in order to ensure correct model results, it is recommended to use compilation tools and the BPU SDK from the same OpenExplorer package.
+Load model to DDR cost 277.435ms.
+This model file has 1 model:
+[yolov5s_v7_640x640_bayese_nv12]	
+---------------------------------------------------------------------
+[model name]: yolov5s_v7_640x640_bayese_nv12
+
+input[0]: 
+name: images
+input source: HB_DNN_INPUT_FROM_PYRAMID
+valid shape: (1,3,640,640,)
+aligned shape: (1,3,640,640,)
+aligned byte size: 614400
+tensor type: HB_DNN_IMG_TYPE_NV12
+tensor layout: HB_DNN_LAYOUT_NCHW
+quanti type: NONE
+stride: (0,0,0,0,)
+
+output[0]: 
+name: small_obj_feature_map
+valid shape: (1,80,80,255,)
+aligned shape: (1,80,80,255,)
+aligned byte size: 6528000
+tensor type: HB_DNN_TENSOR_TYPE_F32
+tensor layout: HB_DNN_LAYOUT_NHWC
+quanti type: NONE
+stride: (6528000,81600,1020,4,)
+
+output[1]: 
+name: medium_obj_feature_map
+valid shape: (1,40,40,255,)
+aligned shape: (1,40,40,255,)
+aligned byte size: 1632000
+tensor type: HB_DNN_TENSOR_TYPE_F32
+tensor layout: HB_DNN_LAYOUT_NHWC
+quanti type: NONE
+stride: (1632000,40800,1020,4,)
+
+output[2]: 
+name: big_obj_feature_map
+valid shape: (1,20,20,255,)
+aligned shape: (1,20,20,255,)
+aligned byte size: 408000
+tensor type: HB_DNN_TENSOR_TYPE_F32
+tensor layout: HB_DNN_LAYOUT_NHWC
+quanti type: NONE
+stride: (408000,20400,1020,4,)
+
+---------------------------------------------------------------------
+
+Bus 002 Device 002: ID 05e3:0626 Genesys Logic, Inc. USB3.1 Hub
+Bus 002 Device 001: ID 1d6b:0003 Linux Foundation 3.0 root hub
+Bus 001 Device 002: ID 05e3:0610 Genesys Logic, Inc. Hub
+Bus 001 Device 001: ID 1d6b:0002 Linux Foundation 2.0 root hub

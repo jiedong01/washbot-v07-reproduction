@@ -1,0 +1,61 @@
+{
+  "python_syntax": "PASS",
+  "python_3_10_syntax": "PASS",
+  "profile_validation": "PASS",
+  "json_yaml_xml": "PASS",
+  "frozen_src_files": 597,
+  "frozen_src_changes": [],
+  "example_sessions": {
+    "48.1": "E:\\干活\\washbot_debug_v2_work\\example_sessions\\20261002T162206_mode48_1_4235c92ef932",
+    "48.1-legacy": "E:\\干活\\washbot_debug_v2_work\\example_sessions\\20261002T162207_mode48_1_legacy_4e0603db3803",
+    "48.2": "E:\\干活\\washbot_debug_v2_work\\example_sessions\\20261002T162208_mode48_2_3f072114581a",
+    "48.3": "E:\\干活\\washbot_debug_v2_work\\example_sessions\\20261002T162209_mode48_3_ab1f5684c4bc",
+    "49": "E:\\干活\\washbot_debug_v2_work\\example_sessions\\20261002T162211_mode49_b2aaf93048fe"
+  },
+  "missing_ros_readiness": [
+    {
+      "name": "protocol5_base",
+      "status": "SKIP",
+      "reason": "NOT_AVAILABLE: runtime adapter not yet connected",
+      "observed": {}
+    },
+    {
+      "name": "lidar",
+      "status": "SKIP",
+      "reason": "NOT_AVAILABLE: existing sensor checker adapter not yet connected",
+      "observed": {}
+    },
+    {
+      "name": "odom",
+      "status": "SKIP",
+      "reason": "NOT_AVAILABLE: existing sensor checker adapter not yet connected",
+      "observed": {}
+    },
+    {
+      "name": "imu",
+      "status": "SKIP",
+      "reason": "NOT_AVAILABLE: existing sensor checker adapter not yet connected",
+      "observed": {}
+    },
+    {
+      "name": "tf",
+      "status": "SKIP",
+      "reason": "NOT_AVAILABLE: no ROS observation provider",
+      "observed": {}
+    },
+    {
+      "name": "nav2",
+      "status": "SKIP",
+      "reason": "NOT_AVAILABLE: no ROS observation provider",
+      "observed": {}
+    },
+    {
+      "name": "mode48_motion_gate",
+      "status": "SKIP",
+      "reason": "NOT_AVAILABLE: runtime adapter not yet connected",
+      "observed": {}
+    }
+  ],
+  "ros_runtime": "NOT_TESTED",
+  "hardware": "NOT_TESTED"
+}

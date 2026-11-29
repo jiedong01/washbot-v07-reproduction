@@ -1,0 +1,13 @@
+uint8 MODE_STOP=0
+uint8 MODE_VELOCITY=1
+uint8 MODE_QUICK_STOP=2
+uint8 MODE_DISABLE=3
+
+uint8 mode
+---
+bool accepted
+bool completed
+uint8 requested_mode
+uint8 observed_mode
+uint64 request_generation
+string message

@@ -1,0 +1,1131 @@
+{
+  "schema_version": 1,
+  "source_commit": "4b88a768d4c1714c5b07d55e5388e8d8b9837f32",
+  "reviewed_difference": "Only photo_capture function, menu and dispatch aliases added; original cloud functions retained. Compatibility evidence only; never execute historical shell.",
+  "parallel_base_provenance": {
+    "source_backup": "washbot_v2_protection_20261027/archives/source_and_config.tar.gz",
+    "git_baseline": "31f6eba6556bffc48408119654e2465b3b982a12",
+    "review": "Four exact restored chassis increments: MODE ACK/echo ordering, odometry validation tests, default-on ultrasonic gate configuration and admission diagnostics. V2 requires the ultrasonic gate enabled; speed, estop and MCU fault gates remain in force.",
+    "owner": "parallel_chassis_delta"
+  },
+  "files": {
+    "src/washbot_sight/CMakeLists.txt": "71abe1c0eff2641106c0fc4062c6eaf67ee32679500ef6e0278e58321a51ff24",
+    "src/washbot_sight/config/oak_usb2_rgbd.yaml": "8b66a566ddbb2085b39be7d9d08d8efba1c2448e7ecbe84cc407668e4c3c0697",
+    "src/washbot_sight/washbot_sight/geometry/oak_usb2_rgbd_node.py": "bc59c9951c34814bd5b12a942a4489c4392392db7cf306f1afe683a06e999437",
+    "scripts/photo_capture_mode.py": "5ee629e325640c5b0c89579b3d55f4972064a90dcb437a57f575b14c9935a1d9",
+    "scripts/photo_capture/__init__.py": "c6bf2bff50622d5af6e84e82c8823c9ddae567d01b9ef666b4ed7d7086ff6390",
+    "scripts/photo_capture/motion.py": "3d795084ec4ae7d5e5b47aacd083b78af0696bd59aca4f0886c75df9a7557637",
+    "scripts/photo_capture/storage.py": "197e738197800c9106e95b7bc001fd5b3c8dd38b5b495adebe41a2cacd09b4e8",
+    "src/washbot_base_driver/include/washbot_base_driver/protocol5_runtime.hpp": "68bcbdab3735e306a35ac7e34271d40831d5042a2cc2d47fa76f062ecd456263",
+    "src/washbot_base_driver/src/base_driver_node.cpp": "9f05695c5a7e2dd4140aed15c8516c52e31b113d8eaf4d49e59e026eba5a688f",
+    "src/washbot_base_driver/src/protocol5_runtime.cpp": "8dcc9c6eb74b3925a6f9ce913e16e05fe00d7c56c28ee950a533c4db2d89cb15",
+    "src/washbot_base_driver/test/test_protocol5_runtime.cpp": "0474d9e16b070fdd165e42801047ffac65777835166b0978d04330c1ea985708",
+    "src/washbot_bringup/package.xml": "edad9d40717bc7c37ac6f4ef8e2aa91f5ed936b63bc7e148dfe93a6a97834f24",
+    "src/washbot_api/package.xml": "da278fb15b2c5f82dc47ee5f6a24f29d00298b98b1d908a836ab9eafe838fb40",
+    "src/washbot_debug_control/package.xml": "1750f37a6c30e37983d1455a3f469f7e6e5b6cf0052177facb359cd642f73885",
+    "src/washbot_base_driver/CMakeLists.txt": "cc7093598fafb7ce1349b474e20754f9a1c203f392d1fc1aa702531f5ef9d544",
+    "src/washbot_base_driver/include/washbot_base_driver/protocol5.hpp": "4f8575ab19d838b54931e3f60dcbe8f91614d6fefb8c706f89745595544bcd19",
+    "src/washbot_base_driver/include/washbot_base_driver/protocol5_command_echo_window.hpp": "cbf8faa5f5368c387dcd98aa12c6ffa56be219bc6857171debfb48871da99d98",
+    "src/washbot_base_driver/include/washbot_base_driver/protocol5_heading_buffer.hpp": "529439aeb0072ad4dd1cfd0798c3424895ce26df2056d820931396f80abaec72",
+    "src/washbot_base_driver/include/washbot_base_driver/protocol5_heading_envelope.hpp": "3744f8874a1d57249399d1e9d3d371f0b54b44eb2bf33e03876814755bace98b",
+    "src/washbot_base_driver/include/washbot_base_driver/protocol5_heading_gate.hpp": "aa0892bc8df6960f2536d607fe2787bb3609205ebcda8f647093e9e14c71a50a",
+    "src/washbot_base_driver/include/washbot_base_driver/protocol5_heading_owner.hpp": "09cef594d56aebc9386633f21639b70decf1662fea0adee702b1846dc7209473",
+    "src/washbot_base_driver/include/washbot_base_driver/protocol5_heading_pipeline.hpp": "a9a280e6b336d3ab3dcb3d8a60db699e6ea3793d6c36bb0a40ee943b79506a71",
+    "src/washbot_base_driver/include/washbot_base_driver/protocol5_heading_safety.hpp": "bb840467bd252ef9b288733e3643c6b1289e747290e828ff56de5fb3f68a9254",
+    "src/washbot_base_driver/include/washbot_base_driver/protocol5_mode_causality.hpp": "6ec85479600a39cb8f6cd77aed58e99aeae530dce005ddf082df86a77373b661",
+    "src/washbot_base_driver/include/washbot_base_driver/protocol5_mode_state.hpp": "0c048f605c8dc3f4040324b90a98c9b532204087a475f39b24f59220f3620498",
+    "src/washbot_base_driver/include/washbot_base_driver/protocol_profile.hpp": "c70eb314e973ed753e695ccac1a4b456bdbffabb309db55b60ca42012efd6765",
+    "src/washbot_base_driver/package.xml": "68408203e54f9834a79a2866469d8003ac5abe33db22f86554ff19667fecb46b",
+    "src/washbot_base_driver/src/protocol5.cpp": "670aa0f3d2ac3b9119ddb15a6477a338edef70ea78b3d9e153a7869b3b3949b4",
+    "src/washbot_base_driver/src/protocol5_mode_state.cpp": "12ec7b49703afaacbff5b73c4b7fca5abc8a2ff48cff5352bfa4dd8c75ad3888",
+    "src/washbot_base_driver/test/protocol5_heading_loopback.py": "e63683351e9da1f1a965580e9adc3a7c0c4df28a8aed8600e0214661915543cf",
+    "src/washbot_base_driver/test/protocol5_heading_model.py": "3d6d3b3fbdca0db79e90f4cc027a20ef38e15ae1a952f48c58f6d3f64b50ace8",
+    "src/washbot_base_driver/test/protocol5_isolated_fixture.hpp": "8ae7d9bd9ac2e7f890160755f5b758abe6ed497e50b4590b56150eb3989053d7",
+    "src/washbot_base_driver/test/test_protocol5_heading_admission_integration.py": "92377013ff976426cfd7e80fcafdc67ad1b3e6e1b6a1dffd5ea6589f5e47107c",
+    "src/washbot_base_driver/test/test_protocol5_heading_buffer.cpp": "75838d212c38243765f7faef1fab888298196a4eb41305db634a0f7b8e2b5eb2",
+    "src/washbot_base_driver/test/test_protocol5_heading_gate.cpp": "95c6f7e90b9f74519855903b77d3ec1f670832f60eb3de3303178c2e5ab2f208",
+    "src/washbot_base_driver/test/test_protocol5_heading_loopback.py": "4f0fde5569e8505d306f0c8cf9108cc4507686a70be5a2a88b4eb868bf2407f6",
+    "src/washbot_base_driver/test/test_protocol5_heading_model.py": "44e2a98f7714d761a8e186f9988f8f99789cd41075dbd50d686f163cb8bb69b9",
+    "src/washbot_base_driver/test/test_protocol5_heading_motion_integration.py": "0d83ab3f163af358d34fd537bd34737f6935f75a64b0b82467edde60b0c5eb17",
+    "src/washbot_base_driver/test/test_protocol5_isolated_driver_guard.py": "1f8ceb756f78c74cb0673df4cdfe4709870a24e8b134d8e3d8e5498a2d73ac4f",
+    "src/washbot_base_driver/test/test_protocol5_mode_causality.cpp": "888d0a8e0806ff314bef2d1ace0e4129117078e0f086363f316b0ed3ad9e677c",
+    "src/washbot_base_driver/test/test_protocol5_mode_state.cpp": "b2bb69cbb30baad8b78d8f8ae4780a349763e096f0dbe6baecedc013b2a1abe7",
+    "src/washbot_base_driver/test/test_protocol6.cpp": "96be66f65922b126ebad3598a32cb22d59cf151a540a451d5e5e129605fee46a",
+    "src/washbot_bringup/launch/washbot_navigation.launch.py": "ba650b842462f8ab25001397313e9611920126f402e3bfe4fdbd90dcec36eda6",
+    "src/washbot_bringup/test/test_motion_gate.py": "dd844828ee2dc61dbcd72cb4dff08e7373c65dbfe70072970b93b1aab01bd413",
+    "src/washbot_bringup/washbot_bringup/motion_gate.py": "2084da8dbf065b5bf6d7b290f2969a7c77c4a89d39f232596375045336ae0304",
+    "src/washbot_bringup/washbot_bringup/motion_gate_node.py": "9f8f109c629ea4362dbd85c86a7f8229a0500bb0f99d711fc356233facaed18c",
+    "src/washbot_debug_control/config/manual_heading.yaml": "8f33a8567435740bef756d0647e1df27e01381ff929d01e95ce7660155833796",
+    "src/washbot_debug_control/setup.py": "37b3add6777042d95264bbf0ead7cb30a76a3121de01583a276d7df940f4e2c3",
+    "src/washbot_debug_control/test/test_field_integrity.py": "ae8d3d11a5f3fdbf6a163634fa2d3e2f6c0c68695ce76107250f84124050ff1a",
+    "src/washbot_debug_control/test/test_manual_command_relay.py": "9408e347b4595c7a0da3520fa73da921c959dd1a9cad99c7b951a2f0d7782b46",
+    "src/washbot_debug_control/test/test_manual_config.py": "761cc359063a23121f0bbff4979c39a0008d5b44a6af85bc901fd75f8d72173d",
+    "src/washbot_debug_control/test/test_manual_control_session.py": "970992436c536ad7eca08ce70a94bdd0578ed5935dfde4251d7f487d80e46d1b",
+    "src/washbot_debug_control/test/test_manual_heading_inputs.py": "6e107a6491e8ae2c30d8a299c44321772effc5611592fe75707d085606a76108",
+    "src/washbot_debug_control/test/test_manual_ros_bridge.py": "7498720d03d8d244e4737b6a21f01bf85237fca63d97d9b6d14503e13121a80d",
+    "src/washbot_debug_control/test/test_manual_ros_bridge_integration.py": "af86b50e60121b631328b87f47131ca064ce3b4a20233b7ce6c9b24b8d8bb280",
+    "src/washbot_debug_control/test/test_manual_ros_startup.py": "b960354d5467a3a34a37bac01a4875e85481e2c1024e549864e9b16eb3696203",
+    "src/washbot_debug_control/test/test_manual_ros_startup_integration.py": "728efb2cbdc7c724d0ebfac1962e20dfafc89b6b208ba496776bb27018474495",
+    "src/washbot_debug_control/test/test_manual_ros_telemetry.py": "d0b6ddbe6a5c709bb1980eb46af78c1efeb9c0f0cb0ac06d770c5829cf6d254b",
+    "src/washbot_debug_control/test/test_manual_stop_confirmation.py": "8f49e70bf9c4c1c64f06db693a358ac26a8d4af92235e7838421b1c6abee3a1b",
+    "src/washbot_debug_control/test/test_manual_stop_receipt.py": "15a85f8d8a126e8c359a0f727f09215ade086ed66b27ff55cdd56bcd265e139d",
+    "src/washbot_debug_control/test/test_manual_stop_receipt_integration.py": "f34e2e745e5c755328809fd8a26a0893659dccda6ad2575c03769a7b04fd3a6b",
+    "src/washbot_debug_control/test/test_manual_web_entry.py": "f0754e16a9c22afbfa3d59dd71913e7e038c17da1c6262459d8a3ab8ea7c5ade",
+    "src/washbot_debug_control/test/test_manual_web_menu.py": "d2001c0f22bebea7e1d6a164c9d7ec49313933a8abb4357444187bb8e5c8f217",
+    "src/washbot_debug_control/test/test_manual_web_network.py": "d464b5bfe4d82178088169bb5b9bab5c4d3b2b467c75e6205a69e5c8e965ab09",
+    "src/washbot_debug_control/test/test_manual_web_real_driver_integration.py": "4be9ae6ebc6b6074904024bfeb04c3884dd16938666a3dffd545b3af78337655",
+    "src/washbot_debug_control/test/test_manual_web_runtime.py": "1012efd0512a135b43f467d20e77b1d2e29ba0abdd3ba816c18f2e1fc0356a55",
+    "src/washbot_debug_control/test/test_manual_web_server.py": "3ad7be46d7f5d437716c058399d991dd2345d945a4fb2440f4e4ef9056bd557c",
+    "src/washbot_debug_control/test/test_manual_web_workflow.py": "a7c40ba76a06b5647a5a6dc8e86420341af30682ed3e85ec954518949be35583",
+    "src/washbot_debug_control/test/test_minimal_workflows.py": "0ff3179f2f1c52a59dcafa82a835f29b94a660059055cbc1043ba52a485def9a",
+    "src/washbot_debug_control/test/test_registry.py": "b172a54f7e6bd035caecfe9095b9ea53e5287a66a0c42aeff3224132607d424c",
+    "src/washbot_debug_control/washbot_debug_control/logs.py": "8d18dfafcd664297b7403524b41544f43cfb67ece0534cccbece6a184232bab6",
+    "src/washbot_debug_control/washbot_debug_control/manual.py": "49f53a508dad5c3f50ec7aef06f1f8778ce8d0a597551051dc8786b67e2101de",
+    "src/washbot_debug_control/washbot_debug_control/manual_command_relay.py": "19b43cb81fa5275634f29f86585af05b0c06a22f8c4eebeddbe7b29da0065e84",
+    "src/washbot_debug_control/washbot_debug_control/manual_config.py": "abae4fc69d9c5e375bec99dd261fbdc6538e39dd64e78296e0b07d73e1a57c2f",
+    "src/washbot_debug_control/washbot_debug_control/manual_control_session.py": "b39d1b7aa4e4073d28790cf301b6ba50fd4fef161872d785ea5ae5dba1f3bb84",
+    "src/washbot_debug_control/washbot_debug_control/manual_heading_inputs.py": "eac2ba6f9ab902e8c0c2f6b09a5062c92fb81f90f653974d7505090fc1fb20ab",
+    "src/washbot_debug_control/washbot_debug_control/manual_ros_bridge.py": "93811850ec5d3f7b8f06ca9f1ac59f7f4f65e5aed4e470e9bbd94943bae141d8",
+    "src/washbot_debug_control/washbot_debug_control/manual_ros_startup.py": "8e51c57930cad1a85058070e9829e5371b0b8fd66c010ac20854aee6bbdbd5a0",
+    "src/washbot_debug_control/washbot_debug_control/manual_ros_telemetry.py": "89e444754fac6b74c80210644ba4b507b4f84b17d5f90d2e7a07d17356242f35",
+    "src/washbot_debug_control/washbot_debug_control/manual_stop_confirmation.py": "75aa4e6497d422fb3ffc9d48bb903f566292bdf3283680a93cda81127259810b",
+    "src/washbot_debug_control/washbot_debug_control/manual_stop_receipt.py": "e578b5daef382d14ae7eb32a8a521c0beabf3b8f0362114edb187cf53fda9c3b",
+    "src/washbot_debug_control/washbot_debug_control/manual_web_authority.py": "71021a89f8e9e40b52b751fea1a84201a3a8376aa1c0a0891eac147daf25712c",
+    "src/washbot_debug_control/washbot_debug_control/manual_web_entry.py": "27cd49f394ba842a25fc53a1b50b32f77bff358d7c917ea1ee1443e5d7486db7",
+    "src/washbot_debug_control/washbot_debug_control/manual_web_network.py": "e54f28c6bb9fe336a2a53fb27e9aafb1d62855ca317c8d8580786164612f3dd8",
+    "src/washbot_debug_control/washbot_debug_control/manual_web_runtime.py": "12e76e9040a0e94a1b106c1873778092dbd8d9837401fcace9b9970835700cfd",
+    "src/washbot_debug_control/washbot_debug_control/manual_web_server.py": "d5597622d0c8078f586ecad7973f5225d689d9e677d7f3365d15e385ddf73c2f",
+    "src/washbot_debug_control/washbot_debug_control/manual_web_workflow.py": "d6937fe5772bfe1a49d3cc27ed974474b7e8ce3445fe557c7353762e8100db6e",
+    "src/washbot_debug_control/washbot_debug_control/web/controller.js": "922485ab78a8897779927a70e25fab4bfab6300324503a4edf0d12360801105d",
+    "src/washbot_debug_control/washbot_debug_control/web/favicon.svg": "07f2142d4becf4554214141f21bd0c0cb4abb00264603753f382c68284bffe9a",
+    "src/washbot_debug_control/washbot_debug_control/web/index.html": "0448b7057ab4d4ed41394d85b156ef286b96fd34b69bda9eca62215ade42adc1",
+    "src/washbot_debug_control/washbot_debug_control/web/styles.css": "6343e199860f16cbf8bb07afe135001654e80c8b5b703d209abb257a6d98815b",
+    "src/washbot_debug_control/washbot_debug_control/workflows.py": "c12f549e88b578a26a35422c3187f7057b12e9186ca73fb61427f81cacc8464c",
+    "src/washbot_mapping/launch/rtabmap_mapping.launch.py": "113b4f6a0a31cf8130bd7f52324261864c792ec660524515d3ab58af9c8c5d0b",
+    "src/washbot_msgs/CMakeLists.txt": "0433117c4e3e22218676959c2fdf936e2ae0f20deb8ffa5e79cd6923d1c67931",
+    "src/washbot_msgs/msg/AbsoluteHeadingCommand.msg": "d02d9b771f3326a39504adcb4651c1a89b9bf9de1f1ffb344bb895413ec864d7",
+    "src/washbot_msgs/msg/AbsoluteHeadingStopReceipt.msg": "33f553c9c8a6495a96835af6d6f675dc9b0b2241abc5bbbcd7639e968e8bd595",
+    "tools/debug_control_plane_baseline/minimal_verify.py": "1ba1c363bfa51f89ec2d0933deaa0b4cbdada95fe63127591db9188959e692c0",
+    "src/washbot_debug_control/test/manual_web_sim_harness.py": "ffb25a4419dbe24918312e499d1b459a5655c8635a477f5e31205ff0d9824a77",
+    "src/washbot_debug_control/test/test_manual_web_sim_harness_integration.py": "3f48b2537c5243df956bc9686e8fb5c3985d542ab7b2b084eaf19ab0ef0c17b7",
+    "src/washbot_base_driver/test/test_protocol5_heading_pipeline.cpp": "3a06014f92db05ac43f1ab4459b0a609b32076333f3e97b26dbf869714187bd1",
+    "src/washbot_base_driver/test/test_protocol5_heading_safety.cpp": "5d55e68ea66e99cbe469ae91a26a336040d2955c107095316d49df5a7fe38cb7",
+    "src/washbot_debug_control/test/test_manual_stop_feedback_integration.py": "e004d3e8f84f045cba2cd8189e13d57081512795b0ac7d65384bc7553adcae51",
+    "src/washbot_base_driver/launch/base_driver.launch.py": "06011095e29eb9ae1855f6052b0a89f77a73312e473a8177b7c29d7458f0de22",
+    "src/washbot_base_driver/tools/fake_mcu_protocol4.py": "577f190060fefede4dc2385c9bfc73c94fc907f8624424f4ad1c517bbd4046a8",
+    "src/washbot_base_driver/tools/protocol44_network_fault_proxy.py": "9a20b6c27853cebc0f60bf72eb881c01a96b21871d0d93a1f5882f48f3e55ed4",
+    "src/washbot_base_driver/tools/protocol5_imu_axis_calibration.py": "512d991a72bdb11b35ce4d071fc42814337e81b069d147ca63ce6354e67cabc6",
+    "src/washbot_base_driver/tools/protocol5_imu_covariance_calibration.py": "9a4d1ed670017c72d8f55fcf552ea19fb3ec113eeec84153aed2f6575aa97903",
+    "src/washbot_base_driver/tools/protocol5_loopback.py": "037f953151ab450890f96dc9ae8385d0706f1c1ffde21538fcf3465b1e1818c4",
+    "src/washbot_base_driver/tools/protocol5_spray_check.py": "03bffb7074c8b8cc9c0767c517c159b0d48ab479e64da756bc511c253f94ac7c",
+    "src/washbot_debug_control/config/manual_p6.yaml": "27bedee30883336073c0c9ddca1c8f9fd2f2354510afdcaeb280112a54631bb9",
+    "src/washbot_debug_control/scripts/debug-v2": "d626b0978f31e2c1e5b6b1032f21d2d930052dbb033b4c2fe23629f89eb3411c",
+    "src/washbot_debug_control/test/manual_p6_menu_peer.py": "4beff1eb42715a32d1b80f8c80fba795b54bf7e0c92bff33594fadb18fe3e598",
+    "src/washbot_debug_control/test/test_dual_bay.py": "0524203fc5992e36b3735d870f43967f84512ad6bccfa6f68f9eb10b828ae837",
+    "src/washbot_debug_control/test/test_manual_p6_authority.py": "6280c36356822ca674cd13f0c8866fd57086c10477d8755e0da12073910282d5",
+    "src/washbot_debug_control/test/test_manual_p6_config.py": "5d26a23dca2c03b498a3f9725d2c5f2523380c17f0c914d9b83eae8eede5d69f",
+    "src/washbot_debug_control/test/test_manual_p6_control.py": "4c2dc2867fcf95454c36bad8b3a78da27d435bbc70d78b5cee7d42e5475d680d",
+    "src/washbot_debug_control/test/test_manual_p6_legacy_guards.py": "478cde8e17a71e91cea0884f09691a020ac174f73ba3d74dfade74aab11b4908",
+    "src/washbot_debug_control/test/test_manual_p6_runtime.py": "7c66357aee0c50b30b873f9a7a3f1349dd4b06c1a4aab8ab71250a4dcc63fe49",
+    "src/washbot_debug_control/washbot_debug_control/manual_p6_config.py": "fa74efa6e1320208a235bab5a2ef082451d5f3359e1a59d42e108b8e62905ad3",
+    "src/washbot_debug_control/washbot_debug_control/manual_p6_control.py": "5f7e0694b83b4f26649751a11920e68bf55b040027272d1b4dcbee349f068036",
+    "src/washbot_debug_control/washbot_debug_control/manual_p6_driver.py": "f3998060118815fef77dab75004f454acd6cba07fe38abd534091c0a58561d49",
+    "src/washbot_debug_control/washbot_debug_control/manual_p6_ros_bridge.py": "41a5036b9db3a76be9ce7c3eecd7f206a528583e7c54c67c5b3c7a79402c7d0a",
+    "src/washbot_debug_control/washbot_debug_control/manual_p6_web_entry.py": "4bc49d29a6ceb47684fdad1917695d434b2fb1edadbdba9f2ab79b4b43d884de",
+    "src/washbot_debug_control/washbot_debug_control/manual_p6_web_runtime.py": "2cddf6848fcc4dd54913d6e3479bd6a36cd460fe04c03171dda3fd1c18e54455",
+    "tools/debug_control_plane_baseline/entry_integrity.py": "f93d3b509b2611da7eb283e8194d2895be03c088a20739786d8ab936bab7f8ce",
+    "tools/washbot_sim/README.md": "7e859186ee2bd5b626aa4af17a37ce9888221115bf1cfaeab155e0e193140ba8",
+    "tools/washbot_sim/__init__.py": "23b999e19d53197f57cd9af44332aee0be4f8d46aac6826a989db7e540c599d8",
+    "tools/washbot_sim/config/base_driver_sim.yaml": "57c20b9af53e5b2ca6dcca5732825cd5d44bd4642d3f3b22e8bff0d8b5a8943f",
+    "tools/washbot_sim/config/fastdds_loopback.xml": "10c6150798bd552f505408b7fd083abbdeb0c80bdb0cc883bd08800fa113c359",
+    "tools/washbot_sim/isolation/__init__.py": "23b999e19d53197f57cd9af44332aee0be4f8d46aac6826a989db7e540c599d8",
+    "tools/washbot_sim/isolation/check_transport.py": "2426cae2d1a4b6b6532dadb8ed7a6228f05e65a3cf638ea0360ef42da59562b4",
+    "tools/washbot_sim/isolation/p6_ros_isolation.py": "f5199ed4da7dca56a6d6b08e19ebea24c045c0940701ff8e5078894283eb465c",
+    "tools/washbot_sim/isolation/ros_probe.py": "10b0dc2b62409667e2f35282dfaeff5e533fdd86173bcee6024cdc290fd5ed5c",
+    "tools/washbot_sim/isolation/run_isolated.sh": "e1e9aa64af5173daf84c9958b00ce147fbdaef8d10593af12bc42a8061864fbf",
+    "tools/washbot_sim/p6_rc1/README.md": "ac947d604efa8cdfd056a0853bfd9795d9628b3d22c2bf4f8c26abb4c5a085ba",
+    "tools/washbot_sim/p6_rc1/__init__.py": "23b999e19d53197f57cd9af44332aee0be4f8d46aac6826a989db7e540c599d8",
+    "tools/washbot_sim/p6_rc1/protocol6_rc1_peer.py": "0ddc58425a6cc211fce70da9a5f69844924acd2755f5cf7065cc75f2eaa3838f",
+    "tools/washbot_sim/p6_rc1/protocol6_rc1_sim_control.py": "e59fca0215ac93e7c3111b5d53b3c0335ed6ac1aea766196909d45001aad1a07",
+    "tools/washbot_sim/p6_rc1/protocol6_rc1_sim_state.py": "8e1e33d5a6634a51f96c499bc614b08eba7deaa7e9aaa586ed6dae6eecb5e233",
+    "tools/washbot_sim/p6_rc1/protocol6_rc1_sim_telemetry.py": "b2bf7227f09ad01fcaed4081e434788ccc64ca9ccb919ee5f0fc0b491e87fe62",
+    "tools/washbot_sim/p6_rc1/protocol6_rc1_sim_transport.py": "3003b8b1ee8c783f742fb94659e2cb6e8d644688ea302547915bce6b66ee550d",
+    "tools/washbot_sim/p6_rc1/protocol6_rc1_sim_types.py": "e5870c74460905e69620159129a0e512f63258eb3bec2a28d2df2896e4542ba6",
+    "tools/washbot_sim/p6_rc1/protocol6_rc1_sim_wire.py": "3c974180d954f61d60a70d635b74491a1907eafcdac77fd4d8bdec9dd5cffba2",
+    "tools/washbot_sim/isolation/run_manual_e2e.sh": "af9f9652ab88172724a8d64aa5488bf14921438eb066fee8dfc6fdce83fbe63e",
+    "tools/washbot_sim/isolation/stream_relay.py": "a8914263a6f9f75b2ddd45b5425b4ef859b049fee47ce54156bef6e60411df08",
+    "tools/washbot_sim/p6_rc1/manual_preview.py": "86d9652a8e6f484fee1eeadd7d6522022bb71dbddb305f12fcf6c2f144468c87",
+    "tools/washbot_sim/p6_rc1/manual_preview_inner.py": "5bdc9355e26265120f18acf3f6d9739cce5c02a3254d92cf3c316b24cc8a81c8",
+    "src/washbot_base_driver/test/test_washbot_sim_isolation.py": "78e9a2f7664e02d0d4c0841c9c3ba8271d4cdac32654c966a7469c79afa47837",
+    "src/washbot_debug_control/test/test_manual_p6_preview_integration.py": "083884d1f66b2d99be15fa777ae87f216f7419c8bfc26b87124e896fc3763549"
+  },
+  "recovery_environment_adjustments": {
+    "files": [
+      "src/washbot_bringup/package.xml",
+      "src/washbot_api/package.xml",
+      "src/washbot_debug_control/package.xml"
+    ],
+    "reason": "Remove unresolved ament_python buildtool dependency; retain the ament_python build_type export, as in official ROS Humble demo_nodes_py. No algorithm or startup parameter changes.",
+    "reference": "https://github.com/ros2/demos/blob/humble/demo_nodes_py/package.xml"
+  },
+  "historical_bash": {
+    "git_commit": "3a5412e5dfccd60c6d14c46f231b16c74c04c3cc",
+    "path": "debug.sh",
+    "sha256": "85be7ba58a42d03adc2b83efa45d015936e3d53562d403da560491b9c5197716",
+    "photo_entry": "debug_photo_capture; preserved in pinned Git history, never executed by V2"
+  },
+  "p5_web_stage1_checkpoint": {
+    "recorded_at": "2026-11-10T07:50:26+08:00",
+    "source_branch": "refactor/debug-control-plane-v2-delivery",
+    "source_commit_at_start": "bdf4671df4fde20e2b789bd1f8eda0ac6e68cd9e",
+    "task_start_source_archive_sha256": "33bceb47a57af98adcdce1ba0ec9fb50325d82c1aab545b02abd1b8fe0d483c7",
+    "previous_field_baseline_sha256": "531651dc3596c41f9d60d4ac25fb4be3018f153b33a383a6135709c1d712f36f",
+    "previous_hashes_replaced": {
+      "src/washbot_base_driver/include/washbot_base_driver/protocol5_runtime.hpp": "a83187d653c7d0a914f724fcc6a5f19ed792a747b589ec1926a3c9582a94fdc7",
+      "src/washbot_base_driver/src/base_driver_node.cpp": "56392d6b71293bbb30fe01b829063d52d60a1c14c1e2979780ed6cfefcf1323d",
+      "src/washbot_base_driver/src/protocol5_runtime.cpp": "184d9901b7f956f3792718a0e2e38c6924f11985dd197ba8813ab658f364056b",
+      "src/washbot_base_driver/test/test_protocol5_runtime.cpp": "5b78299d798c5d450d6ecfa0cf99b5dc58206e4a557f641bf73382f820551530",
+      "src/washbot_debug_control/package.xml": "69b5c3e58966dd5986a4ebe74602c95e5dc8ce9f33953fb4bde02f9e70120d36"
+    },
+    "preexisting_unreviewed_at_start": [
+      {
+        "path": "src/washbot_base_driver/CMakeLists.txt",
+        "origin": "task_source_snapshot",
+        "initial_sha256": "d1aa1d98d8340cc30b75310d892f4b4b00565fb5f73ba0cdb0e049dc6c9a2680",
+        "current_sha256": "99ef78f6bceeecd84853f51cb5b960679e7fa0a0de0fb4ec67a5e7f5266cb7d5",
+        "old_expected_sha256": "91efcbdf350ddb9448ec593eaec530db454c2819806afa40eb081623ed53a42b",
+        "preexisting_unreviewed": true,
+        "changed_in_task": true
+      },
+      {
+        "path": "src/washbot_base_driver/include/washbot_base_driver/protocol5.hpp",
+        "origin": "task_source_snapshot",
+        "initial_sha256": "4f8575ab19d838b54931e3f60dcbe8f91614d6fefb8c706f89745595544bcd19",
+        "current_sha256": "4f8575ab19d838b54931e3f60dcbe8f91614d6fefb8c706f89745595544bcd19",
+        "old_expected_sha256": "3280fb00106a6fca175270b1f4118ffc058d89e95ef0d377935608ecd6d3bca7",
+        "preexisting_unreviewed": true,
+        "changed_in_task": false
+      },
+      {
+        "path": "src/washbot_base_driver/include/washbot_base_driver/protocol5_mode_state.hpp",
+        "origin": "task_source_snapshot",
+        "initial_sha256": "856f39a26d9567b2818bb0ac2e4539a23505ec5c7b50346d9e073a7c7fcc6dee",
+        "current_sha256": "0c048f605c8dc3f4040324b90a98c9b532204087a475f39b24f59220f3620498",
+        "old_expected_sha256": "45f9b5d2acd99a4ffc024fb57b72c088a25471bc812e8f5ec5f3a6a7cfafd73d",
+        "preexisting_unreviewed": true,
+        "changed_in_task": true
+      },
+      {
+        "path": "src/washbot_base_driver/include/washbot_base_driver/protocol_profile.hpp",
+        "origin": "task_source_snapshot",
+        "initial_sha256": "c70eb314e973ed753e695ccac1a4b456bdbffabb309db55b60ca42012efd6765",
+        "current_sha256": "c70eb314e973ed753e695ccac1a4b456bdbffabb309db55b60ca42012efd6765",
+        "old_expected_sha256": "f0f3e155c398abd7e2dc4a9f97cc372d568672215aa812e4fdfa56a517b83850",
+        "preexisting_unreviewed": true,
+        "changed_in_task": false
+      },
+      {
+        "path": "src/washbot_base_driver/package.xml",
+        "origin": "task_source_snapshot",
+        "initial_sha256": "305c93885efd1d7e94777f2c7a0f35504f1414f7c2fb7388ef78fcbcac1ae872",
+        "current_sha256": "305c93885efd1d7e94777f2c7a0f35504f1414f7c2fb7388ef78fcbcac1ae872",
+        "old_expected_sha256": "4c580daf59a388cd7e67999c6e6374ce4ea7a8fc6ec0570e350a4165ac7eb7b4",
+        "preexisting_unreviewed": true,
+        "changed_in_task": false
+      },
+      {
+        "path": "src/washbot_base_driver/src/base_driver_node.cpp",
+        "origin": "task_source_snapshot",
+        "initial_sha256": "b8e21746e2810bf9a9db6d970bddc1d43ca4a04850cea0d7bb4b70de8c1f475d",
+        "current_sha256": "80f7de7b346f274c658d80cf7e1604bcca7b092ed5cfc3ac3bcd321c745c13f2",
+        "old_expected_sha256": "56392d6b71293bbb30fe01b829063d52d60a1c14c1e2979780ed6cfefcf1323d",
+        "preexisting_unreviewed": true,
+        "changed_in_task": true
+      },
+      {
+        "path": "src/washbot_base_driver/src/protocol5.cpp",
+        "origin": "task_source_snapshot",
+        "initial_sha256": "670aa0f3d2ac3b9119ddb15a6477a338edef70ea78b3d9e153a7869b3b3949b4",
+        "current_sha256": "670aa0f3d2ac3b9119ddb15a6477a338edef70ea78b3d9e153a7869b3b3949b4",
+        "old_expected_sha256": "03c4fe12d86c84e5559f3fd46f3a1fefa2be9a43a6937fb89bef481e1f423264",
+        "preexisting_unreviewed": true,
+        "changed_in_task": false
+      },
+      {
+        "path": "src/washbot_base_driver/src/protocol5_mode_state.cpp",
+        "origin": "task_source_snapshot",
+        "initial_sha256": "12ec7b49703afaacbff5b73c4b7fca5abc8a2ff48cff5352bfa4dd8c75ad3888",
+        "current_sha256": "12ec7b49703afaacbff5b73c4b7fca5abc8a2ff48cff5352bfa4dd8c75ad3888",
+        "old_expected_sha256": "09ccb1df37ac138cd6787e76198a2072d5ad6aa7cc2923fc56177d15b91f3077",
+        "preexisting_unreviewed": true,
+        "changed_in_task": false
+      },
+      {
+        "path": "src/washbot_bringup/launch/washbot_navigation.launch.py",
+        "origin": "task_start_clean_git_head",
+        "initial_sha256": "ba650b842462f8ab25001397313e9611920126f402e3bfe4fdbd90dcec36eda6",
+        "current_sha256": "ba650b842462f8ab25001397313e9611920126f402e3bfe4fdbd90dcec36eda6",
+        "old_expected_sha256": "1e3afc1ece1f67eed05a44525a4d07c0416f9bf7e2ba96d10ab55ff5dc4bca6b",
+        "preexisting_unreviewed": true,
+        "changed_in_task": false
+      },
+      {
+        "path": "src/washbot_bringup/test/test_motion_gate.py",
+        "origin": "task_start_clean_git_head",
+        "initial_sha256": "dd844828ee2dc61dbcd72cb4dff08e7373c65dbfe70072970b93b1aab01bd413",
+        "current_sha256": "dd844828ee2dc61dbcd72cb4dff08e7373c65dbfe70072970b93b1aab01bd413",
+        "old_expected_sha256": "cb9107ea6e2de96c2fb5f1b54bded2ea833a9e76c4e4399aa653c79be34e563a",
+        "preexisting_unreviewed": true,
+        "changed_in_task": false
+      },
+      {
+        "path": "src/washbot_bringup/washbot_bringup/motion_gate.py",
+        "origin": "task_start_clean_git_head",
+        "initial_sha256": "2084da8dbf065b5bf6d7b290f2969a7c77c4a89d39f232596375045336ae0304",
+        "current_sha256": "2084da8dbf065b5bf6d7b290f2969a7c77c4a89d39f232596375045336ae0304",
+        "old_expected_sha256": "971fb5f8d88ab0537735afa3e8f3027b9fd7a64ce330e288a9cc8b8ba7d23880",
+        "preexisting_unreviewed": true,
+        "changed_in_task": false
+      },
+      {
+        "path": "src/washbot_bringup/washbot_bringup/motion_gate_node.py",
+        "origin": "task_start_clean_git_head",
+        "initial_sha256": "9f8f109c629ea4362dbd85c86a7f8229a0500bb0f99d711fc356233facaed18c",
+        "current_sha256": "9f8f109c629ea4362dbd85c86a7f8229a0500bb0f99d711fc356233facaed18c",
+        "old_expected_sha256": "5a39b8cb542b39268a7fadf74852a2e544402c6c0fda3f083f1009201a9174fa",
+        "preexisting_unreviewed": true,
+        "changed_in_task": false
+      },
+      {
+        "path": "src/washbot_debug_control/package.xml",
+        "origin": "task_source_snapshot",
+        "initial_sha256": "9acb165bb9280524189c7b4b305f17a51b87991952022f72b4b6b90b3c2d6528",
+        "current_sha256": "4df1cc69316c1c2c9fcd3c7181f933b9949d7f23e54455d701c6a971ef45c8d4",
+        "old_expected_sha256": "69b5c3e58966dd5986a4ebe74602c95e5dc8ce9f33953fb4bde02f9e70120d36",
+        "preexisting_unreviewed": true,
+        "changed_in_task": true
+      },
+      {
+        "path": "src/washbot_mapping/launch/rtabmap_mapping.launch.py",
+        "origin": "task_start_clean_git_head",
+        "initial_sha256": "113b4f6a0a31cf8130bd7f52324261864c792ec660524515d3ab58af9c8c5d0b",
+        "current_sha256": "113b4f6a0a31cf8130bd7f52324261864c792ec660524515d3ab58af9c8c5d0b",
+        "old_expected_sha256": "835ead767426005d13bf5f3fbac598f302b24f9e701470116cc334e38b9dda68",
+        "preexisting_unreviewed": true,
+        "changed_in_task": false
+      },
+      {
+        "path": "src/washbot_msgs/CMakeLists.txt",
+        "origin": "task_source_snapshot",
+        "initial_sha256": "e974b3216352cf9df7d4be1474943cee51c1d5b80346ef08ddcbd8e10bcd8ecf",
+        "current_sha256": "e974b3216352cf9df7d4be1474943cee51c1d5b80346ef08ddcbd8e10bcd8ecf",
+        "old_expected_sha256": "ed06bca94438c5a01403535fbd116712d44acfdf8da7e258bdf9628c9d0ce9ec",
+        "preexisting_unreviewed": true,
+        "changed_in_task": false
+      }
+    ],
+    "scope": "Exact source checkpoint for first-stage P5/web development. Earlier work is retained as starting state; its P6, mapping and navigation behavior is not certified by this checkpoint. Physical motion remains separately blocked.",
+    "reviewed_updates": [
+      {
+        "recorded_at": "2026-11-10T07:55:45+08:00",
+        "file": "src/washbot_debug_control/washbot_debug_control/web/styles.css",
+        "previous_sha256": "1772adfa3337bfed242b46a32becd27360b618e4b7a6738c243662fce09d3595",
+        "sha256": "283c5db9e892ebe47e8d8813acd495344f3b4248e5abe6543a014795ff6bc4df",
+        "reason": "Remove CSS for the parameter form removed from the agreed web interface."
+      },
+      {
+        "recorded_at": "2026-11-10T07:59:21+08:00",
+        "file": "src/washbot_debug_control/test/test_manual_stop_receipt_integration.py",
+        "previous_sha256": "0c6f4fc556ef277937f71258c28e83d98567ca1a8d01de75d70fd5af3c5670cf",
+        "sha256": "45df0c50bb8332b6aeffac964171bf8dcfdc780056e4aea78eed0b9847e8c4f7",
+        "reason": "Add isolated missing-STOP-echo and missing-receipt cases before final acceptance."
+      },
+      {
+        "recorded_at": "2026-11-10T08:13:39+08:00",
+        "file": "src/washbot_base_driver/src/base_driver_node.cpp",
+        "previous_sha256": "80f7de7b346f274c658d80cf7e1604bcca7b092ed5cfc3ac3bcd321c745c13f2",
+        "sha256": "e086869df2a114dcd3d77170502b6fd9c8fafcdc2c979c037cfe99709714929a",
+        "reason": "Pre-ROS test isolation and unconfirmed-STOP evidence; rerun targeted acceptance."
+      },
+      {
+        "recorded_at": "2026-11-10T08:13:39+08:00",
+        "file": "src/washbot_base_driver/test/protocol5_isolated_fixture.hpp",
+        "previous_sha256": "4e6332c99e37360009dfcd3685463e9bcba3adcab03f8078b7c9bcae5a3221bc",
+        "sha256": "8ae7d9bd9ac2e7f890160755f5b758abe6ed497e50b4590b56150eb3989053d7",
+        "reason": "Pre-ROS test isolation and unconfirmed-STOP evidence; rerun targeted acceptance."
+      },
+      {
+        "recorded_at": "2026-11-10T08:13:39+08:00",
+        "file": "src/washbot_base_driver/test/test_protocol5_isolated_driver_guard.py",
+        "previous_sha256": "d1406f8b142cf8acce309536c50f295f97805b24239fe344fcfd78660b734a59",
+        "sha256": "26bd9ad57042aa10f45d7fcaae63f98b38ada385432a84b7b3884b5654401489",
+        "reason": "Pre-ROS test isolation and unconfirmed-STOP evidence; rerun targeted acceptance."
+      },
+      {
+        "recorded_at": "2026-11-10T08:13:39+08:00",
+        "file": "src/washbot_debug_control/test/test_manual_stop_receipt_integration.py",
+        "previous_sha256": "45df0c50bb8332b6aeffac964171bf8dcfdc780056e4aea78eed0b9847e8c4f7",
+        "sha256": "f34e2e745e5c755328809fd8a26a0893659dccda6ad2575c03769a7b04fd3a6b",
+        "reason": "Pre-ROS test isolation and unconfirmed-STOP evidence; rerun targeted acceptance."
+      },
+      {
+        "recorded_at": "2026-11-10T08:13:39+08:00",
+        "file": "src/washbot_debug_control/test/test_manual_web_real_driver_integration.py",
+        "previous_sha256": "f28eefa190e2b40291f15f88969d207b6bd47eb1278dd2e7c203d84533c056bb",
+        "sha256": "c5f4db0962ecbd10ce83c8a9fb44e932bb68e5ef6064982b48092e56cb874581",
+        "reason": "Pre-ROS test isolation and unconfirmed-STOP evidence; rerun targeted acceptance."
+      },
+      {
+        "recorded_at": "2026-11-10T08:13:39+08:00",
+        "file": "src/washbot_debug_control/washbot_debug_control/manual_web_workflow.py",
+        "previous_sha256": "5d46101dffbbac69283743bd62bd513ec2d46b360ddffed227f112a03befb6d0",
+        "sha256": "704ac94115ea672d6c254f70c553815090d86141858f47d23689061fe746cf10",
+        "reason": "Pre-ROS test isolation and unconfirmed-STOP evidence; rerun targeted acceptance."
+      },
+      {
+        "recorded_at": "2026-11-10T08:13:39+08:00",
+        "file": "src/washbot_debug_control/washbot_debug_control/workflows.py",
+        "previous_sha256": "8827474ca0001f6e8dcc72df743e12e393e2d435888bc1f484f9f2196802e467",
+        "sha256": "fe8b858006098ba2196d18cad9f84403f52f26d410c0e1853ba9de2fe27dbe0c",
+        "reason": "Pre-ROS test isolation and unconfirmed-STOP evidence; rerun targeted acceptance."
+      },
+      {
+        "recorded_at": "2026-11-10T08:13:39+08:00",
+        "file": "src/washbot_debug_control/test/test_manual_web_workflow.py",
+        "previous_sha256": "46639489be8aac8753b8840d126c5c734579519255f3c47e1a8a736a412d3064",
+        "sha256": "a7c40ba76a06b5647a5a6dc8e86420341af30682ed3e85ec954518949be35583",
+        "reason": "Pre-ROS test isolation and unconfirmed-STOP evidence; rerun targeted acceptance."
+      },
+      {
+        "recorded_at": "2026-11-10T08:29:39+08:00",
+        "file": "src/washbot_base_driver/test/test_protocol5_heading_admission_integration.py",
+        "previous_sha256": "f078ef841ea9665a218da5c1b793c4273c2443a8d391c43a349b71d67e22867c",
+        "sha256": "92377013ff976426cfd7e80fcafdc67ad1b3e6e1b6a1dffd5ea6589f5e47107c",
+        "reason": "Isolated human web preview, simulation marker, and pre-ROS isolation regression."
+      },
+      {
+        "recorded_at": "2026-11-10T08:29:39+08:00",
+        "file": "src/washbot_base_driver/test/test_protocol5_isolated_driver_guard.py",
+        "previous_sha256": "26bd9ad57042aa10f45d7fcaae63f98b38ada385432a84b7b3884b5654401489",
+        "sha256": "1f8ceb756f78c74cb0673df4cdfe4709870a24e8b134d8e3d8e5498a2d73ac4f",
+        "reason": "Isolated human web preview, simulation marker, and pre-ROS isolation regression."
+      },
+      {
+        "recorded_at": "2026-11-10T08:29:39+08:00",
+        "file": "src/washbot_debug_control/test/test_field_integrity.py",
+        "previous_sha256": "d3a66345afe3acb1e4e8e38809c53c5950e2eedca00b9fd6c7fbacc448fbe11e",
+        "sha256": "5c4521dd10b9ccc49f0b1596d5d747d74ef4037dd5fed58fe3dcce82532f60b0",
+        "reason": "Isolated human web preview, simulation marker, and pre-ROS isolation regression."
+      },
+      {
+        "recorded_at": "2026-11-10T08:29:39+08:00",
+        "file": "src/washbot_debug_control/test/test_manual_web_server.py",
+        "previous_sha256": "7a34693dc76b304bf84eaae9063e52377651e067fe84272ed03354b55f7d23a0",
+        "sha256": "317bfc5810df72d2f6460e175e4eb8bae517ed0b7c5c36237ec1dd95c4c1c8e9",
+        "reason": "Isolated human web preview, simulation marker, and pre-ROS isolation regression."
+      },
+      {
+        "recorded_at": "2026-11-10T08:29:39+08:00",
+        "file": "src/washbot_debug_control/test/manual_web_sim_harness.py",
+        "previous_sha256": null,
+        "sha256": "87f6df29047dcecd9a9e467a2b041c8aa79a59a53f25bbc2a5a78a02a73b0ddd",
+        "reason": "Isolated human web preview, simulation marker, and pre-ROS isolation regression."
+      },
+      {
+        "recorded_at": "2026-11-10T08:29:39+08:00",
+        "file": "src/washbot_debug_control/test/test_manual_web_sim_harness_integration.py",
+        "previous_sha256": null,
+        "sha256": "b39af293052e9ed44a4733184875e0ba2521d09aeaac17bc233cb1aec35ae4d0",
+        "reason": "Isolated human web preview, simulation marker, and pre-ROS isolation regression."
+      },
+      {
+        "recorded_at": "2026-11-10T08:29:39+08:00",
+        "file": "src/washbot_debug_control/washbot_debug_control/manual_web_server.py",
+        "previous_sha256": "40ae15a832f004ec3c7d1b8157156de1e431594cf83b7173051dc7bd80d01950",
+        "sha256": "98bd0ba83ff1bfc416b3a65d446cf502748ffe840786e7b88f7ae733695bb88c",
+        "reason": "Isolated human web preview, simulation marker, and pre-ROS isolation regression."
+      },
+      {
+        "recorded_at": "2026-11-10T08:29:39+08:00",
+        "file": "src/washbot_debug_control/washbot_debug_control/web/controller.js",
+        "previous_sha256": "d182a3eb1c08aaaf36c62fe9ab4bfe420a2e8e260fdce1a95929977a6e8f1476",
+        "sha256": "86443fc7dac7c0e059cdad9d857a0cb76b0c35b67ea9bac6102c30217ba5b16f",
+        "reason": "Isolated human web preview, simulation marker, and pre-ROS isolation regression."
+      },
+      {
+        "recorded_at": "2026-11-10T08:29:39+08:00",
+        "file": "src/washbot_debug_control/washbot_debug_control/web/index.html",
+        "previous_sha256": "3ffa0a9b9314f2c53982e8235f7b23a972d96581bb1de76377628677a1f82244",
+        "sha256": "9700f7b771821c2ae7e1b94fb35e6d5aed328341426800546b27bc9a35a192a9",
+        "reason": "Isolated human web preview, simulation marker, and pre-ROS isolation regression."
+      },
+      {
+        "recorded_at": "2026-11-10T08:29:39+08:00",
+        "file": "src/washbot_debug_control/washbot_debug_control/web/styles.css",
+        "previous_sha256": "283c5db9e892ebe47e8d8813acd495344f3b4248e5abe6543a014795ff6bc4df",
+        "sha256": "6343e199860f16cbf8bb07afe135001654e80c8b5b703d209abb257a6d98815b",
+        "reason": "Isolated human web preview, simulation marker, and pre-ROS isolation regression."
+      },
+      {
+        "recorded_at": "2026-11-10T08:33:37+08:00",
+        "file": "src/washbot_debug_control/test/manual_web_sim_harness.py",
+        "previous_sha256": "87f6df29047dcecd9a9e467a2b041c8aa79a59a53f25bbc2a5a78a02a73b0ddd",
+        "sha256": "bfc271744488609ba0f0b5ea146f1aadee1cc2fd89d0515820fd7feb8b00dd1e",
+        "reason": "Do not report an abnormal simulated disconnect as a successful session."
+      },
+      {
+        "recorded_at": "2026-11-10T08:33:37+08:00",
+        "file": "src/washbot_debug_control/test/test_manual_web_sim_harness_integration.py",
+        "previous_sha256": "b39af293052e9ed44a4733184875e0ba2521d09aeaac17bc233cb1aec35ae4d0",
+        "sha256": "1feb3f8a5a3760230e3046a167c25dd97d87cf2fdadaf624f12a4144e1355344",
+        "reason": "Do not report an abnormal simulated disconnect as a successful session."
+      },
+      {
+        "recorded_at": "2026-11-10T08:38:05+08:00",
+        "file": "src/washbot_base_driver/test/test_protocol5_heading_loopback.py",
+        "previous_sha256": "83188b36d7fd93be8ba5555985e45ab7c5c7517c3533004e81e58d87a34b7d72",
+        "sha256": "4f0fde5569e8505d306f0c8cf9108cc4507686a70be5a2a88b4eb868bf2407f6",
+        "reason": "Assert the trace-only transition by the ordered diagnostic datagram, not host receive wall time."
+      },
+      {
+        "recorded_at": "2026-11-10T08:44:55+08:00",
+        "file": "src/washbot_debug_control/test/test_manual_web_real_driver_integration.py",
+        "previous_sha256": "c5f4db0962ecbd10ce83c8a9fb44e932bb68e5ef6064982b48092e56cb874581",
+        "sha256": "cebab1f292255b4c89cf113217a55062d4be4a8ec10aae2c7d6100405ad3a7c1",
+        "reason": "Exercise stop-confirmed held direction, release cancellation, and bounded heading in the isolated end-to-end chain."
+      },
+      {
+        "recorded_at": "2026-11-10T08:51:04+08:00",
+        "file": "src/washbot_debug_control/test/test_manual_web_real_driver_integration.py",
+        "previous_sha256": "cebab1f292255b4c89cf113217a55062d4be4a8ec10aae2c7d6100405ad3a7c1",
+        "sha256": "9ff5282b53096fb516aaad979a4ed405cee4a9be47d2a4f36ac945172b510ecb",
+        "reason": "Preserve bounded loopback simulator telemetry and command timing evidence for intermittent integration failures."
+      },
+      {
+        "recorded_at": "2026-11-10T08:57:52+08:00",
+        "file": "src/washbot_debug_control/test/test_manual_web_real_driver_integration.py",
+        "previous_sha256": "9ff5282b53096fb516aaad979a4ed405cee4a9be47d2a4f36ac945172b510ecb",
+        "sha256": "bf6eed33500f1697abf6aa3bd252d30f553912de2a4d3aa17ea941cdad7dfe92",
+        "reason": "Verify synthetic telemetry interruption ends the real web session and prevents automatic motion resumption."
+      },
+      {
+        "recorded_at": "2026-11-10T09:07:41+08:00",
+        "file": "src/washbot_debug_control/test/test_manual_web_sim_harness_integration.py",
+        "previous_sha256": "1feb3f8a5a3760230e3046a167c25dd97d87cf2fdadaf624f12a4144e1355344",
+        "sha256": "e6a1c7663292ff61e1099aaa47439add65ca4bac720bab5d648437ed937513dd",
+        "reason": "Exercise actual pseudo-terminal Q and terminal closure on the isolated simulation preview."
+      },
+      {
+        "recorded_at": "2026-11-10T09:09:39+08:00",
+        "file": "src/washbot_debug_control/test/test_manual_web_real_driver_integration.py",
+        "previous_sha256": "bf6eed33500f1697abf6aa3bd252d30f553912de2a4d3aa17ea941cdad7dfe92",
+        "sha256": "ee2aa889c6a870ff17edfbccfbc536e73f182d6a24c2feabc10878d2cc640fe9",
+        "reason": "Verify an isolated test driver process crash ends the web session and the synthetic MCU watchdog stops."
+      },
+      {
+        "recorded_at": "2026-11-10T11:01:25+08:00",
+        "file": "src/washbot_base_driver/src/base_driver_node.cpp",
+        "previous_sha256": "e086869df2a114dcd3d77170502b6fd9c8fafcdc2c979c037cfe99709714929a",
+        "previous_scope": "previous_field_snapshot",
+        "sha256": "9f05695c5a7e2dd4140aed15c8516c52e31b113d8eaf4d49e59e026eba5a688f",
+        "reason": "Use bounded previously transmitted wire lease during short renewals; recheck fresh safety and clamp ramped velocity."
+      },
+      {
+        "recorded_at": "2026-11-10T11:01:25+08:00",
+        "file": "src/washbot_base_driver/include/washbot_base_driver/protocol5_heading_buffer.hpp",
+        "previous_sha256": "9dd8830de755a0c70d6cd5f6db7f8764f65ea5a7e4987d0718540476d1abb168",
+        "previous_scope": "previous_field_snapshot",
+        "sha256": "529439aeb0072ad4dd1cfd0798c3424895ce26df2056d820931396f80abaec72",
+        "reason": "Bound hold to same source and last successful unexpired wire send; reject expiry and late revival."
+      },
+      {
+        "recorded_at": "2026-11-10T11:01:25+08:00",
+        "file": "src/washbot_base_driver/include/washbot_base_driver/protocol5_heading_pipeline.hpp",
+        "previous_sha256": "392b4c06b08155d8695929f5fbde4d3b46fab95066d772a27c22c97d5378a05f",
+        "previous_scope": "previous_field_snapshot",
+        "sha256": "a9a280e6b336d3ab3dcb3d8a60db699e6ea3793d6c36bb0a40ee943b79506a71",
+        "reason": "Recheck latest safety against actual prior wire velocity when no renewal is sent."
+      },
+      {
+        "recorded_at": "2026-11-10T11:01:25+08:00",
+        "file": "src/washbot_base_driver/include/washbot_base_driver/protocol5_heading_safety.hpp",
+        "previous_sha256": "5c96dfac7f851c50a4595948b382b700c21a8b79bd26ab5129b78c7db5a5fe32",
+        "previous_scope": "previous_field_snapshot",
+        "sha256": "bb840467bd252ef9b288733e3643c6b1289e747290e828ff56de5fb3f68a9254",
+        "reason": "Clamp smoothed velocity to a newly reduced safety limit."
+      },
+      {
+        "recorded_at": "2026-11-10T11:01:25+08:00",
+        "file": "src/washbot_base_driver/test/test_protocol5_heading_buffer.cpp",
+        "previous_sha256": "4a6f30a66886beb2e0a620acece06e335527cd4515642c8977aead844173c840",
+        "previous_scope": "previous_field_snapshot",
+        "sha256": "75838d212c38243765f7faef1fab888298196a4eb41305db634a0f7b8e2b5eb2",
+        "reason": "Cover wire-lease hold, missing prior send, source/wire expiry and stale revival."
+      },
+      {
+        "recorded_at": "2026-11-10T11:01:25+08:00",
+        "file": "src/washbot_base_driver/test/test_protocol5_heading_pipeline.cpp",
+        "previous_sha256": "bb1958bd7d1511b12251e690f39678118d01d32608a7404fb850db30f0082130",
+        "previous_scope": "task_start_source_archive",
+        "sha256": "3a06014f92db05ac43f1ab4459b0a609b32076333f3e97b26dbf869714187bd1",
+        "reason": "Cover live IMU, obstacle and reduced-speed safety while holding the prior wire lease."
+      },
+      {
+        "recorded_at": "2026-11-10T11:01:25+08:00",
+        "file": "src/washbot_base_driver/test/test_protocol5_heading_safety.cpp",
+        "previous_sha256": "bacec6c105022069b60dd2322f22610a65d8ea461a6f6ac7bf544b40c860f913",
+        "previous_scope": "task_start_source_archive",
+        "sha256": "5d55e68ea66e99cbe469ae91a26a336040d2955c107095316d49df5a7fe38cb7",
+        "reason": "Cover immediate speed-limit reductions in forward, reverse and stopping."
+      },
+      {
+        "recorded_at": "2026-11-10T11:01:25+08:00",
+        "file": "src/washbot_debug_control/package.xml",
+        "previous_sha256": "4df1cc69316c1c2c9fcd3c7181f933b9949d7f23e54455d701c6a971ef45c8d4",
+        "previous_scope": "previous_field_snapshot",
+        "sha256": "1750f37a6c30e37983d1455a3f469f7e6e5b6cf0052177facb359cd642f73885",
+        "reason": "Declare the same websockets 13 through 15 runtime range as setup.py."
+      },
+      {
+        "recorded_at": "2026-11-10T11:01:25+08:00",
+        "file": "src/washbot_debug_control/washbot_debug_control/manual_web_server.py",
+        "previous_sha256": "98bd0ba83ff1bfc416b3a65d446cf502748ffe840786e7b88f7ae733695bb88c",
+        "previous_scope": "previous_field_snapshot",
+        "sha256": "1ecc692cc37e0bae04788bb76f0384e550e61f49ef983decf79ef3b84d8ce40b",
+        "reason": "Report an observed closed WebSocket as disconnect and a missing pong as timeout."
+      },
+      {
+        "recorded_at": "2026-11-10T11:01:25+08:00",
+        "file": "src/washbot_debug_control/test/test_manual_web_server.py",
+        "previous_sha256": "317bfc5810df72d2f6460e175e4eb8bae517ed0b7c5c36237ec1dd95c4c1c8e9",
+        "previous_scope": "previous_field_snapshot",
+        "sha256": "d510f5022d815e3e9586c606ac5a8ea5ce11421c410161a8ebbf3de3dfd5aac0",
+        "reason": "Cover controller/observer closure and genuine pong timeout separately."
+      },
+      {
+        "recorded_at": "2026-11-10T11:01:25+08:00",
+        "file": "src/washbot_debug_control/test/test_manual_web_real_driver_integration.py",
+        "previous_sha256": "ee2aa889c6a870ff17edfbccfbc536e73f182d6a24c2feabc10878d2cc640fe9",
+        "previous_scope": "previous_field_snapshot",
+        "sha256": "4be9ae6ebc6b6074904024bfeb04c3884dd16938666a3dffd545b3af78337655",
+        "reason": "Record bounded timing evidence and inject short scheduling delay in isolated web/driver loopback."
+      },
+      {
+        "recorded_at": "2026-11-10T11:01:25+08:00",
+        "file": "src/washbot_debug_control/test/manual_web_sim_harness.py",
+        "previous_sha256": "bfc271744488609ba0f0b5ea146f1aadee1cc2fd89d0515820fd7feb8b00dd1e",
+        "previous_scope": "previous_field_snapshot",
+        "sha256": "40f85a0aef881509941d5850c2319ba78e9e8e2b3b3c6cf998b75ec0667d347d",
+        "reason": "Run the loopback synthetic MCU in a separate guarded process and record bounded non-secret evidence."
+      },
+      {
+        "recorded_at": "2026-11-10T11:01:25+08:00",
+        "file": "src/washbot_debug_control/test/test_manual_web_sim_harness_integration.py",
+        "previous_sha256": "e6a1c7663292ff61e1099aaa47439add65ca4bac720bab5d648437ed937513dd",
+        "previous_scope": "previous_field_snapshot",
+        "sha256": "7b271fed4cfc440e69b312742771ae355c20b22d5f02591c1dcf2ba0875b034a",
+        "reason": "Cover sustained input, process pause, watchdog/STOP behavior and pseudo-terminal closure."
+      },
+      {
+        "recorded_at": "2026-11-10T11:01:25+08:00",
+        "file": "src/washbot_debug_control/test/test_manual_stop_feedback_integration.py",
+        "previous_sha256": "66aa64396e983b35bacdffac62b759a910fa38cf7e625e2b4708cf86da047795",
+        "previous_scope": "task_start_source_archive",
+        "sha256": "e004d3e8f84f045cba2cd8189e13d57081512795b0ac7d65384bc7553adcae51",
+        "reason": "Correlate actual typed STOP and driver receipts before testing fresh deceleration feedback."
+      },
+      {
+        "recorded_at": "2026-11-10T12:37:39+08:00",
+        "file": "src/washbot_base_driver/test/test_protocol5_heading_motion_integration.py",
+        "previous_sha256": "c9ae131c8def4669062ffa2dd8d95fd5fa83ce2426234a613b980425d13f5596",
+        "previous_scope": "previous_field_snapshot",
+        "sha256": "0d83ab3f163af358d34fd537bd34737f6935f75a64b0b82467edde60b0c5eb17",
+        "reason": "Keep loopback test transport ports outside test DDS range; save endpoint and domain evidence."
+      }
+    ]
+  },
+  "p6_manual_rc1_checkpoint": {
+    "recorded_at": "2026-11-16T10:06:22.148529+00:00",
+    "previous_field_baseline_sha256": "3e2d00820a406bb3d408af3e09e296b09beb7ca6d8d374a2e753315455625dfb",
+    "owner_source_manifest_sha256": "d9ae16ad2a4c10e3f861d7c839dce3c58fcaae85419dce3375cff189217f9993",
+    "owner_binary_sha256": "8f7736398c8677a67ba65850e9ac9877e971a916d6b1252e87fcf392ad2c17bb",
+    "scope": "Exact candidate bytes; historical baseline and all integrity checks retained.",
+    "h01_evidence": "Three preexisting P5 test changes independently reviewed against prior H01 evidence; not newly implemented in this checkpoint.",
+    "files": [
+      {
+        "file": "src/washbot_base_driver/CMakeLists.txt",
+        "previous_sha256": "99ef78f6bceeecd84853f51cb5b960679e7fa0a0de0fb4ec67a5e7f5266cb7d5",
+        "sha256": "3443d8081e533f04cfaa9b87dac6a94339569a08a35de536039677156a4cd743",
+        "provenance": "P6 owner frozen source"
+      },
+      {
+        "file": "src/washbot_base_driver/launch/base_driver.launch.py",
+        "previous_sha256": null,
+        "sha256": "06011095e29eb9ae1855f6052b0a89f77a73312e473a8177b7c29d7458f0de22",
+        "provenance": "P6 owner frozen source"
+      },
+      {
+        "file": "src/washbot_base_driver/package.xml",
+        "previous_sha256": "305c93885efd1d7e94777f2c7a0f35504f1414f7c2fb7388ef78fcbcac1ae872",
+        "sha256": "68408203e54f9834a79a2866469d8003ac5abe33db22f86554ff19667fecb46b",
+        "provenance": "P6 owner frozen source"
+      },
+      {
+        "file": "src/washbot_base_driver/tools/fake_mcu_protocol4.py",
+        "previous_sha256": null,
+        "sha256": "577f190060fefede4dc2385c9bfc73c94fc907f8624424f4ad1c517bbd4046a8",
+        "provenance": "P6 owner frozen source"
+      },
+      {
+        "file": "src/washbot_base_driver/tools/protocol44_network_fault_proxy.py",
+        "previous_sha256": null,
+        "sha256": "9a20b6c27853cebc0f60bf72eb881c01a96b21871d0d93a1f5882f48f3e55ed4",
+        "provenance": "P6 owner frozen source"
+      },
+      {
+        "file": "src/washbot_base_driver/tools/protocol5_imu_axis_calibration.py",
+        "previous_sha256": null,
+        "sha256": "512d991a72bdb11b35ce4d071fc42814337e81b069d147ca63ce6354e67cabc6",
+        "provenance": "P6 owner frozen source"
+      },
+      {
+        "file": "src/washbot_base_driver/tools/protocol5_imu_covariance_calibration.py",
+        "previous_sha256": null,
+        "sha256": "9a4d1ed670017c72d8f55fcf552ea19fb3ec113eeec84153aed2f6575aa97903",
+        "provenance": "P6 owner frozen source"
+      },
+      {
+        "file": "src/washbot_base_driver/tools/protocol5_loopback.py",
+        "previous_sha256": null,
+        "sha256": "037f953151ab450890f96dc9ae8385d0706f1c1ffde21538fcf3465b1e1818c4",
+        "provenance": "P6 owner frozen source"
+      },
+      {
+        "file": "src/washbot_base_driver/tools/protocol5_spray_check.py",
+        "previous_sha256": null,
+        "sha256": "03bffb7074c8b8cc9c0767c517c159b0d48ab479e64da756bc511c253f94ac7c",
+        "provenance": "P6 owner frozen source"
+      },
+      {
+        "file": "src/washbot_debug_control/config/manual_p6.yaml",
+        "previous_sha256": null,
+        "sha256": "27bedee30883336073c0c9ddca1c8f9fd2f2354510afdcaeb280112a54631bb9",
+        "provenance": "P6 manual web new file or exact entry check"
+      },
+      {
+        "file": "src/washbot_debug_control/scripts/debug-v2",
+        "previous_sha256": null,
+        "sha256": "d626b0978f31e2c1e5b6b1032f21d2d930052dbb033b4c2fe23629f89eb3411c",
+        "provenance": "P6 manual web new file or exact entry check"
+      },
+      {
+        "file": "src/washbot_debug_control/test/manual_p6_menu_peer.py",
+        "previous_sha256": null,
+        "sha256": "1da2cb135dd45303a2fb4538df20bfafc86d03e2be8eb76367a771c06df0f5d2",
+        "provenance": "P6 manual web new file or exact entry check"
+      },
+      {
+        "file": "src/washbot_debug_control/test/manual_web_sim_harness.py",
+        "previous_sha256": "40f85a0aef881509941d5850c2319ba78e9e8e2b3b3c6cf998b75ec0667d347d",
+        "sha256": "ffb25a4419dbe24918312e499d1b459a5655c8635a477f5e31205ff0d9824a77",
+        "provenance": "preexisting H01 reviewed separately"
+      },
+      {
+        "file": "src/washbot_debug_control/test/test_dual_bay.py",
+        "previous_sha256": null,
+        "sha256": "0524203fc5992e36b3735d870f43967f84512ad6bccfa6f68f9eb10b828ae837",
+        "provenance": "P6 manual web new file or exact entry check"
+      },
+      {
+        "file": "src/washbot_debug_control/test/test_field_integrity.py",
+        "previous_sha256": "5c4521dd10b9ccc49f0b1596d5d747d74ef4037dd5fed58fe3dcce82532f60b0",
+        "sha256": "2662e646ee36cccc0229ce2e9aa59df649c257917ccaf63f06ce8be22df1b590",
+        "provenance": "P6 manual web and integrity test"
+      },
+      {
+        "file": "src/washbot_debug_control/test/test_manual_p6_authority.py",
+        "previous_sha256": null,
+        "sha256": "6280c36356822ca674cd13f0c8866fd57086c10477d8755e0da12073910282d5",
+        "provenance": "P6 manual web new file or exact entry check"
+      },
+      {
+        "file": "src/washbot_debug_control/test/test_manual_p6_config.py",
+        "previous_sha256": null,
+        "sha256": "5d26a23dca2c03b498a3f9725d2c5f2523380c17f0c914d9b83eae8eede5d69f",
+        "provenance": "P6 manual web new file or exact entry check"
+      },
+      {
+        "file": "src/washbot_debug_control/test/test_manual_p6_control.py",
+        "previous_sha256": null,
+        "sha256": "4c2dc2867fcf95454c36bad8b3a78da27d435bbc70d78b5cee7d42e5475d680d",
+        "provenance": "P6 manual web new file or exact entry check"
+      },
+      {
+        "file": "src/washbot_debug_control/test/test_manual_p6_legacy_guards.py",
+        "previous_sha256": null,
+        "sha256": "acbfc87c3aa4061b22bc1120da5fe855ff39ef5eb94fae67c518c221c8fab737",
+        "provenance": "P6 manual web new file or exact entry check"
+      },
+      {
+        "file": "src/washbot_debug_control/test/test_manual_p6_runtime.py",
+        "previous_sha256": null,
+        "sha256": "7c66357aee0c50b30b873f9a7a3f1349dd4b06c1a4aab8ab71250a4dcc63fe49",
+        "provenance": "P6 manual web new file or exact entry check"
+      },
+      {
+        "file": "src/washbot_debug_control/test/test_manual_web_server.py",
+        "previous_sha256": "d510f5022d815e3e9586c606ac5a8ea5ce11421c410161a8ebbf3de3dfd5aac0",
+        "sha256": "3ad7be46d7f5d437716c058399d991dd2345d945a4fb2440f4e4ef9056bd557c",
+        "provenance": "preexisting H01 reviewed separately"
+      },
+      {
+        "file": "src/washbot_debug_control/test/test_manual_web_sim_harness_integration.py",
+        "previous_sha256": "7b271fed4cfc440e69b312742771ae355c20b22d5f02591c1dcf2ba0875b034a",
+        "sha256": "3f48b2537c5243df956bc9686e8fb5c3985d542ab7b2b084eaf19ab0ef0c17b7",
+        "provenance": "preexisting H01 reviewed separately"
+      },
+      {
+        "file": "src/washbot_debug_control/washbot_debug_control/manual.py",
+        "previous_sha256": "75a49a7d0048e89bcf468e9b8a18305c601c5c23128558370fbbadff8ce997a5",
+        "sha256": "49f53a508dad5c3f50ec7aef06f1f8778ce8d0a597551051dc8786b67e2101de",
+        "provenance": "P6 manual web and integrity test"
+      },
+      {
+        "file": "src/washbot_debug_control/washbot_debug_control/manual_p6_config.py",
+        "previous_sha256": null,
+        "sha256": "fa74efa6e1320208a235bab5a2ef082451d5f3359e1a59d42e108b8e62905ad3",
+        "provenance": "P6 manual web new file or exact entry check"
+      },
+      {
+        "file": "src/washbot_debug_control/washbot_debug_control/manual_p6_control.py",
+        "previous_sha256": null,
+        "sha256": "5f7e0694b83b4f26649751a11920e68bf55b040027272d1b4dcbee349f068036",
+        "provenance": "P6 manual web new file or exact entry check"
+      },
+      {
+        "file": "src/washbot_debug_control/washbot_debug_control/manual_p6_driver.py",
+        "previous_sha256": null,
+        "sha256": "f3998060118815fef77dab75004f454acd6cba07fe38abd534091c0a58561d49",
+        "provenance": "P6 manual web new file or exact entry check"
+      },
+      {
+        "file": "src/washbot_debug_control/washbot_debug_control/manual_p6_ros_bridge.py",
+        "previous_sha256": null,
+        "sha256": "41a5036b9db3a76be9ce7c3eecd7f206a528583e7c54c67c5b3c7a79402c7d0a",
+        "provenance": "P6 manual web new file or exact entry check"
+      },
+      {
+        "file": "src/washbot_debug_control/washbot_debug_control/manual_p6_web_entry.py",
+        "previous_sha256": null,
+        "sha256": "4bc49d29a6ceb47684fdad1917695d434b2fb1edadbdba9f2ab79b4b43d884de",
+        "provenance": "P6 manual web new file or exact entry check"
+      },
+      {
+        "file": "src/washbot_debug_control/washbot_debug_control/manual_p6_web_runtime.py",
+        "previous_sha256": null,
+        "sha256": "2cddf6848fcc4dd54913d6e3479bd6a36cd460fe04c03171dda3fd1c18e54455",
+        "provenance": "P6 manual web new file or exact entry check"
+      },
+      {
+        "file": "src/washbot_debug_control/washbot_debug_control/manual_web_authority.py",
+        "previous_sha256": "82c559d65ba4c5887eb6c4eca20c6607a7f770113f8775dd9d385c671878ecd1",
+        "sha256": "71021a89f8e9e40b52b751fea1a84201a3a8376aa1c0a0891eac147daf25712c",
+        "provenance": "P6 manual web and integrity test"
+      },
+      {
+        "file": "src/washbot_debug_control/washbot_debug_control/manual_web_server.py",
+        "previous_sha256": "1ecc692cc37e0bae04788bb76f0384e550e61f49ef983decf79ef3b84d8ce40b",
+        "sha256": "d5597622d0c8078f586ecad7973f5225d689d9e677d7f3365d15e385ddf73c2f",
+        "provenance": "P6 manual web and integrity test"
+      },
+      {
+        "file": "src/washbot_debug_control/washbot_debug_control/manual_web_workflow.py",
+        "previous_sha256": "704ac94115ea672d6c254f70c553815090d86141858f47d23689061fe746cf10",
+        "sha256": "d6937fe5772bfe1a49d3cc27ed974474b7e8ce3445fe557c7353762e8100db6e",
+        "provenance": "P6 manual web and integrity test"
+      },
+      {
+        "file": "src/washbot_debug_control/washbot_debug_control/web/controller.js",
+        "previous_sha256": "86443fc7dac7c0e059cdad9d857a0cb76b0c35b67ea9bac6102c30217ba5b16f",
+        "sha256": "922485ab78a8897779927a70e25fab4bfab6300324503a4edf0d12360801105d",
+        "provenance": "P6 manual web and integrity test"
+      },
+      {
+        "file": "src/washbot_debug_control/washbot_debug_control/web/index.html",
+        "previous_sha256": "9700f7b771821c2ae7e1b94fb35e6d5aed328341426800546b27bc9a35a192a9",
+        "sha256": "0448b7057ab4d4ed41394d85b156ef286b96fd34b69bda9eca62215ade42adc1",
+        "provenance": "P6 manual web and integrity test"
+      },
+      {
+        "file": "src/washbot_debug_control/washbot_debug_control/workflows.py",
+        "previous_sha256": "fe8b858006098ba2196d18cad9f84403f52f26d410c0e1853ba9de2fe27dbe0c",
+        "sha256": "84a24cc51ac7ec3b61a468223ead90e66accb9a02daf62cac122d0282e15a0fb",
+        "provenance": "P6 manual web and integrity test"
+      },
+      {
+        "file": "src/washbot_msgs/CMakeLists.txt",
+        "previous_sha256": "e974b3216352cf9df7d4be1474943cee51c1d5b80346ef08ddcbd8e10bcd8ecf",
+        "sha256": "0433117c4e3e22218676959c2fdf936e2ae0f20deb8ffa5e79cd6923d1c67931",
+        "provenance": "P6 owner frozen source"
+      },
+      {
+        "file": "src/washbot_msgs/msg/AbsoluteHeadingCommand.msg",
+        "previous_sha256": "a118a266fabb3bec80c7f2209e14372a4a072aec596f2f50b594bf5e0f5a480b",
+        "sha256": "d02d9b771f3326a39504adcb4651c1a89b9bf9de1f1ffb344bb895413ec864d7",
+        "provenance": "P6 owner frozen source"
+      },
+      {
+        "file": "tools/debug_control_plane_baseline/entry_integrity.py",
+        "previous_sha256": null,
+        "sha256": "f93d3b509b2611da7eb283e8194d2895be03c088a20739786d8ab936bab7f8ce",
+        "provenance": "P6 manual web new file or exact entry check"
+      }
+    ]
+  },
+  "p6_sim_merge_checkpoint": {
+    "recorded_at": "2026-11-17T18:05:08+08:00",
+    "previous_field_baseline_sha256": "bb6606424843157eba7d61d2148581e4376362d8febf64ec9bbccadbc7ea6f8f",
+    "scope": "first-stage main-workspace merge and reusable isolated simulator; historical checkpoint retained",
+    "files": [
+      {
+        "file": "src/washbot_base_driver/CMakeLists.txt",
+        "previous_sha256": "3443d8081e533f04cfaa9b87dac6a94339569a08a35de536039677156a4cd743",
+        "sha256": "d18f4f69becd29334642daa3c96ff6d2bf3d38d11f8cc025966614ea9c73625c",
+        "reason": "模拟模块迁移后CTest设置仓库导入路径；更新隔离启动器引用"
+      },
+      {
+        "file": "src/washbot_debug_control/washbot_debug_control/workflows.py",
+        "previous_sha256": "84a24cc51ac7ec3b61a468223ead90e66accb9a02daf62cac122d0282e15a0fb",
+        "sha256": "c12f549e88b578a26a35422c3187f7057b12e9186ca73fb61427f81cacc8464c",
+        "reason": "未适配自动绕车/建图在进入运行器前拒绝"
+      },
+      {
+        "file": "src/washbot_debug_control/test/manual_p6_menu_peer.py",
+        "previous_sha256": "1da2cb135dd45303a2fb4538df20bfafc86d03e2be8eb76367a771c06df0f5d2",
+        "sha256": "7944b51bc2dfcae2e7efdb1714cd983f47e504fa20dfadf93a060a9d470e2ef3",
+        "reason": "使用通用模拟器导入与当前工作区实际安装前缀"
+      },
+      {
+        "file": "src/washbot_debug_control/test/test_manual_p6_legacy_guards.py",
+        "previous_sha256": "acbfc87c3aa4061b22bc1120da5fe855ff39ef5eb94fae67c518c221c8fab737",
+        "sha256": "478cde8e17a71e91cea0884f09691a020ac174f73ba3d74dfade74aab11b4908",
+        "reason": "覆盖未适配自动绕车/建图的入口拒绝"
+      },
+      {
+        "file": "tools/washbot_sim/README.md",
+        "previous_sha256": null,
+        "sha256": "860ea0c8ee0a6c04bc751b8a2308e29512dc99af0ad414c237efdea9205d9390",
+        "reason": "新增可复用P6模拟器、隔离启动检查、配置或说明"
+      },
+      {
+        "file": "tools/washbot_sim/__init__.py",
+        "previous_sha256": null,
+        "sha256": "23b999e19d53197f57cd9af44332aee0be4f8d46aac6826a989db7e540c599d8",
+        "reason": "新增可复用P6模拟器、隔离启动检查、配置或说明"
+      },
+      {
+        "file": "tools/washbot_sim/config/base_driver_sim.yaml",
+        "previous_sha256": null,
+        "sha256": "57c20b9af53e5b2ca6dcca5732825cd5d44bd4642d3f3b22e8bff0d8b5a8943f",
+        "reason": "新增可复用P6模拟器、隔离启动检查、配置或说明"
+      },
+      {
+        "file": "tools/washbot_sim/config/fastdds_loopback.xml",
+        "previous_sha256": null,
+        "sha256": "10c6150798bd552f505408b7fd083abbdeb0c80bdb0cc883bd08800fa113c359",
+        "reason": "新增可复用P6模拟器、隔离启动检查、配置或说明"
+      },
+      {
+        "file": "tools/washbot_sim/isolation/__init__.py",
+        "previous_sha256": null,
+        "sha256": "23b999e19d53197f57cd9af44332aee0be4f8d46aac6826a989db7e540c599d8",
+        "reason": "新增可复用P6模拟器、隔离启动检查、配置或说明"
+      },
+      {
+        "file": "tools/washbot_sim/isolation/check_transport.py",
+        "previous_sha256": null,
+        "sha256": "2426cae2d1a4b6b6532dadb8ed7a6228f05e65a3cf638ea0360ef42da59562b4",
+        "reason": "新增可复用P6模拟器、隔离启动检查、配置或说明"
+      },
+      {
+        "file": "tools/washbot_sim/isolation/p6_ros_isolation.py",
+        "previous_sha256": null,
+        "sha256": "f5199ed4da7dca56a6d6b08e19ebea24c045c0940701ff8e5078894283eb465c",
+        "reason": "新增可复用P6模拟器、隔离启动检查、配置或说明"
+      },
+      {
+        "file": "tools/washbot_sim/isolation/ros_probe.py",
+        "previous_sha256": null,
+        "sha256": "10b0dc2b62409667e2f35282dfaeff5e533fdd86173bcee6024cdc290fd5ed5c",
+        "reason": "新增可复用P6模拟器、隔离启动检查、配置或说明"
+      },
+      {
+        "file": "tools/washbot_sim/isolation/run_isolated.sh",
+        "previous_sha256": null,
+        "sha256": "57cfd17198d776da690ce9223aa9d7f53a8d4d7317b2e191cffa791d56bb958c",
+        "reason": "新增可复用P6模拟器、隔离启动检查、配置或说明"
+      },
+      {
+        "file": "tools/washbot_sim/p6_rc1/README.md",
+        "previous_sha256": null,
+        "sha256": "ac947d604efa8cdfd056a0853bfd9795d9628b3d22c2bf4f8c26abb4c5a085ba",
+        "reason": "新增可复用P6模拟器、隔离启动检查、配置或说明"
+      },
+      {
+        "file": "tools/washbot_sim/p6_rc1/__init__.py",
+        "previous_sha256": null,
+        "sha256": "23b999e19d53197f57cd9af44332aee0be4f8d46aac6826a989db7e540c599d8",
+        "reason": "新增可复用P6模拟器、隔离启动检查、配置或说明"
+      },
+      {
+        "file": "tools/washbot_sim/p6_rc1/protocol6_rc1_peer.py",
+        "previous_sha256": null,
+        "sha256": "0ddc58425a6cc211fce70da9a5f69844924acd2755f5cf7065cc75f2eaa3838f",
+        "reason": "新增可复用P6模拟器、隔离启动检查、配置或说明"
+      },
+      {
+        "file": "tools/washbot_sim/p6_rc1/protocol6_rc1_sim_control.py",
+        "previous_sha256": null,
+        "sha256": "e59fca0215ac93e7c3111b5d53b3c0335ed6ac1aea766196909d45001aad1a07",
+        "reason": "新增可复用P6模拟器、隔离启动检查、配置或说明"
+      },
+      {
+        "file": "tools/washbot_sim/p6_rc1/protocol6_rc1_sim_state.py",
+        "previous_sha256": null,
+        "sha256": "8e1e33d5a6634a51f96c499bc614b08eba7deaa7e9aaa586ed6dae6eecb5e233",
+        "reason": "新增可复用P6模拟器、隔离启动检查、配置或说明"
+      },
+      {
+        "file": "tools/washbot_sim/p6_rc1/protocol6_rc1_sim_telemetry.py",
+        "previous_sha256": null,
+        "sha256": "b2bf7227f09ad01fcaed4081e434788ccc64ca9ccb919ee5f0fc0b491e87fe62",
+        "reason": "新增可复用P6模拟器、隔离启动检查、配置或说明"
+      },
+      {
+        "file": "tools/washbot_sim/p6_rc1/protocol6_rc1_sim_transport.py",
+        "previous_sha256": null,
+        "sha256": "3003b8b1ee8c783f742fb94659e2cb6e8d644688ea302547915bce6b66ee550d",
+        "reason": "新增可复用P6模拟器、隔离启动检查、配置或说明"
+      },
+      {
+        "file": "tools/washbot_sim/p6_rc1/protocol6_rc1_sim_types.py",
+        "previous_sha256": null,
+        "sha256": "e5870c74460905e69620159129a0e512f63258eb3bec2a28d2df2896e4542ba6",
+        "reason": "新增可复用P6模拟器、隔离启动检查、配置或说明"
+      },
+      {
+        "file": "tools/washbot_sim/p6_rc1/protocol6_rc1_sim_wire.py",
+        "previous_sha256": null,
+        "sha256": "3c974180d954f61d60a70d635b74491a1907eafcdac77fd4d8bdec9dd5cffba2",
+        "reason": "新增可复用P6模拟器、隔离启动检查、配置或说明"
+      }
+    ]
+  },
+  "p6_sim_e2e_checkpoint": {
+    "recorded_at": "2026-11-17T18:26:20+08:00",
+    "previous_field_baseline_sha256": "5863b22078340456e8dcff85664dc1961c550c90f171d732ae334df6b1bb346a",
+    "files": [
+      {
+        "file": "src/washbot_debug_control/test/manual_p6_menu_peer.py",
+        "previous_sha256": "7944b51bc2dfcae2e7efdb1714cd983f47e504fa20dfadf93a060a9d470e2ef3",
+        "sha256": "4beff1eb42715a32d1b80f8c80fba795b54bf7e0c92bff33594fadb18fe3e598",
+        "reason": "测试记录隔离到任务目录；复用同一整链测试覆盖菜单自动启动owner"
+      },
+      {
+        "file": "tools/washbot_sim/README.md",
+        "previous_sha256": "860ea0c8ee0a6c04bc751b8a2308e29512dc99af0ad414c237efdea9205d9390",
+        "sha256": "ead002b755e19186483e93812d929aa49814b529ee179751f11654e56d72e8c1",
+        "reason": "补充可复用实际菜单与owner隔离联通的四种测试模式"
+      },
+      {
+        "file": "tools/washbot_sim/isolation/run_manual_e2e.sh",
+        "previous_sha256": null,
+        "sha256": "af9f9652ab88172724a8d64aa5488bf14921438eb066fee8dfc6fdce83fbe63e",
+        "reason": "自动生成任务内测试状态并在私有挂载/网络中运行，核对正式配置不变"
+      }
+    ]
+  },
+  "p6_interactive_preview_checkpoint": {
+    "recorded_at": "2026-11-17T18:56:01+08:00",
+    "previous_field_baseline_sha256": "1ea923a7411df3f1703a05b6c2251c8ba9ce4e5b7233399265f9144c287901ab",
+    "files": [
+      {
+        "file": "tools/washbot_sim/isolation/run_isolated.sh",
+        "previous_sha256": "57cfd17198d776da690ce9223aa9d7f53a8d4d7317b2e191cffa791d56bb958c",
+        "sha256": "e1e9aa64af5173daf84c9958b00ce147fbdaef8d10593af12bc42a8061864fbf",
+        "reason": "修复嵌套shell引号并隔离/tmp锁文件"
+      },
+      {
+        "file": "tools/washbot_sim/README.md",
+        "previous_sha256": "ead002b755e19186483e93812d929aa49814b529ee179751f11654e56d72e8c1",
+        "sha256": "e5c21ddef1a998f4af5b9a932ab279095d0424bcd5f751508e1cd0fa8cdccaa0",
+        "reason": "补充人工网页模拟入口和SSH转发说明"
+      },
+      {
+        "file": "tools/washbot_sim/isolation/stream_relay.py",
+        "previous_sha256": null,
+        "sha256": "a8914263a6f9f75b2ddd45b5425b4ef859b049fee47ce54156bef6e60411df08",
+        "reason": "限制并发的回环与Unix流转发"
+      },
+      {
+        "file": "tools/washbot_sim/p6_rc1/manual_preview.py",
+        "previous_sha256": null,
+        "sha256": "cfcd32e06f55e946b4f9cb22e4f873ba0ba370275eab3fa4a7e49b6006fb17a3",
+        "reason": "只开放主机回环网页入口供SSH转发"
+      },
+      {
+        "file": "tools/washbot_sim/p6_rc1/manual_preview_inner.py",
+        "previous_sha256": null,
+        "sha256": "55133ef4b2592340cdb1043b312a224f910b6353fcf6aefb707e763696fb87e1",
+        "reason": "隔离空间内启动真实菜单与模拟MCU并报告退出状态"
+      },
+      {
+        "file": "src/washbot_base_driver/test/test_washbot_sim_isolation.py",
+        "previous_sha256": null,
+        "sha256": "78e9a2f7664e02d0d4c0841c9c3ba8271d4cdac32654c966a7469c79afa47837",
+        "reason": "验证隔离器实际执行、退出码和私有tmp"
+      },
+      {
+        "file": "src/washbot_debug_control/test/test_manual_p6_preview_integration.py",
+        "previous_sha256": null,
+        "sha256": "a7f57d5f7b1e9b0f03d2614cfd4da2f4ddf3ae079e53a59517139afa13eec89d",
+        "reason": "验证无需浏览器的模拟网页、停止、断连和父进程失联"
+      }
+    ]
+  },
+  "p6_preview_human_handoff_checkpoint": {
+    "recorded_at": "2026-11-17T19:07:22+08:00",
+    "previous_field_baseline_sha256": "3e003cbc9326366c0c21d027f016c0eaa2badf4ec8e2acb2e1630f4398107e46",
+    "note": "hash record only; duration test previously failed with lease_timeout; no automated rerun per user instruction",
+    "files": [
+      {
+        "file": "tools/washbot_sim/README.md",
+        "previous_sha256": "e5c21ddef1a998f4af5b9a932ab279095d0424bcd5f751508e1cd0fa8cdccaa0",
+        "sha256": "7e859186ee2bd5b626aa4af17a37ce9888221115bf1cfaeab155e0e193140ba8",
+        "reason": "记录持续输入时的超时、疑点与未复测边界",
+        "validation": "NOT_RETESTED"
+      },
+      {
+        "file": "tools/washbot_sim/p6_rc1/manual_preview.py",
+        "previous_sha256": "cfcd32e06f55e946b4f9cb22e4f873ba0ba370275eab3fa4a7e49b6006fb17a3",
+        "sha256": "86d9652a8e6f484fee1eeadd7d6522022bb71dbddb305f12fcf6c2f144468c87",
+        "reason": "限制预览最大时长，为停止确认保留模拟MCU运行窗口",
+        "validation": "NOT_RETESTED"
+      },
+      {
+        "file": "tools/washbot_sim/p6_rc1/manual_preview_inner.py",
+        "previous_sha256": "55133ef4b2592340cdb1043b312a224f910b6353fcf6aefb707e763696fb87e1",
+        "sha256": "5bdc9355e26265120f18acf3f6d9739cce5c02a3254d92cf3c316b24cc8a81c8",
+        "reason": "模拟MCU保留停止等待窗口并报告真实会话退出结果",
+        "validation": "NOT_RETESTED"
+      },
+      {
+        "file": "src/washbot_debug_control/test/test_manual_p6_preview_integration.py",
+        "previous_sha256": "a7f57d5f7b1e9b0f03d2614cfd4da2f4ddf3ae079e53a59517139afa13eec89d",
+        "sha256": "083884d1f66b2d99be15fa777ae87f216f7419c8bfc26b87124e896fc3763549",
+        "reason": "加入时长上限场景并调整客户端读取队列；未复测",
+        "validation": "NOT_RETESTED"
+      }
+    ]
+  }
+}

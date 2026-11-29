@@ -1,0 +1,3 @@
+#!/usr/bin/env python3
+from washbot_decision.mode48_1_perception_node import main
+main()

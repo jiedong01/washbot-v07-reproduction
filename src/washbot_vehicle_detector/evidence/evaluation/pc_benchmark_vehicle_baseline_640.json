@@ -1,0 +1,42 @@
+{
+  "platform": {
+    "system": "Linux",
+    "node": "yuandong-XPS-8940",
+    "release": "6.8.0-138-generic",
+    "version": "#138~22.04.1-Ubuntu SMP PREEMPT_DYNAMIC Fri Aug  7 13:43:15 UTC ",
+    "machine": "x86_64",
+    "processor": "x86_64"
+  },
+  "backend": "x86 CPU PyTorch FP32 (not X5)",
+  "weights": "experiments/vehicle_baseline_640.pt",
+  "threads": 6,
+  "repeat": 200,
+  "input_size": 640,
+  "threshold": 0.4,
+  "rss_after_warmup_kib": 648844,
+  "rss_after_repeat_kib": 634572,
+  "peak_rss_kib": 662960,
+  "cpu_percent_one_core": 598.974627071809,
+  "timing_ms": {
+    "preprocess": {
+      "mean": 1.243292425351683,
+      "p50": 1.2114919954910874,
+      "p95": 1.476857261150143
+    },
+    "fp32_forward": {
+      "mean": 24.843991509405896,
+      "p50": 24.854975956259295,
+      "p95": 28.960152511717745
+    },
+    "postprocess": {
+      "mean": 0.2800339402165264,
+      "p50": 0.2730255073402077,
+      "p95": 0.32716417335905135
+    },
+    "end_to_end": {
+      "mean": 26.367317874974106,
+      "p50": 26.30819901241921,
+      "p95": 30.621748304110945
+    }
+  }
+}

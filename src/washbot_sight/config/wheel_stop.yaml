@@ -1,0 +1,24 @@
+wheel_stop_node:
+  ros__parameters:
+    cloud_topic: /washbot/map/vehicle_parts_cloud
+    poses_topic: /washbot/map/wheel_stop_poses
+    markers_topic: /washbot/map/wheel_stop_markers
+    snapshot_topic: /washbot/map/wheel_stop_snapshot
+    localize_service_name: /washbot/semantic/localize_wheels
+    # semantic | rectangle | auto (semantic first, rectangle fallback)
+    wheel_stop_mode: auto
+    envelope_topic: /washbot/map/vehicle_envelope
+    map_frame: map
+    snapshot_directory: ~/ros2_ws/maps/semantic
+    map_name: workbay_map
+    standoff_m: 0.3
+    z_min_m: 0.05
+    z_max_m: 0.45
+    cluster_eps_m: 0.25
+    cluster_min_points: 8
+    default_wheelbase_m: 2.6
+    default_track_m: 1.6
+    min_body_points: 30
+    min_observed_wheels: 2
+    body_tags: [1, 2, 4, 5, 6, 7]
+    wheel_tag: 3

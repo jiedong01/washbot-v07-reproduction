@@ -1,0 +1,102 @@
+base_driver_node:
+  ros__parameters:
+    # 4.0 through 4.4 are behavior profiles; the shared frame version remains 0x01.
+    protocol_version: "4.2"
+    transport: "udp"
+    serial_port: "/dev/ttyUSB0"
+    baudrate: 115200
+    local_ip: "192.168.10.2"
+    mcu_ip: "192.168.10.5"
+    mcu_port: 20001
+    local_port: 20001
+    # Deprecated compatibility switch: true enables both checks below.
+    verify_udp_peer: false
+    # MCU firmware IP is fixed; source UDP port is not treated as fixed until
+    # confirmed by a packet capture.
+    verify_mcu_ip: true
+    verify_mcu_port: false
+    debug_raw_frames: false
+
+    cmd_topic: "/cmd_vel"
+    odom_topic: "/wheel/odom"
+    base_state_topic: "/base/state"
+    safety_state_topic: "/base/safety_state"
+    ultrasonic_state_topic: "/base/ultrasonic_state"
+    diagnostics_topic: "/diagnostics"
+    maintenance_status_topic: "/base/maintenance_status"
+    base_link_state_topic: "/base/link_state"
+    set_parameter_service: "/base/set_parameter"
+    get_parameter_service: "/base/get_parameter"
+    clear_fault_service: "/base/clear_fault"
+    set_control_mode_service: "/base/set_control_mode"
+
+    odom_frame: "odom"
+    base_frame: "base_link"
+    # EKF owns odom -> base_footprint in the mapping/navigation framework.
+    publish_tf: false
+
+    # 0 selects the behavior-profile default. Protocol 4.4 resolves to
+    # 50 Hz / 100 ms / 100 ms; Protocol 4.1-4.3 retain 20 Hz / 300 ms / 100 ms.
+    command_send_rate: 0.0
+    cmd_timeout_ms: 0
+    valid_ms: 0
+    state_timeout_ms: 500
+    startup_healthy_frames: 3
+    stopped_linear_threshold: 0.02
+    stopped_angular_threshold: 0.03
+    stopped_confirm_frames: 3
+    odom_valid_frames: 3
+    # Commissioning guards, not lower-protocol field definitions. Tune only
+    # after the supervised 1 m and 360 degree calibration.
+    odom_max_position_step_mm: 250
+    odom_max_yaw_step_mrad: 500
+    odom_max_tick_step: 1000000
+    odom_tick_reset_min_abs: 1000
+    odom_tick_reset_zero_window: 10
+    fault_latch_timeout_s: 60.0
+
+    # Conservative, uncalibrated covariance defaults. Replace after the
+    # supervised 1 m straight and 360 degree rotation measurements.
+    odom_pose_covariance_xy: 0.05
+    odom_pose_covariance_yaw: 0.10
+    odom_twist_covariance_linear: 0.05
+    odom_twist_covariance_angular: 0.10
+
+    max_vx: 1.0
+    max_wz: 0.6
+    max_linear_accel: 0.8
+    max_angular_accel: 1.5
+    linear_y_warn_threshold: 0.001
+    autonomous_mode: true
+    active_brake_on_stop: true
+
+    # 0 means generate a new non-zero value on every node start.
+    session_id: 0
+    # Initial next sequence for every outbound message type.
+    initial_tx_seq: 0
+
+    # Protocol 4.4 maintenance is single-outstanding. Retries reuse the exact
+    # original frame and transaction ID; persistent SET waits for a real lower
+    # reboot and verifies the value again before reporting service success.
+    maintenance_response_timeout_ms: 250
+    maintenance_retry_backoff_ms: 50
+    maintenance_max_attempts: 3
+    maintenance_initial_transaction_id: 1
+    maintenance_state_confirm_timeout_ms: 1000
+    maintenance_persist_reboot_timeout_ms: 30000
+    maintenance_rearm_timeout_ms: 5000
+
+    ultrasonic_frames:
+      - "ultrasonic_us0"
+      - "ultrasonic_us1"
+      - "ultrasonic_us2"
+      - "ultrasonic_us3"
+    ultrasonic_field_of_view: 0.52
+    ultrasonic_min_range: 0.02
+    ultrasonic_max_range: 2.0
+    # Protocol 4.3 formal initial timeout recommendation. Adjust only after
+    # the required 1000-frame lower-controller capture.
+    ultrasonic_timeout_ms: 300
+    # Upper-controller commissioning gate; distinct from the lower firmware's
+    # ULTRA_TRIGGER_COUNT and ULTRA_RELEASE_COUNT.
+    ultrasonic_valid_frames: 3

@@ -1,0 +1,31 @@
+#!/usr/bin/env bash
+# Run from site-lab to inherit its localhost domain and installed ROS environment.
+set -euo pipefail
+root="$(cd "$(dirname "$0")/.." && pwd)"
+cd "$root"
+site="$1"; out="$2"; db="$3"
+mkdir -p "$out/validation"
+(cd "$site" && sha256sum --strict -c SHA256SUMS) > "$out/validation/asset-checks.txt"
+db_hash="$(/usr/bin/python3 -c 'import sys,yaml;print(yaml.safe_load(open(sys.argv[1]))["rtab_database"]["sha256"])' "$site/metadata.yaml")"
+printf '%s  %s\n' "$db_hash" "$db" | sha256sum -c - >> "$out/validation/asset-checks.txt"
+test "$(git rev-parse 'washbot-offline-sim-20261125^{commit}')" = 914ce94671eb07c5b9b3cc458e9ddefc7e7a89e0
+test "$(git -C src/sllidar_ros2 rev-parse HEAD)" = 34300099fadfc772965962dec837bf436706188f
+git lfs fsck >> "$out/validation/asset-checks.txt"
+/usr/bin/python3 -m unittest maps.site_geometry.test_geometry maps.site_semantics.test_proposal
+/usr/bin/python3 maps/site_vision/test_projection.py
+/usr/bin/python3 maps/site_vision/verify.py --site "$site" --db "$db" --out "$out/vision" --repeat
+# Replay a genuine matching model response. Review tests still run after a blocked call.
+model_rc=0
+scripts/site-lab ai --replay || model_rc=$?
+scripts/site-lab review-test
+# Run motion tests in a new local DDS and Ignition partition, from a fresh spawn.
+trial="$(mktemp -d "$out/validation/navigation-XXXXXX")"
+export WASHBOT_RUN="$trial" WASHBOT_DOMAIN="${WASHBOT_TEST_DOMAIN:-88}"
+if [[ "$WASHBOT_DOMAIN" == "$ROS_DOMAIN_ID" ]]; then echo 'Choose a test domain separate from the open simulation' >&2; exit 2; fi
+scripts/site-lab map
+setsid scripts/site-lab sim gui:=false rviz:=false > "$trial/launch.log" 2>&1 &
+launch_pid=$!
+trap 'kill -INT -- "-$launch_pid" 2>/dev/null || true; wait "$launch_pid" || true' EXIT
+scripts/site-lab nav-test
+printf 'Navigation evidence %s\n' "$trial/validation"
+exit "$model_rc"

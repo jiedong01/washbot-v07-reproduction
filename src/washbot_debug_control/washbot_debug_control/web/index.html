@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>WashBot 手动驾驶</title>
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/styles.css">
+  <script src="/controller.js" defer></script>
+</head>
+<body>
+  <main class="shell">
+    <header class="topbar">
+      <div class="brand"><span class="logo">W</span><span><strong>WashBot</strong><small>机器人控制台</small></span></div>
+      <span id="connection" class="pill"><span class="dot"></span>正在连接</span>
+    </header>
+    <div id="simulation-badge" class="simulation-banner" role="status" hidden>模拟环境 · 不连接真实底盘</div>
+
+    <section class="intro">
+      <div><p class="eyebrow">MANUAL DRIVE</p><h1>手动驾驶</h1><p class="subtle">按住方向键控制底盘，松开全部方向键发送停止。</p></div>
+      <div id="role" class="role">等待连接</div>
+    </section>
+
+    <div class="columns">
+      <section class="card drive-card" aria-labelledby="drive-title">
+        <div class="card-title"><div><p class="eyebrow">DIRECTION</p><h2 id="drive-title">方向控制</h2></div><span class="hint">键盘或按住按钮</span></div>
+        <div id="notice" class="notice" role="status">正在等待当前会话。</div>
+        <div class="controls" aria-label="方向按钮">
+          <button type="button" class="direction up" data-key="w" aria-pressed="false" disabled><span class="arrow">↑</span><span>前进</span><kbd>W</kbd></button>
+          <button type="button" class="direction left" data-key="a" aria-pressed="false" disabled><span class="arrow">←</span><span>左转</span><kbd>A</kbd></button>
+          <button type="button" class="direction down" data-key="s" aria-pressed="false" disabled><span class="arrow">↓</span><span>后退</span><kbd>S</kbd></button>
+          <button type="button" class="direction right" data-key="d" aria-pressed="false" disabled><span class="arrow">→</span><span>右转</span><kbd>D</kbd></button>
+        </div>
+        <p class="caption">左转和右转始终表示车头转向。按钮高亮表示输入，不代表机器人已经运动；MCU 事件不等于实车停车证明。</p>
+        <button id="finish" class="finish" type="button" disabled>停止并退出手动驾驶</button>
+      </section>
+
+      <div class="side">
+        <section class="card" aria-labelledby="status-title">
+          <div class="card-title"><div><p class="eyebrow">LIVE STATUS</p><h2 id="status-title">实时状态</h2></div><span id="motion-badge" class="mini-pill">等待反馈</span></div>
+          <div class="metrics">
+            <div class="metric"><span>实测航向</span><strong id="actual-heading">—</strong></div>
+            <div class="metric"><span>相对目标</span><strong id="target">—</strong></div>
+            <div class="metric"><span>相对进度</span><strong id="progress">—</strong></div>
+            <div class="metric"><span>实测线速度</span><strong id="actual-vx">—</strong></div>
+            <div class="metric"><span>实测角速度</span><strong id="actual-wz">—</strong></div>
+            <div class="metric"><span>MCU 停止事件</span><strong id="stopped">未知</strong></div>
+          </div>
+          <p id="reason" class="caption">反馈尚不可用。</p>
+        </section>
+
+
+      </div>
+    </div>
+  </main>
+</body>
+</html>

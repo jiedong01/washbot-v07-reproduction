@@ -1,0 +1,44 @@
+# Structured Protocol 4.4 motion-gate state for future upper layers.
+
+uint8 REASON_NONE=0
+uint8 REASON_STARTUP=1
+uint8 REASON_DEPLOYMENT_LOCKED=2
+uint8 REASON_LINK_NOT_READY=3
+uint8 REASON_LINK_STALE=4
+uint8 REASON_BOOT_CHANGED=5
+uint8 REASON_HARD_TIMEOUT=6
+uint8 REASON_LINK_INHIBIT=7
+uint8 REASON_LINK_INCONSISTENT=8
+uint8 REASON_BASE_STATE_STALE=9
+uint8 REASON_BASE_SAFETY=10
+uint8 REASON_ESTOP=11
+uint8 REASON_BASE_FAULT=12
+uint8 REASON_SPEED_LIMIT_INCONSISTENT=13
+uint8 REASON_EXTERNAL_INHIBIT=14
+uint8 REASON_REARM_REQUIRED=15
+uint8 REASON_WAITING_FOR_COMMAND=16
+uint8 REASON_SELECTED_TIMEOUT=17
+uint8 REASON_COLLISION_TIMEOUT=18
+uint8 REASON_INVALID_COMMAND=19
+
+std_msgs/Header header
+bool inhibited
+bool allowed
+bool edge
+uint64 generation
+uint8 reason_code
+string reason
+string detail
+bool policy_allowed
+uint8 policy_reason_code
+string policy_reason
+string policy_detail
+bool output_enabled
+uint8 link_state
+uint16 boot_id
+uint16 session_id
+uint8 safety_state
+uint32 status_flags
+bool external_inhibit
+bool rearm_required
+bool speed_limited

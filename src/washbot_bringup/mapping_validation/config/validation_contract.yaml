@@ -1,0 +1,86 @@
+mapping_validation:
+  schema: washbot.mapping-validation.v1
+  default_ros_domain_id: 91
+  ros_localhost_only: true
+
+  safety:
+    real_hardware_launch: false
+    publish_twist: false
+    nav2_autostart: false
+    overwrite_existing_map: false
+
+  current_sources:
+    ekf: washbot_bringup/config/ekf_localization.yaml
+    ekf_imu: washbot_mapping/config/ekf_localization_imu.yaml
+    slam_mapping: washbot_bringup/config/slam_toolbox_mapping.yaml
+    slam_localization: washbot_bringup/config/slam_toolbox_localization.yaml
+    nav2: washbot_bringup/config/nav2_params.yaml
+    robot_model: washbot_description/urdf/washbot_navigation.urdf.xacro
+
+  expected_topics:
+    scan:
+      name: /scan
+      type: sensor_msgs/msg/LaserScan
+      frame: rplidar_link
+      # Stitched arrow FOV after scan_fov_stitch (not raw 360°).
+      fov_rad: 3.1416
+      fov_tolerance_rad: 0.2
+    wheel_odom:
+      name: /wheel/odom
+      type: nav_msgs/msg/Odometry
+      parent_frame: odom
+      child_frame: base_link
+    imu:
+      name: /imu/data
+      type: sensor_msgs/msg/Imu
+      frame: imu_link
+      optional_until_mcu_protocol: true
+    wheel_odom_ekf:
+      name: /wheel/odom_ekf
+      type: nav_msgs/msg/Odometry
+      parent_frame: odom
+      child_frame: base_link
+      optional_note: P5 EKF input after odom_trust_scheduler
+    imu_ekf:
+      name: /imu/data_ekf
+      type: sensor_msgs/msg/Imu
+      frame: base_link
+      optional_note: P5 EKF input after odom_trust_scheduler
+    filtered_odom:
+      name: /odom
+      type: nav_msgs/msg/Odometry
+      parent_frame: odom
+      child_frame: base_footprint
+    map:
+      name: /map
+      type: nav_msgs/msg/OccupancyGrid
+      frame: map
+
+  expected_tf_edges:
+    - parent: map
+      child: odom
+      owner: slam_toolbox_mapping_or_localization
+    - parent: odom
+      child: base_footprint
+      owner: ekf_filter_node
+    - parent: base_footprint
+      child: base_link
+      owner: robot_state_publisher
+    - parent: base_link
+      child: rplidar_link
+      owner: robot_state_publisher
+    - parent: base_link
+      child: imu_link
+      owner: robot_state_publisher
+      temporary_identity: true
+  complete_bag_topics:
+    required:
+      - /scan
+      - /tf
+      - /tf_static
+    require_any_odom:
+      - /wheel/odom
+      - /odom
+    replay_inputs:
+      - /scan
+      - /wheel/odom

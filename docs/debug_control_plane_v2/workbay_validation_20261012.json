@@ -1,0 +1,5204 @@
+{
+  "schema": "washbot.workbay.validation.v1",
+  "date": "2026-10-12",
+  "checkpoint": "762763863eebee45a1234a015f965813e85ccb81",
+  "runtime_code_commit": "7705f9e5b20a9629a70116b45beb8cba2e1da448",
+  "final_validation_commit": "bd204aa4d15173aa7837cf33a5dbb2a91890a188",
+  "final_fixture_commit": "821678bc72fc96d057bb17a86f23b7302f901c40",
+  "matrix_code_commit": "1bedccbf096e2c23c19138e0bf0cb79508dc4e2a",
+  "scope": "Explicit isolated_ros_fake only; original bridge and real ROS interface types; no real controller algorithm or MCU acceptance",
+  "final_delta": "7705f9e only adds an early nfc=true rejection plus its offline regression. Full matrix tests nfc=false; final code additionally reruns three complete and three slow-write paths on both platforms.",
+  "local_evidence_root": "/home/yuandong/work/washbot_follow_evidence_20261012",
+  "remote_evidence_root": "/home/sunrise/washbot_audit/workbay_follow_20261012",
+  "tests": {
+    "local_offline": {
+      "source": "/home/yuandong/work/washbot_follow_evidence_20261012/offline-delivery.xml",
+      "sha256": "af846772a144d256e8a575851efa444ae889f471178ad4a33abe29ffe062fd78",
+      "tested_code_commit": "7705f9e5b20a9629a70116b45beb8cba2e1da448",
+      "scope": "full offline package; 61 opt-in ROS cases intentionally skipped",
+      "tests": 350,
+      "passed": 289,
+      "skipped": 61,
+      "failures": 0,
+      "errors": 0,
+      "duration_s": 73.157,
+      "timestamp": "2026-10-12T17:57:56.004921+08:00",
+      "cases": [
+        {
+          "name": "test_acceptance_invokes_original_checker_without_ros_or_new_thresholds",
+          "duration_s": 0.346,
+          "outcome": "PASSED"
+        },
+        {
+          "name": "test_cli_preserves_structured_acceptance_verdict[PASS-0]",
+          "duration_s": 0.638,
+          "outcome": "PASSED"
+        },
+        {
+          "name": "test_cli_preserves_structured_acceptance_verdict[FAIL-1]",
+          "duration_s": 0.624,
+          "outcome": "PASSED"
+        },
+        {
+          "name": "test_alias_preserves_real_target",
+          "duration_s": 0.3,
+          "outcome": "PASSED"
+        },
+        {
+          "name": "test_alias_cycle_fails",
+          "duration_s": 0.296,
+          "outcome": "PASSED"
+        },
+        {
+          "name": "test_unknown_mode",
+          "duration_s": 0.303,
+          "outcome": "PASSED"
+        },
+        {
+          "name": "test_export_branches_prove_files_without_geometry_changes[mapping-MAP_AND_POSEGRAPH_SAVED]",
+          "duration_s": 0.005,
+          "outcome": "PASSED"
+        },
+        {
+          "name": "test_export_branches_prove_files_without_geometry_changes[completed-WHEEL_STOPS_EXPORTED]",
+          "duration_s": 0.01,
+          "outcome": "PASSED"
+        },
+        {
+          "name": "test_export_branches_prove_files_without_geometry_changes[demo-DEMO_ARTIFACT_CREATED]",
+          "duration_s": 0.002,
+          "outcome": "PASSED"
+        },
+        {
+          "name": "test_export_branches_prove_files_without_geometry_changes[serialize_failed-EXPORT_FAILED]",
+          "duration_s": 0.005,
+          "outcome": "PASSED"
+        },
+        {
+          "name": "test_export_branches_prove_files_without_geometry_changes[localize_failed-EXPORT_FAILED]",
+          "duration_s": 0.005,
+          "outcome": "PASSED"
+        },
+        {
+          "name": "test_export_branches_prove_files_without_geometry_changes[demo_missing-EXPORT_FAILED]",
+          "duration_s": 0.001,
+          "outcome": "PASSED"
+        },
+        {
+          "name": "test_unknown_frame_not_invented",
+          "duration_s": 0.002,
+          "outcome": "PASSED"
+        },
+        {
+          "name": "test_hash_and_session_validation",
+          "duration_s": 0.002,
+          "outcome": "PASSED"
+        },
+        {
+          "name": "test_external_file_not_assumed_session_output",
+          "duration_s": 0.001,
+          "outcome": "PASSED"
+        },
+        {
+          "name": "test_frame_requires_actual_file_evidence",
+          "duration_s": 0.003,
+          "outcome": "PASSED"
+        },
+        {
+          "name": "test_unavailable_ros_is_never_pass",
+          "duration_s": 0.0,
+          "outcome": "PASSED"
+        },
+        {
+          "name": "test_log_text_is_not_a_check_result",
+          "duration_s": 0.0,
+          "outcome": "PASSED"
+        },
+        {
+          "name": "test_nav2_checks_actual_outputs",
+          "duration_s": 0.0,
+          "outcome": "PASSED"
+        },
+        {
+          "name": "test_mode48_does_not_weaken_existing_positive_readiness",
+          "duration_s": 0.0,
+          "outcome": "PASSED"
+        },
+        {
+          "name": "test_abort_stops_authority_before_owned_cleanup",
+          "duration_s": 0.075,
+          "outcome": "PASSED"
+        },
+        {
+          "name": "test_missing_dependency_rolls_back_without_motion",
+          "duration_s": 0.045,
+          "outcome": "PASSED"
+        },
+        {
+          "name": "test_skip_readiness_is_not_pass",
+          "duration_s": 0.042,
+          "outcome": "PASSED"
+        },
+        {
+          "name": "test_remaining_group_members_never_report_cleanup_success[False]",
+          "duration_s": 0.001,
+          "outcome": "PASSED"
+        },
+        {
+          "name": "test_remaining_group_members_never_report_cleanup_success[True]",
+          "duration_s": 0.001,
+          "outcome": "PASSED"
+        },
+        {
+          "name": "test_plan_is_no_execution[48.1]",
+          "duration_s": 0.323,
+          "outcome": "PASSED"
+        },
+        {
+          "name": "test_plan_is_no_execution[48.1-legacy]",
+          "duration_s": 0.757,
+          "outcome": "PASSED"
+        },
+        {
+          "name": "test_plan_is_no_execution[48.2]",
+          "duration_s": 1.255,
+          "outcome": "PASSED"
+        },
+        {
+          "name": "test_plan_is_no_execution[48.3]",
+          "duration_s": 1.072,
+          "outcome": "PASSED"
+        },
+        {
+          "name": "test_plan_is_no_execution[49]",
+          "duration_s": 1.107,
+          "outcome": "PASSED"
+        },
+        {
+          "name": "test_48_1_chain_and_source_arguments",
+          "duration_s": 1.306,
+          "outcome": "PASSED"
+        },
+        {
+          "name": "test_48_2_does_not_switch_algorithms",
+          "duration_s": 1.409,
+          "outcome": "PASSED"
+        },
+        {
+          "name": "test_export_outcomes_not_conflated",
+          "duration_s": 1.102,
+          "outcome": "PASSED"
+        },
+        {
+          "name": "test_49_static_contract_does_not_grep_launch",
+          "duration_s": 1.261,
+          "outcome": "PASSED"
+        },
+        {
+          "name": "test_all_modes_have_explicit_plan",
+          "duration_s": 2.26,
+          "outcome": "PASSED"
+        },
+        {
+          "name": "test_native_read_only_mode",
+          "duration_s": 0.724,
+          "outcome": "PASSED"
+        },
+        {
+          "name": "test_explicit_cross_session_rejected_and_missing_manifest_warns",
+          "duration_s": 0.001,
+          "outcome": "PASSED"
+        },
+        {
+          "name": "test_same_export_session_does_not_prove_same_acquisition",
+          "duration_s": 0.001,
+          "outcome": "PASSED"
+        },
+        {
+          "name": "test_environment_mode_rules_and_no_execution",
+          "duration_s": 0.005,
+          "outcome": "PASSED"
+        },
+        {
+          "name": "test_bootstrap_passes_paths_as_argv_not_shell_code",
+          "duration_s": 0.003,
+          "outcome": "PASSED"
+        },
+        {
+          "name": "test_invalid_environment_rejected[env0]",
+          "duration_s": 0.002,
+          "outcome": "PASSED"
+        },
+        {
+          "name": "test_invalid_environment_rejected[env1]",
+          "duration_s": 0.0,
+          "outcome": "PASSED"
+        },
+        {
+          "name": "test_invalid_environment_rejected[env2]",
+          "duration_s": 0.002,
+          "outcome": "PASSED"
+        },
+        {
+          "name": "test_external_identity_verified_but_never_killed",
+          "duration_s": 0.001,
+          "outcome": "PASSED"
+        },
+        {
+          "name": "test_final_dispatch_inventory_is_complete",
+          "duration_s": 0.356,
+          "outcome": "PASSED"
+        },
+        {
+          "name": "test_frozen_surface_and_editor_unchanged",
+          "duration_s": 0.329,
+          "outcome": "PASSED"
+        },
+        {
+          "name": "test_original_pointer_and_exact_lfs_payload_are_both_verified",
+          "duration_s": 0.0,
+          "outcome": "PASSED"
+        },
+        {
+          "name": "test_regular_frozen_file_cannot_use_lfs_fallback",
+          "duration_s": 0.0,
+          "outcome": "PASSED"
+        },
+        {
+          "name": "test_cached_shell_inventory_is_keyed_by_bytes_and_not_mutable",
+          "duration_s": 0.048,
+          "outcome": "PASSED"
+        },
+        {
+          "name": "test_selected_repository_cannot_be_replaced_by_inherited_overlay",
+          "duration_s": 0.0,
+          "outcome": "PASSED"
+        },
+        {
+          "name": "test_static_contract_cannot_execute_legacy_program[48.1]",
+          "duration_s": 0.386,
+          "outcome": "PASSED"
+        },
+        {
+          "name": "test_static_contract_cannot_execute_legacy_program[48.1-legacy]",
+          "duration_s": 0.354,
+          "outcome": "PASSED"
+        },
+        {
+          "name": "test_static_contract_cannot_execute_legacy_program[48.2]",
+          "duration_s": 0.344,
+          "outcome": "PASSED"
+        },
+        {
+          "name": "test_static_contract_cannot_execute_legacy_program[49]",
+          "duration_s": 0.347,
+          "outcome": "PASSED"
+        },
+        {
+          "name": "test_escaped_descendant_open_pipe_cannot_report_cleanup_success",
+          "duration_s": 1.529,
+          "outcome": "PASSED"
+        },
+        {
+          "name": "test_restart_does_not_reconstruct_ownership_from_manifest",
+          "duration_s": 0.006,
+          "outcome": "PASSED"
+        },
+        {
+          "name": "test_external_survives_cleanup_and_identity_mismatch",
+          "duration_s": 0.003,
+          "outcome": "PASSED"
+        },
+        {
+          "name": "test_exact_exit_and_cleanup_reentry[0]",
+          "duration_s": 0.024,
+          "outcome": "PASSED"
+        },
+        {
+          "name": "test_exact_exit_and_cleanup_reentry[7]",
+          "duration_s": 0.024,
+          "outcome": "PASSED"
+        },
+        {
+          "name": "test_exited_parent_live_group_is_cleanup_failed",
+          "duration_s": 0.928,
+          "outcome": "PASSED"
+        },
+        {
+          "name": "test_real_os_signal_unwinds_runner_owned_child[2]",
+          "duration_s": 0.165,
+          "outcome": "PASSED"
+        },
+        {
+          "name": "test_real_os_signal_unwinds_runner_owned_child[15]",
+          "duration_s": 0.165,
+          "outcome": "PASSED"
+        },
+        {
+          "name": "test_manual_arguments_from_frozen_defaults_and_unsafe_cleanup_blocked[46-simple_chassis_teleop]",
+          "duration_s": 0.303,
+          "outcome": "PASSED"
+        },
+        {
+          "name": "test_manual_arguments_from_frozen_defaults_and_unsafe_cleanup_blocked[46.1-simple_chassis_straight_traj]",
+          "duration_s": 0.311,
+          "outcome": "PASSED"
+        },
+        {
+          "name": "test_mode47_semantic_capture_and_rtab_export_order",
+          "duration_s": 0.308,
+          "outcome": "PASSED"
+        },
+        {
+          "name": "test_navigation_preserves_disabled_autostart_and_input_selection",
+          "duration_s": 0.299,
+          "outcome": "PASSED"
+        },
+        {
+          "name": "test_original_report_boolean_is_structured_without_hardware[True]",
+          "duration_s": 0.002,
+          "outcome": "PASSED"
+        },
+        {
+          "name": "test_original_report_boolean_is_structured_without_hardware[False]",
+          "duration_s": 0.002,
+          "outcome": "PASSED"
+        },
+        {
+          "name": "test_original_duration_contract_preserved[nan]",
+          "duration_s": 0.312,
+          "outcome": "PASSED"
+        },
+        {
+          "name": "test_original_duration_contract_preserved[inf]",
+          "duration_s": 0.309,
+          "outcome": "PASSED"
+        },
+        {
+          "name": "test_original_duration_contract_preserved[1e1]",
+          "duration_s": 0.303,
+          "outcome": "PASSED"
+        },
+        {
+          "name": "test_original_duration_contract_preserved[2.9]",
+          "duration_s": 0.301,
+          "outcome": "PASSED"
+        },
+        {
+          "name": "test_original_duration_contract_preserved[120.1]",
+          "duration_s": 0.301,
+          "outcome": "PASSED"
+        },
+        {
+          "name": "test_original_duration_contract_preserved[-3]",
+          "duration_s": 0.296,
+          "outcome": "PASSED"
+        },
+        {
+          "name": "test_original_duration_contract_preserved[3.]",
+          "duration_s": 0.305,
+          "outcome": "PASSED"
+        },
+        {
+          "name": "test_duration_source_override[3]",
+          "duration_s": 0.297,
+          "outcome": "PASSED"
+        },
+        {
+          "name": "test_duration_source_override[120]",
+          "duration_s": 0.297,
+          "outcome": "PASSED"
+        },
+        {
+          "name": "test_duration_source_override[10.0]",
+          "duration_s": 0.3,
+          "outcome": "PASSED"
+        },
+        {
+          "name": "test_empty_duration_preserves_shell_default",
+          "duration_s": 0.297,
+          "outcome": "PASSED"
+        },
+        {
+          "name": "test_finite_observer_failure_is_typed",
+          "duration_s": 0.257,
+          "outcome": "PASSED"
+        },
+        {
+          "name": "test_start_confirmation_is_not_persistent_write_confirmation",
+          "duration_s": 0.0,
+          "outcome": "PASSED"
+        },
+        {
+          "name": "test_explicit_legacy_does_not_invent_provenance",
+          "duration_s": 0.001,
+          "outcome": "PASSED"
+        },
+        {
+          "name": "test_latest_compatible_uses_evidence_not_mtime",
+          "duration_s": 0.001,
+          "outcome": "PASSED"
+        },
+        {
+          "name": "test_session_selection_requires_acquisition_and_disambiguation",
+          "duration_s": 0.001,
+          "outcome": "PASSED"
+        },
+        {
+          "name": "test_malformed_manifest_is_a_configuration_error[None]",
+          "duration_s": 0.0,
+          "outcome": "PASSED"
+        },
+        {
+          "name": "test_malformed_manifest_is_a_configuration_error[item1]",
+          "duration_s": 0.0,
+          "outcome": "PASSED"
+        },
+        {
+          "name": "test_malformed_manifest_is_a_configuration_error[item2]",
+          "duration_s": 0.0,
+          "outcome": "PASSED"
+        },
+        {
+          "name": "test_malformed_manifest_is_a_configuration_error[item3]",
+          "duration_s": 0.0,
+          "outcome": "PASSED"
+        },
+        {
+          "name": "test_malformed_manifest_is_a_configuration_error[item4]",
+          "duration_s": 0.0,
+          "outcome": "PASSED"
+        },
+        {
+          "name": "test_malformed_manifest_is_a_configuration_error[item5]",
+          "duration_s": 0.0,
+          "outcome": "PASSED"
+        },
+        {
+          "name": "test_each_declared_profile_has_a_mock_path[31]",
+          "duration_s": 0.308,
+          "outcome": "PASSED"
+        },
+        {
+          "name": "test_each_declared_profile_has_a_mock_path[31.1]",
+          "duration_s": 0.304,
+          "outcome": "PASSED"
+        },
+        {
+          "name": "test_each_declared_profile_has_a_mock_path[31.2]",
+          "duration_s": 0.304,
+          "outcome": "PASSED"
+        },
+        {
+          "name": "test_each_declared_profile_has_a_mock_path[31.3]",
+          "duration_s": 0.313,
+          "outcome": "PASSED"
+        },
+        {
+          "name": "test_each_declared_profile_has_a_mock_path[31.4]",
+          "duration_s": 0.303,
+          "outcome": "PASSED"
+        },
+        {
+          "name": "test_each_declared_profile_has_a_mock_path[31.5]",
+          "duration_s": 0.309,
+          "outcome": "PASSED"
+        },
+        {
+          "name": "test_each_declared_profile_has_a_mock_path[31.6]",
+          "duration_s": 0.302,
+          "outcome": "PASSED"
+        },
+        {
+          "name": "test_each_declared_profile_has_a_mock_path[32]",
+          "duration_s": 0.29,
+          "outcome": "PASSED"
+        },
+        {
+          "name": "test_each_declared_profile_has_a_mock_path[32.1]",
+          "duration_s": 0.296,
+          "outcome": "PASSED"
+        },
+        {
+          "name": "test_each_declared_profile_has_a_mock_path[32.2]",
+          "duration_s": 0.299,
+          "outcome": "PASSED"
+        },
+        {
+          "name": "test_each_declared_profile_has_a_mock_path[32.3]",
+          "duration_s": 0.311,
+          "outcome": "PASSED"
+        },
+        {
+          "name": "test_each_declared_profile_has_a_mock_path[32.4]",
+          "duration_s": 0.304,
+          "outcome": "PASSED"
+        },
+        {
+          "name": "test_each_declared_profile_has_a_mock_path[32.5]",
+          "duration_s": 0.295,
+          "outcome": "PASSED"
+        },
+        {
+          "name": "test_each_declared_profile_has_a_mock_path[32.6]",
+          "duration_s": 0.298,
+          "outcome": "PASSED"
+        },
+        {
+          "name": "test_each_declared_profile_has_a_mock_path[32.7]",
+          "duration_s": 0.301,
+          "outcome": "PASSED"
+        },
+        {
+          "name": "test_each_declared_profile_has_a_mock_path[32.8]",
+          "duration_s": 0.317,
+          "outcome": "PASSED"
+        },
+        {
+          "name": "test_each_declared_profile_has_a_mock_path[33]",
+          "duration_s": 0.304,
+          "outcome": "PASSED"
+        },
+        {
+          "name": "test_each_declared_profile_has_a_mock_path[33.1]",
+          "duration_s": 0.303,
+          "outcome": "PASSED"
+        },
+        {
+          "name": "test_each_declared_profile_has_a_mock_path[33.2]",
+          "duration_s": 0.301,
+          "outcome": "PASSED"
+        },
+        {
+          "name": "test_each_declared_profile_has_a_mock_path[33.3]",
+          "duration_s": 0.301,
+          "outcome": "PASSED"
+        },
+        {
+          "name": "test_each_declared_profile_has_a_mock_path[33.4]",
+          "duration_s": 0.313,
+          "outcome": "PASSED"
+        },
+        {
+          "name": "test_each_declared_profile_has_a_mock_path[33.5]",
+          "duration_s": 0.295,
+          "outcome": "PASSED"
+        },
+        {
+          "name": "test_each_declared_profile_has_a_mock_path[33.6]",
+          "duration_s": 0.3,
+          "outcome": "PASSED"
+        },
+        {
+          "name": "test_each_declared_profile_has_a_mock_path[33.7]",
+          "duration_s": 0.299,
+          "outcome": "PASSED"
+        },
+        {
+          "name": "test_each_declared_profile_has_a_mock_path[33.8]",
+          "duration_s": 0.301,
+          "outcome": "PASSED"
+        },
+        {
+          "name": "test_each_declared_profile_has_a_mock_path[34]",
+          "duration_s": 0.313,
+          "outcome": "PASSED"
+        },
+        {
+          "name": "test_each_declared_profile_has_a_mock_path[34.1]",
+          "duration_s": 0.302,
+          "outcome": "PASSED"
+        },
+        {
+          "name": "test_each_declared_profile_has_a_mock_path[34.2]",
+          "duration_s": 0.3,
+          "outcome": "PASSED"
+        },
+        {
+          "name": "test_each_declared_profile_has_a_mock_path[37]",
+          "duration_s": 0.298,
+          "outcome": "PASSED"
+        },
+        {
+          "name": "test_each_declared_profile_has_a_mock_path[38]",
+          "duration_s": 0.3,
+          "outcome": "PASSED"
+        },
+        {
+          "name": "test_each_declared_profile_has_a_mock_path[39]",
+          "duration_s": 0.315,
+          "outcome": "PASSED"
+        },
+        {
+          "name": "test_each_declared_profile_has_a_mock_path[42.3]",
+          "duration_s": 0.296,
+          "outcome": "PASSED"
+        },
+        {
+          "name": "test_each_declared_profile_has_a_mock_path[46]",
+          "duration_s": 0.298,
+          "outcome": "PASSED"
+        },
+        {
+          "name": "test_each_declared_profile_has_a_mock_path[46.1]",
+          "duration_s": 0.307,
+          "outcome": "PASSED"
+        },
+        {
+          "name": "test_each_declared_profile_has_a_mock_path[42.5]",
+          "duration_s": 0.297,
+          "outcome": "PASSED"
+        },
+        {
+          "name": "test_each_declared_profile_has_a_mock_path[41.1]",
+          "duration_s": 0.299,
+          "outcome": "PASSED"
+        },
+        {
+          "name": "test_each_declared_profile_has_a_mock_path[41.2]",
+          "duration_s": 0.317,
+          "outcome": "PASSED"
+        },
+        {
+          "name": "test_each_declared_profile_has_a_mock_path[41.3]",
+          "duration_s": 0.3,
+          "outcome": "PASSED"
+        },
+        {
+          "name": "test_each_declared_profile_has_a_mock_path[41.5]",
+          "duration_s": 0.298,
+          "outcome": "PASSED"
+        },
+        {
+          "name": "test_each_declared_profile_has_a_mock_path[42.1]",
+          "duration_s": 0.313,
+          "outcome": "PASSED"
+        },
+        {
+          "name": "test_each_declared_profile_has_a_mock_path[42.2]",
+          "duration_s": 0.306,
+          "outcome": "PASSED"
+        },
+        {
+          "name": "test_each_declared_profile_has_a_mock_path[42.4]",
+          "duration_s": 0.323,
+          "outcome": "PASSED"
+        },
+        {
+          "name": "test_each_declared_profile_has_a_mock_path[14]",
+          "duration_s": 0.304,
+          "outcome": "PASSED"
+        },
+        {
+          "name": "test_each_declared_profile_has_a_mock_path[41]",
+          "duration_s": 0.302,
+          "outcome": "PASSED"
+        },
+        {
+          "name": "test_each_declared_profile_has_a_mock_path[42]",
+          "duration_s": 0.299,
+          "outcome": "PASSED"
+        },
+        {
+          "name": "test_each_declared_profile_has_a_mock_path[48]",
+          "duration_s": 0.293,
+          "outcome": "PASSED"
+        },
+        {
+          "name": "test_each_declared_profile_has_a_mock_path[50]",
+          "duration_s": 0.308,
+          "outcome": "PASSED"
+        },
+        {
+          "name": "test_each_declared_profile_has_a_mock_path[1]",
+          "duration_s": 0.297,
+          "outcome": "PASSED"
+        },
+        {
+          "name": "test_each_declared_profile_has_a_mock_path[8]",
+          "duration_s": 0.293,
+          "outcome": "PASSED"
+        },
+        {
+          "name": "test_each_declared_profile_has_a_mock_path[20]",
+          "duration_s": 0.301,
+          "outcome": "PASSED"
+        },
+        {
+          "name": "test_each_declared_profile_has_a_mock_path[90]",
+          "duration_s": 0.297,
+          "outcome": "PASSED"
+        },
+        {
+          "name": "test_each_declared_profile_has_a_mock_path[14.1]",
+          "duration_s": 0.316,
+          "outcome": "PASSED"
+        },
+        {
+          "name": "test_each_declared_profile_has_a_mock_path[14.4]",
+          "duration_s": 0.327,
+          "outcome": "PASSED"
+        },
+        {
+          "name": "test_each_declared_profile_has_a_mock_path[14.2]",
+          "duration_s": 0.307,
+          "outcome": "PASSED"
+        },
+        {
+          "name": "test_each_declared_profile_has_a_mock_path[15]",
+          "duration_s": 0.299,
+          "outcome": "PASSED"
+        },
+        {
+          "name": "test_each_declared_profile_has_a_mock_path[49]",
+          "duration_s": 0.303,
+          "outcome": "PASSED"
+        },
+        {
+          "name": "test_each_declared_profile_has_a_mock_path[48.1]",
+          "duration_s": 0.313,
+          "outcome": "PASSED"
+        },
+        {
+          "name": "test_each_declared_profile_has_a_mock_path[48.1-legacy]",
+          "duration_s": 0.303,
+          "outcome": "PASSED"
+        },
+        {
+          "name": "test_each_declared_profile_has_a_mock_path[48.2]",
+          "duration_s": 0.3,
+          "outcome": "PASSED"
+        },
+        {
+          "name": "test_each_declared_profile_has_a_mock_path[47]",
+          "duration_s": 0.317,
+          "outcome": "PASSED"
+        },
+        {
+          "name": "test_each_declared_profile_has_a_mock_path[43]",
+          "duration_s": 0.303,
+          "outcome": "PASSED"
+        },
+        {
+          "name": "test_each_declared_profile_has_a_mock_path[44]",
+          "duration_s": 0.316,
+          "outcome": "PASSED"
+        },
+        {
+          "name": "test_each_declared_profile_has_a_mock_path[23]",
+          "duration_s": 0.293,
+          "outcome": "PASSED"
+        },
+        {
+          "name": "test_each_declared_profile_has_a_mock_path[27]",
+          "duration_s": 0.296,
+          "outcome": "PASSED"
+        },
+        {
+          "name": "test_each_declared_profile_has_a_mock_path[19]",
+          "duration_s": 0.296,
+          "outcome": "PASSED"
+        },
+        {
+          "name": "test_each_declared_profile_has_a_mock_path[21]",
+          "duration_s": 0.291,
+          "outcome": "PASSED"
+        },
+        {
+          "name": "test_each_declared_profile_has_a_mock_path[12]",
+          "duration_s": 0.305,
+          "outcome": "PASSED"
+        },
+        {
+          "name": "test_each_declared_profile_has_a_mock_path[13]",
+          "duration_s": 0.308,
+          "outcome": "PASSED"
+        },
+        {
+          "name": "test_each_declared_profile_has_a_mock_path[24]",
+          "duration_s": 0.304,
+          "outcome": "PASSED"
+        },
+        {
+          "name": "test_each_declared_profile_has_a_mock_path[45]",
+          "duration_s": 0.296,
+          "outcome": "PASSED"
+        },
+        {
+          "name": "test_each_declared_profile_has_a_mock_path[41.4]",
+          "duration_s": 0.292,
+          "outcome": "PASSED"
+        },
+        {
+          "name": "test_each_declared_profile_has_a_mock_path[40]",
+          "duration_s": 0.312,
+          "outcome": "PASSED"
+        },
+        {
+          "name": "test_each_declared_profile_has_a_mock_path[7]",
+          "duration_s": 0.299,
+          "outcome": "PASSED"
+        },
+        {
+          "name": "test_each_declared_profile_has_a_mock_path[18]",
+          "duration_s": 0.295,
+          "outcome": "PASSED"
+        },
+        {
+          "name": "test_each_declared_profile_has_a_mock_path[22]",
+          "duration_s": 0.301,
+          "outcome": "PASSED"
+        },
+        {
+          "name": "test_each_declared_profile_has_a_mock_path[26]",
+          "duration_s": 0.302,
+          "outcome": "PASSED"
+        },
+        {
+          "name": "test_each_declared_profile_has_a_mock_path[29]",
+          "duration_s": 0.316,
+          "outcome": "PASSED"
+        },
+        {
+          "name": "test_each_declared_profile_has_a_mock_path[30]",
+          "duration_s": 0.297,
+          "outcome": "PASSED"
+        },
+        {
+          "name": "test_each_declared_profile_has_a_mock_path[25]",
+          "duration_s": 0.294,
+          "outcome": "PASSED"
+        },
+        {
+          "name": "test_each_declared_profile_has_a_mock_path[28]",
+          "duration_s": 0.32,
+          "outcome": "PASSED"
+        },
+        {
+          "name": "test_each_declared_profile_has_a_mock_path[36]",
+          "duration_s": 0.296,
+          "outcome": "PASSED"
+        },
+        {
+          "name": "test_function_coverage_and_deletion_plan",
+          "duration_s": 0.312,
+          "outcome": "PASSED"
+        },
+        {
+          "name": "test_migration_status_and_terminal_classification",
+          "duration_s": 0.29,
+          "outcome": "PASSED"
+        },
+        {
+          "name": "test_duplicate_detection_is_not_behavior_alias",
+          "duration_s": 0.298,
+          "outcome": "PASSED"
+        },
+        {
+          "name": "test_source_values_come_from_frozen_config_and_runtime_is_unresolved",
+          "duration_s": 0.382,
+          "outcome": "PASSED"
+        },
+        {
+          "name": "test_ci_is_offline_and_freeze_guard_not_personal_settings",
+          "duration_s": 0.002,
+          "outcome": "PASSED"
+        },
+        {
+          "name": "test_acceptance_validates_before_promoting",
+          "duration_s": 0.293,
+          "outcome": "PASSED"
+        },
+        {
+          "name": "test_typed_sources_share_resolution[INTEGER-12-12]",
+          "duration_s": 0.0,
+          "outcome": "PASSED"
+        },
+        {
+          "name": "test_typed_sources_share_resolution[FLOAT-0.2-0.2]",
+          "duration_s": 0.0,
+          "outcome": "PASSED"
+        },
+        {
+          "name": "test_typed_sources_share_resolution[BOOLEAN-no-False]",
+          "duration_s": 0.0,
+          "outcome": "PASSED"
+        },
+        {
+          "name": "test_typed_sources_share_resolution[STRING-a b-a b]",
+          "duration_s": 0.0,
+          "outcome": "PASSED"
+        },
+        {
+          "name": "test_typed_sources_share_resolution[ARGUMENTS-[\"a b\", \"--flag\"]-expected4]",
+          "duration_s": 0.0,
+          "outcome": "PASSED"
+        },
+        {
+          "name": "test_invalid_typed_inputs_rejected[FLOAT-nan]",
+          "duration_s": 0.0,
+          "outcome": "PASSED"
+        },
+        {
+          "name": "test_invalid_typed_inputs_rejected[FLOAT-inf]",
+          "duration_s": 0.0,
+          "outcome": "PASSED"
+        },
+        {
+          "name": "test_invalid_typed_inputs_rejected[INTEGER-1.2]",
+          "duration_s": 0.0,
+          "outcome": "PASSED"
+        },
+        {
+          "name": "test_invalid_typed_inputs_rejected[INTEGER-True]",
+          "duration_s": 0.0,
+          "outcome": "PASSED"
+        },
+        {
+          "name": "test_invalid_typed_inputs_rejected[BOOLEAN-perhaps]",
+          "duration_s": 0.0,
+          "outcome": "PASSED"
+        },
+        {
+          "name": "test_invalid_typed_inputs_rejected[ARGUMENTS-{\"bad\":1}]",
+          "duration_s": 0.0,
+          "outcome": "PASSED"
+        },
+        {
+          "name": "test_start_is_not_boolean_or_default",
+          "duration_s": 0.0,
+          "outcome": "PASSED"
+        },
+        {
+          "name": "test_paths_choices_bounds_and_duplicate_keys",
+          "duration_s": 0.001,
+          "outcome": "PASSED"
+        },
+        {
+          "name": "test_cli_navigation_values_and_refusal",
+          "duration_s": 0.924,
+          "outcome": "PASSED"
+        },
+        {
+          "name": "test_disabled_execution_and_conditional_calibration",
+          "duration_s": 0.309,
+          "outcome": "PASSED"
+        },
+        {
+          "name": "test_all_profiles_are_offline_and_source_guarded",
+          "duration_s": 0.555,
+          "outcome": "PASSED"
+        },
+        {
+          "name": "test_shared_runner_failure_stops_then_cleans[1]",
+          "duration_s": 0.301,
+          "outcome": "PASSED"
+        },
+        {
+          "name": "test_shared_runner_failure_stops_then_cleans[19]",
+          "duration_s": 0.309,
+          "outcome": "PASSED"
+        },
+        {
+          "name": "test_shared_runner_failure_stops_then_cleans[31.1]",
+          "duration_s": 0.305,
+          "outcome": "PASSED"
+        },
+        {
+          "name": "test_shared_runner_failure_stops_then_cleans[32.1]",
+          "duration_s": 0.302,
+          "outcome": "PASSED"
+        },
+        {
+          "name": "test_shared_runner_failure_stops_then_cleans[33.1]",
+          "duration_s": 0.296,
+          "outcome": "PASSED"
+        },
+        {
+          "name": "test_shared_runner_failure_stops_then_cleans[34.1]",
+          "duration_s": 0.297,
+          "outcome": "PASSED"
+        },
+        {
+          "name": "test_shared_runner_failure_stops_then_cleans[37]",
+          "duration_s": 0.305,
+          "outcome": "PASSED"
+        },
+        {
+          "name": "test_shared_runner_failure_stops_then_cleans[38]",
+          "duration_s": 0.302,
+          "outcome": "PASSED"
+        },
+        {
+          "name": "test_shared_runner_failure_stops_then_cleans[39]",
+          "duration_s": 0.313,
+          "outcome": "PASSED"
+        },
+        {
+          "name": "test_shared_runner_failure_stops_then_cleans[14.2]",
+          "duration_s": 0.307,
+          "outcome": "PASSED"
+        },
+        {
+          "name": "test_shared_runner_failure_stops_then_cleans[42.1]",
+          "duration_s": 0.315,
+          "outcome": "PASSED"
+        },
+        {
+          "name": "test_shared_runner_failure_stops_then_cleans[46]",
+          "duration_s": 0.309,
+          "outcome": "PASSED"
+        },
+        {
+          "name": "test_shared_runner_failure_stops_then_cleans[46.1]",
+          "duration_s": 0.307,
+          "outcome": "PASSED"
+        },
+        {
+          "name": "test_invalid_report_and_exit_cannot_be_pass_text",
+          "duration_s": 0.0,
+          "outcome": "PASSED"
+        },
+        {
+          "name": "test_validation_exact_dispatch_and_rejected_modes",
+          "duration_s": 0.305,
+          "outcome": "PASSED"
+        },
+        {
+          "name": "test_mapping_and_navigation_command_bindings",
+          "duration_s": 0.328,
+          "outcome": "PASSED"
+        },
+        {
+          "name": "test_follow_profiles_keep_algorithms_and_start_order",
+          "duration_s": 0.325,
+          "outcome": "PASSED"
+        },
+        {
+          "name": "test_mode47_startup_branch_does_not_teleop_or_export",
+          "duration_s": 0.352,
+          "outcome": "PASSED"
+        },
+        {
+          "name": "test_manual_runtime_refuses_before_subprocess",
+          "duration_s": 0.339,
+          "outcome": "PASSED"
+        },
+        {
+          "name": "test_covariance_merge_arguments_and_no_base_start",
+          "duration_s": 0.313,
+          "outcome": "PASSED"
+        },
+        {
+          "name": "test_bad_review_report_cannot_promote",
+          "duration_s": 0.302,
+          "outcome": "PASSED"
+        },
+        {
+          "name": "test_source_scalar_resolution_never_evaluates_shell",
+          "duration_s": 0.001,
+          "outcome": "PASSED"
+        },
+        {
+          "name": "test_ambiguous_and_indirect_source_is_not_guessed",
+          "duration_s": 0.0,
+          "outcome": "PASSED"
+        },
+        {
+          "name": "test_isolated_domain_comes_from_original_source[31.1-91]",
+          "duration_s": 0.002,
+          "outcome": "PASSED"
+        },
+        {
+          "name": "test_isolated_domain_comes_from_original_source[32.7-141]",
+          "duration_s": 0.002,
+          "outcome": "PASSED"
+        },
+        {
+          "name": "test_isolated_domain_comes_from_original_source[33.4-118]",
+          "duration_s": 0.001,
+          "outcome": "PASSED"
+        },
+        {
+          "name": "test_isolated_domain_comes_from_original_source[34.1-83]",
+          "duration_s": 0.002,
+          "outcome": "PASSED"
+        },
+        {
+          "name": "test_isolated_domain_rejects_zero_and_deployment_unlock",
+          "duration_s": 0.003,
+          "outcome": "PASSED"
+        },
+        {
+          "name": "test_config_reports_profile_overlay_without_calling_it_observed",
+          "duration_s": 0.39,
+          "outcome": "PASSED"
+        },
+        {
+          "name": "test_artifact_resolver_is_used_by_plan",
+          "duration_s": 0.321,
+          "outcome": "PASSED"
+        },
+        {
+          "name": "test_semantic_and_follow_environment_preserves_legacy_exports",
+          "duration_s": 0.005,
+          "outcome": "PASSED"
+        },
+        {
+          "name": "test_start_uses_group_and_wait_timeout_does_not_hide_live_child",
+          "duration_s": 0.039,
+          "outcome": "PASSED"
+        },
+        {
+          "name": "test_foreign_record_cannot_be_signalled",
+          "duration_s": 0.004,
+          "outcome": "PASSED"
+        },
+        {
+          "name": "test_duplicate_component_does_not_start_again",
+          "duration_s": 0.004,
+          "outcome": "PASSED"
+        },
+        {
+          "name": "test_reuse_requires_same_command_environment_and_identity",
+          "duration_s": 0.004,
+          "outcome": "PASSED"
+        },
+        {
+          "name": "test_explicit_handle_transfer_changes_only_current_owner",
+          "duration_s": 0.006,
+          "outcome": "PASSED"
+        },
+        {
+          "name": "test_load_source_without_ros",
+          "duration_s": 0.296,
+          "outcome": "PASSED"
+        },
+        {
+          "name": "test_malformed_yaml",
+          "duration_s": 0.001,
+          "outcome": "PASSED"
+        },
+        {
+          "name": "test_explicit_workspace",
+          "duration_s": 0.0,
+          "outcome": "PASSED"
+        },
+        {
+          "name": "test_invalid_profiles_fail_fast[duplicate]",
+          "duration_s": 0.299,
+          "outcome": "PASSED"
+        },
+        {
+          "name": "test_invalid_profiles_fail_fast[runner]",
+          "duration_s": 0.299,
+          "outcome": "PASSED"
+        },
+        {
+          "name": "test_invalid_profiles_fail_fast[check]",
+          "duration_s": 0.301,
+          "outcome": "PASSED"
+        },
+        {
+          "name": "test_invalid_profiles_fail_fast[source]",
+          "duration_s": 0.305,
+          "outcome": "PASSED"
+        },
+        {
+          "name": "test_invalid_profiles_fail_fast[launch]",
+          "duration_s": 0.317,
+          "outcome": "PASSED"
+        },
+        {
+          "name": "test_invalid_profiles_fail_fast[motion]",
+          "duration_s": 0.305,
+          "outcome": "PASSED"
+        },
+        {
+          "name": "test_invalid_profiles_fail_fast[legacy]",
+          "duration_s": 0.313,
+          "outcome": "PASSED"
+        },
+        {
+          "name": "test_invalid_profiles_fail_fast[artifact]",
+          "duration_s": 0.301,
+          "outcome": "PASSED"
+        },
+        {
+          "name": "test_invalid_profiles_fail_fast[conflict]",
+          "duration_s": 0.322,
+          "outcome": "PASSED"
+        },
+        {
+          "name": "test_all_entries_have_owner",
+          "duration_s": 0.297,
+          "outcome": "PASSED"
+        },
+        {
+          "name": "test_validate_cli",
+          "duration_s": 0.31,
+          "outcome": "PASSED"
+        },
+        {
+          "name": "test_list_cli",
+          "duration_s": 0.304,
+          "outcome": "PASSED"
+        },
+        {
+          "name": "test_humble_nested_ordered_message_is_yaml_serializable",
+          "duration_s": 0.001,
+          "outcome": "PASSED"
+        },
+        {
+          "name": "test_missing_requested_ros_interface_is_not_readiness_pass",
+          "duration_s": 0.0,
+          "outcome": "PASSED"
+        },
+        {
+          "name": "test_no_ros_returns_not_available_without_import_failure",
+          "duration_s": 0.0,
+          "outcome": "PASSED"
+        },
+        {
+          "name": "test_graph_qos_receive_clock_stale_duplicate_tf_parameters_lifecycle",
+          "duration_s": 0.0,
+          "outcome": "SKIPPED"
+        },
+        {
+          "name": "test_services_positive_rejected_absent_timeout_allowlist",
+          "duration_s": 0.0,
+          "outcome": "SKIPPED"
+        },
+        {
+          "name": "test_fake_actions[success-None]",
+          "duration_s": 0.0,
+          "outcome": "SKIPPED"
+        },
+        {
+          "name": "test_fake_actions[reject-READINESS_FAILED]",
+          "duration_s": 0.0,
+          "outcome": "SKIPPED"
+        },
+        {
+          "name": "test_fake_actions[cancel-TIMEOUT]",
+          "duration_s": 0.0,
+          "outcome": "SKIPPED"
+        },
+        {
+          "name": "test_fake_actions[cancel_rejected-CLEANUP_FAILED]",
+          "duration_s": 0.0,
+          "outcome": "SKIPPED"
+        },
+        {
+          "name": "test_fake_actions[absent-DEPENDENCY_MISSING]",
+          "duration_s": 0.0,
+          "outcome": "SKIPPED"
+        },
+        {
+          "name": "test_shared_runner_real_ros_and_owned_child[ok-COMPLETED]",
+          "duration_s": 0.0,
+          "outcome": "SKIPPED"
+        },
+        {
+          "name": "test_shared_runner_real_ros_and_owned_child[reject-READINESS_FAILED]",
+          "duration_s": 0.0,
+          "outcome": "SKIPPED"
+        },
+        {
+          "name": "test_export_real_map_saver_fake_serialize_localize[False]",
+          "duration_s": 0.0,
+          "outcome": "SKIPPED"
+        },
+        {
+          "name": "test_export_real_map_saver_fake_serialize_localize[True]",
+          "duration_s": 0.0,
+          "outcome": "SKIPPED"
+        },
+        {
+          "name": "test_original_pending_entries_grouped_without_loss",
+          "duration_s": 0.302,
+          "outcome": "PASSED"
+        },
+        {
+          "name": "test_runtime_fault_records_stop_and_cleanup[exit]",
+          "duration_s": 0.059,
+          "outcome": "PASSED"
+        },
+        {
+          "name": "test_runtime_fault_records_stop_and_cleanup[lease]",
+          "duration_s": 0.081,
+          "outcome": "PASSED"
+        },
+        {
+          "name": "test_runtime_fault_records_stop_and_cleanup[timeout]",
+          "duration_s": 0.098,
+          "outcome": "PASSED"
+        },
+        {
+          "name": "test_runtime_fault_records_stop_and_cleanup[interrupt]",
+          "duration_s": 0.079,
+          "outcome": "PASSED"
+        },
+        {
+          "name": "test_unknown_raw_process_output_is_not_saved",
+          "duration_s": 0.119,
+          "outcome": "PASSED"
+        },
+        {
+          "name": "test_structured_observations_cover_all_runtime_surfaces",
+          "duration_s": 0.0,
+          "outcome": "PASSED"
+        },
+        {
+          "name": "test_service_timeout_cancels_future_and_releases_client",
+          "duration_s": 0.0,
+          "outcome": "PASSED"
+        },
+        {
+          "name": "test_state_persisted_before_adapter_and_completed_after_cleanup",
+          "duration_s": 0.288,
+          "outcome": "PASSED"
+        },
+        {
+          "name": "test_missing_adapter_fails_before_first_process",
+          "duration_s": 0.042,
+          "outcome": "PASSED"
+        },
+        {
+          "name": "test_unexpected_child_death_prevents_next_operation",
+          "duration_s": 0.057,
+          "outcome": "PASSED"
+        },
+        {
+          "name": "test_observation_is_not_admission_and_stop_uses_existing_service",
+          "duration_s": 0.0,
+          "outcome": "PASSED"
+        },
+        {
+          "name": "test_dry_run_records_real_session",
+          "duration_s": 0.465,
+          "outcome": "PASSED"
+        },
+        {
+          "name": "test_secret_redaction",
+          "duration_s": 0.001,
+          "outcome": "PASSED"
+        },
+        {
+          "name": "test_environment_allowlist",
+          "duration_s": 0.0,
+          "outcome": "PASSED"
+        },
+        {
+          "name": "test_normal_lifecycle",
+          "duration_s": 0.0,
+          "outcome": "PASSED"
+        },
+        {
+          "name": "test_invalid_transition[CREATED-RUNNING]",
+          "duration_s": 0.0,
+          "outcome": "PASSED"
+        },
+        {
+          "name": "test_invalid_transition[WAITING_USER-COMPLETED]",
+          "duration_s": 0.0,
+          "outcome": "PASSED"
+        },
+        {
+          "name": "test_invalid_transition[CLEANED-STARTING]",
+          "duration_s": 0.0,
+          "outcome": "PASSED"
+        },
+        {
+          "name": "test_signal_runs_existing_stop_before_cleanup_and_restores_handler[2]",
+          "duration_s": 0.049,
+          "outcome": "PASSED"
+        },
+        {
+          "name": "test_signal_runs_existing_stop_before_cleanup_and_restores_handler[15]",
+          "duration_s": 0.048,
+          "outcome": "PASSED"
+        },
+        {
+          "name": "test_single_typed_contract_no_compatibility_view[48.1]",
+          "duration_s": 0.314,
+          "outcome": "PASSED"
+        },
+        {
+          "name": "test_single_typed_contract_no_compatibility_view[48.1-legacy]",
+          "duration_s": 0.323,
+          "outcome": "PASSED"
+        },
+        {
+          "name": "test_single_typed_contract_no_compatibility_view[48.2]",
+          "duration_s": 0.314,
+          "outcome": "PASSED"
+        },
+        {
+          "name": "test_unreviewed_contract_rejected_before_side_effect[condition]",
+          "duration_s": 0.313,
+          "outcome": "PASSED"
+        },
+        {
+          "name": "test_unreviewed_contract_rejected_before_side_effect[operation]",
+          "duration_s": 0.327,
+          "outcome": "PASSED"
+        },
+        {
+          "name": "test_unreviewed_contract_rejected_before_side_effect[argv]",
+          "duration_s": 0.311,
+          "outcome": "PASSED"
+        },
+        {
+          "name": "test_unreviewed_contract_rejected_before_side_effect[cleanup]",
+          "duration_s": 0.316,
+          "outcome": "PASSED"
+        },
+        {
+          "name": "test_unreviewed_contract_rejected_before_side_effect[service]",
+          "duration_s": 0.308,
+          "outcome": "PASSED"
+        },
+        {
+          "name": "test_unreviewed_contract_rejected_before_side_effect[program]",
+          "duration_s": 0.305,
+          "outcome": "PASSED"
+        },
+        {
+          "name": "test_changed_profile_condition_is_unimplemented",
+          "duration_s": 0.312,
+          "outcome": "PASSED"
+        },
+        {
+          "name": "test_isolation_cannot_fall_back[ROS_DOMAIN_ID-0]",
+          "duration_s": 0.358,
+          "outcome": "PASSED"
+        },
+        {
+          "name": "test_isolation_cannot_fall_back[ROS_LOCALHOST_ONLY-0]",
+          "duration_s": 0.36,
+          "outcome": "PASSED"
+        },
+        {
+          "name": "test_isolation_cannot_fall_back[WASHBOT_V2_ROS_TEST-0]",
+          "duration_s": 0.36,
+          "outcome": "PASSED"
+        },
+        {
+          "name": "test_isolation_cannot_fall_back[FINAL_MOTION_CHAIN_READY-1]",
+          "duration_s": 0.353,
+          "outcome": "PASSED"
+        },
+        {
+          "name": "test_isolation_cannot_fall_back[AMENT_PREFIX_PATH-/home/sunrise/ros2_ws/install]",
+          "duration_s": 0.375,
+          "outcome": "PASSED"
+        },
+        {
+          "name": "test_device_production_and_retention_are_explicitly_blocked",
+          "duration_s": 0.313,
+          "outcome": "PASSED"
+        },
+        {
+          "name": "test_failed_ros_open_does_not_cleanup_an_unopened_context",
+          "duration_s": 0.365,
+          "outcome": "PASSED"
+        },
+        {
+          "name": "test_unimplemented_nfc_branch_refused_before_ros_or_processes",
+          "duration_s": 0.368,
+          "outcome": "PASSED"
+        },
+        {
+          "name": "test_real_command_order_and_retention_are_explicit[48.1]",
+          "duration_s": 0.306,
+          "outcome": "PASSED"
+        },
+        {
+          "name": "test_real_command_order_and_retention_are_explicit[48.1-legacy]",
+          "duration_s": 0.316,
+          "outcome": "PASSED"
+        },
+        {
+          "name": "test_real_command_order_and_retention_are_explicit[48.2]",
+          "duration_s": 0.305,
+          "outcome": "PASSED"
+        },
+        {
+          "name": "test_workbay_real_chain[complete-COMPLETED-48.1]",
+          "duration_s": 0.0,
+          "outcome": "SKIPPED"
+        },
+        {
+          "name": "test_workbay_real_chain[complete-COMPLETED-48.1-legacy]",
+          "duration_s": 0.0,
+          "outcome": "SKIPPED"
+        },
+        {
+          "name": "test_workbay_real_chain[complete-COMPLETED-48.2]",
+          "duration_s": 0.0,
+          "outcome": "SKIPPED"
+        },
+        {
+          "name": "test_workbay_real_chain[readiness_reject-READINESS_FAILED-48.1]",
+          "duration_s": 0.0,
+          "outcome": "SKIPPED"
+        },
+        {
+          "name": "test_workbay_real_chain[readiness_reject-READINESS_FAILED-48.1-legacy]",
+          "duration_s": 0.0,
+          "outcome": "SKIPPED"
+        },
+        {
+          "name": "test_workbay_real_chain[readiness_reject-READINESS_FAILED-48.2]",
+          "duration_s": 0.0,
+          "outcome": "SKIPPED"
+        },
+        {
+          "name": "test_workbay_real_chain[service_reject-READINESS_FAILED-48.1]",
+          "duration_s": 0.0,
+          "outcome": "SKIPPED"
+        },
+        {
+          "name": "test_workbay_real_chain[service_reject-READINESS_FAILED-48.1-legacy]",
+          "duration_s": 0.0,
+          "outcome": "SKIPPED"
+        },
+        {
+          "name": "test_workbay_real_chain[service_reject-READINESS_FAILED-48.2]",
+          "duration_s": 0.0,
+          "outcome": "SKIPPED"
+        },
+        {
+          "name": "test_workbay_real_chain[service_timeout-TIMEOUT-48.1]",
+          "duration_s": 0.0,
+          "outcome": "SKIPPED"
+        },
+        {
+          "name": "test_workbay_real_chain[service_timeout-TIMEOUT-48.1-legacy]",
+          "duration_s": 0.0,
+          "outcome": "SKIPPED"
+        },
+        {
+          "name": "test_workbay_real_chain[service_timeout-TIMEOUT-48.2]",
+          "duration_s": 0.0,
+          "outcome": "SKIPPED"
+        },
+        {
+          "name": "test_workbay_real_chain[data_stop-READINESS_FAILED-48.1]",
+          "duration_s": 0.0,
+          "outcome": "SKIPPED"
+        },
+        {
+          "name": "test_workbay_real_chain[data_stop-READINESS_FAILED-48.1-legacy]",
+          "duration_s": 0.0,
+          "outcome": "SKIPPED"
+        },
+        {
+          "name": "test_workbay_real_chain[data_stop-READINESS_FAILED-48.2]",
+          "duration_s": 0.0,
+          "outcome": "SKIPPED"
+        },
+        {
+          "name": "test_workbay_real_chain[status_stop-READINESS_FAILED-48.1]",
+          "duration_s": 0.0,
+          "outcome": "SKIPPED"
+        },
+        {
+          "name": "test_workbay_real_chain[status_stop-READINESS_FAILED-48.1-legacy]",
+          "duration_s": 0.0,
+          "outcome": "SKIPPED"
+        },
+        {
+          "name": "test_workbay_real_chain[status_stop-READINESS_FAILED-48.2]",
+          "duration_s": 0.0,
+          "outcome": "SKIPPED"
+        },
+        {
+          "name": "test_workbay_real_chain[stale_header-READINESS_FAILED-48.1]",
+          "duration_s": 0.0,
+          "outcome": "SKIPPED"
+        },
+        {
+          "name": "test_workbay_real_chain[stale_header-READINESS_FAILED-48.1-legacy]",
+          "duration_s": 0.0,
+          "outcome": "SKIPPED"
+        },
+        {
+          "name": "test_workbay_real_chain[stale_header-READINESS_FAILED-48.2]",
+          "duration_s": 0.0,
+          "outcome": "SKIPPED"
+        },
+        {
+          "name": "test_workbay_real_chain[session_mismatch-READINESS_FAILED-48.1]",
+          "duration_s": 0.0,
+          "outcome": "SKIPPED"
+        },
+        {
+          "name": "test_workbay_real_chain[session_mismatch-READINESS_FAILED-48.1-legacy]",
+          "duration_s": 0.0,
+          "outcome": "SKIPPED"
+        },
+        {
+          "name": "test_workbay_real_chain[session_mismatch-READINESS_FAILED-48.2]",
+          "duration_s": 0.0,
+          "outcome": "SKIPPED"
+        },
+        {
+          "name": "test_workbay_real_chain[generation_mismatch-READINESS_FAILED-48.1]",
+          "duration_s": 0.0,
+          "outcome": "SKIPPED"
+        },
+        {
+          "name": "test_workbay_real_chain[generation_mismatch-READINESS_FAILED-48.1-legacy]",
+          "duration_s": 0.0,
+          "outcome": "SKIPPED"
+        },
+        {
+          "name": "test_workbay_real_chain[generation_mismatch-READINESS_FAILED-48.2]",
+          "duration_s": 0.0,
+          "outcome": "SKIPPED"
+        },
+        {
+          "name": "test_workbay_real_chain[process_exit-CLEANUP_FAILED-48.1]",
+          "duration_s": 0.0,
+          "outcome": "SKIPPED"
+        },
+        {
+          "name": "test_workbay_real_chain[process_exit-CLEANUP_FAILED-48.1-legacy]",
+          "duration_s": 0.0,
+          "outcome": "SKIPPED"
+        },
+        {
+          "name": "test_workbay_real_chain[process_exit-CLEANUP_FAILED-48.2]",
+          "duration_s": 0.0,
+          "outcome": "SKIPPED"
+        },
+        {
+          "name": "test_workbay_real_chain[cancel-USER_ABORT-48.1]",
+          "duration_s": 0.0,
+          "outcome": "SKIPPED"
+        },
+        {
+          "name": "test_workbay_real_chain[cancel-USER_ABORT-48.1-legacy]",
+          "duration_s": 0.0,
+          "outcome": "SKIPPED"
+        },
+        {
+          "name": "test_workbay_real_chain[cancel-USER_ABORT-48.2]",
+          "duration_s": 0.0,
+          "outcome": "SKIPPED"
+        },
+        {
+          "name": "test_workbay_real_chain[cancel_unconfirmed-CLEANUP_FAILED-48.1]",
+          "duration_s": 0.0,
+          "outcome": "SKIPPED"
+        },
+        {
+          "name": "test_workbay_real_chain[cancel_unconfirmed-CLEANUP_FAILED-48.1-legacy]",
+          "duration_s": 0.0,
+          "outcome": "SKIPPED"
+        },
+        {
+          "name": "test_workbay_real_chain[cancel_unconfirmed-CLEANUP_FAILED-48.2]",
+          "duration_s": 0.0,
+          "outcome": "SKIPPED"
+        },
+        {
+          "name": "test_workbay_real_chain[cancel_nonzero-CLEANUP_FAILED-48.1]",
+          "duration_s": 0.0,
+          "outcome": "SKIPPED"
+        },
+        {
+          "name": "test_workbay_real_chain[cancel_nonzero-CLEANUP_FAILED-48.1-legacy]",
+          "duration_s": 0.0,
+          "outcome": "SKIPPED"
+        },
+        {
+          "name": "test_workbay_real_chain[cancel_nonzero-CLEANUP_FAILED-48.2]",
+          "duration_s": 0.0,
+          "outcome": "SKIPPED"
+        },
+        {
+          "name": "test_workbay_real_chain[abort_reject-CLEANUP_FAILED-48.1]",
+          "duration_s": 0.0,
+          "outcome": "SKIPPED"
+        },
+        {
+          "name": "test_workbay_real_chain[abort_reject-CLEANUP_FAILED-48.1-legacy]",
+          "duration_s": 0.0,
+          "outcome": "SKIPPED"
+        },
+        {
+          "name": "test_workbay_real_chain[abort_reject-CLEANUP_FAILED-48.2]",
+          "duration_s": 0.0,
+          "outcome": "SKIPPED"
+        },
+        {
+          "name": "test_user_gate_refusal_before_task[48.1]",
+          "duration_s": 0.0,
+          "outcome": "SKIPPED"
+        },
+        {
+          "name": "test_user_gate_refusal_before_task[48.1-legacy]",
+          "duration_s": 0.0,
+          "outcome": "SKIPPED"
+        },
+        {
+          "name": "test_user_gate_refusal_before_task[48.2]",
+          "duration_s": 0.0,
+          "outcome": "SKIPPED"
+        },
+        {
+          "name": "test_external_fake_base_reused_and_never_killed",
+          "duration_s": 0.0,
+          "outcome": "SKIPPED"
+        },
+        {
+          "name": "test_unrelated_external_process_is_rejected_and_survives",
+          "duration_s": 0.0,
+          "outcome": "SKIPPED"
+        },
+        {
+          "name": "test_receive_lease_survives_slow_evidence_writes[48.1]",
+          "duration_s": 0.0,
+          "outcome": "SKIPPED"
+        },
+        {
+          "name": "test_receive_lease_survives_slow_evidence_writes[48.1-legacy]",
+          "duration_s": 0.0,
+          "outcome": "SKIPPED"
+        },
+        {
+          "name": "test_receive_lease_survives_slow_evidence_writes[48.2]",
+          "duration_s": 0.0,
+          "outcome": "SKIPPED"
+        }
+      ]
+    },
+    "local_ros_matrix": {
+      "source": "/home/yuandong/work/washbot_follow_evidence_20261012/clients-release.xml",
+      "sha256": "f7266cd616ea1b5005650633e8b7b9f1f5ddd1c2a1fbbd5c7ac787e13e1572da",
+      "tested_code_commit": "1bedccbf096e2c23c19138e0bf0cb79508dc4e2a",
+      "scope": "50 workbay plus 11 existing isolated ROS cases",
+      "tests": 61,
+      "passed": 61,
+      "skipped": 0,
+      "failures": 0,
+      "errors": 0,
+      "duration_s": 247.899,
+      "timestamp": "2026-10-12T17:54:14.092606",
+      "cases": [
+        {
+          "name": "test_workbay_real_chain[complete-COMPLETED-48.1]",
+          "duration_s": 3.901,
+          "outcome": "PASSED"
+        },
+        {
+          "name": "test_workbay_real_chain[complete-COMPLETED-48.1-legacy]",
+          "duration_s": 3.809,
+          "outcome": "PASSED"
+        },
+        {
+          "name": "test_workbay_real_chain[complete-COMPLETED-48.2]",
+          "duration_s": 3.499,
+          "outcome": "PASSED"
+        },
+        {
+          "name": "test_workbay_real_chain[readiness_reject-READINESS_FAILED-48.1]",
+          "duration_s": 1.805,
+          "outcome": "PASSED"
+        },
+        {
+          "name": "test_workbay_real_chain[readiness_reject-READINESS_FAILED-48.1-legacy]",
+          "duration_s": 9.859,
+          "outcome": "PASSED"
+        },
+        {
+          "name": "test_workbay_real_chain[readiness_reject-READINESS_FAILED-48.2]",
+          "duration_s": 10.15,
+          "outcome": "PASSED"
+        },
+        {
+          "name": "test_workbay_real_chain[service_reject-READINESS_FAILED-48.1]",
+          "duration_s": 3.025,
+          "outcome": "PASSED"
+        },
+        {
+          "name": "test_workbay_real_chain[service_reject-READINESS_FAILED-48.1-legacy]",
+          "duration_s": 2.671,
+          "outcome": "PASSED"
+        },
+        {
+          "name": "test_workbay_real_chain[service_reject-READINESS_FAILED-48.2]",
+          "duration_s": 2.374,
+          "outcome": "PASSED"
+        },
+        {
+          "name": "test_workbay_real_chain[service_timeout-TIMEOUT-48.1]",
+          "duration_s": 3.61,
+          "outcome": "PASSED"
+        },
+        {
+          "name": "test_workbay_real_chain[service_timeout-TIMEOUT-48.1-legacy]",
+          "duration_s": 3.503,
+          "outcome": "PASSED"
+        },
+        {
+          "name": "test_workbay_real_chain[service_timeout-TIMEOUT-48.2]",
+          "duration_s": 3.173,
+          "outcome": "PASSED"
+        },
+        {
+          "name": "test_workbay_real_chain[data_stop-READINESS_FAILED-48.1]",
+          "duration_s": 3.421,
+          "outcome": "PASSED"
+        },
+        {
+          "name": "test_workbay_real_chain[data_stop-READINESS_FAILED-48.1-legacy]",
+          "duration_s": 3.467,
+          "outcome": "PASSED"
+        },
+        {
+          "name": "test_workbay_real_chain[data_stop-READINESS_FAILED-48.2]",
+          "duration_s": 2.993,
+          "outcome": "PASSED"
+        },
+        {
+          "name": "test_workbay_real_chain[status_stop-READINESS_FAILED-48.1]",
+          "duration_s": 4.06,
+          "outcome": "PASSED"
+        },
+        {
+          "name": "test_workbay_real_chain[status_stop-READINESS_FAILED-48.1-legacy]",
+          "duration_s": 3.581,
+          "outcome": "PASSED"
+        },
+        {
+          "name": "test_workbay_real_chain[status_stop-READINESS_FAILED-48.2]",
+          "duration_s": 4.102,
+          "outcome": "PASSED"
+        },
+        {
+          "name": "test_workbay_real_chain[stale_header-READINESS_FAILED-48.1]",
+          "duration_s": 3.728,
+          "outcome": "PASSED"
+        },
+        {
+          "name": "test_workbay_real_chain[stale_header-READINESS_FAILED-48.1-legacy]",
+          "duration_s": 3.124,
+          "outcome": "PASSED"
+        },
+        {
+          "name": "test_workbay_real_chain[stale_header-READINESS_FAILED-48.2]",
+          "duration_s": 3.453,
+          "outcome": "PASSED"
+        },
+        {
+          "name": "test_workbay_real_chain[session_mismatch-READINESS_FAILED-48.1]",
+          "duration_s": 3.137,
+          "outcome": "PASSED"
+        },
+        {
+          "name": "test_workbay_real_chain[session_mismatch-READINESS_FAILED-48.1-legacy]",
+          "duration_s": 2.878,
+          "outcome": "PASSED"
+        },
+        {
+          "name": "test_workbay_real_chain[session_mismatch-READINESS_FAILED-48.2]",
+          "duration_s": 8.531,
+          "outcome": "PASSED"
+        },
+        {
+          "name": "test_workbay_real_chain[generation_mismatch-READINESS_FAILED-48.1]",
+          "duration_s": 8.494,
+          "outcome": "PASSED"
+        },
+        {
+          "name": "test_workbay_real_chain[generation_mismatch-READINESS_FAILED-48.1-legacy]",
+          "duration_s": 2.809,
+          "outcome": "PASSED"
+        },
+        {
+          "name": "test_workbay_real_chain[generation_mismatch-READINESS_FAILED-48.2]",
+          "duration_s": 2.793,
+          "outcome": "PASSED"
+        },
+        {
+          "name": "test_workbay_real_chain[process_exit-CLEANUP_FAILED-48.1]",
+          "duration_s": 3.916,
+          "outcome": "PASSED"
+        },
+        {
+          "name": "test_workbay_real_chain[process_exit-CLEANUP_FAILED-48.1-legacy]",
+          "duration_s": 3.558,
+          "outcome": "PASSED"
+        },
+        {
+          "name": "test_workbay_real_chain[process_exit-CLEANUP_FAILED-48.2]",
+          "duration_s": 3.166,
+          "outcome": "PASSED"
+        },
+        {
+          "name": "test_workbay_real_chain[cancel-USER_ABORT-48.1]",
+          "duration_s": 2.988,
+          "outcome": "PASSED"
+        },
+        {
+          "name": "test_workbay_real_chain[cancel-USER_ABORT-48.1-legacy]",
+          "duration_s": 2.705,
+          "outcome": "PASSED"
+        },
+        {
+          "name": "test_workbay_real_chain[cancel-USER_ABORT-48.2]",
+          "duration_s": 2.344,
+          "outcome": "PASSED"
+        },
+        {
+          "name": "test_workbay_real_chain[cancel_unconfirmed-CLEANUP_FAILED-48.1]",
+          "duration_s": 4.917,
+          "outcome": "PASSED"
+        },
+        {
+          "name": "test_workbay_real_chain[cancel_unconfirmed-CLEANUP_FAILED-48.1-legacy]",
+          "duration_s": 4.201,
+          "outcome": "PASSED"
+        },
+        {
+          "name": "test_workbay_real_chain[cancel_unconfirmed-CLEANUP_FAILED-48.2]",
+          "duration_s": 4.237,
+          "outcome": "PASSED"
+        },
+        {
+          "name": "test_workbay_real_chain[cancel_nonzero-CLEANUP_FAILED-48.1]",
+          "duration_s": 4.925,
+          "outcome": "PASSED"
+        },
+        {
+          "name": "test_workbay_real_chain[cancel_nonzero-CLEANUP_FAILED-48.1-legacy]",
+          "duration_s": 4.526,
+          "outcome": "PASSED"
+        },
+        {
+          "name": "test_workbay_real_chain[cancel_nonzero-CLEANUP_FAILED-48.2]",
+          "duration_s": 4.23,
+          "outcome": "PASSED"
+        },
+        {
+          "name": "test_workbay_real_chain[abort_reject-CLEANUP_FAILED-48.1]",
+          "duration_s": 4.911,
+          "outcome": "PASSED"
+        },
+        {
+          "name": "test_workbay_real_chain[abort_reject-CLEANUP_FAILED-48.1-legacy]",
+          "duration_s": 4.26,
+          "outcome": "PASSED"
+        },
+        {
+          "name": "test_workbay_real_chain[abort_reject-CLEANUP_FAILED-48.2]",
+          "duration_s": 4.265,
+          "outcome": "PASSED"
+        },
+        {
+          "name": "test_user_gate_refusal_before_task[48.1]",
+          "duration_s": 2.559,
+          "outcome": "PASSED"
+        },
+        {
+          "name": "test_user_gate_refusal_before_task[48.1-legacy]",
+          "duration_s": 2.563,
+          "outcome": "PASSED"
+        },
+        {
+          "name": "test_user_gate_refusal_before_task[48.2]",
+          "duration_s": 2.081,
+          "outcome": "PASSED"
+        },
+        {
+          "name": "test_external_fake_base_reused_and_never_killed",
+          "duration_s": 3.439,
+          "outcome": "PASSED"
+        },
+        {
+          "name": "test_unrelated_external_process_is_rejected_and_survives",
+          "duration_s": 0.506,
+          "outcome": "PASSED"
+        },
+        {
+          "name": "test_receive_lease_survives_slow_evidence_writes[48.1]",
+          "duration_s": 4.637,
+          "outcome": "PASSED"
+        },
+        {
+          "name": "test_receive_lease_survives_slow_evidence_writes[48.1-legacy]",
+          "duration_s": 7.799,
+          "outcome": "PASSED"
+        },
+        {
+          "name": "test_receive_lease_survives_slow_evidence_writes[48.2]",
+          "duration_s": 9.529,
+          "outcome": "PASSED"
+        },
+        {
+          "name": "test_graph_qos_receive_clock_stale_duplicate_tf_parameters_lifecycle",
+          "duration_s": 3.987,
+          "outcome": "PASSED"
+        },
+        {
+          "name": "test_services_positive_rejected_absent_timeout_allowlist",
+          "duration_s": 2.032,
+          "outcome": "PASSED"
+        },
+        {
+          "name": "test_fake_actions[success-None]",
+          "duration_s": 1.581,
+          "outcome": "PASSED"
+        },
+        {
+          "name": "test_fake_actions[reject-READINESS_FAILED]",
+          "duration_s": 1.579,
+          "outcome": "PASSED"
+        },
+        {
+          "name": "test_fake_actions[cancel-TIMEOUT]",
+          "duration_s": 1.883,
+          "outcome": "PASSED"
+        },
+        {
+          "name": "test_fake_actions[cancel_rejected-CLEANUP_FAILED]",
+          "duration_s": 1.88,
+          "outcome": "PASSED"
+        },
+        {
+          "name": "test_fake_actions[absent-DEPENDENCY_MISSING]",
+          "duration_s": 1.828,
+          "outcome": "PASSED"
+        },
+        {
+          "name": "test_shared_runner_real_ros_and_owned_child[ok-COMPLETED]",
+          "duration_s": 1.661,
+          "outcome": "PASSED"
+        },
+        {
+          "name": "test_shared_runner_real_ros_and_owned_child[reject-READINESS_FAILED]",
+          "duration_s": 1.636,
+          "outcome": "PASSED"
+        },
+        {
+          "name": "test_export_real_map_saver_fake_serialize_localize[False]",
+          "duration_s": 7.526,
+          "outcome": "PASSED"
+        },
+        {
+          "name": "test_export_real_map_saver_fake_serialize_localize[True]",
+          "duration_s": 17.749,
+          "outcome": "PASSED"
+        }
+      ]
+    },
+    "local_final_code_smoke": {
+      "source": "/home/yuandong/work/washbot_follow_evidence_20261012/guard-release.xml",
+      "sha256": "8891cd1c927197b500408389965a3cc4fc311ab106146d07fecef46d023ba09c",
+      "tested_code_commit": "7705f9e5b20a9629a70116b45beb8cba2e1da448",
+      "scope": "3 complete + 3 slow evidence writes; 44 deselected",
+      "tests": 6,
+      "passed": 6,
+      "skipped": 0,
+      "failures": 0,
+      "errors": 0,
+      "duration_s": 24.977,
+      "timestamp": "2026-10-12T18:01:14.301310",
+      "cases": [
+        {
+          "name": "test_workbay_real_chain[complete-COMPLETED-48.1]",
+          "duration_s": 4.08,
+          "outcome": "PASSED"
+        },
+        {
+          "name": "test_workbay_real_chain[complete-COMPLETED-48.1-legacy]",
+          "duration_s": 3.757,
+          "outcome": "PASSED"
+        },
+        {
+          "name": "test_workbay_real_chain[complete-COMPLETED-48.2]",
+          "duration_s": 3.441,
+          "outcome": "PASSED"
+        },
+        {
+          "name": "test_receive_lease_survives_slow_evidence_writes[48.1]",
+          "duration_s": 4.623,
+          "outcome": "PASSED"
+        },
+        {
+          "name": "test_receive_lease_survives_slow_evidence_writes[48.1-legacy]",
+          "duration_s": 4.683,
+          "outcome": "PASSED"
+        },
+        {
+          "name": "test_receive_lease_survives_slow_evidence_writes[48.2]",
+          "duration_s": 4.371,
+          "outcome": "PASSED"
+        }
+      ]
+    },
+    "arm_ros_matrix": {
+      "source": "/home/yuandong/work/washbot_follow_evidence_20261012/arm-delivery/resume_clients/ros-tests.xml",
+      "sha256": "d38b22a49d7c97034d1a68b178bdaaef630e25134eb569ca5afaa77f0f22d661",
+      "tested_code_commit": "1bedccbf096e2c23c19138e0bf0cb79508dc4e2a",
+      "scope": "installed V2: 50 workbay plus 11 existing isolated ROS cases",
+      "tests": 61,
+      "passed": 61,
+      "skipped": 0,
+      "failures": 0,
+      "errors": 0,
+      "duration_s": 859.731,
+      "timestamp": "2026-10-12T17:51:01.623338",
+      "cases": [
+        {
+          "name": "test_workbay_real_chain[complete-COMPLETED-48.1]",
+          "duration_s": 17.879,
+          "outcome": "PASSED"
+        },
+        {
+          "name": "test_workbay_real_chain[complete-COMPLETED-48.1-legacy]",
+          "duration_s": 15.119,
+          "outcome": "PASSED"
+        },
+        {
+          "name": "test_workbay_real_chain[complete-COMPLETED-48.2]",
+          "duration_s": 15.255,
+          "outcome": "PASSED"
+        },
+        {
+          "name": "test_workbay_real_chain[readiness_reject-READINESS_FAILED-48.1]",
+          "duration_s": 12.345,
+          "outcome": "PASSED"
+        },
+        {
+          "name": "test_workbay_real_chain[readiness_reject-READINESS_FAILED-48.1-legacy]",
+          "duration_s": 20.861,
+          "outcome": "PASSED"
+        },
+        {
+          "name": "test_workbay_real_chain[readiness_reject-READINESS_FAILED-48.2]",
+          "duration_s": 20.697,
+          "outcome": "PASSED"
+        },
+        {
+          "name": "test_workbay_real_chain[service_reject-READINESS_FAILED-48.1]",
+          "duration_s": 15.846,
+          "outcome": "PASSED"
+        },
+        {
+          "name": "test_workbay_real_chain[service_reject-READINESS_FAILED-48.1-legacy]",
+          "duration_s": 15.14,
+          "outcome": "PASSED"
+        },
+        {
+          "name": "test_workbay_real_chain[service_reject-READINESS_FAILED-48.2]",
+          "duration_s": 13.806,
+          "outcome": "PASSED"
+        },
+        {
+          "name": "test_workbay_real_chain[service_timeout-TIMEOUT-48.1]",
+          "duration_s": 16.928,
+          "outcome": "PASSED"
+        },
+        {
+          "name": "test_workbay_real_chain[service_timeout-TIMEOUT-48.1-legacy]",
+          "duration_s": 16.384,
+          "outcome": "PASSED"
+        },
+        {
+          "name": "test_workbay_real_chain[service_timeout-TIMEOUT-48.2]",
+          "duration_s": 15.796,
+          "outcome": "PASSED"
+        },
+        {
+          "name": "test_workbay_real_chain[data_stop-READINESS_FAILED-48.1]",
+          "duration_s": 18.525,
+          "outcome": "PASSED"
+        },
+        {
+          "name": "test_workbay_real_chain[data_stop-READINESS_FAILED-48.1-legacy]",
+          "duration_s": 15.891,
+          "outcome": "PASSED"
+        },
+        {
+          "name": "test_workbay_real_chain[data_stop-READINESS_FAILED-48.2]",
+          "duration_s": 15.664,
+          "outcome": "PASSED"
+        },
+        {
+          "name": "test_workbay_real_chain[status_stop-READINESS_FAILED-48.1]",
+          "duration_s": 17.523,
+          "outcome": "PASSED"
+        },
+        {
+          "name": "test_workbay_real_chain[status_stop-READINESS_FAILED-48.1-legacy]",
+          "duration_s": 16.109,
+          "outcome": "PASSED"
+        },
+        {
+          "name": "test_workbay_real_chain[status_stop-READINESS_FAILED-48.2]",
+          "duration_s": 15.837,
+          "outcome": "PASSED"
+        },
+        {
+          "name": "test_workbay_real_chain[stale_header-READINESS_FAILED-48.1]",
+          "duration_s": 16.398,
+          "outcome": "PASSED"
+        },
+        {
+          "name": "test_workbay_real_chain[stale_header-READINESS_FAILED-48.1-legacy]",
+          "duration_s": 15.113,
+          "outcome": "PASSED"
+        },
+        {
+          "name": "test_workbay_real_chain[stale_header-READINESS_FAILED-48.2]",
+          "duration_s": 15.88,
+          "outcome": "PASSED"
+        },
+        {
+          "name": "test_workbay_real_chain[session_mismatch-READINESS_FAILED-48.1]",
+          "duration_s": 16.581,
+          "outcome": "PASSED"
+        },
+        {
+          "name": "test_workbay_real_chain[session_mismatch-READINESS_FAILED-48.1-legacy]",
+          "duration_s": 15.713,
+          "outcome": "PASSED"
+        },
+        {
+          "name": "test_workbay_real_chain[session_mismatch-READINESS_FAILED-48.2]",
+          "duration_s": 16.389,
+          "outcome": "PASSED"
+        },
+        {
+          "name": "test_workbay_real_chain[generation_mismatch-READINESS_FAILED-48.1]",
+          "duration_s": 16.808,
+          "outcome": "PASSED"
+        },
+        {
+          "name": "test_workbay_real_chain[generation_mismatch-READINESS_FAILED-48.1-legacy]",
+          "duration_s": 15.518,
+          "outcome": "PASSED"
+        },
+        {
+          "name": "test_workbay_real_chain[generation_mismatch-READINESS_FAILED-48.2]",
+          "duration_s": 14.881,
+          "outcome": "PASSED"
+        },
+        {
+          "name": "test_workbay_real_chain[process_exit-CLEANUP_FAILED-48.1]",
+          "duration_s": 16.295,
+          "outcome": "PASSED"
+        },
+        {
+          "name": "test_workbay_real_chain[process_exit-CLEANUP_FAILED-48.1-legacy]",
+          "duration_s": 16.32,
+          "outcome": "PASSED"
+        },
+        {
+          "name": "test_workbay_real_chain[process_exit-CLEANUP_FAILED-48.2]",
+          "duration_s": 15.486,
+          "outcome": "PASSED"
+        },
+        {
+          "name": "test_workbay_real_chain[cancel-USER_ABORT-48.1]",
+          "duration_s": 15.814,
+          "outcome": "PASSED"
+        },
+        {
+          "name": "test_workbay_real_chain[cancel-USER_ABORT-48.1-legacy]",
+          "duration_s": 14.464,
+          "outcome": "PASSED"
+        },
+        {
+          "name": "test_workbay_real_chain[cancel-USER_ABORT-48.2]",
+          "duration_s": 14.798,
+          "outcome": "PASSED"
+        },
+        {
+          "name": "test_workbay_real_chain[cancel_unconfirmed-CLEANUP_FAILED-48.1]",
+          "duration_s": 18.051,
+          "outcome": "PASSED"
+        },
+        {
+          "name": "test_workbay_real_chain[cancel_unconfirmed-CLEANUP_FAILED-48.1-legacy]",
+          "duration_s": 15.947,
+          "outcome": "PASSED"
+        },
+        {
+          "name": "test_workbay_real_chain[cancel_unconfirmed-CLEANUP_FAILED-48.2]",
+          "duration_s": 16.644,
+          "outcome": "PASSED"
+        },
+        {
+          "name": "test_workbay_real_chain[cancel_nonzero-CLEANUP_FAILED-48.1]",
+          "duration_s": 19.408,
+          "outcome": "PASSED"
+        },
+        {
+          "name": "test_workbay_real_chain[cancel_nonzero-CLEANUP_FAILED-48.1-legacy]",
+          "duration_s": 17.324,
+          "outcome": "PASSED"
+        },
+        {
+          "name": "test_workbay_real_chain[cancel_nonzero-CLEANUP_FAILED-48.2]",
+          "duration_s": 18.788,
+          "outcome": "PASSED"
+        },
+        {
+          "name": "test_workbay_real_chain[abort_reject-CLEANUP_FAILED-48.1]",
+          "duration_s": 18.524,
+          "outcome": "PASSED"
+        },
+        {
+          "name": "test_workbay_real_chain[abort_reject-CLEANUP_FAILED-48.1-legacy]",
+          "duration_s": 16.917,
+          "outcome": "PASSED"
+        },
+        {
+          "name": "test_workbay_real_chain[abort_reject-CLEANUP_FAILED-48.2]",
+          "duration_s": 17.201,
+          "outcome": "PASSED"
+        },
+        {
+          "name": "test_user_gate_refusal_before_task[48.1]",
+          "duration_s": 15.295,
+          "outcome": "PASSED"
+        },
+        {
+          "name": "test_user_gate_refusal_before_task[48.1-legacy]",
+          "duration_s": 13.517,
+          "outcome": "PASSED"
+        },
+        {
+          "name": "test_user_gate_refusal_before_task[48.2]",
+          "duration_s": 14.01,
+          "outcome": "PASSED"
+        },
+        {
+          "name": "test_external_fake_base_reused_and_never_killed",
+          "duration_s": 14.727,
+          "outcome": "PASSED"
+        },
+        {
+          "name": "test_unrelated_external_process_is_rejected_and_survives",
+          "duration_s": 5.547,
+          "outcome": "PASSED"
+        },
+        {
+          "name": "test_receive_lease_survives_slow_evidence_writes[48.1]",
+          "duration_s": 19.506,
+          "outcome": "PASSED"
+        },
+        {
+          "name": "test_receive_lease_survives_slow_evidence_writes[48.1-legacy]",
+          "duration_s": 16.68,
+          "outcome": "PASSED"
+        },
+        {
+          "name": "test_receive_lease_survives_slow_evidence_writes[48.2]",
+          "duration_s": 16.626,
+          "outcome": "PASSED"
+        },
+        {
+          "name": "test_graph_qos_receive_clock_stale_duplicate_tf_parameters_lifecycle",
+          "duration_s": 4.36,
+          "outcome": "PASSED"
+        },
+        {
+          "name": "test_services_positive_rejected_absent_timeout_allowlist",
+          "duration_s": 2.216,
+          "outcome": "PASSED"
+        },
+        {
+          "name": "test_fake_actions[success-None]",
+          "duration_s": 1.747,
+          "outcome": "PASSED"
+        },
+        {
+          "name": "test_fake_actions[reject-READINESS_FAILED]",
+          "duration_s": 1.724,
+          "outcome": "PASSED"
+        },
+        {
+          "name": "test_fake_actions[cancel-TIMEOUT]",
+          "duration_s": 2.056,
+          "outcome": "PASSED"
+        },
+        {
+          "name": "test_fake_actions[cancel_rejected-CLEANUP_FAILED]",
+          "duration_s": 2.032,
+          "outcome": "PASSED"
+        },
+        {
+          "name": "test_fake_actions[absent-DEPENDENCY_MISSING]",
+          "duration_s": 1.946,
+          "outcome": "PASSED"
+        },
+        {
+          "name": "test_shared_runner_real_ros_and_owned_child[ok-COMPLETED]",
+          "duration_s": 2.17,
+          "outcome": "PASSED"
+        },
+        {
+          "name": "test_shared_runner_real_ros_and_owned_child[reject-READINESS_FAILED]",
+          "duration_s": 2.765,
+          "outcome": "PASSED"
+        },
+        {
+          "name": "test_export_real_map_saver_fake_serialize_localize[False]",
+          "duration_s": 9.619,
+          "outcome": "PASSED"
+        },
+        {
+          "name": "test_export_real_map_saver_fake_serialize_localize[True]",
+          "duration_s": 19.302,
+          "outcome": "PASSED"
+        }
+      ]
+    },
+    "arm_protocol_logic": {
+      "source": "/home/yuandong/work/washbot_follow_evidence_20261012/arm-delivery/resume_clients/protocol-logic.xml",
+      "sha256": "aa08e2c3f6578f96d3b1e4f8222c7d2134586597f23b12d65474a68595c45b89",
+      "tested_code_commit": "1bedccbf096e2c23c19138e0bf0cb79508dc4e2a",
+      "scope": "original unchanged FollowDebugMotionBridge logic; no MCU",
+      "tests": 10,
+      "passed": 10,
+      "skipped": 0,
+      "failures": 0,
+      "errors": 0,
+      "duration_s": 1.828,
+      "timestamp": "2026-10-12T18:05:23.677254",
+      "cases": [
+        {
+          "name": "test_confirmed_still_requires_other_safety_gates",
+          "duration_s": 0.026,
+          "outcome": "PASSED"
+        },
+        {
+          "name": "test_first_ack_confirmed_only_by_link",
+          "duration_s": 0.019,
+          "outcome": "PASSED"
+        },
+        {
+          "name": "test_first_lost_ack_retried_then_confirmed",
+          "duration_s": 0.015,
+          "outcome": "PASSED"
+        },
+        {
+          "name": "test_generation_change_and_repeat_request_restart_handshake",
+          "duration_s": 0.018,
+          "outcome": "PASSED"
+        },
+        {
+          "name": "test_no_link_and_stale_confirmation_revoke_allow",
+          "duration_s": 0.013,
+          "outcome": "PASSED"
+        },
+        {
+          "name": "test_not_ready_neither_sends_nor_confirms",
+          "duration_s": 0.014,
+          "outcome": "PASSED"
+        },
+        {
+          "name": "test_pending_link_loss_still_times_out_without_sending_stale_ack",
+          "duration_s": 0.014,
+          "outcome": "PASSED"
+        },
+        {
+          "name": "test_same_generation_retries_never_faster_than_period",
+          "duration_s": 0.247,
+          "outcome": "PASSED"
+        },
+        {
+          "name": "test_stale_header_cannot_confirm_even_on_new_arrival",
+          "duration_s": 0.012,
+          "outcome": "PASSED"
+        },
+        {
+          "name": "test_timeout_latches_disallowed_and_new_generation_can_retry",
+          "duration_s": 0.273,
+          "outcome": "PASSED"
+        }
+      ]
+    },
+    "arm_final_code_smoke": {
+      "source": "/home/yuandong/work/washbot_follow_evidence_20261012/arm-delivery/resume_final_guard/ros-tests.xml",
+      "sha256": "2e8334717240682adeb83d5f0928eb54474b3f21a73c81008533b47d679dc67a",
+      "tested_code_commit": "bd204aa4d15173aa7837cf33a5dbb2a91890a188",
+      "scope": "installed final V2: 3 complete + 3 slow evidence writes; 44 deselected",
+      "tests": 6,
+      "passed": 6,
+      "skipped": 0,
+      "failures": 0,
+      "errors": 0,
+      "duration_s": 103.098,
+      "timestamp": "2026-10-12T18:07:57.599180",
+      "cases": [
+        {
+          "name": "test_workbay_real_chain[complete-COMPLETED-48.1]",
+          "duration_s": 20.092,
+          "outcome": "PASSED"
+        },
+        {
+          "name": "test_workbay_real_chain[complete-COMPLETED-48.1-legacy]",
+          "duration_s": 17.225,
+          "outcome": "PASSED"
+        },
+        {
+          "name": "test_workbay_real_chain[complete-COMPLETED-48.2]",
+          "duration_s": 15.854,
+          "outcome": "PASSED"
+        },
+        {
+          "name": "test_receive_lease_survives_slow_evidence_writes[48.1]",
+          "duration_s": 17.821,
+          "outcome": "PASSED"
+        },
+        {
+          "name": "test_receive_lease_survives_slow_evidence_writes[48.1-legacy]",
+          "duration_s": 16.156,
+          "outcome": "PASSED"
+        },
+        {
+          "name": "test_receive_lease_survives_slow_evidence_writes[48.2]",
+          "duration_s": 15.712,
+          "outcome": "PASSED"
+        }
+      ]
+    },
+    "local_legacy_fixture_regression": {
+      "source": "/home/yuandong/work/washbot_follow_evidence_20261012/pool-drain.xml",
+      "sha256": "c2159cd1acea2f253ca338f640c352a712da9a2b7ea1d50062832d29b2bc36dd",
+      "tested_code_commit": "821678bc72fc96d057bb17a86f23b7302f901c40",
+      "scope": "11 existing ROS tests, timer teardown repaired, thread exceptions fail; strict warning option",
+      "tests": 11,
+      "passed": 11,
+      "skipped": 0,
+      "failures": 0,
+      "errors": 0,
+      "duration_s": 41.668,
+      "timestamp": "2026-10-12T18:15:17.763624",
+      "cases": [
+        {
+          "name": "test_graph_qos_receive_clock_stale_duplicate_tf_parameters_lifecycle",
+          "duration_s": 4.009,
+          "outcome": "PASSED"
+        },
+        {
+          "name": "test_services_positive_rejected_absent_timeout_allowlist",
+          "duration_s": 2.033,
+          "outcome": "PASSED"
+        },
+        {
+          "name": "test_fake_actions[success-None]",
+          "duration_s": 1.581,
+          "outcome": "PASSED"
+        },
+        {
+          "name": "test_fake_actions[reject-READINESS_FAILED]",
+          "duration_s": 1.577,
+          "outcome": "PASSED"
+        },
+        {
+          "name": "test_fake_actions[cancel-TIMEOUT]",
+          "duration_s": 1.882,
+          "outcome": "PASSED"
+        },
+        {
+          "name": "test_fake_actions[cancel_rejected-CLEANUP_FAILED]",
+          "duration_s": 1.87,
+          "outcome": "PASSED"
+        },
+        {
+          "name": "test_fake_actions[absent-DEPENDENCY_MISSING]",
+          "duration_s": 1.825,
+          "outcome": "PASSED"
+        },
+        {
+          "name": "test_shared_runner_real_ros_and_owned_child[ok-COMPLETED]",
+          "duration_s": 1.655,
+          "outcome": "PASSED"
+        },
+        {
+          "name": "test_shared_runner_real_ros_and_owned_child[reject-READINESS_FAILED]",
+          "duration_s": 1.635,
+          "outcome": "PASSED"
+        },
+        {
+          "name": "test_export_real_map_saver_fake_serialize_localize[False]",
+          "duration_s": 6.831,
+          "outcome": "PASSED"
+        },
+        {
+          "name": "test_export_real_map_saver_fake_serialize_localize[True]",
+          "duration_s": 16.481,
+          "outcome": "PASSED"
+        }
+      ]
+    },
+    "arm_legacy_fixture_regression": {
+      "source": "/home/yuandong/work/washbot_follow_evidence_20261012/arm-delivery/resume_pool_drain/legacy-ros.xml",
+      "sha256": "906904529ba0a54dbacf200d55dba50b3784b64ad5cbc484f26e82df10a39078",
+      "tested_code_commit": "821678bc72fc96d057bb17a86f23b7302f901c40",
+      "scope": "11 existing ROS tests, timer teardown repaired, thread exceptions fail; strict warning option",
+      "tests": 11,
+      "passed": 11,
+      "skipped": 0,
+      "failures": 0,
+      "errors": 0,
+      "duration_s": 52.678,
+      "timestamp": "2026-10-12T18:15:43.657169",
+      "cases": [
+        {
+          "name": "test_graph_qos_receive_clock_stale_duplicate_tf_parameters_lifecycle",
+          "duration_s": 4.44,
+          "outcome": "PASSED"
+        },
+        {
+          "name": "test_services_positive_rejected_absent_timeout_allowlist",
+          "duration_s": 2.219,
+          "outcome": "PASSED"
+        },
+        {
+          "name": "test_fake_actions[success-None]",
+          "duration_s": 1.727,
+          "outcome": "PASSED"
+        },
+        {
+          "name": "test_fake_actions[reject-READINESS_FAILED]",
+          "duration_s": 1.69,
+          "outcome": "PASSED"
+        },
+        {
+          "name": "test_fake_actions[cancel-TIMEOUT]",
+          "duration_s": 2.033,
+          "outcome": "PASSED"
+        },
+        {
+          "name": "test_fake_actions[cancel_rejected-CLEANUP_FAILED]",
+          "duration_s": 2.047,
+          "outcome": "PASSED"
+        },
+        {
+          "name": "test_fake_actions[absent-DEPENDENCY_MISSING]",
+          "duration_s": 1.967,
+          "outcome": "PASSED"
+        },
+        {
+          "name": "test_shared_runner_real_ros_and_owned_child[ok-COMPLETED]",
+          "duration_s": 2.116,
+          "outcome": "PASSED"
+        },
+        {
+          "name": "test_shared_runner_real_ros_and_owned_child[reject-READINESS_FAILED]",
+          "duration_s": 1.993,
+          "outcome": "PASSED"
+        },
+        {
+          "name": "test_export_real_map_saver_fake_serialize_localize[False]",
+          "duration_s": 10.127,
+          "outcome": "PASSED"
+        },
+        {
+          "name": "test_export_real_map_saver_fake_serialize_localize[True]",
+          "duration_s": 19.616,
+          "outcome": "PASSED"
+        }
+      ]
+    },
+    "arm_final_code_guards": {
+      "source": "/home/yuandong/work/washbot_follow_evidence_20261012/arm-delivery/resume_final_guard/workbay-guards.xml",
+      "sha256": "a92f5b4326c3ed65be53e34320b3dfbdf46e5f72e3d883f1743350885af48f5d",
+      "tested_code_commit": "bd204aa4d15173aa7837cf33a5dbb2a91890a188",
+      "scope": "18 workbay boundary regressions including NFC rejection",
+      "tests": 18,
+      "passed": 18,
+      "skipped": 0,
+      "failures": 0,
+      "errors": 0,
+      "duration_s": 92.391,
+      "timestamp": "2026-10-12T18:10:35.510179",
+      "cases": [
+        {
+          "name": "test_single_typed_contract_no_compatibility_view[48.1]",
+          "duration_s": 5.455,
+          "outcome": "PASSED"
+        },
+        {
+          "name": "test_single_typed_contract_no_compatibility_view[48.1-legacy]",
+          "duration_s": 4.985,
+          "outcome": "PASSED"
+        },
+        {
+          "name": "test_single_typed_contract_no_compatibility_view[48.2]",
+          "duration_s": 4.983,
+          "outcome": "PASSED"
+        },
+        {
+          "name": "test_unreviewed_contract_rejected_before_side_effect[condition]",
+          "duration_s": 4.971,
+          "outcome": "PASSED"
+        },
+        {
+          "name": "test_unreviewed_contract_rejected_before_side_effect[operation]",
+          "duration_s": 4.971,
+          "outcome": "PASSED"
+        },
+        {
+          "name": "test_unreviewed_contract_rejected_before_side_effect[argv]",
+          "duration_s": 4.977,
+          "outcome": "PASSED"
+        },
+        {
+          "name": "test_unreviewed_contract_rejected_before_side_effect[cleanup]",
+          "duration_s": 4.958,
+          "outcome": "PASSED"
+        },
+        {
+          "name": "test_unreviewed_contract_rejected_before_side_effect[service]",
+          "duration_s": 4.935,
+          "outcome": "PASSED"
+        },
+        {
+          "name": "test_unreviewed_contract_rejected_before_side_effect[program]",
+          "duration_s": 4.9,
+          "outcome": "PASSED"
+        },
+        {
+          "name": "test_changed_profile_condition_is_unimplemented",
+          "duration_s": 4.889,
+          "outcome": "PASSED"
+        },
+        {
+          "name": "test_isolation_cannot_fall_back[ROS_DOMAIN_ID-0]",
+          "duration_s": 5.384,
+          "outcome": "PASSED"
+        },
+        {
+          "name": "test_isolation_cannot_fall_back[ROS_LOCALHOST_ONLY-0]",
+          "duration_s": 5.232,
+          "outcome": "PASSED"
+        },
+        {
+          "name": "test_isolation_cannot_fall_back[WASHBOT_V2_ROS_TEST-0]",
+          "duration_s": 5.278,
+          "outcome": "PASSED"
+        },
+        {
+          "name": "test_isolation_cannot_fall_back[FINAL_MOTION_CHAIN_READY-1]",
+          "duration_s": 5.242,
+          "outcome": "PASSED"
+        },
+        {
+          "name": "test_isolation_cannot_fall_back[AMENT_PREFIX_PATH-/home/sunrise/ros2_ws/install]",
+          "duration_s": 5.239,
+          "outcome": "PASSED"
+        },
+        {
+          "name": "test_device_production_and_retention_are_explicitly_blocked",
+          "duration_s": 4.942,
+          "outcome": "PASSED"
+        },
+        {
+          "name": "test_failed_ros_open_does_not_cleanup_an_unopened_context",
+          "duration_s": 5.33,
+          "outcome": "PASSED"
+        },
+        {
+          "name": "test_unimplemented_nfc_branch_refused_before_ros_or_processes",
+          "duration_s": 5.355,
+          "outcome": "PASSED"
+        }
+      ]
+    }
+  },
+  "installed_provenance": {
+    "resume_clients": {
+      "platform": "Linux-6.1.83-aarch64-with-glibc2.35",
+      "python": "3.10.12 (main, Sep 11 2024, 15:47:36) [GCC 11.4.0]",
+      "module": "/home/sunrise/washbot_audit/workbay_follow_20261012/resume_clients/install/washbot_debug_control/lib/python3.10/site-packages/washbot_debug_control",
+      "rclpy": "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/__init__.py",
+      "source_installed_equal": true,
+      "source_sha256": {
+        "runtime.py": "b0dd90eb60315d72579ede6c7aba5ebc312adf611eb9452c2d82bf5535eee3aa",
+        "baseline.py": "4a8670acfd3119172694799800e778759b6fb82097bd63e96718d2d4a08955cc",
+        "workbay_fake.py": "f47c66447b6eb822ac0e1d3373fa763a059f8e7e849738797f9ddb9bc9a83ddb",
+        "workbay.py": "62629b60c9e1f66ef7fea4781052087a3d2b6ce091782abf0a529ea31f4afe38",
+        "__init__.py": "50c02f3a969b7a8279f38dc48035fb79483ea22b46544a1104640b9c24852a28",
+        "archetypes.py": "da88cf323f6d9ce02f52ad2e34e13e7f965097c658bf95ef2edd428d837f2b2a",
+        "source_values.py": "50a23730b3d2c8a0b9fedd9e1a9411fc2b61ef11a1da0f8cd12a5d8c4feac6ec",
+        "observer.py": "5bc4dd9acb832fc86dfda0c4dea8e2917527c531fca7545b723a8eac6c0b90e3",
+        "programs.py": "f01225d5c81c2f4ba97349ffc385c7fa96f2979c0c09a1124d6fc2f7af666014",
+        "workbay_ros.py": "32fd045f151481414c1da8fc8ec87d2624c365b5294c1eb88283dd3086a70907",
+        "configuration.py": "69a197e83e0ae495552d0af70e107e138c01b97d7eca3c92fa4e76e565cbef5f",
+        "storage.py": "7dd945f4c68038b7d90724c428d01c20ffe6b72a1962c936402b8d436c2254c2",
+        "cli.py": "a96fc84a31e2413adc1bd40412e4e0aa656be13cfdce970d5e57af80f30f8c44",
+        "environment.py": "4392f5bca87603fa9ee9f41f347cffc76d3c730c42835ea9c8b0995f273da68f",
+        "inputs.py": "d7d7512239e75c406f64ae190ffa3053b157e3691c79a46af9329c31bc42c3ce",
+        "static_profiles.py": "78dde765e7a1f6659c0568e9a1a8c01aa1cb14bbbb8ef19448d2464eaec16249",
+        "model.py": "34fab7533d1c41f49130a5365a0af363580c06a235117c64518db202dfa9f649",
+        "planner.py": "0e08cef9bbe8861c4a7fc0daf6a400e2fc3b6d33aca8db83b9a83fd3e3544db9",
+        "legacy/__init__.py": "4a3efdb797803f2274d510d5b0bf7e125173f8d329d6c98f5816d03d274f3a36",
+        "legacy/adapter.py": "01940cfb44ecea2f9d52f33cbf77187e9a7c77582c84d2497229d60144d6e855",
+        "safety/__init__.py": "6c4897293facc5fcc6dbe060d3f656672005b02d8720c06fb8608ae47101a119",
+        "safety/ros.py": "8de88b63105b7edcef2a798163c14b781b3a338d11b6320156dda8da3768382f",
+        "safety/client.py": "52216beb7577d4cbdec8f0fe3f04a86debf7e18579949ddd20ab258f37a578a9",
+        "artifacts/manager.py": "7b679394b787efe4ce1846d9554cd5598fde12c34b24651a2cd4349fe6f5208e",
+        "artifacts/__init__.py": "1579b895fa8b0b3564a978bcc0e0632bb424c157cedf17a885ad13f9bb6dcc31",
+        "artifacts/resolver.py": "4cc5143802ae6fee375e10fad20b21af9320fa9197553951ba22c93393b1f623",
+        "artifacts/export.py": "0236ef0eb104d7ab35884190f9cd98d4304fc98606f6a24de6d2c8ebaef59fd8",
+        "profiles/__init__.py": "da27442faa0c791c39f7c864993e6da11c5a4b6388a4882c1046b49e2a579ba1",
+        "profiles/loader.py": "9fac98ae7a61c24483368c2f62a10d9d303cf80cd7a57caa193595618290321d",
+        "profiles/schema.py": "3d1f92b89d3d299fe85eb8d7cd984c3691aa524be4d9af4e395cb3f56b4ba82a",
+        "readiness/__init__.py": "2852ad34cf756b1aa8308bd48fee437e7f1ab895b07922fe818a60ed775d0f9d",
+        "readiness/ros.py": "440a2b01d28971373db61fcfe1932dc6c03ebf32d3206965711bf4237fbe0270",
+        "readiness/checks.py": "c7bd40e607dd092d2b9faa0dfa0fb828db452f5c206ccf02cd6f1556b59fc3f2",
+        "supervisor/ownership.py": "2a84f6030c3ee41625084faeaf097aec212e4d9e919d2138b0b061474f31d580",
+        "supervisor/__init__.py": "5b9793ec5ec6727e8e1c5f422c6c8f3f1f7deaef0ae716542264001f1b4bbe37",
+        "supervisor/process.py": "cbcc818ef6d25d8302c7b61163ab3658cb65eefddcdc6575d26f9c4a9cf3f0e9",
+        "session/state.py": "c4eeda5dc97e93914a354ce6304508db16e7ff31721c96a9cb8f009805bc0082",
+        "session/__init__.py": "62c1e689fe50d64846728723ba3c42c6581caf2a03744b69ec95987cf087a7ac",
+        "session/signals.py": "dfc553f5b3c70d65bfaa952211c6ad5d2dacfa2db0c236731552403273e6d792",
+        "session/manifest.py": "14bf156219d29d8a6b451524a3c2fb4562a3b34aa890ba5611ad9a7ac3c2bcfe",
+        "session/runner.py": "45508d7130c5938c29edd0173877548697b9ee457d2fe32c93c21c5ae3a38fec"
+      }
+    },
+    "resume_final_guard": {
+      "platform": "Linux-6.1.83-aarch64-with-glibc2.35",
+      "python": "3.10.12 (main, Sep 11 2024, 15:47:36) [GCC 11.4.0]",
+      "module": "/home/sunrise/washbot_audit/workbay_follow_20261012/resume_final_guard/install/washbot_debug_control/lib/python3.10/site-packages/washbot_debug_control",
+      "rclpy": "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/__init__.py",
+      "source_installed_equal": true,
+      "source_sha256": {
+        "runtime.py": "b0dd90eb60315d72579ede6c7aba5ebc312adf611eb9452c2d82bf5535eee3aa",
+        "baseline.py": "4a8670acfd3119172694799800e778759b6fb82097bd63e96718d2d4a08955cc",
+        "workbay_fake.py": "f47c66447b6eb822ac0e1d3373fa763a059f8e7e849738797f9ddb9bc9a83ddb",
+        "workbay.py": "012719fbadd9a4fa6be8db8857cd6ac6409f14451b83062ee39e73be83656a84",
+        "__init__.py": "50c02f3a969b7a8279f38dc48035fb79483ea22b46544a1104640b9c24852a28",
+        "archetypes.py": "da88cf323f6d9ce02f52ad2e34e13e7f965097c658bf95ef2edd428d837f2b2a",
+        "source_values.py": "50a23730b3d2c8a0b9fedd9e1a9411fc2b61ef11a1da0f8cd12a5d8c4feac6ec",
+        "observer.py": "5bc4dd9acb832fc86dfda0c4dea8e2917527c531fca7545b723a8eac6c0b90e3",
+        "programs.py": "f01225d5c81c2f4ba97349ffc385c7fa96f2979c0c09a1124d6fc2f7af666014",
+        "workbay_ros.py": "32fd045f151481414c1da8fc8ec87d2624c365b5294c1eb88283dd3086a70907",
+        "configuration.py": "69a197e83e0ae495552d0af70e107e138c01b97d7eca3c92fa4e76e565cbef5f",
+        "storage.py": "7dd945f4c68038b7d90724c428d01c20ffe6b72a1962c936402b8d436c2254c2",
+        "cli.py": "a96fc84a31e2413adc1bd40412e4e0aa656be13cfdce970d5e57af80f30f8c44",
+        "environment.py": "4392f5bca87603fa9ee9f41f347cffc76d3c730c42835ea9c8b0995f273da68f",
+        "inputs.py": "d7d7512239e75c406f64ae190ffa3053b157e3691c79a46af9329c31bc42c3ce",
+        "static_profiles.py": "78dde765e7a1f6659c0568e9a1a8c01aa1cb14bbbb8ef19448d2464eaec16249",
+        "model.py": "34fab7533d1c41f49130a5365a0af363580c06a235117c64518db202dfa9f649",
+        "planner.py": "0e08cef9bbe8861c4a7fc0daf6a400e2fc3b6d33aca8db83b9a83fd3e3544db9",
+        "legacy/__init__.py": "4a3efdb797803f2274d510d5b0bf7e125173f8d329d6c98f5816d03d274f3a36",
+        "legacy/adapter.py": "01940cfb44ecea2f9d52f33cbf77187e9a7c77582c84d2497229d60144d6e855",
+        "safety/__init__.py": "6c4897293facc5fcc6dbe060d3f656672005b02d8720c06fb8608ae47101a119",
+        "safety/ros.py": "8de88b63105b7edcef2a798163c14b781b3a338d11b6320156dda8da3768382f",
+        "safety/client.py": "52216beb7577d4cbdec8f0fe3f04a86debf7e18579949ddd20ab258f37a578a9",
+        "artifacts/manager.py": "7b679394b787efe4ce1846d9554cd5598fde12c34b24651a2cd4349fe6f5208e",
+        "artifacts/__init__.py": "1579b895fa8b0b3564a978bcc0e0632bb424c157cedf17a885ad13f9bb6dcc31",
+        "artifacts/resolver.py": "4cc5143802ae6fee375e10fad20b21af9320fa9197553951ba22c93393b1f623",
+        "artifacts/export.py": "0236ef0eb104d7ab35884190f9cd98d4304fc98606f6a24de6d2c8ebaef59fd8",
+        "profiles/__init__.py": "da27442faa0c791c39f7c864993e6da11c5a4b6388a4882c1046b49e2a579ba1",
+        "profiles/loader.py": "9fac98ae7a61c24483368c2f62a10d9d303cf80cd7a57caa193595618290321d",
+        "profiles/schema.py": "3d1f92b89d3d299fe85eb8d7cd984c3691aa524be4d9af4e395cb3f56b4ba82a",
+        "readiness/__init__.py": "2852ad34cf756b1aa8308bd48fee437e7f1ab895b07922fe818a60ed775d0f9d",
+        "readiness/ros.py": "440a2b01d28971373db61fcfe1932dc6c03ebf32d3206965711bf4237fbe0270",
+        "readiness/checks.py": "c7bd40e607dd092d2b9faa0dfa0fb828db452f5c206ccf02cd6f1556b59fc3f2",
+        "supervisor/ownership.py": "2a84f6030c3ee41625084faeaf097aec212e4d9e919d2138b0b061474f31d580",
+        "supervisor/__init__.py": "5b9793ec5ec6727e8e1c5f422c6c8f3f1f7deaef0ae716542264001f1b4bbe37",
+        "supervisor/process.py": "cbcc818ef6d25d8302c7b61163ab3658cb65eefddcdc6575d26f9c4a9cf3f0e9",
+        "session/state.py": "c4eeda5dc97e93914a354ce6304508db16e7ff31721c96a9cb8f009805bc0082",
+        "session/__init__.py": "62c1e689fe50d64846728723ba3c42c6581caf2a03744b69ec95987cf087a7ac",
+        "session/signals.py": "dfc553f5b3c70d65bfaa952211c6ad5d2dacfa2db0c236731552403273e6d792",
+        "session/manifest.py": "14bf156219d29d8a6b451524a3c2fb4562a3b34aa890ba5611ad9a7ac3c2bcfe",
+        "session/runner.py": "45508d7130c5938c29edd0173877548697b9ee457d2fe32c93c21c5ae3a38fec"
+      }
+    }
+  },
+  "production_debug_sha256": "85be7ba58a42d03adc2b83efa45d015936e3d53562d403da560491b9c5197716",
+  "original_production_entry_replaced": false,
+  "controller_algorithm_changes": false,
+  "freeze_check": {
+    "syntax": "PASS",
+    "json_yaml_xml": "PASS",
+    "registry": 97,
+    "profile_validation": "PASS",
+    "frozen_files": 597,
+    "frozen_changes": [],
+    "debug_sha256": "dc07a6ed234f3e41d46710cfb504b67cbafd8811fc20029b82a92eb3cf53b854",
+    "ros_runtime": "NOT_TESTED",
+    "hardware": "NOT_TESTED"
+  },
+  "prior_failed_runs_preserved": [
+    {
+      "path": "/home/yuandong/work/washbot_follow_evidence_20261012/arm-delivery/ros-tests.log",
+      "sha256": "aaeaf55a8bff1361e52c2af69f8270b7bf1f6082ae4f7a75fea1e94c8dc296ea",
+      "reason": "Two real completion failures caused by main-thread observation starvation; third failure from explicit user pause. Fixed without changing lease thresholds."
+    },
+    {
+      "path": "/home/yuandong/work/washbot_follow_evidence_20261012/arm-delivery/resume_receiver/ros-tests.log",
+      "sha256": "fc0ccf09cf967bd46c14c8c64f298ed8b7420c5c2d8f7073763fd71bdefdeea3",
+      "reason": "ARM Humble wait-set action client destruction race; fixed by retaining clients until receiver joins."
+    }
+  ],
+  "representative_artifacts": [
+    {
+      "file": "workbay_evidence_20261012/48_1_complete.json",
+      "sha256": "7b1c2e367770f66a4e044a02569050fa5122bdadd019ac214ec9f8ee03989766",
+      "result": "COMPLETED"
+    },
+    {
+      "file": "workbay_evidence_20261012/48_1-legacy_complete.json",
+      "sha256": "c06d5f20039cef86f5d9d5c3e1e5b26466282798cc8e729262a03f705ee8edb6",
+      "result": "COMPLETED"
+    },
+    {
+      "file": "workbay_evidence_20261012/48_2_complete.json",
+      "sha256": "b67562e8977e14961648febee1acc1b03210c37e0fa7265e8f4e4473380eb4a5",
+      "result": "COMPLETED"
+    },
+    {
+      "file": "workbay_evidence_20261012/48_1_cancel_unconfirmed.json",
+      "sha256": "7c2a74e8d7da8db4c271f9db9d02dfd2cb5f073ec54a130d4b060270095edd07",
+      "result": "CLEANUP_FAILED"
+    },
+    {
+      "file": "workbay_evidence_20261012/48_1_process_exit.json",
+      "sha256": "ada871b4fa80abac3b94e45d9282fb4f9a2388bbcdb69158c28b4bd82ffd1304",
+      "result": "CLEANUP_FAILED"
+    }
+  ],
+  "arm_workbay_cases": [
+    {
+      "test_directory": "resume_clients/ros-tests/test_external_fake_base_reused0/reuse/20261012T100323_mode48_1_legacy_ea17cd0d9a0f",
+      "session_id": "20261012T100323_mode48_1_legacy_ea17cd0d9a0f",
+      "mode": "48.1-legacy",
+      "scenario": "complete",
+      "result": "COMPLETED",
+      "state": "COMPLETED",
+      "failure": null,
+      "steps": [
+        "inputs_config",
+        "operation",
+        "operation",
+        "reuse",
+        "peer_config",
+        "protocol5",
+        "operation",
+        "operation",
+        "operation",
+        "operation",
+        "start",
+        "peer_config",
+        "operation",
+        "start",
+        "readiness",
+        "operation",
+        "user_gate",
+        "operation",
+        "task_request",
+        "operation",
+        "monitor",
+        "operation",
+        "stop",
+        "cleanup"
+      ],
+      "raw_sha256": {
+        "execution.json": "026fed07995cddb4055f1546d2d862e3ae993c7e054d9439e44ef5d0d93376e1",
+        "execution_trace.json": "d59f6dd6c65e8c2a06eefd8401bb4ffe3d63283f41c6a9e206d96e17336f31dd",
+        "result.json": "16cef991b9ae8ba6a91fb92d05b271defce5dad0dcec3b3fb7beaa8bab287a44",
+        "processes.json": "ed8c2cbec72006792727abaeb0e41df6ef675b3e53b233b71723777839890bd3"
+      }
+    },
+    {
+      "test_directory": "resume_clients/ros-tests/test_receive_lease_survives_sl0/slow_write/20261012T100343_mode48_1_4b822800f543",
+      "session_id": "20261012T100343_mode48_1_4b822800f543",
+      "mode": "48.1",
+      "scenario": "complete",
+      "result": "COMPLETED",
+      "state": "COMPLETED",
+      "failure": null,
+      "steps": [
+        "inputs_config",
+        "operation",
+        "operation",
+        "start",
+        "peer_config",
+        "protocol5",
+        "operation",
+        "operation",
+        "operation",
+        "operation",
+        "start",
+        "peer_config",
+        "operation",
+        "nav2_readiness",
+        "operation",
+        "start",
+        "readiness",
+        "operation",
+        "user_gate",
+        "operation",
+        "task_request",
+        "operation",
+        "monitor",
+        "operation",
+        "stop",
+        "cleanup"
+      ],
+      "raw_sha256": {
+        "execution.json": "b2af373c25478f3463ae1453bd2c9d5aff40ff9397a1971c2feb3486175a7f89",
+        "execution_trace.json": "232921152ce93aa707b1f2a5f422ae20c7b57b5682d6d13de35fe75e2bf371e3",
+        "result.json": "e7236396f7f5c75c925ead79f098297267438b3c5a05ae68c0b31b6716176c22",
+        "processes.json": "997e0ca52496cf7f931a4930d0cf786e008920c88e09abb870c2aa2641584482"
+      }
+    },
+    {
+      "test_directory": "resume_clients/ros-tests/test_receive_lease_survives_sl1/slow_write/20261012T100403_mode48_1_legacy_52549004baf2",
+      "session_id": "20261012T100403_mode48_1_legacy_52549004baf2",
+      "mode": "48.1-legacy",
+      "scenario": "complete",
+      "result": "COMPLETED",
+      "state": "COMPLETED",
+      "failure": null,
+      "steps": [
+        "inputs_config",
+        "operation",
+        "operation",
+        "start",
+        "peer_config",
+        "protocol5",
+        "operation",
+        "operation",
+        "operation",
+        "operation",
+        "start",
+        "peer_config",
+        "operation",
+        "start",
+        "readiness",
+        "operation",
+        "user_gate",
+        "operation",
+        "task_request",
+        "operation",
+        "monitor",
+        "operation",
+        "stop",
+        "cleanup"
+      ],
+      "raw_sha256": {
+        "execution.json": "026fed07995cddb4055f1546d2d862e3ae993c7e054d9439e44ef5d0d93376e1",
+        "execution_trace.json": "f8da72e9c9a0de18665df54caff62d8ddbea20d54b95571a2e7a0ffe473db180",
+        "result.json": "16cef991b9ae8ba6a91fb92d05b271defce5dad0dcec3b3fb7beaa8bab287a44",
+        "processes.json": "3a27146a0d4a64fc5f67ae06ecc68d64699ae07dee1e104f30c0efdc2d7ab76b"
+      }
+    },
+    {
+      "test_directory": "resume_clients/ros-tests/test_receive_lease_survives_sl2/slow_write/20261012T100419_mode48_2_fd15649d0796",
+      "session_id": "20261012T100419_mode48_2_fd15649d0796",
+      "mode": "48.2",
+      "scenario": "complete",
+      "result": "COMPLETED",
+      "state": "COMPLETED",
+      "failure": null,
+      "steps": [
+        "inputs_config",
+        "operation",
+        "operation",
+        "start",
+        "peer_config",
+        "protocol5",
+        "operation",
+        "operation",
+        "operation",
+        "operation",
+        "start",
+        "peer_config",
+        "operation",
+        "start",
+        "readiness",
+        "operation",
+        "user_gate",
+        "operation",
+        "task_request",
+        "operation",
+        "monitor",
+        "operation",
+        "stop",
+        "cleanup"
+      ],
+      "raw_sha256": {
+        "execution.json": "82d3a0ed3056348b74323dde9fcf40c494fbea7151a6561b9a12bae3dad14c3a",
+        "execution_trace.json": "6948907b92da226b621d7a3ed01868b1214d2147ffad4c8f1aed8c56a682a4d1",
+        "result.json": "4ea4e84306ecbe13b4313ef9beffaa9cd97dca317ae16ec19859f33bb0e6d444",
+        "processes.json": "bc734151419f7f8177bd458c7a33e04f7aab098b0d10b13bd7c1dbefb57afe4f"
+      }
+    },
+    {
+      "test_directory": "resume_clients/ros-tests/test_unrelated_external_proces0/20261012T100338_mode48_2_7ef282e913a2",
+      "session_id": "20261012T100338_mode48_2_7ef282e913a2",
+      "mode": "48.2",
+      "scenario": "complete",
+      "result": "CONFIG_ERROR",
+      "state": "CLEANED",
+      "failure": {
+        "code": "CONFIG_ERROR",
+        "reason": "CONFIG_ERROR: External process is not the reviewed fake base"
+      },
+      "steps": [
+        "inputs_config",
+        "failure",
+        "cleanup"
+      ],
+      "raw_sha256": {
+        "execution.json": "82d3a0ed3056348b74323dde9fcf40c494fbea7151a6561b9a12bae3dad14c3a",
+        "execution_trace.json": "452c729d37b605dd76c5010803949969681ba6dd92e86eaf2817fee17dd45e21",
+        "result.json": "4a6db06b156b2b2ae48315998869e715db9765607debb05e6238c06b9d559fa1",
+        "processes.json": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
+      }
+    },
+    {
+      "test_directory": "resume_clients/ros-tests/test_user_gate_refusal_before_0/gate/20261012T100240_mode48_1_1a84c555154d",
+      "session_id": "20261012T100240_mode48_1_1a84c555154d",
+      "mode": "48.1",
+      "scenario": "complete",
+      "result": "USER_ABORT",
+      "state": "CLEANED",
+      "failure": {
+        "code": "USER_ABORT",
+        "reason": "USER_ABORT: Exact START confirmation absent"
+      },
+      "steps": [
+        "inputs_config",
+        "operation",
+        "operation",
+        "start",
+        "peer_config",
+        "protocol5",
+        "operation",
+        "operation",
+        "operation",
+        "operation",
+        "start",
+        "peer_config",
+        "operation",
+        "nav2_readiness",
+        "operation",
+        "start",
+        "readiness",
+        "operation",
+        "failure",
+        "abort_confirmed",
+        "cleanup"
+      ],
+      "raw_sha256": {
+        "execution.json": "17500a8088141326d106f823747f1923b245309dcb88161a00ec155f4d6fcc76",
+        "execution_trace.json": "563375b27d911c571d742f9a621f6ebc54958d10f7b7b84aa6748f9d333dd5c8",
+        "result.json": "808375c82762010e9e654f8f44ef582597ec487d4f150a686ec18edfe04efae1",
+        "processes.json": "65390f1746f97d0663a0cefe877fd107e0a645bec2fe34643ca05f913ab4236d"
+      }
+    },
+    {
+      "test_directory": "resume_clients/ros-tests/test_user_gate_refusal_before_1/gate/20261012T100255_mode48_1_legacy_6fa216cfafec",
+      "session_id": "20261012T100255_mode48_1_legacy_6fa216cfafec",
+      "mode": "48.1-legacy",
+      "scenario": "complete",
+      "result": "USER_ABORT",
+      "state": "CLEANED",
+      "failure": {
+        "code": "USER_ABORT",
+        "reason": "USER_ABORT: Exact START confirmation absent"
+      },
+      "steps": [
+        "inputs_config",
+        "operation",
+        "operation",
+        "start",
+        "peer_config",
+        "protocol5",
+        "operation",
+        "operation",
+        "operation",
+        "operation",
+        "start",
+        "peer_config",
+        "operation",
+        "start",
+        "readiness",
+        "operation",
+        "failure",
+        "abort_confirmed",
+        "cleanup"
+      ],
+      "raw_sha256": {
+        "execution.json": "e2e6e2285647b05dd24955829ba7784e2754106eb333a0b36398b106caeefe48",
+        "execution_trace.json": "0ddb8ea989a7c4fabac29907dcab09c5925b564429ac0f258cc72d9b7a2e4191",
+        "result.json": "cab6683a536c1de046ac0530cd6555ae636159f08e423643f23dcc9bcb8d6c35",
+        "processes.json": "04a50b58716b8d740e82fbf53ba5f2747f3eec7c0aaeab0ffc460024af4d1f37"
+      }
+    },
+    {
+      "test_directory": "resume_clients/ros-tests/test_user_gate_refusal_before_2/gate/20261012T100309_mode48_2_6fcda430d69b",
+      "session_id": "20261012T100309_mode48_2_6fcda430d69b",
+      "mode": "48.2",
+      "scenario": "complete",
+      "result": "USER_ABORT",
+      "state": "CLEANED",
+      "failure": {
+        "code": "USER_ABORT",
+        "reason": "USER_ABORT: Exact START confirmation absent"
+      },
+      "steps": [
+        "inputs_config",
+        "operation",
+        "operation",
+        "start",
+        "peer_config",
+        "protocol5",
+        "operation",
+        "operation",
+        "operation",
+        "operation",
+        "start",
+        "peer_config",
+        "operation",
+        "start",
+        "readiness",
+        "operation",
+        "failure",
+        "abort_confirmed",
+        "cleanup"
+      ],
+      "raw_sha256": {
+        "execution.json": "df2066b8cc0c433048d422f01b5801db660355a5d7aa24dbf72f283f5fb1bbca",
+        "execution_trace.json": "8e494108419ef427169aea599d149a91651d984f30af5f706a4f49ff1ac4bc83",
+        "result.json": "92eaa8aaf234b803ba9c1863fb5cd3f0e961c4ea66314a1073f63ba5280a7f8e",
+        "processes.json": "1e588be87ff9b312ab38c40818d2063e4d8c2f9c0fec691a57d19c659a8e1b83"
+      }
+    },
+    {
+      "test_directory": "resume_clients/ros-tests/test_workbay_real_chain_abort_0/sessions/20261012T100147_mode48_1_b154d1900b76",
+      "session_id": "20261012T100147_mode48_1_b154d1900b76",
+      "mode": "48.1",
+      "scenario": "abort_reject",
+      "result": "CLEANUP_FAILED",
+      "state": "CLEANUP_FAILED",
+      "failure": {
+        "code": "CLEANUP_FAILED",
+        "reason": [
+          {
+            "component": "abort_confirmation",
+            "reason": "CLEANUP_FAILED: Abort response/new ABORTED/three fresh zero commands not confirmed"
+          }
+        ],
+        "primary_failure": {
+          "code": "USER_ABORT",
+          "reason": "USER_ABORT: User canceled workbay session"
+        }
+      },
+      "steps": [
+        "inputs_config",
+        "operation",
+        "operation",
+        "start",
+        "peer_config",
+        "protocol5",
+        "operation",
+        "operation",
+        "operation",
+        "operation",
+        "start",
+        "peer_config",
+        "operation",
+        "nav2_readiness",
+        "operation",
+        "start",
+        "readiness",
+        "operation",
+        "user_gate",
+        "operation",
+        "task_request",
+        "failure",
+        "abort_unconfirmed",
+        "cleanup"
+      ],
+      "raw_sha256": {
+        "execution.json": "a852c5cc14c2841f4ad652ca8258106e14f9f6dc6ab63313fc90c4514cfc8824",
+        "execution_trace.json": "283a7e77b70d3872b0512251987d4eb46512b300e4913622cfbedf81b40c710a",
+        "result.json": "e33d1f77db2e65833b14d3e19246e2bbf8f17da0b7301c5b4059d20bf62a3f6c",
+        "processes.json": "b85b4b52a4f3467397f781b0c1a73bce91824fe8e7154bd2f898b0a4f0ce2997"
+      }
+    },
+    {
+      "test_directory": "resume_clients/ros-tests/test_workbay_real_chain_abort_1/sessions/20261012T100206_mode48_1_legacy_8e355168050c",
+      "session_id": "20261012T100206_mode48_1_legacy_8e355168050c",
+      "mode": "48.1-legacy",
+      "scenario": "abort_reject",
+      "result": "CLEANUP_FAILED",
+      "state": "CLEANUP_FAILED",
+      "failure": {
+        "code": "CLEANUP_FAILED",
+        "reason": [
+          {
+            "component": "abort_confirmation",
+            "reason": "CLEANUP_FAILED: Abort response/new ABORTED/three fresh zero commands not confirmed"
+          }
+        ],
+        "primary_failure": {
+          "code": "USER_ABORT",
+          "reason": "USER_ABORT: User canceled workbay session"
+        }
+      },
+      "steps": [
+        "inputs_config",
+        "operation",
+        "operation",
+        "start",
+        "peer_config",
+        "protocol5",
+        "operation",
+        "operation",
+        "operation",
+        "operation",
+        "start",
+        "peer_config",
+        "operation",
+        "start",
+        "readiness",
+        "operation",
+        "user_gate",
+        "operation",
+        "task_request",
+        "failure",
+        "abort_unconfirmed",
+        "cleanup"
+      ],
+      "raw_sha256": {
+        "execution.json": "9d8dfafb4c7db085c7ca27d2a7f7932cbb9d692703536aa1c4b8103f31f6b9a7",
+        "execution_trace.json": "b80ec605372af73c7d93f806a474f4654fbcc76fbf36635a38b39c4047b63bae",
+        "result.json": "1bb68707b2c69f9fe70293ad54e5b3c05a3c804dce2688d10e64a03cb0c3e9f6",
+        "processes.json": "bc0f96dab9f420d4cf527aaefded46a3b31a341126ec1f5ed3a2ac43ccbf1908"
+      }
+    },
+    {
+      "test_directory": "resume_clients/ros-tests/test_workbay_real_chain_abort_2/sessions/20261012T100223_mode48_2_30daff54c48d",
+      "session_id": "20261012T100223_mode48_2_30daff54c48d",
+      "mode": "48.2",
+      "scenario": "abort_reject",
+      "result": "CLEANUP_FAILED",
+      "state": "CLEANUP_FAILED",
+      "failure": {
+        "code": "CLEANUP_FAILED",
+        "reason": [
+          {
+            "component": "abort_confirmation",
+            "reason": "CLEANUP_FAILED: Abort response/new ABORTED/three fresh zero commands not confirmed"
+          }
+        ],
+        "primary_failure": {
+          "code": "USER_ABORT",
+          "reason": "USER_ABORT: User canceled workbay session"
+        }
+      },
+      "steps": [
+        "inputs_config",
+        "operation",
+        "operation",
+        "start",
+        "peer_config",
+        "protocol5",
+        "operation",
+        "operation",
+        "operation",
+        "operation",
+        "start",
+        "peer_config",
+        "operation",
+        "start",
+        "readiness",
+        "operation",
+        "user_gate",
+        "operation",
+        "task_request",
+        "failure",
+        "abort_unconfirmed",
+        "cleanup"
+      ],
+      "raw_sha256": {
+        "execution.json": "464cd644248609e53ea9eab3323bcd30cf241b8bdadc6bf2ceda2b3ace4be9fa",
+        "execution_trace.json": "2f845b7732fa1ac279619c91282f8909c3e8f2ca19f1a4ca0bfef453b317f701",
+        "result.json": "50754e857ce3d69019ca991bbfa67d994a918e78287ce78e56b978b84b27e5a2",
+        "processes.json": "fc9e658db7cbc192c9b7a14e2fd0d3ff97bb96dbe4a6070a267116ffc66cf4de"
+      }
+    },
+    {
+      "test_directory": "resume_clients/ros-tests/test_workbay_real_chain_cancel0/sessions/20261012T095916_mode48_1_6aaa896d7296",
+      "session_id": "20261012T095916_mode48_1_6aaa896d7296",
+      "mode": "48.1",
+      "scenario": "cancel",
+      "result": "USER_ABORT",
+      "state": "CLEANED",
+      "failure": {
+        "code": "USER_ABORT",
+        "reason": "USER_ABORT: User canceled workbay session"
+      },
+      "steps": [
+        "inputs_config",
+        "operation",
+        "operation",
+        "start",
+        "peer_config",
+        "protocol5",
+        "operation",
+        "operation",
+        "operation",
+        "operation",
+        "start",
+        "peer_config",
+        "operation",
+        "nav2_readiness",
+        "operation",
+        "start",
+        "readiness",
+        "operation",
+        "user_gate",
+        "operation",
+        "task_request",
+        "failure",
+        "abort_confirmed",
+        "cleanup"
+      ],
+      "raw_sha256": {
+        "execution.json": "37b7fe80aa04ed6a93418ffed52b6f9c4c8ff96a6ec31170bbed0b9567dc4f93",
+        "execution_trace.json": "d95e599715b7e8e8bd93a42cbff0862e9610a8161dca2eb7d8fbbf882fdf717a",
+        "result.json": "121429bdc57a6b86053e0fe6c50e58966fce0f25a0416f5a831a74021c3adc57",
+        "processes.json": "7f388dd6f436234ed4ade1356cd92a718ce08b48c462e124b24f07f752174088"
+      }
+    },
+    {
+      "test_directory": "resume_clients/ros-tests/test_workbay_real_chain_cancel1/sessions/20261012T095932_mode48_1_legacy_5ca41a798d7b",
+      "session_id": "20261012T095932_mode48_1_legacy_5ca41a798d7b",
+      "mode": "48.1-legacy",
+      "scenario": "cancel",
+      "result": "USER_ABORT",
+      "state": "CLEANED",
+      "failure": {
+        "code": "USER_ABORT",
+        "reason": "USER_ABORT: User canceled workbay session"
+      },
+      "steps": [
+        "inputs_config",
+        "operation",
+        "operation",
+        "start",
+        "peer_config",
+        "protocol5",
+        "operation",
+        "operation",
+        "operation",
+        "operation",
+        "start",
+        "peer_config",
+        "operation",
+        "start",
+        "readiness",
+        "operation",
+        "user_gate",
+        "operation",
+        "task_request",
+        "failure",
+        "abort_confirmed",
+        "cleanup"
+      ],
+      "raw_sha256": {
+        "execution.json": "b98031d5fa3a94c7f36fc46ee86ac0e7b401593acd2d7185777eb17f8ec97337",
+        "execution_trace.json": "cdc4140225bb74161a2005cdfae5f742866df0665cad2507db05a9b06bc6fa0e",
+        "result.json": "1696987016468d528270caf485986d31a9e03f0a556446805dde711b9e1b3b53",
+        "processes.json": "8eb530b3b17df55a6eabbc45e0cc0d2867e33325796722e6efe79bab1d0fa97a"
+      }
+    },
+    {
+      "test_directory": "resume_clients/ros-tests/test_workbay_real_chain_cancel2/sessions/20261012T095946_mode48_2_05a59eea6c8a",
+      "session_id": "20261012T095946_mode48_2_05a59eea6c8a",
+      "mode": "48.2",
+      "scenario": "cancel",
+      "result": "USER_ABORT",
+      "state": "CLEANED",
+      "failure": {
+        "code": "USER_ABORT",
+        "reason": "USER_ABORT: User canceled workbay session"
+      },
+      "steps": [
+        "inputs_config",
+        "operation",
+        "operation",
+        "start",
+        "peer_config",
+        "protocol5",
+        "operation",
+        "operation",
+        "operation",
+        "operation",
+        "start",
+        "peer_config",
+        "operation",
+        "start",
+        "readiness",
+        "operation",
+        "user_gate",
+        "operation",
+        "task_request",
+        "failure",
+        "abort_confirmed",
+        "cleanup"
+      ],
+      "raw_sha256": {
+        "execution.json": "b5ae950ba19ad6b1c9c23c7069ce4a9cd0dffcd2f51b79829e75bdcc8c86aa6a",
+        "execution_trace.json": "f13f85cf49df976c43cc4f9f17904cc083581048597bca72bac2f0a8dbe06c85",
+        "result.json": "0f30674d7ff9ea9c6f7795657ee36ee36576e6ca3cb97c69946bf0b2d8c6501c",
+        "processes.json": "93d1b1287b6b42db7bf7ba4d9636c389915cac8b5005b11131aee3ce49809ead"
+      }
+    },
+    {
+      "test_directory": "resume_clients/ros-tests/test_workbay_real_chain_cancel3/sessions/20261012T100001_mode48_1_ae00e3c2af8d",
+      "session_id": "20261012T100001_mode48_1_ae00e3c2af8d",
+      "mode": "48.1",
+      "scenario": "cancel_unconfirmed",
+      "result": "CLEANUP_FAILED",
+      "state": "CLEANUP_FAILED",
+      "failure": {
+        "code": "CLEANUP_FAILED",
+        "reason": [
+          {
+            "component": "abort_confirmation",
+            "reason": "CLEANUP_FAILED: Abort response/new ABORTED/three fresh zero commands not confirmed"
+          }
+        ],
+        "primary_failure": {
+          "code": "USER_ABORT",
+          "reason": "USER_ABORT: User canceled workbay session"
+        }
+      },
+      "steps": [
+        "inputs_config",
+        "operation",
+        "operation",
+        "start",
+        "peer_config",
+        "protocol5",
+        "operation",
+        "operation",
+        "operation",
+        "operation",
+        "start",
+        "peer_config",
+        "operation",
+        "nav2_readiness",
+        "operation",
+        "start",
+        "readiness",
+        "operation",
+        "user_gate",
+        "operation",
+        "task_request",
+        "failure",
+        "abort_unconfirmed",
+        "cleanup"
+      ],
+      "raw_sha256": {
+        "execution.json": "ac2e278441016afdddb5960bfcd2736f2099e5d090d990fc0e66e5bfae59697f",
+        "execution_trace.json": "3f7e9e7736f6fa81977ade2385a286c733eaeb433045d0bfbbff1bbdbb18de90",
+        "result.json": "e33d1f77db2e65833b14d3e19246e2bbf8f17da0b7301c5b4059d20bf62a3f6c",
+        "processes.json": "722868916cdb054419b01de861b2c8df446fbe406f7bda47135f274bf7252be9"
+      }
+    },
+    {
+      "test_directory": "resume_clients/ros-tests/test_workbay_real_chain_cancel4/sessions/20261012T100019_mode48_1_legacy_e9c33a8975f7",
+      "session_id": "20261012T100019_mode48_1_legacy_e9c33a8975f7",
+      "mode": "48.1-legacy",
+      "scenario": "cancel_unconfirmed",
+      "result": "CLEANUP_FAILED",
+      "state": "CLEANUP_FAILED",
+      "failure": {
+        "code": "CLEANUP_FAILED",
+        "reason": [
+          {
+            "component": "abort_confirmation",
+            "reason": "CLEANUP_FAILED: Abort response/new ABORTED/three fresh zero commands not confirmed"
+          }
+        ],
+        "primary_failure": {
+          "code": "USER_ABORT",
+          "reason": "USER_ABORT: User canceled workbay session"
+        }
+      },
+      "steps": [
+        "inputs_config",
+        "operation",
+        "operation",
+        "start",
+        "peer_config",
+        "protocol5",
+        "operation",
+        "operation",
+        "operation",
+        "operation",
+        "start",
+        "peer_config",
+        "operation",
+        "start",
+        "readiness",
+        "operation",
+        "user_gate",
+        "operation",
+        "task_request",
+        "failure",
+        "abort_unconfirmed",
+        "cleanup"
+      ],
+      "raw_sha256": {
+        "execution.json": "7d16ec187863779703b29df05749ae988b97bd153f1ad563acadbdfeb91578ca",
+        "execution_trace.json": "ef33b0e5e85bd15bcda2a52d58f94f562646201928fff608d049e540a8166286",
+        "result.json": "1bb68707b2c69f9fe70293ad54e5b3c05a3c804dce2688d10e64a03cb0c3e9f6",
+        "processes.json": "c4ff30e7bacf1b8e08678febd7a8eb6e2f5c15bdbd83b9e4d689767a88b3fcee"
+      }
+    },
+    {
+      "test_directory": "resume_clients/ros-tests/test_workbay_real_chain_cancel5/sessions/20261012T100035_mode48_2_fd617d7f7c2e",
+      "session_id": "20261012T100035_mode48_2_fd617d7f7c2e",
+      "mode": "48.2",
+      "scenario": "cancel_unconfirmed",
+      "result": "CLEANUP_FAILED",
+      "state": "CLEANUP_FAILED",
+      "failure": {
+        "code": "CLEANUP_FAILED",
+        "reason": [
+          {
+            "component": "abort_confirmation",
+            "reason": "CLEANUP_FAILED: Abort response/new ABORTED/three fresh zero commands not confirmed"
+          }
+        ],
+        "primary_failure": {
+          "code": "USER_ABORT",
+          "reason": "USER_ABORT: User canceled workbay session"
+        }
+      },
+      "steps": [
+        "inputs_config",
+        "operation",
+        "operation",
+        "start",
+        "peer_config",
+        "protocol5",
+        "operation",
+        "operation",
+        "operation",
+        "operation",
+        "start",
+        "peer_config",
+        "operation",
+        "start",
+        "readiness",
+        "operation",
+        "user_gate",
+        "operation",
+        "task_request",
+        "failure",
+        "abort_unconfirmed",
+        "cleanup"
+      ],
+      "raw_sha256": {
+        "execution.json": "48df1f996f69ec1a3f8719c9a31687c503a8727b1c52345e64b46d57d4b65818",
+        "execution_trace.json": "1253b5d2a07f652db4f3fcea028fb2b9ff6b3c39fd87f2fe3203799c072d94cf",
+        "result.json": "50754e857ce3d69019ca991bbfa67d994a918e78287ce78e56b978b84b27e5a2",
+        "processes.json": "5b77de9337b9e008e5c84137b4a93bd03d4b2a283b6913a5a5b3dd476a154452"
+      }
+    },
+    {
+      "test_directory": "resume_clients/ros-tests/test_workbay_real_chain_cancel6/sessions/20261012T100052_mode48_1_89b4c592a415",
+      "session_id": "20261012T100052_mode48_1_89b4c592a415",
+      "mode": "48.1",
+      "scenario": "cancel_nonzero",
+      "result": "CLEANUP_FAILED",
+      "state": "CLEANUP_FAILED",
+      "failure": {
+        "code": "CLEANUP_FAILED",
+        "reason": [
+          {
+            "component": "abort_confirmation",
+            "reason": "CLEANUP_FAILED: Abort response/new ABORTED/three fresh zero commands not confirmed"
+          }
+        ],
+        "primary_failure": {
+          "code": "USER_ABORT",
+          "reason": "USER_ABORT: User canceled workbay session"
+        }
+      },
+      "steps": [
+        "inputs_config",
+        "operation",
+        "operation",
+        "start",
+        "peer_config",
+        "protocol5",
+        "operation",
+        "operation",
+        "operation",
+        "operation",
+        "start",
+        "peer_config",
+        "operation",
+        "nav2_readiness",
+        "operation",
+        "start",
+        "readiness",
+        "operation",
+        "user_gate",
+        "operation",
+        "task_request",
+        "failure",
+        "abort_unconfirmed",
+        "cleanup"
+      ],
+      "raw_sha256": {
+        "execution.json": "cc6bce9ca3f4adae461ec6daa63a374f111b3680aa9ca0ef0eecfc3e73c6f6d1",
+        "execution_trace.json": "2ac3b50ae8f225f07768ea090a9b65317f3152158b5547bf06fb88be9791784e",
+        "result.json": "e33d1f77db2e65833b14d3e19246e2bbf8f17da0b7301c5b4059d20bf62a3f6c",
+        "processes.json": "8a4910317f98bdc40979befe6ce03e8726ca3728f50e0e03ee7517868a4ffecc"
+      }
+    },
+    {
+      "test_directory": "resume_clients/ros-tests/test_workbay_real_chain_cancel7/sessions/20261012T100111_mode48_1_legacy_93493cdbd1b5",
+      "session_id": "20261012T100111_mode48_1_legacy_93493cdbd1b5",
+      "mode": "48.1-legacy",
+      "scenario": "cancel_nonzero",
+      "result": "CLEANUP_FAILED",
+      "state": "CLEANUP_FAILED",
+      "failure": {
+        "code": "CLEANUP_FAILED",
+        "reason": [
+          {
+            "component": "abort_confirmation",
+            "reason": "CLEANUP_FAILED: Abort response/new ABORTED/three fresh zero commands not confirmed"
+          }
+        ],
+        "primary_failure": {
+          "code": "USER_ABORT",
+          "reason": "USER_ABORT: User canceled workbay session"
+        }
+      },
+      "steps": [
+        "inputs_config",
+        "operation",
+        "operation",
+        "start",
+        "peer_config",
+        "protocol5",
+        "operation",
+        "operation",
+        "operation",
+        "operation",
+        "start",
+        "peer_config",
+        "operation",
+        "start",
+        "readiness",
+        "operation",
+        "user_gate",
+        "operation",
+        "task_request",
+        "failure",
+        "abort_unconfirmed",
+        "cleanup"
+      ],
+      "raw_sha256": {
+        "execution.json": "7dfd318fd78fd65f7f2bb8f48b96580cf4f1e6094917f28a7f7b214ad2b62712",
+        "execution_trace.json": "58ecea43d901c29ea5a9fa67c6dd01d5ccf18f8f54f74ec9f1806af5380d256d",
+        "result.json": "1bb68707b2c69f9fe70293ad54e5b3c05a3c804dce2688d10e64a03cb0c3e9f6",
+        "processes.json": "13fc5016b97de1aaaf99d5da68bb9e9d312ca4d85d27d277b720f9bbbd3df101"
+      }
+    },
+    {
+      "test_directory": "resume_clients/ros-tests/test_workbay_real_chain_cancel8/sessions/20261012T100128_mode48_2_abff71b837c4",
+      "session_id": "20261012T100128_mode48_2_abff71b837c4",
+      "mode": "48.2",
+      "scenario": "cancel_nonzero",
+      "result": "CLEANUP_FAILED",
+      "state": "CLEANUP_FAILED",
+      "failure": {
+        "code": "CLEANUP_FAILED",
+        "reason": [
+          {
+            "component": "abort_confirmation",
+            "reason": "CLEANUP_FAILED: Abort response/new ABORTED/three fresh zero commands not confirmed"
+          }
+        ],
+        "primary_failure": {
+          "code": "USER_ABORT",
+          "reason": "USER_ABORT: User canceled workbay session"
+        }
+      },
+      "steps": [
+        "inputs_config",
+        "operation",
+        "operation",
+        "start",
+        "peer_config",
+        "protocol5",
+        "operation",
+        "operation",
+        "operation",
+        "operation",
+        "start",
+        "peer_config",
+        "operation",
+        "start",
+        "readiness",
+        "operation",
+        "user_gate",
+        "operation",
+        "task_request",
+        "failure",
+        "abort_unconfirmed",
+        "cleanup"
+      ],
+      "raw_sha256": {
+        "execution.json": "d9aabf75e9e14f186eab18712b2a98cb8785d1bae57196f7c817f4b70beb1693",
+        "execution_trace.json": "838e0a7f27265613fff668ca5d8059e8c48e6470815c721afa80bf49d8eaba4e",
+        "result.json": "50754e857ce3d69019ca991bbfa67d994a918e78287ce78e56b978b84b27e5a2",
+        "processes.json": "d2989a9a6cd6e3927e9c9348511f99b3a6e916542cb615ea0ecee89cdbf2a6d1"
+      }
+    },
+    {
+      "test_directory": "resume_clients/ros-tests/test_workbay_real_chain_comple0/sessions/20261012T095109_mode48_1_a3492e101318",
+      "session_id": "20261012T095109_mode48_1_a3492e101318",
+      "mode": "48.1",
+      "scenario": "complete",
+      "result": "COMPLETED",
+      "state": "COMPLETED",
+      "failure": null,
+      "steps": [
+        "inputs_config",
+        "operation",
+        "operation",
+        "start",
+        "peer_config",
+        "protocol5",
+        "operation",
+        "operation",
+        "operation",
+        "operation",
+        "start",
+        "peer_config",
+        "operation",
+        "nav2_readiness",
+        "operation",
+        "start",
+        "readiness",
+        "operation",
+        "user_gate",
+        "operation",
+        "task_request",
+        "operation",
+        "monitor",
+        "operation",
+        "stop",
+        "cleanup"
+      ],
+      "raw_sha256": {
+        "execution.json": "b2af373c25478f3463ae1453bd2c9d5aff40ff9397a1971c2feb3486175a7f89",
+        "execution_trace.json": "53e2c9924e925b470aff0fe18e8b1a95e206a3c1e6305865e25e7b701d951f40",
+        "result.json": "e7236396f7f5c75c925ead79f098297267438b3c5a05ae68c0b31b6716176c22",
+        "processes.json": "cb9a9e47cf2a38d56f87f065ff9d420543d44dc6419566b383ff2f760099d1da"
+      }
+    },
+    {
+      "test_directory": "resume_clients/ros-tests/test_workbay_real_chain_comple1/sessions/20261012T095127_mode48_1_legacy_ee7c359b8e61",
+      "session_id": "20261012T095127_mode48_1_legacy_ee7c359b8e61",
+      "mode": "48.1-legacy",
+      "scenario": "complete",
+      "result": "COMPLETED",
+      "state": "COMPLETED",
+      "failure": null,
+      "steps": [
+        "inputs_config",
+        "operation",
+        "operation",
+        "start",
+        "peer_config",
+        "protocol5",
+        "operation",
+        "operation",
+        "operation",
+        "operation",
+        "start",
+        "peer_config",
+        "operation",
+        "start",
+        "readiness",
+        "operation",
+        "user_gate",
+        "operation",
+        "task_request",
+        "operation",
+        "monitor",
+        "operation",
+        "stop",
+        "cleanup"
+      ],
+      "raw_sha256": {
+        "execution.json": "026fed07995cddb4055f1546d2d862e3ae993c7e054d9439e44ef5d0d93376e1",
+        "execution_trace.json": "f8767a2e264691cd23b6c61d737f217f2d7667230de4b69b5a3e884d0661b380",
+        "result.json": "16cef991b9ae8ba6a91fb92d05b271defce5dad0dcec3b3fb7beaa8bab287a44",
+        "processes.json": "f156028d2c5679928cae789b6776b1778c145e78e087c562caaea5e6be09850c"
+      }
+    },
+    {
+      "test_directory": "resume_clients/ros-tests/test_workbay_real_chain_comple2/sessions/20261012T095142_mode48_2_0fc4429d275a",
+      "session_id": "20261012T095142_mode48_2_0fc4429d275a",
+      "mode": "48.2",
+      "scenario": "complete",
+      "result": "COMPLETED",
+      "state": "COMPLETED",
+      "failure": null,
+      "steps": [
+        "inputs_config",
+        "operation",
+        "operation",
+        "start",
+        "peer_config",
+        "protocol5",
+        "operation",
+        "operation",
+        "operation",
+        "operation",
+        "start",
+        "peer_config",
+        "operation",
+        "start",
+        "readiness",
+        "operation",
+        "user_gate",
+        "operation",
+        "task_request",
+        "operation",
+        "monitor",
+        "operation",
+        "stop",
+        "cleanup"
+      ],
+      "raw_sha256": {
+        "execution.json": "82d3a0ed3056348b74323dde9fcf40c494fbea7151a6561b9a12bae3dad14c3a",
+        "execution_trace.json": "9ee7b26065d3fc97c69b9f8da0e5201d8f62e87097181d31d5706622d04b775e",
+        "result.json": "4ea4e84306ecbe13b4313ef9beffaa9cd97dca317ae16ec19859f33bb0e6d444",
+        "processes.json": "77205a3a3402d2c40edf22fe5c8e87204ca9c36fded50cd52ef322fb4cdd0ced"
+      }
+    },
+    {
+      "test_directory": "resume_clients/ros-tests/test_workbay_real_chain_data_s0/sessions/20261012T095425_mode48_1_0cf54eb43879",
+      "session_id": "20261012T095425_mode48_1_0cf54eb43879",
+      "mode": "48.1",
+      "scenario": "data_stop",
+      "result": "READINESS_FAILED",
+      "state": "CLEANED",
+      "failure": {
+        "code": "READINESS_FAILED",
+        "reason": "READINESS_FAILED: Protocol5 receive lease expired or absent"
+      },
+      "steps": [
+        "inputs_config",
+        "operation",
+        "operation",
+        "start",
+        "peer_config",
+        "protocol5",
+        "operation",
+        "operation",
+        "operation",
+        "operation",
+        "start",
+        "peer_config",
+        "operation",
+        "nav2_readiness",
+        "operation",
+        "start",
+        "readiness",
+        "operation",
+        "user_gate",
+        "operation",
+        "task_request",
+        "operation",
+        "failure",
+        "abort_confirmed",
+        "cleanup"
+      ],
+      "raw_sha256": {
+        "execution.json": "09b1007a92a31660089ac7c3c0ab05dfed33968b10d573ad2f47241234381fd2",
+        "execution_trace.json": "cac113db532f6d513bd7606ff5d4b55033dc0f56005af6e4585d3016cc011865",
+        "result.json": "ac2948ace8d5a71e2f68859563baedb098ef6b1573650825d13591d2fadf32b9",
+        "processes.json": "02007498c92f263ca08f1a7fa205401aa7eb738d9e940816b9c4010d18a2872c"
+      }
+    },
+    {
+      "test_directory": "resume_clients/ros-tests/test_workbay_real_chain_data_s1/sessions/20261012T095443_mode48_1_legacy_c4475f04a9e5",
+      "session_id": "20261012T095443_mode48_1_legacy_c4475f04a9e5",
+      "mode": "48.1-legacy",
+      "scenario": "data_stop",
+      "result": "READINESS_FAILED",
+      "state": "CLEANED",
+      "failure": {
+        "code": "READINESS_FAILED",
+        "reason": "READINESS_FAILED: Protocol5 receive lease expired or absent"
+      },
+      "steps": [
+        "inputs_config",
+        "operation",
+        "operation",
+        "start",
+        "peer_config",
+        "protocol5",
+        "operation",
+        "operation",
+        "operation",
+        "operation",
+        "start",
+        "peer_config",
+        "operation",
+        "start",
+        "readiness",
+        "operation",
+        "user_gate",
+        "operation",
+        "task_request",
+        "operation",
+        "failure",
+        "abort_confirmed",
+        "cleanup"
+      ],
+      "raw_sha256": {
+        "execution.json": "71f827884c9879d4843866a2e04af3b68844540d2e827ebc21edf8fc1988d000",
+        "execution_trace.json": "b3bbf2f0519d832ed71d6fcc787e92c011ea7870f27b3bafe6e162ba8702a546",
+        "result.json": "b9ba22db72525f2f4f5a957965634f4ae90c0a3a413b45ec26de0a6ad1b41f17",
+        "processes.json": "ecea6c7552cc287e42af8842cee6ca4fa9b4c17ead68796587cfe315bd1a6354"
+      }
+    },
+    {
+      "test_directory": "resume_clients/ros-tests/test_workbay_real_chain_data_s2/sessions/20261012T095459_mode48_2_2f01e551ff52",
+      "session_id": "20261012T095459_mode48_2_2f01e551ff52",
+      "mode": "48.2",
+      "scenario": "data_stop",
+      "result": "READINESS_FAILED",
+      "state": "CLEANED",
+      "failure": {
+        "code": "READINESS_FAILED",
+        "reason": "READINESS_FAILED: Protocol5 receive lease expired or absent"
+      },
+      "steps": [
+        "inputs_config",
+        "operation",
+        "operation",
+        "start",
+        "peer_config",
+        "protocol5",
+        "operation",
+        "operation",
+        "operation",
+        "operation",
+        "start",
+        "peer_config",
+        "operation",
+        "start",
+        "readiness",
+        "operation",
+        "user_gate",
+        "operation",
+        "task_request",
+        "operation",
+        "failure",
+        "abort_confirmed",
+        "cleanup"
+      ],
+      "raw_sha256": {
+        "execution.json": "d67c3146f424c7945fd5abc72e3dcc7e6e8dfb4c9b275a9de444428fea95d2c2",
+        "execution_trace.json": "0c1d87caccdd958526cd04e35af12c7ca0cddd4dff5589bdf3ba972dbe898b14",
+        "result.json": "06127f163855f774989deabde9b36fffbb19dde86b5d0546508afb09db8d2e02",
+        "processes.json": "36e57f4935aac1fecfa1139fbb07716b3ac05b39123ec2583261d6dbf3509693"
+      }
+    },
+    {
+      "test_directory": "resume_clients/ros-tests/test_workbay_real_chain_genera0/sessions/20261012T095741_mode48_1_fc8dd0e41134",
+      "session_id": "20261012T095741_mode48_1_fc8dd0e41134",
+      "mode": "48.1",
+      "scenario": "generation_mismatch",
+      "result": "READINESS_FAILED",
+      "state": "CLEANED",
+      "failure": {
+        "code": "READINESS_FAILED",
+        "reason": "READINESS_FAILED: Protocol5 boot/session/generation changed"
+      },
+      "steps": [
+        "inputs_config",
+        "operation",
+        "operation",
+        "start",
+        "peer_config",
+        "protocol5",
+        "operation",
+        "operation",
+        "operation",
+        "operation",
+        "start",
+        "peer_config",
+        "operation",
+        "nav2_readiness",
+        "operation",
+        "start",
+        "readiness",
+        "operation",
+        "user_gate",
+        "operation",
+        "task_request",
+        "operation",
+        "failure",
+        "abort_confirmed",
+        "cleanup"
+      ],
+      "raw_sha256": {
+        "execution.json": "aaff48e7bfc001bca62c527b023fac9ec0a3d166780ff474f5ccc77ef3a1b336",
+        "execution_trace.json": "40fec5bd5be58267a8788da3790da27192b25be41455818fe8460826b47da469",
+        "result.json": "53df7df1da2d9b59cc31c40fbabffa08966a62e2bf759e87c5e0934a8c4e71b1",
+        "processes.json": "4aa760123c765ffc9d14a81b6d13b6440cc3f8add858e0312cb730dfc9a4f082"
+      }
+    },
+    {
+      "test_directory": "resume_clients/ros-tests/test_workbay_real_chain_genera1/sessions/20261012T095757_mode48_1_legacy_df47e04383c6",
+      "session_id": "20261012T095757_mode48_1_legacy_df47e04383c6",
+      "mode": "48.1-legacy",
+      "scenario": "generation_mismatch",
+      "result": "READINESS_FAILED",
+      "state": "CLEANED",
+      "failure": {
+        "code": "READINESS_FAILED",
+        "reason": "READINESS_FAILED: Protocol5 boot/session/generation changed"
+      },
+      "steps": [
+        "inputs_config",
+        "operation",
+        "operation",
+        "start",
+        "peer_config",
+        "protocol5",
+        "operation",
+        "operation",
+        "operation",
+        "operation",
+        "start",
+        "peer_config",
+        "operation",
+        "start",
+        "readiness",
+        "operation",
+        "user_gate",
+        "operation",
+        "task_request",
+        "operation",
+        "failure",
+        "abort_confirmed",
+        "cleanup"
+      ],
+      "raw_sha256": {
+        "execution.json": "b74bb248b355a7cd10dc5d8da991f67dc4cc9cddb0891b46c63e829d1dc92bb9",
+        "execution_trace.json": "658b718f329458ad7f4a345d9cb2f24cb4171e26aaaa371a4786282d63a2f1ed",
+        "result.json": "2ebff0ce87f4aa9fd1dbd19d7f02f9357503c49d3aa26a882e0fa68b303425f1",
+        "processes.json": "15cd8892728c2d207ba0bb4272091069162a76a716232dd191d4637005959f56"
+      }
+    },
+    {
+      "test_directory": "resume_clients/ros-tests/test_workbay_real_chain_genera2/sessions/20261012T095813_mode48_2_c4d71e443e0e",
+      "session_id": "20261012T095813_mode48_2_c4d71e443e0e",
+      "mode": "48.2",
+      "scenario": "generation_mismatch",
+      "result": "READINESS_FAILED",
+      "state": "CLEANED",
+      "failure": {
+        "code": "READINESS_FAILED",
+        "reason": "READINESS_FAILED: Protocol5 boot/session/generation changed"
+      },
+      "steps": [
+        "inputs_config",
+        "operation",
+        "operation",
+        "start",
+        "peer_config",
+        "protocol5",
+        "operation",
+        "operation",
+        "operation",
+        "operation",
+        "start",
+        "peer_config",
+        "operation",
+        "start",
+        "readiness",
+        "operation",
+        "user_gate",
+        "operation",
+        "task_request",
+        "operation",
+        "failure",
+        "abort_confirmed",
+        "cleanup"
+      ],
+      "raw_sha256": {
+        "execution.json": "1a527e221fb135f247a06c2d0fa425e9c4db60e9e9943047359498693a3e5fbe",
+        "execution_trace.json": "09640db1e5e107bcf401695a31d9d7a006c4888d138b6256d97c14e5d78bcdcb",
+        "result.json": "06d2e1ab93ffffbb21ceb6607a1e62f487bae733dfe30b3c23381f5a46ee1a2e",
+        "processes.json": "83f06d86e7cecbb5521881cb0a1755198bdf33653bb82758935756a7b491e295"
+      }
+    },
+    {
+      "test_directory": "resume_clients/ros-tests/test_workbay_real_chain_proces0/sessions/20261012T095828_mode48_1_c45270be6c58",
+      "session_id": "20261012T095828_mode48_1_c45270be6c58",
+      "mode": "48.1",
+      "scenario": "process_exit",
+      "result": "CLEANUP_FAILED",
+      "state": "CLEANUP_FAILED",
+      "failure": {
+        "code": "CLEANUP_FAILED",
+        "reason": [
+          {
+            "component": "abort_confirmation",
+            "reason": "TIMEOUT: Service timeout: /washbot_debug_test/workbay/workbay_mapping/abort"
+          }
+        ],
+        "primary_failure": {
+          "code": "RUNTIME_PROCESS_DIED",
+          "reason": "RUNTIME_PROCESS_DIED: Required process exited: workbay_mapping"
+        }
+      },
+      "steps": [
+        "inputs_config",
+        "operation",
+        "operation",
+        "start",
+        "peer_config",
+        "protocol5",
+        "operation",
+        "operation",
+        "operation",
+        "operation",
+        "start",
+        "peer_config",
+        "operation",
+        "nav2_readiness",
+        "operation",
+        "start",
+        "readiness",
+        "operation",
+        "user_gate",
+        "operation",
+        "task_request",
+        "operation",
+        "failure",
+        "abort_unconfirmed",
+        "cleanup"
+      ],
+      "raw_sha256": {
+        "execution.json": "04ab7c4ccf0db730059fe30284e9d0bfd8175ee89148bcd8be7fe1cad4b7739a",
+        "execution_trace.json": "1d9e8dc8975ebe38eff7bb7dc12d707ba9be55e92204aee24ddbb151ab9e9180",
+        "result.json": "b1dbedf0d574a4d5de4c09c4507a320c27ec5338b3384f458969ac0a47ff6cdd",
+        "processes.json": "8f4227b04e251bb2bc554f2df137eb362822b12e6fdb92748668db545c746ca4"
+      }
+    },
+    {
+      "test_directory": "resume_clients/ros-tests/test_workbay_real_chain_proces1/sessions/20261012T095844_mode48_1_legacy_9b1bb03af6d3",
+      "session_id": "20261012T095844_mode48_1_legacy_9b1bb03af6d3",
+      "mode": "48.1-legacy",
+      "scenario": "process_exit",
+      "result": "CLEANUP_FAILED",
+      "state": "CLEANUP_FAILED",
+      "failure": {
+        "code": "CLEANUP_FAILED",
+        "reason": [
+          {
+            "component": "abort_confirmation",
+            "reason": "TIMEOUT: Service timeout: /washbot_debug_test/workbay/workbay_mapping/abort"
+          }
+        ],
+        "primary_failure": {
+          "code": "RUNTIME_PROCESS_DIED",
+          "reason": "RUNTIME_PROCESS_DIED: Required process exited: workbay_mapping"
+        }
+      },
+      "steps": [
+        "inputs_config",
+        "operation",
+        "operation",
+        "start",
+        "peer_config",
+        "protocol5",
+        "operation",
+        "operation",
+        "operation",
+        "operation",
+        "start",
+        "peer_config",
+        "operation",
+        "start",
+        "readiness",
+        "operation",
+        "user_gate",
+        "operation",
+        "task_request",
+        "operation",
+        "failure",
+        "abort_unconfirmed",
+        "cleanup"
+      ],
+      "raw_sha256": {
+        "execution.json": "a259c6d7ee641b560a90366f4df551373cb7fd7fcd9a8c2aedb27354293ad95f",
+        "execution_trace.json": "73bde122597b10d4c0ddc66f1cdaac63e39177e5bc25ce55f79d9e254ff42a9b",
+        "result.json": "01b86e437e2f7c9ca883919e1d5d28e66ca049fe7c96a6d1c1dc14d8245244d2",
+        "processes.json": "84ede7df805179aa718d742fbca17aa29c20ed6dd4f59281b9c07abbe0021890"
+      }
+    },
+    {
+      "test_directory": "resume_clients/ros-tests/test_workbay_real_chain_proces2/sessions/20261012T095901_mode48_2_3d0e3fd9cbf2",
+      "session_id": "20261012T095901_mode48_2_3d0e3fd9cbf2",
+      "mode": "48.2",
+      "scenario": "process_exit",
+      "result": "CLEANUP_FAILED",
+      "state": "CLEANUP_FAILED",
+      "failure": {
+        "code": "CLEANUP_FAILED",
+        "reason": [
+          {
+            "component": "abort_confirmation",
+            "reason": "TIMEOUT: Service timeout: /washbot_debug_test/workbay/workbay_mapping/abort"
+          }
+        ],
+        "primary_failure": {
+          "code": "RUNTIME_PROCESS_DIED",
+          "reason": "RUNTIME_PROCESS_DIED: Required process exited: workbay_mapping"
+        }
+      },
+      "steps": [
+        "inputs_config",
+        "operation",
+        "operation",
+        "start",
+        "peer_config",
+        "protocol5",
+        "operation",
+        "operation",
+        "operation",
+        "operation",
+        "start",
+        "peer_config",
+        "operation",
+        "start",
+        "readiness",
+        "operation",
+        "user_gate",
+        "operation",
+        "task_request",
+        "operation",
+        "failure",
+        "abort_unconfirmed",
+        "cleanup"
+      ],
+      "raw_sha256": {
+        "execution.json": "f9b28a06006f4c966be9ee2e35eb0401b69a82ace52d15d0ed35125a71838d22",
+        "execution_trace.json": "f46b2d58daadd27c86a64e9bbbba10ac959de4c4d831aa7111abb1b4a7758107",
+        "result.json": "ce25b9acb8bf1f31f687bcbf60794ef17b1a09d1db252b09eadf95c54fa44537",
+        "processes.json": "5fa8739089748da20457dabc7f628c1233d21b05e7aa1b5c29bfa76fb5a76713"
+      }
+    },
+    {
+      "test_directory": "resume_clients/ros-tests/test_workbay_real_chain_readin0/sessions/20261012T095157_mode48_1_abe8e401f080",
+      "session_id": "20261012T095157_mode48_1_abe8e401f080",
+      "mode": "48.1",
+      "scenario": "readiness_reject",
+      "result": "READINESS_FAILED",
+      "state": "CLEANED",
+      "failure": {
+        "code": "READINESS_FAILED",
+        "reason": "READINESS_FAILED: Nav2 lifecycle not ACTIVE"
+      },
+      "steps": [
+        "inputs_config",
+        "operation",
+        "operation",
+        "start",
+        "peer_config",
+        "protocol5",
+        "operation",
+        "operation",
+        "operation",
+        "operation",
+        "start",
+        "peer_config",
+        "operation",
+        "failure",
+        "cleanup"
+      ],
+      "raw_sha256": {
+        "execution.json": "b1ea5ea907d116b7e9385fd99ca4f360b80b0a42cbca205ee638e2352ab0cf81",
+        "execution_trace.json": "fd08848985eaf32e0d0cb3420aabd502bd5fc95a8ab23ed3614a4fb8a805e04a",
+        "result.json": "ead4527880e054d2742b6a140832f8542010046c18247c2c3264df6e01b5e8d2",
+        "processes.json": "c86b8f5f5caf9cf43ad60f172830274e40b760bd94ca60fcfeda71ef1d89bca9"
+      }
+    },
+    {
+      "test_directory": "resume_clients/ros-tests/test_workbay_real_chain_readin1/sessions/20261012T095209_mode48_1_legacy_39d6bf7c10dd",
+      "session_id": "20261012T095209_mode48_1_legacy_39d6bf7c10dd",
+      "mode": "48.1-legacy",
+      "scenario": "readiness_reject",
+      "result": "READINESS_FAILED",
+      "state": "CLEANED",
+      "failure": {
+        "code": "READINESS_FAILED",
+        "reason": "READINESS_FAILED: Existing bridge motion predicate rejected Protocol5 state"
+      },
+      "steps": [
+        "inputs_config",
+        "operation",
+        "operation",
+        "start",
+        "peer_config",
+        "protocol5",
+        "operation",
+        "operation",
+        "operation",
+        "operation",
+        "start",
+        "peer_config",
+        "operation",
+        "start",
+        "failure",
+        "abort_confirmed",
+        "cleanup"
+      ],
+      "raw_sha256": {
+        "execution.json": "1588c45a0256c2be1f552f73d407e972e9a74a615f909711f440606322274e68",
+        "execution_trace.json": "e717f3d7379e2dd074873d8a259427e5db51330896b426d6cf4b5c9c0a648d43",
+        "result.json": "ca04f2399b04f4507589fb081649566cd938125791f23a7f6ee9f3f63d101efc",
+        "processes.json": "03f83db1aa5e2ece7322a2457440627ed1b04c5e5355039620a7fc1e0fcbfc07"
+      }
+    },
+    {
+      "test_directory": "resume_clients/ros-tests/test_workbay_real_chain_readin2/sessions/20261012T095230_mode48_2_3b9485b97d8a",
+      "session_id": "20261012T095230_mode48_2_3b9485b97d8a",
+      "mode": "48.2",
+      "scenario": "readiness_reject",
+      "result": "READINESS_FAILED",
+      "state": "CLEANED",
+      "failure": {
+        "code": "READINESS_FAILED",
+        "reason": "READINESS_FAILED: Existing bridge motion predicate rejected Protocol5 state"
+      },
+      "steps": [
+        "inputs_config",
+        "operation",
+        "operation",
+        "start",
+        "peer_config",
+        "protocol5",
+        "operation",
+        "operation",
+        "operation",
+        "operation",
+        "start",
+        "peer_config",
+        "operation",
+        "start",
+        "failure",
+        "abort_confirmed",
+        "cleanup"
+      ],
+      "raw_sha256": {
+        "execution.json": "24b44f51c9588b8d669d467a5bba0883f664beb3aef7d32a1307a1b60ee9ef5f",
+        "execution_trace.json": "30439d18495dcda6c2f28a8d57b9ebbb685208b4040c8b208f6dcbfa710010dd",
+        "result.json": "7b8673610fa4e2a67685547c76fa7a23488e9af5a0d5064b8d64929fd271f1b9",
+        "processes.json": "3fd359660453921f638a634ac98101bf3dbdc6961a053971a704beab850962fc"
+      }
+    },
+    {
+      "test_directory": "resume_clients/ros-tests/test_workbay_real_chain_servic0/sessions/20261012T095251_mode48_1_7874f69def1b",
+      "session_id": "20261012T095251_mode48_1_7874f69def1b",
+      "mode": "48.1",
+      "scenario": "service_reject",
+      "result": "READINESS_FAILED",
+      "state": "CLEANED",
+      "failure": {
+        "code": "READINESS_FAILED",
+        "reason": "READINESS_FAILED: Task service rejected: injected task rejection"
+      },
+      "steps": [
+        "inputs_config",
+        "operation",
+        "operation",
+        "start",
+        "peer_config",
+        "protocol5",
+        "operation",
+        "operation",
+        "operation",
+        "operation",
+        "start",
+        "peer_config",
+        "operation",
+        "nav2_readiness",
+        "operation",
+        "start",
+        "readiness",
+        "operation",
+        "user_gate",
+        "operation",
+        "failure",
+        "abort_confirmed",
+        "cleanup"
+      ],
+      "raw_sha256": {
+        "execution.json": "cfddffd5ad735c460b20a3610950f9934bd792cb33e92576f7adfbf2de781c73",
+        "execution_trace.json": "e2a3b205926588635893cb8e20faba7b88c8ba6bd50a604030a252a32811c40d",
+        "result.json": "29d814c87df2e9c56545f0f7d5fa9a6bde77241c8227148f99af64916f8d5bd6",
+        "processes.json": "0ccde944071a8867e244b24e1b8198996bbb7c6e6e54a7f4d4bdb329f523d6de"
+      }
+    },
+    {
+      "test_directory": "resume_clients/ros-tests/test_workbay_real_chain_servic1/sessions/20261012T095307_mode48_1_legacy_81c81283e5f5",
+      "session_id": "20261012T095307_mode48_1_legacy_81c81283e5f5",
+      "mode": "48.1-legacy",
+      "scenario": "service_reject",
+      "result": "READINESS_FAILED",
+      "state": "CLEANED",
+      "failure": {
+        "code": "READINESS_FAILED",
+        "reason": "READINESS_FAILED: Task service rejected: injected task rejection"
+      },
+      "steps": [
+        "inputs_config",
+        "operation",
+        "operation",
+        "start",
+        "peer_config",
+        "protocol5",
+        "operation",
+        "operation",
+        "operation",
+        "operation",
+        "start",
+        "peer_config",
+        "operation",
+        "start",
+        "readiness",
+        "operation",
+        "user_gate",
+        "operation",
+        "failure",
+        "abort_confirmed",
+        "cleanup"
+      ],
+      "raw_sha256": {
+        "execution.json": "2fb18aa1b6cf7f447e5da7399a37a1cc052bd95dd571a9ed7a04af32ad589ea8",
+        "execution_trace.json": "f1ebb9344b327ff33575e29151cdcdeb476f2fa1ce000a1a1a20bcd246f21efc",
+        "result.json": "377a712e7207cd57e90b9f286a3a3f7f2291e243d03c4f2176e5dabea936e230",
+        "processes.json": "a934c8ce488cafb29b5a1175657595f019ee4f8c3f976da169808cad035d4c94"
+      }
+    },
+    {
+      "test_directory": "resume_clients/ros-tests/test_workbay_real_chain_servic2/sessions/20261012T095322_mode48_2_440e43f5ba18",
+      "session_id": "20261012T095322_mode48_2_440e43f5ba18",
+      "mode": "48.2",
+      "scenario": "service_reject",
+      "result": "READINESS_FAILED",
+      "state": "CLEANED",
+      "failure": {
+        "code": "READINESS_FAILED",
+        "reason": "READINESS_FAILED: Task service rejected: injected task rejection"
+      },
+      "steps": [
+        "inputs_config",
+        "operation",
+        "operation",
+        "start",
+        "peer_config",
+        "protocol5",
+        "operation",
+        "operation",
+        "operation",
+        "operation",
+        "start",
+        "peer_config",
+        "operation",
+        "start",
+        "readiness",
+        "operation",
+        "user_gate",
+        "operation",
+        "failure",
+        "abort_confirmed",
+        "cleanup"
+      ],
+      "raw_sha256": {
+        "execution.json": "f24dee6e99ea4b4ea398d016b8f647f30e2a51b4348a2cc1aa5b4c2626a711bb",
+        "execution_trace.json": "f458b44781ed993ceb90f4f7e510b08cdf8a00921fc4d12d870472ecd4552682",
+        "result.json": "287e0e759011e1dfdf1af1074bbf956e8ba2079d8e34720187ea4fef148eda56",
+        "processes.json": "7ae5edcd53c8f3157dc5d3888bda8c75fbe67ebf2d8a48365479ab44d026bff1"
+      }
+    },
+    {
+      "test_directory": "resume_clients/ros-tests/test_workbay_real_chain_servic3/sessions/20261012T095336_mode48_1_c63da283a9af",
+      "session_id": "20261012T095336_mode48_1_c63da283a9af",
+      "mode": "48.1",
+      "scenario": "service_timeout",
+      "result": "TIMEOUT",
+      "state": "CLEANED",
+      "failure": {
+        "code": "TIMEOUT",
+        "reason": "TIMEOUT: Service timeout: /washbot_debug_test/workbay/workbay_mapping/start"
+      },
+      "steps": [
+        "inputs_config",
+        "operation",
+        "operation",
+        "start",
+        "peer_config",
+        "protocol5",
+        "operation",
+        "operation",
+        "operation",
+        "operation",
+        "start",
+        "peer_config",
+        "operation",
+        "nav2_readiness",
+        "operation",
+        "start",
+        "readiness",
+        "operation",
+        "user_gate",
+        "operation",
+        "failure",
+        "abort_confirmed",
+        "cleanup"
+      ],
+      "raw_sha256": {
+        "execution.json": "a6b2f2097928f0fb8b24606826037c85f515d4da3d01e66f629fed5a3a2cb803",
+        "execution_trace.json": "037702e9185352840d081cd430fe7037343f0a285df7a192b66df7643b453492",
+        "result.json": "2e57c8559ae98c72df94e6e681ad2748da8e1ef682d6c363d28a46ed5ee725c9",
+        "processes.json": "8e662e16ab4d4c5d98b6d78250b11fd984b57efce81241b3102f8829f307792a"
+      }
+    },
+    {
+      "test_directory": "resume_clients/ros-tests/test_workbay_real_chain_servic4/sessions/20261012T095353_mode48_1_legacy_7b83dd0d52f6",
+      "session_id": "20261012T095353_mode48_1_legacy_7b83dd0d52f6",
+      "mode": "48.1-legacy",
+      "scenario": "service_timeout",
+      "result": "TIMEOUT",
+      "state": "CLEANED",
+      "failure": {
+        "code": "TIMEOUT",
+        "reason": "TIMEOUT: Service timeout: /washbot_debug_test/workbay/workbay_mapping/start"
+      },
+      "steps": [
+        "inputs_config",
+        "operation",
+        "operation",
+        "start",
+        "peer_config",
+        "protocol5",
+        "operation",
+        "operation",
+        "operation",
+        "operation",
+        "start",
+        "peer_config",
+        "operation",
+        "start",
+        "readiness",
+        "operation",
+        "user_gate",
+        "operation",
+        "failure",
+        "abort_confirmed",
+        "cleanup"
+      ],
+      "raw_sha256": {
+        "execution.json": "b0cd4821d023804315aa68feab66fd9fc784934acc42dc63ceb2971190685a50",
+        "execution_trace.json": "d1727147b91bdf2821acdfc1f6936203e95db829db8cd77bd737f22108dcfa45",
+        "result.json": "3815f67b8972db1930ce6801c76e27c043d2353515ae221b2c0b280c767cc350",
+        "processes.json": "775df851a7d1c82b6f894ce5d6bbcdafdfa762827c2f04fbbc755fbe6e7faeb9"
+      }
+    },
+    {
+      "test_directory": "resume_clients/ros-tests/test_workbay_real_chain_servic5/sessions/20261012T095409_mode48_2_bd702a966b37",
+      "session_id": "20261012T095409_mode48_2_bd702a966b37",
+      "mode": "48.2",
+      "scenario": "service_timeout",
+      "result": "TIMEOUT",
+      "state": "CLEANED",
+      "failure": {
+        "code": "TIMEOUT",
+        "reason": "TIMEOUT: Service timeout: /washbot_debug_test/workbay/workbay_mapping/start"
+      },
+      "steps": [
+        "inputs_config",
+        "operation",
+        "operation",
+        "start",
+        "peer_config",
+        "protocol5",
+        "operation",
+        "operation",
+        "operation",
+        "operation",
+        "start",
+        "peer_config",
+        "operation",
+        "start",
+        "readiness",
+        "operation",
+        "user_gate",
+        "operation",
+        "failure",
+        "abort_confirmed",
+        "cleanup"
+      ],
+      "raw_sha256": {
+        "execution.json": "14df0c440b864ee49bd0d99d93b6b4da68ea062b8287580e51a653cde96553aa",
+        "execution_trace.json": "34cbb0df1237e699cd6f33e58ac75ed00ca3c63039581ffb18166a20652ac42b",
+        "result.json": "17e304543bdd16dd47b52b400cc4865f65ce5c9e6daf840ff07b4dc6d89b135b",
+        "processes.json": "08b8b8739b77b7c05e4a2c3db01c5409ef466cccd4a148c24c524641bb93d7a3"
+      }
+    },
+    {
+      "test_directory": "resume_clients/ros-tests/test_workbay_real_chain_sessio0/sessions/20261012T095652_mode48_1_c3bb2cfd8f65",
+      "session_id": "20261012T095652_mode48_1_c3bb2cfd8f65",
+      "mode": "48.1",
+      "scenario": "session_mismatch",
+      "result": "READINESS_FAILED",
+      "state": "CLEANED",
+      "failure": {
+        "code": "READINESS_FAILED",
+        "reason": "READINESS_FAILED: Protocol5 SystemState boot/session mismatch"
+      },
+      "steps": [
+        "inputs_config",
+        "operation",
+        "operation",
+        "start",
+        "peer_config",
+        "protocol5",
+        "operation",
+        "operation",
+        "operation",
+        "operation",
+        "start",
+        "peer_config",
+        "operation",
+        "nav2_readiness",
+        "operation",
+        "start",
+        "readiness",
+        "operation",
+        "user_gate",
+        "operation",
+        "task_request",
+        "operation",
+        "failure",
+        "abort_confirmed",
+        "cleanup"
+      ],
+      "raw_sha256": {
+        "execution.json": "c2c9b4591beffa414d8d98eade8df31e763a51575c07245e6822701e2de34694",
+        "execution_trace.json": "932d13a9fafb09b59c7b12232765aa46a6fb3eccdfd3756753d9b91b2a87e621",
+        "result.json": "4570190ce5c5ae707d0abee7cabab113622231d5e07724bfcececc3f30060914",
+        "processes.json": "e7b2036b69c1c3bca2fb211e7a1a5a5d96dd631d6b93a0b7320f9247b692e484"
+      }
+    },
+    {
+      "test_directory": "resume_clients/ros-tests/test_workbay_real_chain_sessio1/sessions/20261012T095709_mode48_1_legacy_0b8e020324dd",
+      "session_id": "20261012T095709_mode48_1_legacy_0b8e020324dd",
+      "mode": "48.1-legacy",
+      "scenario": "session_mismatch",
+      "result": "READINESS_FAILED",
+      "state": "CLEANED",
+      "failure": {
+        "code": "READINESS_FAILED",
+        "reason": "READINESS_FAILED: Protocol5 SystemState boot/session mismatch"
+      },
+      "steps": [
+        "inputs_config",
+        "operation",
+        "operation",
+        "start",
+        "peer_config",
+        "protocol5",
+        "operation",
+        "operation",
+        "operation",
+        "operation",
+        "start",
+        "peer_config",
+        "operation",
+        "start",
+        "readiness",
+        "operation",
+        "user_gate",
+        "operation",
+        "task_request",
+        "operation",
+        "failure",
+        "abort_confirmed",
+        "cleanup"
+      ],
+      "raw_sha256": {
+        "execution.json": "0e8525dfa94ebfad8c0fc49fd0aebb6ecbe2db3f27f22561a04907926fac5743",
+        "execution_trace.json": "ebe176d7048049b9a6cbba6223bd0700f8e700a5968988a32a1574e06dda8017",
+        "result.json": "70537891c2663ae9591100a01fbfd451a2492bf9b8439c68c2ed79ea4d46587e",
+        "processes.json": "71b81a777a4a9af673a1d71bf16319dbf12849c317e7359ff27c8ed423903dfa"
+      }
+    },
+    {
+      "test_directory": "resume_clients/ros-tests/test_workbay_real_chain_sessio2/sessions/20261012T095724_mode48_2_f747ad17b77f",
+      "session_id": "20261012T095724_mode48_2_f747ad17b77f",
+      "mode": "48.2",
+      "scenario": "session_mismatch",
+      "result": "READINESS_FAILED",
+      "state": "CLEANED",
+      "failure": {
+        "code": "READINESS_FAILED",
+        "reason": "READINESS_FAILED: Protocol5 SystemState boot/session mismatch"
+      },
+      "steps": [
+        "inputs_config",
+        "operation",
+        "operation",
+        "start",
+        "peer_config",
+        "protocol5",
+        "operation",
+        "operation",
+        "operation",
+        "operation",
+        "start",
+        "peer_config",
+        "operation",
+        "start",
+        "readiness",
+        "operation",
+        "user_gate",
+        "operation",
+        "task_request",
+        "operation",
+        "failure",
+        "abort_confirmed",
+        "cleanup"
+      ],
+      "raw_sha256": {
+        "execution.json": "09df34643551fab26ddf643f5664f7a598ad661be037cad0be4a42076ab0d122",
+        "execution_trace.json": "fff099d2caafb5469ee3b044cf4f4894798118ddb3fe637835f8995630634727",
+        "result.json": "5b29b7914ed9ccd3bacd134772df60e5c09a4a0efea39bbf857b08a70e53a3ab",
+        "processes.json": "bdf29cbc31347ca381252cd14ece6eec3f7329496e1f222e00c0a17fdafd3efc"
+      }
+    },
+    {
+      "test_directory": "resume_clients/ros-tests/test_workbay_real_chain_stale_0/sessions/20261012T095604_mode48_1_5ad9d8bb91c2",
+      "session_id": "20261012T095604_mode48_1_5ad9d8bb91c2",
+      "mode": "48.1",
+      "scenario": "stale_header",
+      "result": "READINESS_FAILED",
+      "state": "CLEANED",
+      "failure": {
+        "code": "READINESS_FAILED",
+        "reason": "READINESS_FAILED: Protocol5 receive lease expired or absent"
+      },
+      "steps": [
+        "inputs_config",
+        "operation",
+        "operation",
+        "start",
+        "peer_config",
+        "protocol5",
+        "operation",
+        "operation",
+        "operation",
+        "operation",
+        "start",
+        "peer_config",
+        "operation",
+        "nav2_readiness",
+        "operation",
+        "start",
+        "readiness",
+        "operation",
+        "user_gate",
+        "operation",
+        "task_request",
+        "operation",
+        "failure",
+        "abort_confirmed",
+        "cleanup"
+      ],
+      "raw_sha256": {
+        "execution.json": "90984d1a67dc3417f4ca9b12263bdf92622d9d556d738a8897a431e1b6c5d3f8",
+        "execution_trace.json": "85ec7290fef0a3e10a66da60ea34832d76068b6978ba018ba0cfdd6499b519ca",
+        "result.json": "ac2948ace8d5a71e2f68859563baedb098ef6b1573650825d13591d2fadf32b9",
+        "processes.json": "04cce32a95b8056f477007e78a59825f27c8aa9e7d3c702f4e4c367bf70c369c"
+      }
+    },
+    {
+      "test_directory": "resume_clients/ros-tests/test_workbay_real_chain_stale_1/sessions/20261012T095621_mode48_1_legacy_30edd18bd70b",
+      "session_id": "20261012T095621_mode48_1_legacy_30edd18bd70b",
+      "mode": "48.1-legacy",
+      "scenario": "stale_header",
+      "result": "READINESS_FAILED",
+      "state": "CLEANED",
+      "failure": {
+        "code": "READINESS_FAILED",
+        "reason": "READINESS_FAILED: Protocol5 lease expired: source header stale"
+      },
+      "steps": [
+        "inputs_config",
+        "operation",
+        "operation",
+        "start",
+        "peer_config",
+        "protocol5",
+        "operation",
+        "operation",
+        "operation",
+        "operation",
+        "start",
+        "peer_config",
+        "operation",
+        "start",
+        "readiness",
+        "operation",
+        "user_gate",
+        "operation",
+        "task_request",
+        "operation",
+        "failure",
+        "abort_confirmed",
+        "cleanup"
+      ],
+      "raw_sha256": {
+        "execution.json": "b47047a5715ba4711bd54bf4f6a21ade6be258f265f4f2cc303f4e7fb6aa5635",
+        "execution_trace.json": "a1222418bb2ceac8cf408e9a2b71a77898921134ea593186c811f84bbb8aa6c7",
+        "result.json": "66cb9ff8ad9d03c7fb9bd341794631c546691de63428f6b77d752aecb569e853",
+        "processes.json": "6264fb529c41d414dc0545fe72d9e4545f30c34faf865f5b3f7442cbccbc8e45"
+      }
+    },
+    {
+      "test_directory": "resume_clients/ros-tests/test_workbay_real_chain_stale_2/sessions/20261012T095636_mode48_2_9a9580106f0c",
+      "session_id": "20261012T095636_mode48_2_9a9580106f0c",
+      "mode": "48.2",
+      "scenario": "stale_header",
+      "result": "READINESS_FAILED",
+      "state": "CLEANED",
+      "failure": {
+        "code": "READINESS_FAILED",
+        "reason": "READINESS_FAILED: Protocol5 receive lease expired or absent"
+      },
+      "steps": [
+        "inputs_config",
+        "operation",
+        "operation",
+        "start",
+        "peer_config",
+        "protocol5",
+        "operation",
+        "operation",
+        "operation",
+        "operation",
+        "start",
+        "peer_config",
+        "operation",
+        "start",
+        "readiness",
+        "operation",
+        "user_gate",
+        "operation",
+        "task_request",
+        "operation",
+        "failure",
+        "abort_confirmed",
+        "cleanup"
+      ],
+      "raw_sha256": {
+        "execution.json": "cb0a5b2fbce9726c01a1e5fa422b0fc386d92b3e245b5b1bb246bc0899fabd68",
+        "execution_trace.json": "6f7982c1f9e77b4e6056cb385421974427ad46f07f58c7477bd1661131a4bb16",
+        "result.json": "06127f163855f774989deabde9b36fffbb19dde86b5d0546508afb09db8d2e02",
+        "processes.json": "af49294aff2886c6c677a2390459394a79396ea4fc9a778583108d67dfee2188"
+      }
+    },
+    {
+      "test_directory": "resume_clients/ros-tests/test_workbay_real_chain_status0/sessions/20261012T095515_mode48_1_f4c368184bfa",
+      "session_id": "20261012T095515_mode48_1_f4c368184bfa",
+      "mode": "48.1",
+      "scenario": "status_stop",
+      "result": "READINESS_FAILED",
+      "state": "CLEANED",
+      "failure": {
+        "code": "READINESS_FAILED",
+        "reason": "READINESS_FAILED: Workbay monitor data expired"
+      },
+      "steps": [
+        "inputs_config",
+        "operation",
+        "operation",
+        "start",
+        "peer_config",
+        "protocol5",
+        "operation",
+        "operation",
+        "operation",
+        "operation",
+        "start",
+        "peer_config",
+        "operation",
+        "nav2_readiness",
+        "operation",
+        "start",
+        "readiness",
+        "operation",
+        "user_gate",
+        "operation",
+        "task_request",
+        "operation",
+        "failure",
+        "abort_confirmed",
+        "cleanup"
+      ],
+      "raw_sha256": {
+        "execution.json": "e8cbd419b44d3b2d36782fe556c961cd1737f1671f119580f1e75b7f4a4fb1b0",
+        "execution_trace.json": "a06169938c0fcccc9bd12a98e49b1c1ca8f0be3c6224a6e9770902dfa3ec6921",
+        "result.json": "f17350721ca36a4cc3997ff922f0e050a24948fa5b709ebeab9f3a41c5f925ff",
+        "processes.json": "ffd1902bbb7af9b2a3225ff2b30b03f0c44736ca25165a0a4061c8378ba545f5"
+      }
+    },
+    {
+      "test_directory": "resume_clients/ros-tests/test_workbay_real_chain_status1/sessions/20261012T095533_mode48_1_legacy_e13b9af581b3",
+      "session_id": "20261012T095533_mode48_1_legacy_e13b9af581b3",
+      "mode": "48.1-legacy",
+      "scenario": "status_stop",
+      "result": "READINESS_FAILED",
+      "state": "CLEANED",
+      "failure": {
+        "code": "READINESS_FAILED",
+        "reason": "READINESS_FAILED: Workbay monitor data expired"
+      },
+      "steps": [
+        "inputs_config",
+        "operation",
+        "operation",
+        "start",
+        "peer_config",
+        "protocol5",
+        "operation",
+        "operation",
+        "operation",
+        "operation",
+        "start",
+        "peer_config",
+        "operation",
+        "start",
+        "readiness",
+        "operation",
+        "user_gate",
+        "operation",
+        "task_request",
+        "operation",
+        "failure",
+        "abort_confirmed",
+        "cleanup"
+      ],
+      "raw_sha256": {
+        "execution.json": "f7eb746301b4e41d1bd15e19b3d24d904d28c3feef8b9513ab46361a3ae8f255",
+        "execution_trace.json": "1f73349abda9242e97de28d6fc44703677e1667183315100ce1f5f8803b65568",
+        "result.json": "8837cafc503cc29afd2bfc3bdd00cd8bf2bdaee88b32bf7d92bc548e6a10d99b",
+        "processes.json": "5cf930039607a3212c9af05825678ebf7f67cfc926a604773230b35f4bdf0fcb"
+      }
+    },
+    {
+      "test_directory": "resume_clients/ros-tests/test_workbay_real_chain_status2/sessions/20261012T095549_mode48_2_dba594763080",
+      "session_id": "20261012T095549_mode48_2_dba594763080",
+      "mode": "48.2",
+      "scenario": "status_stop",
+      "result": "READINESS_FAILED",
+      "state": "CLEANED",
+      "failure": {
+        "code": "READINESS_FAILED",
+        "reason": "READINESS_FAILED: Workbay monitor data expired"
+      },
+      "steps": [
+        "inputs_config",
+        "operation",
+        "operation",
+        "start",
+        "peer_config",
+        "protocol5",
+        "operation",
+        "operation",
+        "operation",
+        "operation",
+        "start",
+        "peer_config",
+        "operation",
+        "start",
+        "readiness",
+        "operation",
+        "user_gate",
+        "operation",
+        "task_request",
+        "operation",
+        "failure",
+        "abort_confirmed",
+        "cleanup"
+      ],
+      "raw_sha256": {
+        "execution.json": "0d8e5f6481826cfd0aa082ef44ca1e6cb074f5970f0e173f81faf51258df190b",
+        "execution_trace.json": "3147c5faa0cf77b8d02450c2bf885e5876b4dc3fd5e2e490e69d3dd8cde96b00",
+        "result.json": "a9478102a0acf278269f41de58947ba21c4fa3656d94f9196f326d4a0859c0bd",
+        "processes.json": "45b14b01bcb6fa2c6270883caddea36c52805210e1fb69dfae7b12870d0a9b41"
+      }
+    }
+  ],
+  "matrix_warning": {
+    "count": 1,
+    "testcase": "test_export_real_map_saver_fake_serialize_localize[False]",
+    "reason": "Existing fixture destroyed a timer while its executor thread was still active. Kept in original full matrix log; An intermediate cancel-timer fix still emitted an unhandled timer-canceled future after 11 passing assertions. A further run revealed old ARM Humble does not join queued thread-pool handlers in Executor.shutdown; the strict log check rejected it. Final fixture joins the spinner and its callback pool, retrieves all callback results, then shuts down executor and destroys handles; silence is injected by suppressing publications, preserving the no-samples assertion. Final 11-test regressions assert spin_errors is empty and passed on both hosts without warnings or unhandled exceptions.",
+    "log_sha256": "4983dd6cd71c9f3f4fc2f4829c7f640d7df3f9cdaf424a99d0b7eed897872ca5",
+    "intermediate_log_sha256": "88d818daf2726a1279132ff30a0eae038bfa6d294568ea00b3438e4456fb49bd",
+    "timer_drain_log_sha256": "381bae3b41f69d0e5face1a8e15f922f5004d73883219ec7ef27c0b68dbc9c7f"
+  },
+  "ci": "Final documentation commit must be pushed and checked against Actions head_sha. Final Actions receipt is reported separately, outside this commit to avoid a self-referential SHA.",
+  "protocol5_hardware_acceptance": "NOT_TESTED",
+  "raw_arm_archive": {
+    "path": "/home/yuandong/work/washbot_follow_evidence_20261012/delivery-evidence.tar.gz",
+    "sha256": "7d84d474da5e7ca8c88d22495dcc640dfc7eb4ef0db9785164f31fd2610246c6"
+  },
+  "workbay_child_exception_log_check": {
+    "sessions": 56,
+    "patterns": [
+      "Destroyable",
+      "never retrieved",
+      "Traceback",
+      "timer is canceled"
+    ],
+    "matching_logs": []
+  },
+  "final_remote_check": {
+    "isolated_workbay_processes_remaining": [],
+    "production_debug_sha256": "85be7ba58a42d03adc2b83efa45d015936e3d53562d403da560491b9c5197716",
+    "scope": "Only this isolated workbay backend process signatures and production debug.sh hash; no full field audit"
+  }
+}

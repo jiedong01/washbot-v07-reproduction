@@ -1,0 +1,24 @@
+#!/usr/bin/env python3
+import os
+import sys
+from pathlib import Path
+
+
+site_packages = os.environ.get('WASHBOT_API_SITE_PACKAGES')
+if not site_packages:
+    site_packages = str(
+        Path.home()
+        / '.venvs'
+        / 'washbot_api'
+        / 'lib'
+        / 'python3.10'
+        / 'site-packages'
+    )
+if Path(site_packages).is_dir():
+    sys.path.insert(0, site_packages)
+
+from washbot_api.main import main  # noqa: E402
+
+
+if __name__ == '__main__':
+    sys.exit(main() or 0)

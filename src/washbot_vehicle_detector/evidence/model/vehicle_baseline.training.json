@@ -1,0 +1,363 @@
+{
+  "seed": 20261030,
+  "epochs_requested": 12,
+  "input_size": 320,
+  "optimizer": "AdamW",
+  "lr": 0.0002,
+  "weight_decay": 0.0005,
+  "batch_size": 8,
+  "augmentation": "horizontal flip, saturation and brightness jitter",
+  "train_images": 352,
+  "validation_split": "val (not test)",
+  "elapsed_seconds": 117.80118620500434,
+  "history": [
+    {
+      "epoch": 1,
+      "lr": 0.0002,
+      "loss": [
+        0.0598859264600006,
+        0.05020812450146133,
+        0.0
+      ],
+      "seconds": 10.1621015019482,
+      "metrics": {
+        "images": 80,
+        "positive_images": 40,
+        "negative_images": 40,
+        "image_tp": 32,
+        "image_fp": 11,
+        "image_tn": 29,
+        "image_fn": 8,
+        "image_precision": 0.7441860465116279,
+        "image_recall": 0.8,
+        "negative_false_positive_rate": 0.275,
+        "box_tp_iou50": 60,
+        "box_fp_iou50": 50,
+        "box_fn_iou50": 89,
+        "box_precision_iou50": 0.5454545454545454,
+        "box_recall_iou50": 0.40268456375838924,
+        "box_f1_iou50": 0.4633204633204633,
+        "metric_note": "Fixed confidence threshold; IoU=.50; not COCO mAP; public subset only"
+      }
+    },
+    {
+      "epoch": 2,
+      "lr": 0.00019693332436601614,
+      "loss": [
+        0.051798064431006256,
+        0.04202233834869482,
+        0.0
+      ],
+      "seconds": 9.8951200239826,
+      "metrics": {
+        "images": 80,
+        "positive_images": 40,
+        "negative_images": 40,
+        "image_tp": 28,
+        "image_fp": 3,
+        "image_tn": 37,
+        "image_fn": 12,
+        "image_precision": 0.9032258064516129,
+        "image_recall": 0.7,
+        "negative_false_positive_rate": 0.075,
+        "box_tp_iou50": 58,
+        "box_fp_iou50": 19,
+        "box_fn_iou50": 91,
+        "box_precision_iou50": 0.7532467532467533,
+        "box_recall_iou50": 0.38926174496644295,
+        "box_f1_iou50": 0.5132743362831859,
+        "metric_note": "Fixed confidence threshold; IoU=.50; not COCO mAP; public subset only"
+      }
+    },
+    {
+      "epoch": 3,
+      "lr": 0.0001879422863405995,
+      "loss": [
+        0.048247153108770195,
+        0.0386522069404071,
+        0.0
+      ],
+      "seconds": 9.859910778992344,
+      "metrics": {
+        "images": 80,
+        "positive_images": 40,
+        "negative_images": 40,
+        "image_tp": 24,
+        "image_fp": 7,
+        "image_tn": 33,
+        "image_fn": 16,
+        "image_precision": 0.7741935483870968,
+        "image_recall": 0.6,
+        "negative_false_positive_rate": 0.175,
+        "box_tp_iou50": 42,
+        "box_fp_iou50": 11,
+        "box_fn_iou50": 107,
+        "box_precision_iou50": 0.7924528301886793,
+        "box_recall_iou50": 0.28187919463087246,
+        "box_f1_iou50": 0.4158415841584158,
+        "metric_note": "Fixed confidence threshold; IoU=.50; not COCO mAP; public subset only"
+      }
+    },
+    {
+      "epoch": 4,
+      "lr": 0.00017363961030678927,
+      "loss": [
+        0.046002202328633175,
+        0.03649527960541574,
+        0.0
+      ],
+      "seconds": 9.657958222960588,
+      "metrics": {
+        "images": 80,
+        "positive_images": 40,
+        "negative_images": 40,
+        "image_tp": 23,
+        "image_fp": 3,
+        "image_tn": 37,
+        "image_fn": 17,
+        "image_precision": 0.8846153846153846,
+        "image_recall": 0.575,
+        "negative_false_positive_rate": 0.075,
+        "box_tp_iou50": 47,
+        "box_fp_iou50": 9,
+        "box_fn_iou50": 102,
+        "box_precision_iou50": 0.8392857142857143,
+        "box_recall_iou50": 0.31543624161073824,
+        "box_f1_iou50": 0.4585365853658537,
+        "metric_note": "Fixed confidence threshold; IoU=.50; not COCO mAP; public subset only"
+      }
+    },
+    {
+      "epoch": 5,
+      "lr": 0.000155,
+      "loss": [
+        0.043604603968560696,
+        0.03319934922778471,
+        0.0
+      ],
+      "seconds": 9.563191389956046,
+      "metrics": {
+        "images": 80,
+        "positive_images": 40,
+        "negative_images": 40,
+        "image_tp": 26,
+        "image_fp": 4,
+        "image_tn": 36,
+        "image_fn": 14,
+        "image_precision": 0.8666666666666667,
+        "image_recall": 0.65,
+        "negative_false_positive_rate": 0.1,
+        "box_tp_iou50": 48,
+        "box_fp_iou50": 14,
+        "box_fn_iou50": 101,
+        "box_precision_iou50": 0.7741935483870968,
+        "box_recall_iou50": 0.3221476510067114,
+        "box_f1_iou50": 0.4549763033175355,
+        "metric_note": "Fixed confidence threshold; IoU=.50; not COCO mAP; public subset only"
+      }
+    },
+    {
+      "epoch": 6,
+      "lr": 0.00013329371405922688,
+      "loss": [
+        0.04258367279544473,
+        0.03197543414055624,
+        0.0
+      ],
+      "seconds": 9.586677198996767,
+      "metrics": {
+        "images": 80,
+        "positive_images": 40,
+        "negative_images": 40,
+        "image_tp": 27,
+        "image_fp": 4,
+        "image_tn": 36,
+        "image_fn": 13,
+        "image_precision": 0.8709677419354839,
+        "image_recall": 0.675,
+        "negative_false_positive_rate": 0.1,
+        "box_tp_iou50": 52,
+        "box_fp_iou50": 13,
+        "box_fn_iou50": 97,
+        "box_precision_iou50": 0.8,
+        "box_recall_iou50": 0.348993288590604,
+        "box_f1_iou50": 0.485981308411215,
+        "metric_note": "Fixed confidence threshold; IoU=.50; not COCO mAP; public subset only"
+      }
+    },
+    {
+      "epoch": 7,
+      "lr": 0.00011000000000000002,
+      "loss": [
+        0.03879022987728769,
+        0.029708620012653144,
+        0.0
+      ],
+      "seconds": 9.598789343959652,
+      "metrics": {
+        "images": 80,
+        "positive_images": 40,
+        "negative_images": 40,
+        "image_tp": 28,
+        "image_fp": 4,
+        "image_tn": 36,
+        "image_fn": 12,
+        "image_precision": 0.875,
+        "image_recall": 0.7,
+        "negative_false_positive_rate": 0.1,
+        "box_tp_iou50": 52,
+        "box_fp_iou50": 18,
+        "box_fn_iou50": 97,
+        "box_precision_iou50": 0.7428571428571429,
+        "box_recall_iou50": 0.348993288590604,
+        "box_f1_iou50": 0.4748858447488584,
+        "metric_note": "Fixed confidence threshold; IoU=.50; not COCO mAP; public subset only"
+      }
+    },
+    {
+      "epoch": 8,
+      "lr": 8.670628594077314e-05,
+      "loss": [
+        0.03843869209628214,
+        0.027885917997495693,
+        0.0
+      ],
+      "seconds": 9.489977614022791,
+      "metrics": {
+        "images": 80,
+        "positive_images": 40,
+        "negative_images": 40,
+        "image_tp": 27,
+        "image_fp": 3,
+        "image_tn": 37,
+        "image_fn": 13,
+        "image_precision": 0.9,
+        "image_recall": 0.675,
+        "negative_false_positive_rate": 0.075,
+        "box_tp_iou50": 56,
+        "box_fp_iou50": 16,
+        "box_fn_iou50": 93,
+        "box_precision_iou50": 0.7777777777777778,
+        "box_recall_iou50": 0.37583892617449666,
+        "box_f1_iou50": 0.5067873303167421,
+        "metric_note": "Fixed confidence threshold; IoU=.50; not COCO mAP; public subset only"
+      }
+    },
+    {
+      "epoch": 9,
+      "lr": 6.500000000000002e-05,
+      "loss": [
+        0.037004911129108885,
+        0.026619485304267568,
+        0.0
+      ],
+      "seconds": 10.115423182025552,
+      "metrics": {
+        "images": 80,
+        "positive_images": 40,
+        "negative_images": 40,
+        "image_tp": 28,
+        "image_fp": 4,
+        "image_tn": 36,
+        "image_fn": 12,
+        "image_precision": 0.875,
+        "image_recall": 0.7,
+        "negative_false_positive_rate": 0.1,
+        "box_tp_iou50": 56,
+        "box_fp_iou50": 23,
+        "box_fn_iou50": 93,
+        "box_precision_iou50": 0.7088607594936709,
+        "box_recall_iou50": 0.37583892617449666,
+        "box_f1_iou50": 0.4912280701754385,
+        "metric_note": "Fixed confidence threshold; IoU=.50; not COCO mAP; public subset only"
+      }
+    },
+    {
+      "epoch": 10,
+      "lr": 4.6360389693210735e-05,
+      "loss": [
+        0.03424235700036992,
+        0.02525784309149127,
+        0.0
+      ],
+      "seconds": 9.502215331012849,
+      "metrics": {
+        "images": 80,
+        "positive_images": 40,
+        "negative_images": 40,
+        "image_tp": 28,
+        "image_fp": 6,
+        "image_tn": 34,
+        "image_fn": 12,
+        "image_precision": 0.8235294117647058,
+        "image_recall": 0.7,
+        "negative_false_positive_rate": 0.15,
+        "box_tp_iou50": 58,
+        "box_fp_iou50": 21,
+        "box_fn_iou50": 91,
+        "box_precision_iou50": 0.7341772151898734,
+        "box_recall_iou50": 0.38926174496644295,
+        "box_f1_iou50": 0.5087719298245614,
+        "metric_note": "Fixed confidence threshold; IoU=.50; not COCO mAP; public subset only"
+      }
+    },
+    {
+      "epoch": 11,
+      "lr": 3.205771365940052e-05,
+      "loss": [
+        0.03400654997676611,
+        0.02475672556002709,
+        0.0
+      ],
+      "seconds": 9.532818984996993,
+      "metrics": {
+        "images": 80,
+        "positive_images": 40,
+        "negative_images": 40,
+        "image_tp": 27,
+        "image_fp": 5,
+        "image_tn": 35,
+        "image_fn": 13,
+        "image_precision": 0.84375,
+        "image_recall": 0.675,
+        "negative_false_positive_rate": 0.125,
+        "box_tp_iou50": 55,
+        "box_fp_iou50": 17,
+        "box_fn_iou50": 94,
+        "box_precision_iou50": 0.7638888888888888,
+        "box_recall_iou50": 0.3691275167785235,
+        "box_f1_iou50": 0.49773755656108604,
+        "metric_note": "Fixed confidence threshold; IoU=.50; not COCO mAP; public subset only"
+      }
+    },
+    {
+      "epoch": 12,
+      "lr": 2.3066675633983865e-05,
+      "loss": [
+        0.032676854001527485,
+        0.023730682844126768,
+        0.0
+      ],
+      "seconds": 10.175969130010344,
+      "metrics": {
+        "images": 80,
+        "positive_images": 40,
+        "negative_images": 40,
+        "image_tp": 29,
+        "image_fp": 4,
+        "image_tn": 36,
+        "image_fn": 11,
+        "image_precision": 0.8787878787878788,
+        "image_recall": 0.725,
+        "negative_false_positive_rate": 0.1,
+        "box_tp_iou50": 58,
+        "box_fp_iou50": 27,
+        "box_fn_iou50": 91,
+        "box_precision_iou50": 0.6823529411764706,
+        "box_recall_iou50": 0.38926174496644295,
+        "box_f1_iou50": 0.4957264957264958,
+        "metric_note": "Fixed confidence threshold; IoU=.50; not COCO mAP; public subset only"
+      }
+    }
+  ]
+}

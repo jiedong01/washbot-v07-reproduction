@@ -1,0 +1,42 @@
+{
+  "platform": {
+    "system": "Linux",
+    "node": "yuandong-XPS-8940",
+    "release": "6.8.0-138-generic",
+    "version": "#138~22.04.1-Ubuntu SMP PREEMPT_DYNAMIC Fri Aug  7 13:43:15 UTC ",
+    "machine": "x86_64",
+    "processor": "x86_64"
+  },
+  "backend": "x86 CPU PyTorch FP32 (not X5)",
+  "weights": "experiments/vehicle_taylor50_recovered.pt",
+  "threads": 6,
+  "repeat": 200,
+  "input_size": 640,
+  "threshold": 0.4,
+  "rss_after_warmup_kib": 652116,
+  "rss_after_repeat_kib": 641044,
+  "peak_rss_kib": 675000,
+  "cpu_percent_one_core": 599.6276142066623,
+  "timing_ms": {
+    "preprocess": {
+      "mean": 1.0943652430432849,
+      "p50": 1.0818209848366678,
+      "p95": 1.2346351781161502
+    },
+    "fp32_forward": {
+      "mean": 22.079168436175678,
+      "p50": 21.914415003266186,
+      "p95": 23.578007897594944
+    },
+    "postprocess": {
+      "mean": 0.27179607248399407,
+      "p50": 0.26457649073563516,
+      "p95": 0.3083975840127095
+    },
+    "end_to_end": {
+      "mean": 23.445329751702957,
+      "p50": 23.26690501649864,
+      "p95": 24.973950325511396
+    }
+  }
+}
