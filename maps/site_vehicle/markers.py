@@ -70,10 +70,11 @@ def render(doc, truth=False, *, tour=None):
         m.pose.position.x, m.pose.position.y = pose["x"] + 0.08, pose["y"] + 0.08
         m.text = p["id"]
     if tour and tour["home_m"] is not None:
-        for name, color, width in (("initial_path_m", (0.41, 0.39, 0.80), 0.032),
-                                   ("trace_m", (0.20, 0.48, 0.95), 0.048)):
-            if len(tour[name]) > 1:
-                line(tour[name], color, width=width)
+        plan = tour.get("active_path_m") or tour["initial_path_m"]
+        for points, color, width in ((plan, (0.41, 0.39, 0.80), 0.032),
+                                     (tour["trace_m"], (0.20, 0.48, 0.95), 0.048)):
+            if len(points) > 1:
+                line(points, color, width=width)
         x, y = tour["home_m"]
         color = (0.20, 0.48, 0.95)
         m = marker(Marker.CYLINDER, color, 0.08)

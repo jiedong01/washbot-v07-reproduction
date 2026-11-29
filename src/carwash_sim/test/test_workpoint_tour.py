@@ -2,7 +2,8 @@ from concurrent.futures import Future
 import math
 from types import SimpleNamespace
 
-from nav_msgs.msg import Odometry
+from geometry_msgs.msg import PoseStamped
+from nav_msgs.msg import Odometry, Path
 import numpy as np
 import pytest
 
@@ -57,6 +58,33 @@ def test_action_failure_reports_failed_target_and_does_not_dispatch_next():
     tour.advance()
     assert tour.stops[0]["status"] == "failed"
     assert tour.diagnostics == ("failed", f"Nav2 terminal status {GoalStatus.STATUS_ABORTED}")
+
+
+def test_live_plan_only_shows_paths_for_the_dispatched_leg():
+    tour = WorkpointTour.__new__(WorkpointTour)
+    tour.status, tour.goal_id = "navigating", "S2"
+    tour.targets = {"S2": {"x": 2.0, "y": 3.0, "yaw": 0.0}}
+    tour.stops = [{"sent_ns": 2_000_000_000}]
+    tour.active_path_m = None
+
+    path = Path()
+    start = PoseStamped()
+    goal = PoseStamped()
+    goal.pose.position.x, goal.pose.position.y = 2.0, 3.0
+    goal.pose.orientation.w = 1.0
+    path.poses = [start, goal]
+    path.header.stamp.sec = 1
+    tour.on_plan(path)
+    assert tour.active_path_m is None
+
+    path.header.stamp.sec = 2
+    tour.on_plan(path)
+    assert tour.active_path_m == [[0.0, 0.0], [2.0, 3.0]]
+
+    goal.pose.position.x = 4.0
+    path.poses = [start, goal]
+    tour.on_plan(path)
+    assert tour.active_path_m == [[0.0, 0.0], [2.0, 3.0]]
 
 
 @pytest.mark.parametrize("return_stops", [(), ("HOME",)])

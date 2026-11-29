@@ -6,7 +6,7 @@ import time
 from action_msgs.msg import GoalStatus
 from geometry_msgs.msg import PoseStamped
 from lifecycle_msgs.srv import GetState
-from nav_msgs.msg import Odometry
+from nav_msgs.msg import Odometry, Path
 from nav2_msgs.action import ComputePathToPose, NavigateToPose
 import rclpy
 from rclpy.action import ActionClient
@@ -70,6 +70,7 @@ class WorkpointTour:
         ):
             raise ValueError("Workpoint visit order must list each of the six workpoints once")
         self.initial_path_m = []
+        self.active_path_m = None
         self.targets = {}
         self.order = []
         self.routes = {}
@@ -88,6 +89,7 @@ class WorkpointTour:
         self.first_scan_ns = None
         self.cancel_reason = None
         self.node.create_subscription(Odometry, "/odom", self.on_odom, 10)
+        self.node.create_subscription(Path, "/workpoint_candidate_plan", self.on_plan, 10)
         self.node.create_timer(0.05, self.advance)
 
     @property
@@ -246,6 +248,15 @@ class WorkpointTour:
         elif not continuous or self.dwell_since_ns is None:
             self.dwell_since_ns = stamp
 
+    def on_plan(self, path):
+        if self.status not in ("dispatching", "navigating") or not path.poses:
+            return
+        if stamp_ns(path.header.stamp) < self.stops[-1]["sent_ns"]:
+            return
+        x, y, yaw = pose_tuple(path.poses[-1].pose)
+        if matching_pose(self.targets[self.goal_id], dict(x=x, y=y, yaw=yaw)):
+            self.active_path_m = [[p.pose.position.x, p.pose.position.y] for p in path.poses]
+
     def send_next(self):
         if len(self.stops) == len(self.order):
             self.update("completed")
@@ -257,6 +268,7 @@ class WorkpointTour:
             return
         goal = NavigateToPose.Goal()
         goal.pose = self.pose(target)
+        self.active_path_m = None
         self.stops.append(dict(id=self.goal_id, target_pose=target, sent_ns=self.now_ns(), status="navigating"))
         self.future = self.navigator.send_goal_async(goal)
         self.deadline = time.monotonic() + 8
@@ -334,5 +346,6 @@ class WorkpointTour:
             order=self.order, next=upcoming,
             remaining_s=remaining, point_states={s["id"]: s["status"] for s in self.stops},
             home_m=self.home_m, initial_path_m=self.initial_path_m,
+            active_path_m=self.active_path_m if self.status in ("dispatching", "navigating") else None,
             trace_m=[row["pose"][:2] for row in self.evidence.truth[::4]],
         )

@@ -106,7 +106,7 @@ function drawVehicleLayers() {
         vStroke(b.corners_m, "#a33bad", 2.8, true);
   }
   if (tour && carLayers.trajectory) {
-    vStroke(tour.initial_path_m, "#6a56b8", 2, false, [6, 5]);
+    vStroke(tour.active_path_m ?? tour.initial_path_m, "#6a56b8", 2, false, [6, 5]);
     vStroke(tour.trace_m, "#2757be", 2.5);
   }
   if (carLayers.scans)

@@ -1,0 +1,5 @@
+<library path="dynamic_roadmap">
+  <class type="carwash_sim::DynamicRoadmap" base_class_type="nav2_core::GlobalPlanner">
+    <description>Precomputed driving graph with incremental Nav2 costmap edge updates.</description>
+  </class>
+</library>

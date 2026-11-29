@@ -71,7 +71,7 @@ def run_exercises(args):
         seed = seed_workpoints(site, folder, dict(os.environ, WASHBOT_SITE=str(site), WASHBOT_RUN=str(folder)))
         tour_args = ["--case", "V18", "--test-bay", "--scenes", str(scenes), "--tour-seed", str(seed)]
     env = dict(os.environ, WASHBOT_SITE=str(site), WASHBOT_RUN=str(folder))
-    command = [SCRIPT, "vehicle-demo", "--auto-workpoints", "--use-astar", *tour_args]
+    command = [SCRIPT, "vehicle-demo", "--auto-workpoints", *tour_args]
     if args.mode == "demo":
         command += ["--port", str(args.port)]
         if args.video:

@@ -33,14 +33,20 @@ def launch_site(context):
         raise RuntimeError("Use scripts/site-lab sim to select the local DDS and Gazebo domains")
     nav = yaml.safe_load((root / "src/washbot_bringup/config/nav2_params.yaml").read_text())
     # Unknown is unavailable to global planning even when simulated lidar rays cross it.
-    grid = nav["planner_server"]["ros__parameters"]["GridBased"]
-    grid.update(allow_unknown=False, tolerance=0.0)
-    if LaunchConfiguration("use_astar").perform(context).lower() == "true":
-        grid["use_astar"] = True
+    planners = nav["planner_server"]["ros__parameters"]
+    dynamic = LaunchConfiguration("dynamic_global_costmap").perform(context) == "true"
+    if dynamic:
+        # Keep the ID used by Nav2's behavior tree and the tour's preflight queries.
+        planners["GridBased"] = {"plugin": "carwash_sim::DynamicRoadmap"}
+    else:
+        grid = planners["GridBased"]
+        grid.update(allow_unknown=False, tolerance=0.0)
+        if LaunchConfiguration("use_astar").perform(context) == "true":
+            grid["use_astar"] = True
     global_map = nav["global_costmap"]["global_costmap"]["ros__parameters"]
-    global_map["obstacle_layer"]["scan"]["clearing"] = (
-        LaunchConfiguration("dynamic_global_costmap").perform(context) == "true"
-    )
+    global_map["obstacle_layer"]["scan"]["clearing"] = dynamic
+    if dynamic:
+        global_map["obstacle_layer"]["plugin"] = "carwash_sim::ContinuousObstacleLayer"
     global_map["inflation_layer"]["inflate_around_unknown"] = True
     controller = nav["controller_server"]["ros__parameters"]["FollowPath"]
     controller["debug_trajectory_details"] = False
@@ -87,8 +93,8 @@ def launch_site(context):
             costmap["footprint_padding"] = 0.005
             costmap["inflation_layer"]["inflation_radius"] = 0.35
     if simulation_footprint:
-        # NavFn plans for a centre point. Inflate for the full turning envelope;
-        # The local controller still checks the rectangular body along its motion.
+        # Global plans connect centre points with clearance for the full turning envelope.
+        # The local controller checks the rectangular body along its motion.
         padding = global_map["footprint_padding"]
         turning_radius = max(math.hypot(abs(px) + padding, abs(py) + padding)
                              for px, py in yaml.safe_load(simulation_footprint))

@@ -9,7 +9,9 @@ Private main verified at 872b4261ea5c6a7af5af2756c6f45ab721d4e35c
 
 README 写明了在 /home/d/wash/src2/washbot_v07_editor 下如何启动 8768 框选页和 8769 Gazebo 巡航、运行后会看到什么，以及新检出如何编译和导入工位数据。查看 README
 
-本轮实际使用 Nav2 NavFn（A*） 做全局规划，Regulated Pure Pursuit 做路径跟踪。独立检出复跑也通过，六站各停满 5 秒，最终回到 HOME，零碰撞。
+初版复现使用 Nav2 NavFn（A*）做全局规划。初版独立检出复跑通过，六站各停满 5 秒，最终回到 HOME，零碰撞。
+
+`dynamic-roadmap` 分支使用 Dynamic Roadmap 做全局规划，由 Regulated Pure Pursuit 跟踪。规划器在出发前建立路网，根据雷达代价格的变化更新相关路段。切到这个分支后，先运行 `./scripts/site-lab build` 安装新的 Nav2 插件。
 
 原远程 feat/dj-1128 在操作前后均指向 9b13b3e。本次只推送了你的新仓库
 
@@ -45,7 +47,7 @@ PYTHONNOUSERSITE=1 QT_QPA_PLATFORM=xcb \
 ./scripts/site-lab workpoints-demo --scenario confirmed --no-video --port 8769
 ```
 
-启动会读取当时最新保存的 V07 工位和六点，打开 Gazebo、RViz 和默认浏览器里的实时巡航页。机器人执行 **HOME → E1 → S2 → S1 → E2 → S3 → S4 → HOME**。六站各停稳 5 秒，S4 完成后沿车头外侧直接回 HOME。紫色虚线是计划路线，蓝色实线是 Gazebo 实际轨迹，完成后显示「已返回 HOME · 6/6」。改动工位并保存后，重新启动巡航即可读入新版本。[打开 8769 实时巡航](http://127.0.0.1:8769/?view=vehicle&case=live) · [巡航编排](src/carwash_sim/config/workpoint_tour.yaml)
+启动会读取当时最新保存的 V07 工位和六点，打开 Gazebo、RViz 和默认浏览器里的实时巡航页。机器人执行 **HOME → E1 → S2 → S1 → E2 → S3 → S4 → HOME**。六站各停稳 5 秒，S4 完成后沿车头外侧直接回 HOME。行驶时的紫色虚线显示当前路段的最新计划，蓝色实线是 Gazebo 实际轨迹，完成后显示「已返回 HOME · 6/6」。改动工位并保存后，重新启动巡航即可读入新版本。[打开 8769 实时巡航](http://127.0.0.1:8769/?view=vehicle&case=live) · [巡航编排](src/carwash_sim/config/workpoint_tour.yaml)
 
 如果本机已通过对应的 systemd 用户服务启动，用下列命令重开网页或重跑巡航。直接运行终端命令时，对应端口须空闲。
 
@@ -70,7 +72,7 @@ sudo apt install \
 
 ```bash
 git lfs install
-git clone git@github.com:jiedong01/washbot-v07-reproduction.git
+git clone --branch dynamic-roadmap git@github.com:jiedong01/washbot-v07-reproduction.git
 cd washbot-v07-reproduction
 
 export PYTHONNOUSERSITE=1
@@ -102,7 +104,7 @@ WASHBOT_DOMAIN=100 PYTHONNOUSERSITE=1 QT_QPA_PLATFORM=xcb \
 
 | 职责 | Nav2 插件及有效参数 |
 | --- | --- |
-| 全局路径规划 | `/planner_server` 的 `GridBased`，插件 `nav2_navfn_planner/NavfnPlanner`，`use_astar=true`。在全局代价地图上用 A* 求路径，`allow_unknown=false`，规划目标容差 `0.0 m`。 |
+| 全局路径规划 | `/planner_server` 的 `GridBased`，插件 `carwash_sim::DynamicRoadmap`。规划器复用预建路网，通过代价格到路段的索引更新受阻边。雷达确认空闲后，对应路段可以恢复。 |
 | 局部路径跟踪 | `/controller_server` 的 `FollowPath`，插件 `nav2_regulated_pure_pursuit_controller::RegulatedPurePursuitController`。期望线速度 `0.30 m/s`，前视距离 `0.15 m`，控制频率 `20 Hz`，启用碰撞检测。到达判定使用 `SimpleGoalChecker`，位置容差 `0.15 m`，朝向容差 `0.15 rad`。 |
 | 六点顺序和停留 | `WorkpointTour` 按 YAML 中的固定顺序发目标，先用 `ComputePathToPose` 逐段验证计划，再用 `NavigateToPose` 执行。每站从连续静止里程计开始计 5 秒。 |
 
@@ -113,7 +115,6 @@ WASHBOT_DOMAIN=100 PYTHONNOUSERSITE=1 QT_QPA_PLATFORM=xcb \
 ```bash
 export WASHBOT_DOMAIN=100 PYTHONNOUSERSITE=1
 ./scripts/site-lab ros param get /planner_server GridBased.plugin
-./scripts/site-lab ros param get /planner_server GridBased.use_astar
 ./scripts/site-lab ros param get /controller_server FollowPath.plugin
 ```
 

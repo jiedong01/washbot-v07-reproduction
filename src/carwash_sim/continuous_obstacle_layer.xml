@@ -1,0 +1,5 @@
+<library path="dynamic_roadmap">
+  <class type="carwash_sim::ContinuousObstacleLayer" base_class_type="nav2_costmap_2d::Layer">
+    <description>Obstacle layer using continuous lidar rays to clear fine global costmap cells.</description>
+  </class>
+</library>
