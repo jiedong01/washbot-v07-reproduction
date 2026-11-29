@@ -1,6 +1,8 @@
 # WashBot 原场 V07 工位编辑与六点巡航
 
 桌面验证目录为 `/home/d/wash/src2/washbot_v07_editor`，使用原场地图 `maps/real_world/20261124_site_v1` 和人工确认的第 14 版 V07 工位。这个独立仓库以源码提交 `9b13b3e8deb4c852ac91d3cf9d177803740e8027` 为基线，并带有该版工位框和六个作业点。所有启动命令都在各自检出的仓库根目录执行。[原场地图说明](maps/real_world/20261124_site_v1/README.md) · [第 14 版工位和作业点](docs/simulation/fixtures/confirmed-v07/review)
+传上去的是 /home/d/wash/src2/washbot_v07_editor 里的代码，取自 feat/dj-1128 分支的 9b13b3e 提交。新仓库还带了这个目录里保存的第 14 版 V07 工位和六个作业
+
 
 Private main verified at 872b4261ea5c6a7af5af2756c6f45ab721d4e35c
 已把代码、原场地图和第 14 版 V07 工位及六个作业点推到你的私有仓库 jiedong01/washbot-v07-reproduction，分支为 main，提交为 872b426。新仓库
