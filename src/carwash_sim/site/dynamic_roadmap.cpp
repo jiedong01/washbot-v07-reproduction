@@ -27,6 +27,7 @@ using Index = unsigned int;
 constexpr double kNodeSpacingM = 0.05;
 constexpr double kPoseSpacingM = 0.025;
 constexpr double kCostWeight = 3.0;
+constexpr double kMaxTraversableCost = nav2_costmap_2d::INSCRIBED_INFLATED_OBSTACLE - 1;
 constexpr double kInfinity = std::numeric_limits<double>::infinity();
 constexpr Index kNoNode = std::numeric_limits<Index>::max();
 
@@ -42,8 +43,7 @@ bool blocked(unsigned char cost)
 
 double traversal_cost(double length, int sum, int count)
 {
-  constexpr double max_traversable = nav2_costmap_2d::INSCRIBED_INFLATED_OBSTACLE - 1;
-  return length * (1.0 + kCostWeight * sum / (count * max_traversable));
+  return length * (1.0 + kCostWeight * sum / (count * kMaxTraversableCost));
 }
 
 class Roadmap
@@ -179,6 +179,7 @@ public:
         }
         result.push_back(start);
         std::reverse(result.begin(), result.end());
+        refine(result, costs);
         return result;
       }
       offer(target, current.cost + goal_links[current.id], current.id);
@@ -228,20 +229,63 @@ private:
     return result;
   }
 
-  double segment_cost(Point start, Point goal, const unsigned char * costs) const
+  double segment_cost(
+    Point start, Point goal, const unsigned char * costs, double peak_weight = 0.0) const
   {
-    int sum = 0, count = 0;
+    int sum = 0, count = 0, peak = 0;
     if (!trace_cells<true>(
         start, goal, width_, [&](Index cell) {
-          const auto cost = costs[cell];
+          const int cost = costs[cell];
           sum += cost;
           ++count;
+          peak = std::max(peak, cost);
           return !blocked(cost);
         }))
     {
       return kInfinity;
     }
-    return traversal_cost(distance(start, goal), sum, count);
+    const double length = distance(start, goal);
+    const double relative_peak = peak / kMaxTraversableCost;
+    const double peak_squared = relative_peak * relative_peak;
+    return traversal_cost(length, sum, count) + peak_weight * length * peak_squared * peak_squared;
+  }
+
+  void refine(std::vector<Point> & path, const unsigned char * costs) const
+  {
+    // Centre the lattice path within tight corridors at costmap resolution.
+    // Penalize short stretches of high cost that can make the controller cut a corner.
+    constexpr double peak_weight = 1.5;
+    for (int pass = 0; pass < 2; ++pass) {
+      for (std::size_t step = 1; step + 1 < path.size(); ++step) {
+        const std::size_t i = pass == 0 ? step : path.size() - step - 1;
+        const auto previous = path[i - 1], current = path[i], next = path[i + 1];
+        const auto cost = [&](Point p) {
+            return segment_cost(previous, p, costs, peak_weight) +
+                   segment_cost(p, next, costs, peak_weight);
+          };
+        auto best = current;
+        double best_cost = cost(current);
+        const auto consider = [&](Point p) {
+            const auto candidate_cost = cost(p);
+            if (candidate_cost < best_cost) {
+              best = p;
+              best_cost = candidate_cost;
+            }
+          };
+        consider({(previous.x + next.x) / 2.0, (previous.y + next.y) / 2.0});
+        for (int y = -1; y <= 1; ++y) {
+          for (int x = -1; x <= 1; ++x) {
+            const Point candidate{current.x + x, current.y + y};
+            if ((x || y) && candidate.x >= 0.0 && candidate.x < width_ &&
+              candidate.y >= 0.0 && candidate.y < height_)
+            {
+              consider(candidate);
+            }
+          }
+        }
+        path[i] = best;
+      }
+    }
   }
 
   const Index width_, height_;

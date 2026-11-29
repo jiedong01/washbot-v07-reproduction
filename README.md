@@ -104,7 +104,7 @@ WASHBOT_DOMAIN=100 PYTHONNOUSERSITE=1 QT_QPA_PLATFORM=xcb \
 
 | 职责 | Nav2 插件及有效参数 |
 | --- | --- |
-| 全局路径规划 | `/planner_server` 的 `GridBased`，插件 `carwash_sim::DynamicRoadmap`。规划器复用预建路网，通过代价格到路段的索引更新受阻边。雷达确认空闲后，对应路段可以恢复。 |
+| 全局路径规划 | `/planner_server` 的 `GridBased`，插件 `carwash_sim::DynamicRoadmap`。规划器复用预建路网，通过代价格到路段的索引更新受阻边，再按 5 mm 代价格微调窄通道的折点。雷达确认空闲后，对应路段可以恢复。 |
 | 局部路径跟踪 | `/controller_server` 的 `FollowPath`，插件 `nav2_regulated_pure_pursuit_controller::RegulatedPurePursuitController`。期望线速度 `0.30 m/s`，前视距离 `0.15 m`，控制频率 `20 Hz`，启用碰撞检测。到达判定使用 `SimpleGoalChecker`，位置容差 `0.15 m`，朝向容差 `0.15 rad`。 |
 | 六点顺序和停留 | `WorkpointTour` 按 YAML 中的固定顺序发目标，先用 `ComputePathToPose` 逐段验证计划，再用 `NavigateToPose` 执行。每站从连续静止里程计开始计 5 秒。 |
 
@@ -125,6 +125,8 @@ export WASHBOT_DOMAIN=100 PYTHONNOUSERSITE=1
 2026-11-29 在原场地图第 14 版 V07 工位跑完整圈，验收为 **PASS**。六站静止区间为 **5.032–5.040 秒**，S4 到 HOME 按 Gazebo 位置采样累积 **约 1.735 m**，碰撞记录 **0 次**。用独立临时副本在 Edge 实测了重新框选、拖动 S1、确认保存，以及车辆页读回边界和六点。
 
 本轮运行目录为 `site_runs/20261124_site_v1/workpoint-tour/confirmed-m7w5gd6o/`。其中 `vehicle/live/tour-result.json` 保存路线、到达误差、每站停留和验收结论，`vehicle/live/telemetry.jsonl.gz` 保存 Gazebo 位姿、里程计和接触记录。再次运行时，终端的 `Simulation evidence` 行会打印该轮新目录。
+
+Dynamic Roadmap 在独立检出中使用同一张原图和仓库自带的第 14 版工位复测通过。六站各停稳 5 秒，S4 返程实走约 1.74 m，碰撞记录为 0。无界面验收入口为 `./scripts/site-lab workpoints-test --scenario confirmed --runs 1`。
 
 ---
 
