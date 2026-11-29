@@ -2,6 +2,15 @@
 
 桌面验证目录为 `/home/d/wash/src2/washbot_v07_editor`，使用原场地图 `maps/real_world/20261124_site_v1` 和人工确认的第 14 版 V07 工位。这个独立仓库以源码提交 `9b13b3e8deb4c852ac91d3cf9d177803740e8027` 为基线，并带有该版工位框和六个作业点。所有启动命令都在各自检出的仓库根目录执行。[原场地图说明](maps/real_world/20261124_site_v1/README.md) · [第 14 版工位和作业点](docs/simulation/fixtures/confirmed-v07/review)
 
+Private main verified at 872b4261ea5c6a7af5af2756c6f45ab721d4e35c
+已把代码、原场地图和第 14 版 V07 工位及六个作业点推到你的私有仓库 jiedong01/washbot-v07-reproduction，分支为 main，提交为 872b426。新仓库
+
+README 写明了在 /home/d/wash/src2/washbot_v07_editor 下如何启动 8768 框选页和 8769 Gazebo 巡航、运行后会看到什么，以及新检出如何编译和导入工位数据。查看 README
+
+本轮实际使用 Nav2 NavFn（A*） 做全局规划，Regulated Pure Pursuit 做路径跟踪。独立检出复跑也通过，六站各停满 5 秒，最终回到 HOME，零碰撞。
+
+原远程 feat/dj-1128 在操作前后均指向 9b13b3e。本次只推送了你的新仓库
+
 ## 已准备好的演示电脑
 
 ### 8768 手动框选与保存
